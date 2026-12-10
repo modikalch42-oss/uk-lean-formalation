@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/7/49",
+ "title": "An Act to amend several Laws of Excise relating to Bonds on Excise Licences in Ireland, Tiles and Bricks for draining, Oaths on Exportation of Goods, Permits for the Removal of Tea in Ireland, Size of Casks in which Spirits may be warehoused in Scotland and Ireland, the Allowance of Duty on Starch and Soap used in certain Manufactures, and the Repayment of Money advanced by Collectors of Excise for Public Works in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

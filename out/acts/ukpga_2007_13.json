@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/2007/13",
+ "title": "Concessionary Bus Travel Act 2007",
+ "valid": "2023-12-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 193,
+  "refs": 27,
+  "skipped_provisions": 97,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 193
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/2007/13/section/4/2",
+   "phrase": "subsection (5)",
+   "snippet": "In subsection (5)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 4(2)(b)",
+   "from_uri": "ukpga/2007/13/section/4/2/b",
+   "phrase": "paragraphs (a) to (i)",
+   "snippet": "renumber paragraphs (a) to (i) as sub-paragraphs (i) to (ix) of paragraph (a);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4(2)(a) exists but has no (i)",
+   "lean": "Invalid field `sp(i)`: The environment does not contain `UKLaw.Provision.«sp(i)»`, so it is not possible to project the field `sp(i)` from an expression\n  «p(a)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 4(2)(b)",
+   "from_uri": "ukpga/2007/13/section/4/2/b",
+   "phrase": "sub-paragraphs (i) to (ix) of paragraph (a)",
+   "snippet": "renumber paragraphs (a) to (i) as sub-paragraphs (i) to (ix) of paragraph (a);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(i)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4(2)(a) exists but has no (ix)",
+   "lean": "Invalid field `sp(ix)`: The environment does not contain `UKLaw.Provision.«sp(ix)»`, so it is not possible to project the field `sp(ix)` from an expression\n  «p(a)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 4(2)(b)",
+   "from_uri": "ukpga/2007/13/section/4/2/b",
+   "phrase": "sub-paragraphs (i) to (ix) of paragraph (a)",
+   "snippet": "renumber paragraphs (a) to (i) as sub-paragraphs (i) to (ix) of paragraph (a);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(ix)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

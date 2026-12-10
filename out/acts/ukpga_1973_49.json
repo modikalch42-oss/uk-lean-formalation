@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1973/49",
+ "title": "Bangladesh Act 1973",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 1,
+  "skipped_provisions": 17,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

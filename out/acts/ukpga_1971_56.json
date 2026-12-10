@@ -1,0 +1,56 @@
+{
+ "act": "ukpga/1971/56",
+ "title": "Pensions (Increase) Act 1971",
+ "valid": "2026-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 462,
+  "refs": 93,
+  "skipped_provisions": 67,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 440
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 51(a)",
+   "from_uri": "ukpga/1971/56/schedule/2/paragraph/51/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1971_56.sch2.p51.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 51(b)",
+   "from_uri": "ukpga/1971/56/schedule/2/paragraph/51/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1971_56.sch2.p51.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_56.sch2.p45` has been deprecated: Sch. 2 para. 45 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/56/schedule/2/paragraph/45)",
+   "hint": "Sch. 2 para. 45: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/56/schedule/2/paragraph/45",
+   "context": "stale",
+   "from": "Sch. 2 para. 39",
+   "from_uri": "ukpga/1971/56/schedule/2/paragraph/39",
+   "phrase": "paragraph 44, 45 or 52",
+   "snippet": "ice ending with local government service, other than a pension within paragraph 44, 45 or 52 of this Schedule or within the exception from paragraph 44.",
+   "title": "Pensions out of Local Funds",
+   "from_status": "live",
+   "target": "p45"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

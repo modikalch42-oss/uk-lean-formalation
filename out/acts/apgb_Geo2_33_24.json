@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/24",
+ "title": "An Act for applying the Money granted in this Session of Parliament, towards defraying the Charge of Pay and Clothing of the unembodied Militia for one Year, ending the twenty fifth Day of March one thousand seven hundred and sixty one; and for explaining certain Parts of the Acts for the better ordering of the Militia Forces within that Part of Great Britain called England, relating to the Money to be given to private Militia Men, upon their being ordered out into actual Service; and to the Cloaths of private Militia Men; and to the Time of the Commencement of the Pay of the embodied Militia.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

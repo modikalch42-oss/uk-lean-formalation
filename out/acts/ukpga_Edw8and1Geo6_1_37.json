@@ -1,0 +1,180 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/37",
+ "title": "Children and Young Persons (Scotland) Act 1937",
+ "valid": "2026-04-29",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 299,
+  "refs": 16,
+  "skipped_provisions": 8,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 184
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(2)»` has been deprecated: s. 28(2) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/2)",
+   "hint": "s. 28(2): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/2",
+   "context": "stale",
+   "from": "s. 28(1)(a)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/28/1/an1",
+   "phrase": "subsection (2)",
+   "snippet": "ong as the child is under the age of 14 (subject to regulations under subsection (2));",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(3)»` has been deprecated: s. 28(3) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/3)",
+   "hint": "s. 28(3): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/3",
+   "context": "stale",
+   "from": "s. 28(4)(b)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/28/4/b",
+   "phrase": "subsection (3)",
+   "snippet": "provide that subsection (3) does not apply in specified cases or circumstances;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(1)»` has been deprecated: s. 28(1) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/1)",
+   "hint": "s. 28(1): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/1",
+   "context": "stale",
+   "from": "s. 28(6)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/28/6",
+   "phrase": "subsection (1)",
+   "snippet": "The Scottish Ministers may by regulations make provision (subject to subsection (1) and regulations under subsection (2))—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(2)»` has been deprecated: s. 28(2) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/2)",
+   "hint": "s. 28(2): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/2",
+   "context": "stale",
+   "from": "s. 28(6)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/28/6",
+   "phrase": "subsection (2)",
+   "snippet": "tions make provision (subject to subsection (1) and regulations under subsection (2))—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(1)».«p(j)»` has been deprecated: s. 28(1)(j) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/1/j)",
+   "hint": "s. 28(1)(j): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/1/j",
+   "context": "stale",
+   "from": "s. 31(2A)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/31/2A",
+   "phrase": "section 28(1)(j)",
+   "snippet": "Where a person is charged under this section with contravening section 28(1)(j) of this Act the proviso in subsection (1) of this section shall not a",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(1).p(j)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_37.s28.«ss(1)».«p(j)»` has been deprecated: s. 28(1)(j) — repealed (https://www.legislation.gov.uk/ukpga/Edw8and1Geo6/1/37/section/28/1/j)",
+   "hint": "s. 28(1)(j): repealed",
+   "target_uri": "ukpga/Edw8and1Geo6/1/37/section/28/1/j",
+   "context": "stale",
+   "from": "s. 31(2A)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/37/section/31/2A",
+   "phrase": "section 28(1)(j)",
+   "snippet": "efence for him to prove that he used all due diligence to secure that section 28(1)(j) should be complied with.",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(1).p(j)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(d)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(e)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(f)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(g)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(h)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1)(j)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 28(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 103",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

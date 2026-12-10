@@ -1,0 +1,50 @@
+{
+ "act": "ukpga/Geo6/9-10/30",
+ "title": "Trunk Roads Act 1946",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 137,
+  "refs": 3,
+  "skipped_provisions": 27,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 137
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3)(a)",
+   "from_uri": "ukpga/Geo6/9-10/30/section/2/3/an2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_9_10_30.s2.«ss(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3)(b)",
+   "from_uri": "ukpga/Geo6/9-10/30/section/2/3/bn2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_9_10_30.s2.«ss(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/Geo6/9-10/30/section/5/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Exercise by Minister of certain powers to purchase land in connection with trunk roads"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

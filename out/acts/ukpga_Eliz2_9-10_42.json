@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/42",
+ "title": "Sheriffs’ Pensions (Scotland) Act 1961",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 2,
+  "skipped_provisions": 8,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

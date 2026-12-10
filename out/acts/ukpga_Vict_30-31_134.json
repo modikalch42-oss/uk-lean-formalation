@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/30-31/134",
+ "title": "Metropolitan Streets Act 1867",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

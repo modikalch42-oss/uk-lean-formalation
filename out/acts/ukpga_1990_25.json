@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1990/25",
+ "title": "Horses (Protective Headgear for Young Riders) Act 1990",
+ "valid": "1996-11-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 7,
+  "skipped_provisions": 1,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,125 @@
+{
+ "act": "ukpga/1975/60",
+ "title": "Social Security Pensions Act 1975",
+ "valid": "2020-12-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 651,
+  "refs": 11,
+  "skipped_provisions": 71,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 150
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(5ZC)(a)",
+   "from_uri": "ukpga/1975/60/section/59/5ZC/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_60.s59.«ss(5ZC)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(5ZC)(a)(i)",
+   "from_uri": "ukpga/1975/60/section/59/5ZC/a/in1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_60.s59.«ss(5ZC)».«p(a)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(5ZC)(a)(ii)",
+   "from_uri": "ukpga/1975/60/section/59/5ZC/a/iin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_60.s59.«ss(5ZC)».«p(a)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(5ZC)(a)(iii)",
+   "from_uri": "ukpga/1975/60/section/59/5ZC/a/iiin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_60.s59.«ss(5ZC)».«p(a)».«sp(iii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(2)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(2)(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(5)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(5)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(5)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 13(6)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 14(3)(a)(ii)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 16(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 16(2)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1A para. 16(2)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 6(4)(a)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

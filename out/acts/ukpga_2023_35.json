@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/35",
+ "title": "Child Support (Enforcement) Act 2023",
+ "valid": "2023-09-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 24,
+  "refs": 3,
+  "skipped_provisions": 13,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/25",
+ "title": "An Act to enable His Majesty to grant the Inheritance, in Fee Simple, of certain Manors, Messuages, Lands and Hereditaments, in the Parishes of Byefleet, Weybridge, Walton, Walton Leigh and Chertsey, in the County of Surry, to His Royal Highness Frederick Duke of York and Albany, for a valuable Consideration.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

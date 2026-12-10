@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/4",
+ "title": "An Act to authorize the advancing, for the public Service, upon certain Conditions, a Proportion of the Balance remaining in the Bank of England for Payment of Unclaimed Dividends, Annuities, and Lottery Prizes; and for regulating the Allowances to be paid for the Management of the National Debt.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

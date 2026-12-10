@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Eliz2/5-6/36",
+ "title": "Cheques Act 1957",
+ "valid": "2015-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 1,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "“(1)” appears in the text of s. 3 but is not marked up as a separate provision on legislation.gov.uk",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/Eliz2/5-6/36/section/3/2",
+   "phrase": "subsection (1)",
+   "snippet": "For the purposes of subsection (1) above, a copy of a cheque to which that subsection applies is evidenc",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,143 @@
+{
+ "act": "ukpga/1998/46",
+ "title": "Scotland Act 1998",
+ "valid": "2026-09-16",
+ "unapplied_effects": 27,
+ "stats": {
+  "provisions": 2331,
+  "refs": 562,
+  "skipped_provisions": 354,
+  "relative_refs": 289,
+  "adjusted_levels": 0,
+  "live_provisions": 2249
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 23A(1)(b)",
+   "from_uri": "ukpga/1998/46/section/23A/1/b",
+   "phrase": "subsections (2) and (6)",
+   "snippet": "subsections (2) and (6).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_46.s73` has been deprecated: s. 73 — marked as repealed (https://www.legislation.gov.uk/ukpga/1998/46/section/73)",
+   "hint": "s. 73: marked as repealed",
+   "target_uri": "ukpga/1998/46/section/73",
+   "context": "stale",
+   "from": "s. 110(2)",
+   "from_uri": "ukpga/1998/46/section/110/2",
+   "phrase": "section 73",
+   "snippet": "at year by virtue of any resolution of the Parliament in pursuance of section 73 passed after the beginning of the year).",
+   "title": "",
+   "from_status": "live",
+   "target": "s73"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_46.pt4` has been deprecated: Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/46/part/IV)",
+   "hint": "Pt. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/46/part/IV",
+   "context": "stale",
+   "from": "s. 110(4)",
+   "from_uri": "ukpga/1998/46/section/110/4",
+   "phrase": "Part IV",
+   "snippet": "In this section “Scottish taxpayer” has the same meaning as in Part IV.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_46.s43` has been deprecated: s. 43 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/46/section/43)",
+   "hint": "s. 43: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/46/section/43",
+   "context": "commencement",
+   "from": "s. 130(1)",
+   "from_uri": "ukpga/1998/46/section/130/1",
+   "phrase": "Sections 19 to 43",
+   "snippet": "Sections 19 to 43, Parts II to V, sections 117 to 124 and section 125 (except so far as",
+   "title": "",
+   "from_status": "live",
+   "target": "s43"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_46.sch8.p19` has been deprecated: Sch. 8 para. 19 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/46/schedule/8/paragraph/19)",
+   "hint": "Sch. 8 para. 19: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/46/schedule/8/paragraph/19",
+   "context": "commencement",
+   "from": "s. 130(1)",
+   "from_uri": "ukpga/1998/46/section/130/1",
+   "phrase": "paragraphs 10, 11, 19 and 23(1) and (6) of Schedule 8",
+   "snippet": " V, sections 117 to 124 and section 125 (except so far as relating to paragraphs 10, 11, 19 and 23(1) and (6) of Schedule 8) shall come into force on such day as the Secretary of State may by o",
+   "title": "",
+   "from_status": "live",
+   "target": "sch8.p19"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "“(5)” appears in the text of Sch. 1 para. 12 but is not marked up as a separate provision on legislation.gov.uk",
+   "lean": "Unknown identifier `«p(5)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 12 [list item 2] [list item 4]",
+   "from_uri": "",
+   "phrase": "paragraphs (5) and (6)",
+   "snippet": "rate of a constituency is the aggregate of the persons falling within paragraphs (5) and (6) below.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(5)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "“(6)” appears in the text of Sch. 1 para. 12 but is not marked up as a separate provision on legislation.gov.uk",
+   "lean": "Unknown identifier `«p(6)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 12 [list item 2] [list item 4]",
+   "from_uri": "",
+   "phrase": "paragraphs (5) and (6)",
+   "snippet": "rate of a constituency is the aggregate of the persons falling within paragraphs (5) and (6) below.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p9`",
+   "confidence": "low",
+   "from": "Sch. 5 Pt. 3 para. 4(2)(b)",
+   "from_uri": "ukpga/1998/46/schedule/5/paragraph/4/2/b",
+   "phrase": "paragraph 9",
+   "snippet": "does not apply to Part I of this Schedule, except paragraph 9, or to a body to which paragraph 3 of this Part of this Schedule appl",
+   "title": "",
+   "from_status": "live",
+   "target": "p9"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 9",
+   "uri": "ukpga/1998/46/section/9",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Constituency vacancies."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 93",
+   "uri": "ukpga/1998/46/section/93",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Agency arrangements."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

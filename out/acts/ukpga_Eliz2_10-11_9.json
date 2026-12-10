@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/10-11/9",
+ "title": "Local Government (Financial Provisions etc.) (Scotland) Act 1962",
+ "valid": "2022-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 111,
+  "refs": 32,
+  "skipped_provisions": 3,
+  "relative_refs": 32,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/60",
+ "title": "Water Consolidation (Consequential Provisions) Act 1991",
+ "valid": "2017-01-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 350,
+  "refs": 6,
+  "skipped_provisions": 286,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 335
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

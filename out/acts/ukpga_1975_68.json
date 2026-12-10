@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1975/68",
+ "title": "Industry Act 1975",
+ "valid": "2022-03-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 302,
+  "refs": 54,
+  "skipped_provisions": 11,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 233
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of section 13(2)”, but the provision with that number is s. 13(2)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  s13.«ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 16(8)(a)",
+   "from_uri": "ukpga/1975/68/section/16/8/a",
+   "phrase": "paragraph (i) of section 13(2)",
+   "snippet": "in the case of an order such as is mentioned in paragraph (i) of section 13(2) above, the relevant body corporate, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(2).p(i)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(9)»`",
+   "confidence": "low",
+   "from": "s. 24(3)",
+   "from_uri": "ukpga/1975/68/section/24/3",
+   "phrase": "subsection (9)",
+   "snippet": "At the end of subsection (9) there shall be added the words “and ’holding company’ and subsidiary ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(9)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 para. 4(1) exists but has no (a)",
+   "lean": "Invalid field `sp(a)`: The environment does not contain `UKLaw.Provision.«sp(a)»`, so it is not possible to project the field `sp(a)` from an expression\n  p4.«sp(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 8(a)",
+   "from_uri": "ukpga/1975/68/schedule/3/paragraph/8/a",
+   "phrase": "sub-paragraph (a) of paragraph 4(1)",
+   "snippet": "in the case of a member appointed under sub-paragraph (a) of paragraph 4(1) above, the Lord Chancellor or, if paragraph 5 above applies, the Lord",
+   "title": "",
+   "from_status": "live",
+   "target": "p4.sp(1).sp(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

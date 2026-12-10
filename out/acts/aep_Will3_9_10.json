@@ -1,0 +1,34 @@
+{
+ "act": "aep/Will3/9/10",
+ "title": "Taxation (No. 2) Act 1697",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 76,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VII",
+   "uri": "aep/Will3/9/10/section/VII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to agree what Number shall act in each Division."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XLVII",
+   "uri": "aep/Will3/9/10/section/XLVII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Proviso for Scotland, Ireland, Jersey, and Guernsey."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

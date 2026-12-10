@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/2",
+ "title": "An Act to continue several Acts made in the last Session of Parliament, for allowing the Importation of Wheat, Wheat Flour, Barley, Barley Meal, Pulse, Oats, Oat Meal, Rye and Rye Meal, Duty free; and also so much of an Act made in the same Session as relates to the free Importation of Rice from His Majesty's Colonies in North America; and to allow the Importation of Wheat and Wheat Flour from Africa, for a limited time, free of Duty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

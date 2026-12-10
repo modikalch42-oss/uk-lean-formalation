@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1979/34",
+ "title": "Credit Unions Act 1979",
+ "valid": "2023-08-29",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 527,
+  "refs": 115,
+  "skipped_provisions": 31,
+  "relative_refs": 66,
+  "adjusted_levels": 0,
+  "live_provisions": 456
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_34.s5.«ss(6)»` has been deprecated: s. 5(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/34/section/5/6)",
+   "hint": "s. 5(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/34/section/5/6",
+   "context": "stale",
+   "from": "s. 5(5)",
+   "from_uri": "ukpga/1979/34/section/5/5",
+   "phrase": "subsection (6)",
+   "snippet": "not qualify for admission to membership shall be entitled, subject to subsection (6) below, to retain his membership unless the rules of the credit union ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s115.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 6(1A)(c)",
+   "from_uri": "ukpga/1979/34/section/6/1A/c",
+   "phrase": "section 115(2)",
+   "snippet": "section 115(2) as it applies to the conversion of a company into a credit union.",
+   "title": "",
+   "from_status": "live",
+   "target": "s115.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_34.s25` has been deprecated: s. 25 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/34/section/25)",
+   "hint": "s. 25: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/34/section/25",
+   "context": "stale",
+   "from": "s. 33(4)",
+   "from_uri": "ukpga/1979/34/section/33/4",
+   "phrase": "section 25",
+   "snippet": "consequential amendments of enactments extending to Northern Ireland, section 25 and section 32(4) above, this Act does not extend to Northern Ireland",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1968/44",
+ "title": "Finance Act 1968",
+ "valid": "2010-11-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 138,
+  "refs": 1,
+  "skipped_provisions": 27,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 5",
+   "from_uri": "ukpga/1968/44/schedule/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_44.sch5` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 6",
+   "from_uri": "ukpga/1968/44/schedule/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_44.sch6` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2015/17",
+ "title": "Self-build and Custom Housebuilding Act 2015",
+ "valid": "2026-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 178,
+  "refs": 40,
+  "skipped_provisions": 0,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 177
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/2015/17/section/5/2",
+   "phrase": "paragraph (a)",
+   "snippet": "rviced plot of land” by adding further services to those mentioned in paragraph (a).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

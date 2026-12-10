@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/20-21/26",
+ "title": "Registration of Leases (Scotland) Act 1857",
+ "valid": "2014-12-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 85,
+  "refs": 13,
+  "skipped_provisions": 4,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 73
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

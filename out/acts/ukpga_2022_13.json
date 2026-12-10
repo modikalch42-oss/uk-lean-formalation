@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/13",
+ "title": "Education (Careers Guidance in Schools) Act 2022",
+ "valid": "2022-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 2,
+  "skipped_provisions": 14,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

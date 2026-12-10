@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/130",
+ "title": "An Act for discontinuing the new Harbour of Rye, in the County of Sussex, and for repealing several Acts relating thereto, and for providing for the Discharge of a Debt accrued on account thereof; and for making Reparation for certain Losses; and for the Improvement of the old Harbour of Rye.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

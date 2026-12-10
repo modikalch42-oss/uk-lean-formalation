@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1/60",
+ "title": "An Act to amend and continue Two Acts passed in the Fifty-seventh Year of His late Majesty King George the Third, for authorising the Issue of Exchequer Bills and the Advance of Money for carrying on of Public Works and Fisheries, and Employment of the Poor; and to extend the Powers of the Commissioners for executing the said Acts in Great Britain.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

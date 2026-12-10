@@ -1,0 +1,52 @@
+{
+ "act": "ukpga/1979/33",
+ "title": "Land Registration (Scotland) Act 1979",
+ "valid": "2023-12-26",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 129,
+  "refs": 48,
+  "skipped_provisions": 6,
+  "relative_refs": 26,
+  "adjusted_levels": 1,
+  "live_provisions": 88
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of subsection (3)”, but the provision with that number is s. 20(3)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  «ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 20(4)",
+   "from_uri": "ukpga/1979/33/section/20/4",
+   "phrase": "paragraph (i) of subsection (3)",
+   "snippet": "espect of any acquisition under this section, the amount mentioned in paragraph (i) of subsection (3) above shall not exceed ninety per cent. of the amount fixed by virtue",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of subsection (3)”, but the provision with that number is s. 20(3)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  «ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 20(7)",
+   "from_uri": "ukpga/1979/33/section/20/7",
+   "phrase": "paragraph (i) of subsection (3)",
+   "snippet": " tenancy land, on there being tendered to him the amount mentioned in paragraph (i) of subsection (3) above (as read with subsection (4) above) and his reasonable expenses",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 5",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

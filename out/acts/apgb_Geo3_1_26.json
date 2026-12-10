@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/26",
+ "title": "An Act for making, widening and repairing a Road from the North East Side of the Goswell Street Road, next Islington, in the County of Middlesex, and near to the Road called the New Road, over the Fields and Grounds to Old Street Road, opposite to the Dog House Bar, and at and from the Dog House Bar, to the End of Chiswell Street, by the Artillery Ground.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/81",
+ "title": "An Act for repairing and widening the Road from the Turnpike Road at Hutton, near the Borough of Warwick, through King's Norton, in the County of Worcester; and to the upper End of Gannow Green, in the Parish of Broomsgrove, and to the Bell Inn, in the Parish of Bell Broughton, in the said County of Worcester.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1984/24",
+ "title": "Dentists Act 1984",
+ "valid": "2025-01-01",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 2194,
+  "refs": 959,
+  "skipped_provisions": 162,
+  "relative_refs": 462,
+  "adjusted_levels": 0,
+  "live_provisions": 2007
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_24.s15.«ss(4)»` has been deprecated: s. 15(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/24/section/15/4)",
+   "hint": "s. 15(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/24/section/15/4",
+   "context": "stale",
+   "from": "s. 15A(1)(a)",
+   "from_uri": "ukpga/1984/24/section/15A/1/a",
+   "phrase": "section 15(3)(ba) or (4)(d)",
+   "snippet": "ded by an applicant for the purpose of satisfying the registrar under section 15(3)(ba) or (4)(d) that the applicant has the necessary knowledge of English; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(4).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_24.s15.«ss(4)»` has been deprecated: s. 15(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/24/section/15/4)",
+   "hint": "s. 15(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/24/section/15/4",
+   "context": "stale",
+   "from": "s. 15A(3)",
+   "from_uri": "ukpga/1984/24/section/15A/3",
+   "phrase": "section 15(3)(ba) or (4)(d)",
+   "snippet": " of the applicant’s application, the registrar is not satisfied under section 15(3)(ba) or (4)(d) that the applicant has the necessary knowledge of English.",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(4).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

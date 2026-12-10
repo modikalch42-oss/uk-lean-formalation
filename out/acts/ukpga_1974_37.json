@@ -1,0 +1,141 @@
+{
+ "act": "ukpga/1974/37",
+ "title": "Health and Safety at Work etc. Act 1974",
+ "valid": "2026-07-16",
+ "unapplied_effects": 27,
+ "stats": {
+  "provisions": 1091,
+  "refs": 267,
+  "skipped_provisions": 54,
+  "relative_refs": 152,
+  "adjusted_levels": 0,
+  "live_provisions": 967
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(a)",
+   "from_uri": "ukpga/1974/37/section/50/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_37.s50.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(b)",
+   "from_uri": "ukpga/1974/37/section/50/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_37.s50.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_37.sch1` has been deprecated: Sch. 1 — repealed (for E+S+W) (https://www.legislation.gov.uk/ukpga/1974/37/schedule/1)",
+   "hint": "Sch. 1: repealed (for E+S+W)",
+   "target_uri": "ukpga/1974/37/schedule/1",
+   "context": "stale",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1974/37/section/1/2",
+   "phrase": "Schedule 1",
+   "snippet": "th a view to enabling the enactments specified in the third column of Schedule 1 and the regulations, orders and other instruments in force under thos",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 11(4)(b)(i) is in the text, but legislation.gov.uk tags it as s. 11(4)(i) (nested at the wrong level)",
+   "lean": "Invalid field `sp(i)`: The environment does not contain `UKLaw.Provision.«sp(i)»`, so it is not possible to project the field `sp(i)` from an expression\n  «ss(4)».«p(b)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 11(4AA)",
+   "from_uri": "ukpga/1974/37/section/11/4AA",
+   "phrase": "Subsection (4)(b)(i)",
+   "snippet": "Subsection (4)(b)(i) does not apply in relation to the making of regulations under section",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(b).sp(i)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_37.sch1` has been deprecated: Sch. 1 — repealed (for E+S+W) (https://www.legislation.gov.uk/ukpga/1974/37/schedule/1)",
+   "hint": "Sch. 1: repealed (for E+S+W)",
+   "target_uri": "ukpga/1974/37/schedule/1",
+   "context": "stale",
+   "from": "s. 53(1) [list item 16]",
+   "from_uri": "",
+   "phrase": "Schedule 1",
+   "snippet": " they remain in force, namely the provisions of the Acts mentioned in Schedule 1 which are specified in the third column of that Schedule and of the r",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1974_37.sch9.p3` has been deprecated: Sch. 9 para. 3 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1974/37/schedule/9/paragraph/3)",
+   "hint": "Sch. 9 para. 3: not current at the revised-version date",
+   "target_uri": "ukpga/1974/37/schedule/9/paragraph/3",
+   "context": "stale",
+   "from": "s. 84(1)(b)",
+   "from_uri": "ukpga/1974/37/section/84/1/b",
+   "phrase": "paragraphs  3 of Schedule 9",
+   "snippet": "paragraphs  3 of Schedule 9,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch9.p3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_37.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/37/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/37/part/III",
+   "context": "stale",
+   "from": "s. 84(2)",
+   "from_uri": "ukpga/1974/37/section/84/2",
+   "phrase": "Part III",
+   "snippet": "Part III, except section 75 and Schedule 7, does not extend to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_37.s75` has been deprecated: s. 75 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/37/section/75)",
+   "hint": "s. 75: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/37/section/75",
+   "context": "stale",
+   "from": "s. 84(2)",
+   "from_uri": "ukpga/1974/37/section/84/2",
+   "phrase": "section 75",
+   "snippet": "Part III, except section 75 and Schedule 7, does not extend to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s75"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 50(4)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. 2(2)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. 2(2)(b)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

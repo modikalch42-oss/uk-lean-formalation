@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2024/9",
+ "title": "Investigatory Powers (Amendment) Act 2024",
+ "valid": "2025-06-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 304,
+  "refs": 1,
+  "skipped_provisions": 283,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 304
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2024/9/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2024_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2024/9/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2024_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

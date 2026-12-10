@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/8-9/55",
+ "title": "Nigeria Independence Act 1960",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 44,
+  "refs": 3,
+  "skipped_provisions": 14,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

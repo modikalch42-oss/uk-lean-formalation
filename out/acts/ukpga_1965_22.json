@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/22",
+ "title": "Law Commissions Act 1965",
+ "valid": "2015-02-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 102,
+  "refs": 16,
+  "skipped_provisions": 0,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 100
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

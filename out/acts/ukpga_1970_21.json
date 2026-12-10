@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1970/21",
+ "title": "New Forest Act 1970",
+ "valid": "2019-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 5,
+  "skipped_provisions": 4,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

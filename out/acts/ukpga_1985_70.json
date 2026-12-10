@@ -1,0 +1,54 @@
+{
+ "act": "ukpga/1985/70",
+ "title": "Landlord and Tenant Act 1985",
+ "valid": "2026-11-06",
+ "unapplied_effects": 92,
+ "stats": {
+  "provisions": 1350,
+  "refs": 317,
+  "skipped_provisions": 25,
+  "relative_refs": 141,
+  "adjusted_levels": 0,
+  "live_provisions": 1320
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 13 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(1AB)`: The environment does not contain `UKLaw.Provision.«ss(1AB)»`, so it is not possible to project the field `ss(1AB)` from an expression\n  s13\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 9B(1)(b)",
+   "from_uri": "ukpga/1985/70/section/9B/1/b",
+   "phrase": "subsection (1A), (1AA) or (1AB) of section 13",
+   "snippet": "the lease is of a kind mentioned in subsection (1A), (1AA) or (1AB) of section 13 (certain leases to which section 11 applies).",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(1AB)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 39",
+   "uri": "ukpga/1985/70/section/39",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Index of defined expressions."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. para. 4A",
+   "uri": "ukpga/1985/70/schedule/paragraph/4A",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Effect of change of landlord"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 28(2)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

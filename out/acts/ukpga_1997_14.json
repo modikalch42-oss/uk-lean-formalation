@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1997/14",
+ "title": "National Heritage Act 1997",
+ "valid": "1998-03-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 0,
+  "skipped_provisions": 23,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1997/14/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1997_14.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1997/14/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1997_14.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

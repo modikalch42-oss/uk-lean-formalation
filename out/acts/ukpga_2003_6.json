@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2003/6",
+ "title": "Police (Northern Ireland) Act 2003",
+ "valid": "2016-05-26",
+ "unapplied_effects": 17,
+ "stats": {
+  "provisions": 745,
+  "refs": 124,
+  "skipped_provisions": 207,
+  "relative_refs": 62,
+  "adjusted_levels": 0,
+  "live_provisions": 721
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 22(d)",
+   "from_uri": "ukpga/2003/6/schedule/2/paragraph/22/d",
+   "phrase": "paragraph (a)",
+   "snippet": "n to a police station in exercise of the power conferred by virtue of paragraph (a)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/39-40/56",
+ "title": "Commons Act 1876",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 70,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

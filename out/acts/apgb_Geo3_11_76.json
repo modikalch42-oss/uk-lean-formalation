@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/76",
+ "title": "An Act for repairing and widening the Road leading from Penistone Bridge, in the County of York, to Grindleford Bridge, in the County of Derby; and the Roads severally leading from Bamford Woodgate, over Yorkshire Bridge, to the Guide Post on Thornhill Moor, to or near the Eighth Mile Stone on Hathersage Moor, and to the Village of Darwent, in the said County of Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

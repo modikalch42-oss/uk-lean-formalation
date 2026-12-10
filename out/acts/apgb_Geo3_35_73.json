@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/73",
+ "title": "An Act for repealing several Acts made in the eighth, tenth, thirteenth and fifteenth Years of the Reign of His present Majesty, for regulating the Nightly Watch and Beadles, and for paving, repairing, cleansing and lighting the Parish of Saint Mary le Bone in the County of Middlesex, and for the better Relief and Maintenance of the Poor thereof, and for divers other Purposes therein mentioned, and for making more effectual Provision for those Purposes.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

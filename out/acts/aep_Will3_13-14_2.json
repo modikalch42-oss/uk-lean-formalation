@@ -1,0 +1,31 @@
+{
+ "act": "aep/Will3/13-14/2",
+ "title": "Mutiny Act 1701",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. XXVII",
+   "from_uri": "aep/Will3/13-14/2/section/XXVIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Will3_13_14_2.sXXVII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

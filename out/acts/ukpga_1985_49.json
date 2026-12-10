@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/49",
+ "title": "Surrogacy Arrangements Act 1985",
+ "valid": "2009-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 79,
+  "refs": 35,
+  "skipped_provisions": 1,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

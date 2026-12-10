@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2015/9",
+ "title": "Serious Crime Act 2015",
+ "valid": "2026-11-24",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1267,
+  "refs": 167,
+  "skipped_provisions": 635,
+  "relative_refs": 61,
+  "adjusted_levels": 0,
+  "live_provisions": 1240
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2015_9.s83` has been deprecated: s. 83 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2015/9/section/83)",
+   "hint": "s. 83: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2015/9/section/83",
+   "context": "stale",
+   "from": "s. 88(5)(d)",
+   "from_uri": "ukpga/2015/9/section/88/5/d",
+   "phrase": "section 83",
+   "snippet": "section 83;",
+   "title": "",
+   "from_status": "live",
+   "target": "s83"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/56",
+ "title": "Economic Crime and Corporate Transparency Act 2023",
+ "valid": "2026-06-29",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 2180,
+  "refs": 188,
+  "skipped_provisions": 1564,
+  "relative_refs": 88,
+  "adjusted_levels": 0,
+  "live_provisions": 2155
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

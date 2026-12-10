@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/53/139",
+ "title": "An Act for exempting Bankers, and others from certain Penalties contained in an Act of the last Session of Parliament, for the further Prevention of the Counterfeiting of Silver Tokens issued by the Governor and Company of the Bank of England, called Dollars, and of Silver Pieces issued and circulated by the Governor and Company, called Tokens; and for the further Prevention of Frauds practised by the Imitation of the Notes or Bills of the said Governor and Company.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

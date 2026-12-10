@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2001/20",
+ "title": "Social Security Contributions (Share Options) Act 2001",
+ "valid": "2003-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 104,
+  "refs": 38,
+  "skipped_provisions": 6,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 103
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

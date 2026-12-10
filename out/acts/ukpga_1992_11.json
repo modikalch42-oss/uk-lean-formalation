@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/11",
+ "title": "Aggravated Vehicle-Taking Act 1992",
+ "valid": "2020-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

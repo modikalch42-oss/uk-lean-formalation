@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1981/22",
+ "title": "Animal Health Act 1981",
+ "valid": "2026-07-24",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1899,
+  "refs": 462,
+  "skipped_provisions": 40,
+  "relative_refs": 281,
+  "adjusted_levels": 0,
+  "live_provisions": 1832
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "Sch. 3 para. 5(1)(c) is in the text, but legislation.gov.uk tags it as Sch. 3 para. 5(c) (nested at the wrong level)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «sp(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 3 para. 5(1A)",
+   "from_uri": "ukpga/1981/22/schedule/3/paragraph/5/1A",
+   "phrase": "sub-paragraph (1)(c)",
+   "snippet": "The Secretary of State may exercise the power under sub-paragraph (1)(c) whether or not poultry–",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_22.s38.«ss(2)»` has been deprecated: s. 38(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/22/section/38/2)",
+   "hint": "s. 38(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/22/section/38/2",
+   "context": "stale",
+   "from": "Sch. 4 para. 1",
+   "from_uri": "ukpga/1981/22/schedule/4/paragraph/1",
+   "phrase": "section 38(2)",
+   "snippet": "The food and water, or either of them, provided under section 38(2) above shall be supplied to the animal by the body carrying the animal",
+   "title": "Additional Provisions as to Food and Water at Railway Stations",
+   "from_status": "live",
+   "target": "s38.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_22.s38.«ss(2)»` has been deprecated: s. 38(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/22/section/38/2)",
+   "hint": "s. 38(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/22/section/38/2",
+   "context": "stale",
+   "from": "Sch. 4 para. 4",
+   "from_uri": "ukpga/1981/22/schedule/4/paragraph/4",
+   "phrase": "section 38(2)",
+   "snippet": "The body supplying food or water under section 38(2) may make in respect of that supply such reasonable charges (if any) a",
+   "title": "Additional Provisions as to Food and Water at Railway Stations",
+   "from_status": "live",
+   "target": "s38.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

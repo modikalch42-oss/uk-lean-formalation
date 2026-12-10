@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/52",
+ "title": "Prison Act 1952",
+ "valid": "2026-05-11",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 546,
+  "refs": 108,
+  "skipped_provisions": 16,
+  "relative_refs": 51,
+  "adjusted_levels": 0,
+  "live_provisions": 501
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 43(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 43(1)(c)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

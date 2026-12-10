@@ -1,0 +1,131 @@
+{
+ "act": "ukpga/1979/46",
+ "title": "Ancient Monuments and Archaeological Areas Act 1979",
+ "valid": "2024-11-04",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1498,
+  "refs": 423,
+  "skipped_provisions": 135,
+  "relative_refs": 208,
+  "adjusted_levels": 0,
+  "live_provisions": 1376
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 14(1)(a)",
+   "from_uri": "ukpga/1979/46/section/14/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1979_46.s14.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 14(1)(b)",
+   "from_uri": "ukpga/1979/46/section/14/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1979_46.s14.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_46.s2.«ss(3A)»` has been deprecated: s. 2(3A) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/46/section/2/3A/england+wales)",
+   "hint": "s. 2(3A): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/46/section/2/3A/england+wales",
+   "context": "historic",
+   "from": "s. 9F(1)",
+   "from_uri": "ukpga/1979/46/section/9F/1",
+   "phrase": "section 2(3A)",
+   "snippet": " of a scheduled monument enforcement notice, consent is granted under section 2(3A)—the notice ceases to have effect in so far as such work is or such wo",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(3A)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 12(1) exists but has no (1A)",
+   "lean": "Invalid field `sp(1A)`: The environment does not contain `UKLaw.Provision.«sp(1A)»`, so it is not possible to project the field `sp(1A)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/1979/46/section/12/4/england+wales",
+   "phrase": "subsection (1) (1A) or (2)",
+   "snippet": "the occupier is also a party to the deed executed for the purposes of subsection (1) (1A) or (2) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).sp(1A)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 12(1) exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/1979/46/section/12/4/england+wales",
+   "phrase": "subsection (1) (1A) or (2)",
+   "snippet": "the occupier is also a party to the deed executed for the purposes of subsection (1) (1A) or (2) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_46.sch3.p6.«sp(1)».«p(b)»` has been deprecated: Sch. 3 para. 6(1)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1979/46/schedule/3/paragraph/6/1/b)",
+   "hint": "Sch. 3 para. 6(1)(b): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1979/46/schedule/3/paragraph/6/1/b",
+   "context": "stale",
+   "from": "s. 61(3)",
+   "from_uri": "ukpga/1979/46/section/61/3/england+wales",
+   "phrase": "paragraph 6(1)(b) and (2)(b) of Schedule 3",
+   "snippet": "For the purposes of sections 14(1) and 21(2) of this Act and paragraph 6(1)(b) and (2)(b) of Schedule 3 to this Act a person shall be taken to be immediately affected by the",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p6.sp(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 para. 2(a) exists but has no (aa)",
+   "lean": "Invalid field `p(aa)`: The environment does not contain `UKLaw.Provision.«p(aa)»`, so it is not possible to project the field `p(aa)` from an expression\n  p2.«sp(a)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 3(1)",
+   "from_uri": "ukpga/1979/46/schedule/2/paragraph/3/1",
+   "phrase": "sub-paragraphs (a)(aa) of paragraph 2",
+   "snippet": "The consultations required by sub-paragraphs (a)(aa) of paragraph 2 above shall precede the publication of the notice required by sub-par",
+   "title": "",
+   "from_status": "live",
+   "target": "p2.sp(a).p(aa)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 12",
+   "uri": "ukpga/1979/46/section/12/england+wales",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Power to place ancient monument under guardianship."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 45",
+   "uri": "ukpga/1979/46/section/45",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Expenditure on archaeological investigation."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 61",
+   "uri": "ukpga/1979/46/section/61/england+wales",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/55-56/29",
+ "title": "Technical and Industrial Institutions Act 1892",
+ "valid": "2026-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

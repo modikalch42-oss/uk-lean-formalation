@@ -1,0 +1,311 @@
+import UKLaw.Core
+/-!
+# Adoption (Scotland) Act 1978
+Generated from https://www.legislation.gov.uk/ukpga/1978/28/data.xml (revised text as at 2018-12-21; 8 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_1978_28
+
+@[deprecated "Pt. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/part/I)" (since := "revised text 2018-12-21")]
+def «pt1» : Provision := repealed "ukpga/1978/28/part/I"
+@[deprecated "s. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/1)" (since := "revised text 2018-12-21")]
+def «s1» : Provision := repealed "ukpga/1978/28/section/1"
+@[deprecated "s. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/2)" (since := "revised text 2018-12-21")]
+def «s2» : Provision := repealed "ukpga/1978/28/section/2"
+@[deprecated "s. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/3)" (since := "revised text 2018-12-21")]
+def «s3» : Provision := repealed "ukpga/1978/28/section/3"
+@[deprecated "s. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/4)" (since := "revised text 2018-12-21")]
+def «s4» : Provision := repealed "ukpga/1978/28/section/4"
+@[deprecated "s. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/5)" (since := "revised text 2018-12-21")]
+def «s5» : Provision := repealed "ukpga/1978/28/section/5"
+@[deprecated "s. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/6)" (since := "revised text 2018-12-21")]
+def «s6» : Provision := repealed "ukpga/1978/28/section/6"
+@[deprecated "s. 6A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/6A)" (since := "revised text 2018-12-21")]
+def «s6A» : Provision := repealed "ukpga/1978/28/section/6A"
+@[deprecated "s. 7 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/7)" (since := "revised text 2018-12-21")]
+def «s7» : Provision := repealed "ukpga/1978/28/section/7"
+@[deprecated "s. 8 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/8)" (since := "revised text 2018-12-21")]
+def «s8» : Provision := repealed "ukpga/1978/28/section/8"
+@[deprecated "s. 9 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/9)" (since := "revised text 2018-12-21")]
+def «s9» : Provision := repealed "ukpga/1978/28/section/9"
+@[deprecated "s. 10 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/10)" (since := "revised text 2018-12-21")]
+def «s10» : Provision := repealed "ukpga/1978/28/section/10"
+@[deprecated "s. 11 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/11)" (since := "revised text 2018-12-21")]
+def «s11» : Provision := repealed "ukpga/1978/28/section/11"
+@[deprecated "Pt. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/part/II)" (since := "revised text 2018-12-21")]
+def «pt2» : Provision := repealed "ukpga/1978/28/part/II"
+@[deprecated "s. 12 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/12)" (since := "revised text 2018-12-21")]
+def «s12» : Provision := repealed "ukpga/1978/28/section/12"
+@[deprecated "s. 13 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/13)" (since := "revised text 2018-12-21")]
+def «s13» : Provision := repealed "ukpga/1978/28/section/13"
+@[deprecated "s. 14 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/14)" (since := "revised text 2018-12-21")]
+def «s14» : Provision := repealed "ukpga/1978/28/section/14"
+@[deprecated "s. 15 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/15)" (since := "revised text 2018-12-21")]
+def «s15» : Provision := repealed "ukpga/1978/28/section/15"
+@[deprecated "s. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/16)" (since := "revised text 2018-12-21")]
+def «s16» : Provision := repealed "ukpga/1978/28/section/16"
+@[deprecated "s. 17 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/17)" (since := "revised text 2018-12-21")]
+def «s17» : Provision := repealed "ukpga/1978/28/section/17"
+@[deprecated "s. 18 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/18)" (since := "revised text 2018-12-21")]
+def «s18» : Provision := repealed "ukpga/1978/28/section/18"
+@[deprecated "s. 19 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/19)" (since := "revised text 2018-12-21")]
+def «s19» : Provision := repealed "ukpga/1978/28/section/19"
+@[deprecated "s. 20 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/20)" (since := "revised text 2018-12-21")]
+def «s20» : Provision := repealed "ukpga/1978/28/section/20"
+@[deprecated "s. 21 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/21)" (since := "revised text 2018-12-21")]
+def «s21» : Provision := repealed "ukpga/1978/28/section/21"
+@[deprecated "s. 22 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/22)" (since := "revised text 2018-12-21")]
+def «s22» : Provision := repealed "ukpga/1978/28/section/22"
+@[deprecated "s. 22A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/22A)" (since := "revised text 2018-12-21")]
+def «s22A» : Provision := repealed "ukpga/1978/28/section/22A"
+@[deprecated "s. 23 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/23)" (since := "revised text 2018-12-21")]
+def «s23» : Provision := repealed "ukpga/1978/28/section/23"
+@[deprecated "s. 24 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/24)" (since := "revised text 2018-12-21")]
+def «s24» : Provision := repealed "ukpga/1978/28/section/24"
+@[deprecated "s. 25 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/25)" (since := "revised text 2018-12-21")]
+def «s25» : Provision := repealed "ukpga/1978/28/section/25"
+@[deprecated "s. 25A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/25A)" (since := "revised text 2018-12-21")]
+def «s25A» : Provision := repealed "ukpga/1978/28/section/25A"
+@[deprecated "s. 26 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/26)" (since := "revised text 2018-12-21")]
+def «s26» : Provision := repealed "ukpga/1978/28/section/26"
+@[deprecated "Pt. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/part/III)" (since := "revised text 2018-12-21")]
+def «pt3» : Provision := repealed "ukpga/1978/28/part/III"
+@[deprecated "s. 27 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/27)" (since := "revised text 2018-12-21")]
+def «s27» : Provision := repealed "ukpga/1978/28/section/27"
+@[deprecated "s. 28 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/28)" (since := "revised text 2018-12-21")]
+def «s28» : Provision := repealed "ukpga/1978/28/section/28"
+@[deprecated "s. 29 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/29)" (since := "revised text 2018-12-21")]
+def «s29» : Provision := repealed "ukpga/1978/28/section/29"
+@[deprecated "s. 29A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/29A)" (since := "revised text 2018-12-21")]
+def «s29A» : Provision := repealed "ukpga/1978/28/section/29A"
+@[deprecated "s. 30 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/30)" (since := "revised text 2018-12-21")]
+def «s30» : Provision := repealed "ukpga/1978/28/section/30"
+@[deprecated "s. 31 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/31)" (since := "revised text 2018-12-21")]
+def «s31» : Provision := repealed "ukpga/1978/28/section/31"
+@[deprecated "s. 32 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/32)" (since := "revised text 2018-12-21")]
+def «s32» : Provision := repealed "ukpga/1978/28/section/32"
+@[deprecated "s. 33 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/33)" (since := "revised text 2018-12-21")]
+def «s33» : Provision := repealed "ukpga/1978/28/section/33"
+@[deprecated "s. 34 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/34)" (since := "revised text 2018-12-21")]
+def «s34» : Provision := repealed "ukpga/1978/28/section/34"
+@[deprecated "s. 35 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/35)" (since := "revised text 2018-12-21")]
+def «s35» : Provision := repealed "ukpga/1978/28/section/35"
+@[deprecated "s. 36 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/36)" (since := "revised text 2018-12-21")]
+def «s36» : Provision := repealed "ukpga/1978/28/section/36"
+@[deprecated "s. 37 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/37)" (since := "revised text 2018-12-21")]
+def «s37» : Provision := repealed "ukpga/1978/28/section/37"
+def «pt4» : Provision := live "ukpga/1978/28/part/IV"
+def «s38» : Provision := live "ukpga/1978/28/section/38"
+def «s38».«ss(1)» : Provision := live "ukpga/1978/28/section/38/1"
+def «s38».«ss(1)».«p(a)» : Provision := live "ukpga/1978/28/section/38/1/a"
+def «s38».«ss(1)».«p(b)» : Provision := live "ukpga/1978/28/section/38/1/b"
+def «s38».«ss(1)».«p(c)» : Provision := live "ukpga/1978/28/section/38/1/c"
+def «s38».«ss(1)».«p(cc)» : Provision := live "ukpga/1978/28/section/38/1/cc"
+def «s38».«ss(1)».«p(d)» : Provision := live "ukpga/1978/28/section/38/1/d"
+def «s38».«ss(1)».«p(e)» : Provision := live "ukpga/1978/28/section/38/1/e"
+def «s38».«ss(2)» : Provision := live "ukpga/1978/28/section/38/2"
+def «s39» : Provision := live "ukpga/1978/28/section/39"
+def «s39».«ss(1)» : Provision := live "ukpga/1978/28/section/39/1"
+def «s39».«ss(1)».«p(a)» : Provision := live "ukpga/1978/28/section/39/1/a"
+def «s39».«ss(1)».«p(a)».«sp(i)» : Provision := live "ukpga/1978/28/section/39/1/a/i"
+def «s39».«ss(1)».«p(a)».«sp(ii)» : Provision := live "ukpga/1978/28/section/39/1/a/ii"
+def «s39».«ss(1)».«p(b)» : Provision := live "ukpga/1978/28/section/39/1/b"
+def «s39».«ss(1)».«p(b)».«sp(i)» : Provision := live "ukpga/1978/28/section/39/1/b/i"
+def «s39».«ss(1)».«p(b)».«sp(ii)» : Provision := live "ukpga/1978/28/section/39/1/b/ii"
+def «s39».«ss(1)».«p(c)» : Provision := live "ukpga/1978/28/section/39/1/c"
+def «s39».«ss(1)».«p(c)».«sp(i)» : Provision := live "ukpga/1978/28/section/39/1/c/i"
+def «s39».«ss(1)».«p(c)».«sp(ii)» : Provision := live "ukpga/1978/28/section/39/1/c/ii"
+def «s39».«ss(2)» : Provision := live "ukpga/1978/28/section/39/2"
+def «s39».«ss(2A)» : Provision := live "ukpga/1978/28/section/39/2A"
+def «s39».«ss(2A)».«p(a)» : Provision := live "ukpga/1978/28/section/39/2A/a"
+def «s39».«ss(2A)».«p(b)» : Provision := live "ukpga/1978/28/section/39/2A/b"
+def «s39».«ss(2A)».«p(c)» : Provision := live "ukpga/1978/28/section/39/2A/c"
+def «s39».«ss(3)» : Provision := live "ukpga/1978/28/section/39/3"
+def «s39».«ss(3)».«p(a)» : Provision := live "ukpga/1978/28/section/39/3/a"
+def «s39».«ss(3)».«p(b)» : Provision := live "ukpga/1978/28/section/39/3/b"
+def «s39».«ss(4)» : Provision := live "ukpga/1978/28/section/39/4"
+def «s39».«ss(4)».«p(a)» : Provision := live "ukpga/1978/28/section/39/4/a"
+def «s39».«ss(4)».«p(b)» : Provision := live "ukpga/1978/28/section/39/4/b"
+def «s39».«ss(5)» : Provision := live "ukpga/1978/28/section/39/5"
+@[deprecated "s. 40 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/28/section/40)" (since := "revised text 2018-12-21")]
+def «s40» : Provision := repealed "ukpga/1978/28/section/40"
+def «s41» : Provision := live "ukpga/1978/28/section/41"
+def «s41».«ss(1)» : Provision := live "ukpga/1978/28/section/41/1"
+def «s41».«ss(2)» : Provision := live "ukpga/1978/28/section/41/2"
+def «s41».«ss(2)».«p(a)» : Provision := live "ukpga/1978/28/section/41/2/a"
+def «s41».«ss(2)».«p(b)» : Provision := live "ukpga/1978/28/section/41/2/b"
+def «s41».«ss(2)».«p(c)» : Provision := live "ukpga/1978/28/section/41/2/c"
+def «s41».«ss(2)».«p(d)» : Provision := live "ukpga/1978/28/section/41/2/d"
+@[deprecated "s. 41(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/28/section/41/3)" (since := "revised text 2018-12-21")]
+def «s41».«ss(3)» : Provision := repealed "ukpga/1978/28/section/41/3"
+def «s42» : Provision := live "ukpga/1978/28/section/42"
+def «s43» : Provision := live "ukpga/1978/28/section/43"
+def «s44» : Provision := live "ukpga/1978/28/section/44"
+def «s44».«p(a)» : Provision := live "ukpga/1978/28/section/44/a"
+def «s44».«p(b)» : Provision := live "ukpga/1978/28/section/44/b"
+@[deprecated "Pt. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/part/V)" (since := "revised text 2018-12-21")]
+def «pt5» : Provision := repealed "ukpga/1978/28/part/V"
+@[deprecated "s. 45 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/45)" (since := "revised text 2018-12-21")]
+def «s45» : Provision := repealed "ukpga/1978/28/section/45"
+@[deprecated "s. 46 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/46)" (since := "revised text 2018-12-21")]
+def «s46» : Provision := repealed "ukpga/1978/28/section/46"
+@[deprecated "s. 47 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/47)" (since := "revised text 2018-12-21")]
+def «s47» : Provision := repealed "ukpga/1978/28/section/47"
+@[deprecated "s. 48 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/48)" (since := "revised text 2018-12-21")]
+def «s48» : Provision := repealed "ukpga/1978/28/section/48"
+@[deprecated "Pt. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/part/VI)" (since := "revised text 2018-12-21")]
+def «pt6» : Provision := repealed "ukpga/1978/28/part/VI"
+@[deprecated "s. 49 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/49)" (since := "revised text 2018-12-21")]
+def «s49» : Provision := repealed "ukpga/1978/28/section/49"
+@[deprecated "s. 50 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/50)" (since := "revised text 2018-12-21")]
+def «s50» : Provision := repealed "ukpga/1978/28/section/50"
+@[deprecated "s. 50A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/50A)" (since := "revised text 2018-12-21")]
+def «s50A» : Provision := repealed "ukpga/1978/28/section/50A"
+@[deprecated "s. 51 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/51)" (since := "revised text 2018-12-21")]
+def «s51» : Provision := repealed "ukpga/1978/28/section/51"
+@[deprecated "s. 51A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/51A)" (since := "revised text 2018-12-21")]
+def «s51A» : Provision := repealed "ukpga/1978/28/section/51A"
+@[deprecated "s. 51B — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/51B)" (since := "revised text 2018-12-21")]
+def «s51B» : Provision := repealed "ukpga/1978/28/section/51B"
+@[deprecated "s. 52 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/52)" (since := "revised text 2018-12-21")]
+def «s52» : Provision := repealed "ukpga/1978/28/section/52"
+@[deprecated "s. 53 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/53)" (since := "revised text 2018-12-21")]
+def «s53» : Provision := repealed "ukpga/1978/28/section/53"
+@[deprecated "s. 53A — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/53A)" (since := "revised text 2018-12-21")]
+def «s53A» : Provision := repealed "ukpga/1978/28/section/53A"
+@[deprecated "s. 53B — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/53B)" (since := "revised text 2018-12-21")]
+def «s53B» : Provision := repealed "ukpga/1978/28/section/53B"
+@[deprecated "s. 53C — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/53C)" (since := "revised text 2018-12-21")]
+def «s53C» : Provision := repealed "ukpga/1978/28/section/53C"
+@[deprecated "s. 54 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/54)" (since := "revised text 2018-12-21")]
+def «s54» : Provision := repealed "ukpga/1978/28/section/54"
+@[deprecated "s. 55 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/55)" (since := "revised text 2018-12-21")]
+def «s55» : Provision := repealed "ukpga/1978/28/section/55"
+@[deprecated "s. 56 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/56)" (since := "revised text 2018-12-21")]
+def «s56» : Provision := repealed "ukpga/1978/28/section/56"
+@[deprecated "s. 57 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/57)" (since := "revised text 2018-12-21")]
+def «s57» : Provision := repealed "ukpga/1978/28/section/57"
+@[deprecated "s. 58 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/58)" (since := "revised text 2018-12-21")]
+def «s58» : Provision := repealed "ukpga/1978/28/section/58"
+@[deprecated "s. 59 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/59)" (since := "revised text 2018-12-21")]
+def «s59» : Provision := repealed "ukpga/1978/28/section/59"
+@[deprecated "s. 60 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/60)" (since := "revised text 2018-12-21")]
+def «s60» : Provision := repealed "ukpga/1978/28/section/60"
+@[deprecated "s. 61 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/61)" (since := "revised text 2018-12-21")]
+def «s61» : Provision := repealed "ukpga/1978/28/section/61"
+@[deprecated "s. 62 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/62)" (since := "revised text 2018-12-21")]
+def «s62» : Provision := repealed "ukpga/1978/28/section/62"
+@[deprecated "s. 63 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/63)" (since := "revised text 2018-12-21")]
+def «s63» : Provision := repealed "ukpga/1978/28/section/63"
+@[deprecated "s. 64 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/64)" (since := "revised text 2018-12-21")]
+def «s64» : Provision := repealed "ukpga/1978/28/section/64"
+@[deprecated "s. 65 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/65)" (since := "revised text 2018-12-21")]
+def «s65» : Provision := repealed "ukpga/1978/28/section/65"
+@[deprecated "s. 66 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/66)" (since := "revised text 2018-12-21")]
+def «s66» : Provision := repealed "ukpga/1978/28/section/66"
+@[deprecated "s. 67 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/67)" (since := "revised text 2018-12-21")]
+def «s67» : Provision := repealed "ukpga/1978/28/section/67"
+@[deprecated "Sch. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1)" (since := "revised text 2018-12-21")]
+def «sch1» : Provision := repealed "ukpga/1978/28/schedule/1"
+@[deprecated "Sch. 1 para. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/1)" (since := "revised text 2018-12-21")]
+def «sch1».«p1» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/1"
+@[deprecated "Sch. 1 para. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/2)" (since := "revised text 2018-12-21")]
+def «sch1».«p2» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/2"
+@[deprecated "Sch. 1 para. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/3)" (since := "revised text 2018-12-21")]
+def «sch1».«p3» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/3"
+@[deprecated "Sch. 1 para. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/4)" (since := "revised text 2018-12-21")]
+def «sch1».«p4» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/4"
+@[deprecated "Sch. 1 para. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/5)" (since := "revised text 2018-12-21")]
+def «sch1».«p5» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/5"
+@[deprecated "Sch. 1 para. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/6)" (since := "revised text 2018-12-21")]
+def «sch1».«p6» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/6"
+@[deprecated "Sch. 1 para. 7 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/1/paragraph/7)" (since := "revised text 2018-12-21")]
+def «sch1».«p7» : Provision := repealed "ukpga/1978/28/schedule/1/paragraph/7"
+@[deprecated "Sch. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2)" (since := "revised text 2018-12-21")]
+def «sch2» : Provision := repealed "ukpga/1978/28/schedule/2"
+@[deprecated "Sch. 2 para. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/1)" (since := "revised text 2018-12-21")]
+def «sch2».«p1» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/1"
+@[deprecated "Sch. 2 para. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/2)" (since := "revised text 2018-12-21")]
+def «sch2».«p2» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/2"
+@[deprecated "Sch. 2 para. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/3)" (since := "revised text 2018-12-21")]
+def «sch2».«p3» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/3"
+@[deprecated "Sch. 2 para. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/4)" (since := "revised text 2018-12-21")]
+def «sch2».«p4» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/4"
+@[deprecated "Sch. 2 para. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/5)" (since := "revised text 2018-12-21")]
+def «sch2».«p5» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/5"
+@[deprecated "Sch. 2 para. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/6)" (since := "revised text 2018-12-21")]
+def «sch2».«p6» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/6"
+@[deprecated "Sch. 2 para. 7 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/7)" (since := "revised text 2018-12-21")]
+def «sch2».«p7» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/7"
+@[deprecated "Sch. 2 para. 8 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/2/paragraph/8)" (since := "revised text 2018-12-21")]
+def «sch2».«p8» : Provision := repealed "ukpga/1978/28/schedule/2/paragraph/8"
+@[deprecated "Sch. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3)" (since := "revised text 2018-12-21")]
+def «sch3» : Provision := repealed "ukpga/1978/28/schedule/3"
+@[deprecated "Sch. 3 para. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/1)" (since := "revised text 2018-12-21")]
+def «sch3».«p1» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/1"
+@[deprecated "Sch. 3 para. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/4)" (since := "revised text 2018-12-21")]
+def «sch3».«p4» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/4"
+@[deprecated "Sch. 3 para. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/5)" (since := "revised text 2018-12-21")]
+def «sch3».«p5» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/5"
+@[deprecated "Sch. 3 para. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/6)" (since := "revised text 2018-12-21")]
+def «sch3».«p6» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/6"
+@[deprecated "Sch. 3 para. 7 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/7)" (since := "revised text 2018-12-21")]
+def «sch3».«p7» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/7"
+@[deprecated "Sch. 3 para. 8 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/8)" (since := "revised text 2018-12-21")]
+def «sch3».«p8» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/8"
+@[deprecated "Sch. 3 para. 9 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/9)" (since := "revised text 2018-12-21")]
+def «sch3».«p9» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/9"
+@[deprecated "Sch. 3 para. 10 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/10)" (since := "revised text 2018-12-21")]
+def «sch3».«p10» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/10"
+@[deprecated "Sch. 3 para. 11 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/11)" (since := "revised text 2018-12-21")]
+def «sch3».«p11» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/11"
+@[deprecated "Sch. 3 para. 12 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/12)" (since := "revised text 2018-12-21")]
+def «sch3».«p12» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/12"
+@[deprecated "Sch. 3 para. 13 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/13)" (since := "revised text 2018-12-21")]
+def «sch3».«p13» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/13"
+@[deprecated "Sch. 3 para. 14 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/14)" (since := "revised text 2018-12-21")]
+def «sch3».«p14» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/14"
+@[deprecated "Sch. 3 para. 15 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/15)" (since := "revised text 2018-12-21")]
+def «sch3».«p15» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/15"
+@[deprecated "Sch. 3 para. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/16)" (since := "revised text 2018-12-21")]
+def «sch3».«p16» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/16"
+@[deprecated "Sch. 3 para. 17 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/17)" (since := "revised text 2018-12-21")]
+def «sch3».«p17» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/17"
+@[deprecated "Sch. 3 para. 18 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/18)" (since := "revised text 2018-12-21")]
+def «sch3».«p18» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/18"
+@[deprecated "Sch. 3 para. 19 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/3/paragraph/19)" (since := "revised text 2018-12-21")]
+def «sch3».«p19» : Provision := repealed "ukpga/1978/28/schedule/3/paragraph/19"
+@[deprecated "Sch. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/schedule/4)" (since := "revised text 2018-12-21")]
+def «sch4» : Provision := repealed "ukpga/1978/28/schedule/4"
+end UKLaw.ukpga_1978_28
+
+namespace UKLaw.ukpga_1978_28.«s38».«ss(1)».«p(a)»
+example := cite «s65».«ss(1)»
+end UKLaw.ukpga_1978_28.«s38».«ss(1)».«p(a)»
+namespace UKLaw.ukpga_1978_28.«s38».«ss(1)».«p(d)»
+example := cite «s65».«ss(2)»
+end UKLaw.ukpga_1978_28.«s38».«ss(1)».«p(d)»
+namespace UKLaw.ukpga_1978_28.«s39».«ss(2)»
+example := cite «ss(1)»
+end UKLaw.ukpga_1978_28.«s39».«ss(2)»
+namespace UKLaw.ukpga_1978_28.«s39».«ss(5)»
+example := cite «s44»
+end UKLaw.ukpga_1978_28.«s39».«ss(5)»
+namespace UKLaw.ukpga_1978_28.«s41».«ss(1)»
+example := cite «s39»
+end UKLaw.ukpga_1978_28.«s41».«ss(1)»
+namespace UKLaw.ukpga_1978_28.«s41».«ss(2)»
+example := cite «s39»
+end UKLaw.ukpga_1978_28.«s41».«ss(2)»
+namespace UKLaw.ukpga_1978_28.«s41».«ss(2)».«p(c)»
+example := cite «p(a)»
+example := cite «p(b)»
+end UKLaw.ukpga_1978_28.«s41».«ss(2)».«p(c)»
+namespace UKLaw.ukpga_1978_28.«s42»
+example := cite «s39».«ss(1)»
+end UKLaw.ukpga_1978_28.«s42»
+namespace UKLaw.ukpga_1978_28.«s44»
+example := cite «s39»
+end UKLaw.ukpga_1978_28.«s44»

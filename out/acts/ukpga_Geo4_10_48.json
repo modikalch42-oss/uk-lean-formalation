@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/10/48",
+ "title": "An Act to authorize the Sale and Transfer of the Stocks or Funds standing in the Books of the Bank of Ireland on account of the Office of the Clerk of the Pleas in the Court of Exchequer in Ireland, and the Payment and Application of the Produce of such Stocks or Funds to the Consolidated Fund of the United Kingdom.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

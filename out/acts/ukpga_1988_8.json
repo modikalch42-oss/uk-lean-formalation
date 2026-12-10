@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1988/8",
+ "title": "Multilateral Investment Guarantee Agency Act 1988",
+ "valid": "2010-04-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 4,
+  "skipped_provisions": 17,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 122
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1988/8/schedule/part",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1988_8.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. Ch. 7",
+   "from_uri": "ukpga/1988/8/schedule/part/chapter/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_8.sch.ch7` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

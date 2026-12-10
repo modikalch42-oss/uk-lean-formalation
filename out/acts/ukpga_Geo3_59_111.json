@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/59/111",
+ "title": "An Act to repeal so much of an Act, passed in the Fifty-fifth Year of His present Majesty, as relates to the Postage and Conveyance of Letters to and from the Cape of Good Hope, Ceylon, the Mauritius, and the East Indies; and to make other Regulations respecting the Postage of such Letters and Packets, and other Letters and Packets sent by the Post.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/7-8/65",
+ "title": "Duchy of Cornwall Act 1844",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 52,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

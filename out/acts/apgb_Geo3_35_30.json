@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/30",
+ "title": "An Act for granting to His Majesty several additional Duties on stamped Vellum, Parchment and Paper; and for repealing a certain Exception as far as relates to Bonds given as Security for the Payment of one hundred Pounds or under, contained in an Act of the twenty third Year of His present Majesty's Reign.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

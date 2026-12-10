@@ -1,0 +1,129 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56" NumberOfProvisions="773" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted</dc:identifier><dc:title>Economic Crime and Corporate Transparency Act 2023</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2024-01-08</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/2023/56/resources" title="More Resources"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/impacts" href="http://www.legislation.gov.uk/ukpga/2023/56/impacts" title="Impact Assessments"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/notes" href="http://www.legislation.gov.uk/ukpga/2023/56/notes" title="Explanatory Notes"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/notes/toc" href="http://www.legislation.gov.uk/ukpga/2023/56/notes/contents" title="Explanatory Notes Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/2023/56/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/2023/56/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/2023/56/body/enacted" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/2023/56/schedules/enacted" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/2023/56/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2023-10-26" title="2023-10-26"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2024-03-04" title="2024-03-04"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2023/56/section/82" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/ukpga/2023/56/enacted" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/ukpga/2023/56/section/81/enacted" title="Provision; Section 81"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/ukpga/2023/56/section/81/enacted" title="Provision; Section 81"/><atom:link rel="next" href="http://www.legislation.gov.uk/ukpga/2023/56/section/83/enacted" title="Provision; Section 83"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/ukpga/2023/56/section/83/enacted" title="Provision; Section 83"/>
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="2023"/><ukm:Number Value="56"/><ukm:EnactmentDate Date="2023-10-26"/><ukm:ISBN Value="9780105702351"/></ukm:PrimaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2023/56/pdfs/ukpgaen_20230056_en.pdf" Date="2024-03-05" Title="Explanatory Note" Size="1923291"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2023/56/pdfs/ukpga_20230056_en.pdf" Date="2026-04-13" Size="1848962"/></ukm:Alternatives><ukm:OtherDocuments><ukm:OtherDocument URI="http://www.legislation.gov.uk/ukpga/2023/56/pdfs/ukpgaod_20230056_en_002.pdf" Date="2024-09-19" Title="RPC-BEIS-5037(3)" Size="212230"/><ukm:OtherDocument URI="http://www.legislation.gov.uk/ukpga/2023/56/pdfs/ukpgaod_20230056_en_001.pdf" Date="2024-09-19" Title="RPC-BEIS-4250(2)" Size="107930"/></ukm:OtherDocuments>
+					<ukm:ImpactAssessments>
+									
+									<ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2024/134/pdfs/ukia_20240134_en.pdf" Date="2024-09-17" Title="Corporate Transparency and Companies House Register Reform Impact Assessment" Stage="Final" Department="Department for Business and Trade" Year="2024" Number="134" Size="1132028"/><ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2025/54/pdfs/ukia_20250054_en.pdf" Date="2025-03-17" Title="Introducing a Failure to Prevent Fraud offence covering all large organisations" Stage="Enactment" Department="Home Office" Year="2025" Number="54" Size="389535"/><ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2022/111/pdfs/ukia_20220111_en.pdf" Date="2024-09-17" Title="Reform of Limited Partnership Law Impact Assessment " Stage="Final" Department="Department for Business and Trade" Year="2022" Number="111" Size="397261"/><ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2024/96/pdfs/ukia_20240096_en.pdf" Date="2024-05-23" Title="The Registrar (Identity Verification and Authorised Corporate Service Providers) Regulations 2024" Stage="Final" Department="Department for Business and Trade" Year="2024" Number="96" Size="363763"/>
+								</ukm:ImpactAssessments>
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="774"/>
+									<ukm:BodyParagraphs Value="400"/>
+									<ukm:ScheduleParagraphs Value="374"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary><Body DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/body" NumberOfProvisions="400" NumberFormat="default"><Part DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/part/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/part/1" NumberOfProvisions="205" id="part-1"><Number>PART 1</Number><Title>Companies etc</Title><Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/part/1/crossheading/promoting-the-integrity-of-the-register/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/part/1/crossheading/promoting-the-integrity-of-the-register" NumberOfProvisions="17" id="part-1-crossheading-promoting-the-integrity-of-the-register"><Title>Promoting the integrity of the register</Title><P1group><Title>Records relating to dissolved companies etc</Title><P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82" id="section-82">
+<Pnumber>82</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/1" id="section-82-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The Companies Act 2006 is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/2" id="section-82-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Section 1084 (records relating to companies that have been dissolved etc) is to extend also to Scotland and is amended as follows—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/2/a" id="section-82-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in subsection (1), after paragraph (c) insert—</Text>
+<BlockAmendment Context="main" Format="double" TargetClass="primary" TargetSubClass="unknown">
+<P2para>
+<Text>and a reference in this section to “the relevant date” is to the date on which the company was dissolved, the overseas company ceased to have that connection with the United Kingdom or the institution ceased to be within section 1050.</Text>
+</P2para>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/2/b" id="section-82-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>after subsection (1) insert—</Text>
+<BlockAmendment Context="main" Format="double" TargetClass="primary" TargetSubClass="unknown">
+<P2 id="p00567">
+<Pnumber>1A</Pnumber>
+<P2para>
+<Text>The registrar need not make any information contained in records relating to the company or institution available for public inspection at any time after the end of the period of 20 years beginning with the relevant date.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/2/c" id="section-82-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>for subsections (2) and (3) substitute—</Text>
+<BlockAmendment Context="main" Format="double" TargetClass="primary" TargetSubClass="unknown">
+<P2 id="p00568">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The registrar of companies for England and Wales may, at any time after the period of two years beginning with the relevant date, direct that any records relating to the company or institution that are held by the registrar are to be removed to the Public Record Office.</Text>
+</P2para>
+</P2>
+<P2 id="p00569">
+<Pnumber>2AA</Pnumber>
+<P2para>
+<Text>The registrar of companies for Northern Ireland may, at any time after the period of two years beginning with the relevant date, direct that any records relating to the company or institution that are held by the registrar are to be removed to the Public Record Office of Northern Ireland.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Records in respect of which a direction is given under subsection <InternalLink Ref="p00568">(2)</InternalLink> or <InternalLink Ref="p00569">(2A)</InternalLink> are to be disposed of under the enactments relating to the Public Record Office or, as the case may be, the Public Record Office of Northern Ireland.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/2/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/2/d" id="section-82-2-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>omit subsections (4A) and (5).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2023/56/section/82/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2023/56/section/82/3" id="section-82-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Omit section 1087ZA (required particulars available for public inspection for limited period).</Text>
+</P2para>
+</P2>
+</P1para>
+</P1></P1group></Pblock></Part></Body></Primary></Legislation>

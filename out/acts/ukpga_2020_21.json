@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2020/21",
+ "title": "Agriculture Act 2020",
+ "valid": "2024-09-01",
+ "unapplied_effects": 13,
+ "stats": {
+  "provisions": 1539,
+  "refs": 326,
+  "skipped_provisions": 297,
+  "relative_refs": 184,
+  "adjusted_levels": 0,
+  "live_provisions": 1485
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (iv) of subsection (3)(b)”, but the provision with that number is s. 29(3)(b)(iv)",
+   "lean": "Invalid field `p(iv)`: The environment does not contain `UKLaw.Provision.«p(iv)»`, so it is not possible to project the field `p(iv)` from an expression\n  «ss(3)».«p(b)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 29(5)",
+   "from_uri": "ukpga/2020/21/section/29/5",
+   "phrase": "paragraph (iv) of subsection (3)(b)",
+   "snippet": "For the purposes of subsection (4)(a), a seller may fall within paragraph (iv) of subsection (3)(b) by virtue of an earlier application of subsection (4).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(b).p(iv)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

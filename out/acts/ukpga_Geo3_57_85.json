@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/85",
+ "title": "An Act to permit, until the Fourteenth Day of November One thousand eight hundred and seventeen, the Importation of Corn and other Articles in any Ship and from any Country; to permit such Articles which may have been warehoused for Exportation only to be entered for Home Consumption; and for indemnifying all Persons who have given Directions for the Importation of Corn and other Articles, or the taking the same out of Warehouse free of Duty, and who have acted in obedience thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

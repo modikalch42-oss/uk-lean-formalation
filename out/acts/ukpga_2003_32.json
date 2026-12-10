@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2003/32",
+ "title": "Crime (International Co-operation) Act 2003",
+ "valid": "2022-11-30",
+ "unapplied_effects": 40,
+ "stats": {
+  "provisions": 1532,
+  "refs": 244,
+  "skipped_provisions": 268,
+  "relative_refs": 105,
+  "adjusted_levels": 0,
+  "live_provisions": 1496
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 73",
+   "uri": "ukpga/2003/32/section/73",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Regulations: Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

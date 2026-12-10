@@ -1,0 +1,106 @@
+{
+ "act": "ukpga/2017/17",
+ "title": "Pension Schemes Act 2017",
+ "valid": "2026-07-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 861,
+  "refs": 177,
+  "skipped_provisions": 136,
+  "relative_refs": 59,
+  "adjusted_levels": 0,
+  "live_provisions": 861
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72`",
+   "confidence": "low",
+   "from": "s. 18(3)",
+   "from_uri": "ukpga/2017/17/section/18/3",
+   "phrase": "section 72",
+   "snippet": "ued to pay an escalating penalty if the person fails to comply with a section 72 notice or a section 72A notice.",
+   "title": "",
+   "from_status": "live",
+   "target": "s72"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72A`",
+   "confidence": "low",
+   "from": "s. 18(3)",
+   "from_uri": "ukpga/2017/17/section/18/3",
+   "phrase": "section 72A",
+   "snippet": "g penalty if the person fails to comply with a section 72 notice or a section 72A notice.",
+   "title": "",
+   "from_status": "live",
+   "target": "s72A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72`",
+   "confidence": "low",
+   "from": "s. 18(6)(b)",
+   "from_uri": "ukpga/2017/17/section/18/6/b",
+   "phrase": "section 72",
+   "snippet": "state that, if the person fails to comply with the section 72 notice or the section 72A notice before a specified date, the person ",
+   "title": "",
+   "from_status": "live",
+   "target": "s72"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72A`",
+   "confidence": "low",
+   "from": "s. 18(6)(b)",
+   "from_uri": "ukpga/2017/17/section/18/6/b",
+   "phrase": "section 72A",
+   "snippet": "that, if the person fails to comply with the section 72 notice or the section 72A notice before a specified date, the person will be liable to pay an e",
+   "title": "",
+   "from_status": "live",
+   "target": "s72A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72`",
+   "confidence": "low",
+   "from": "s. 18(6)(e)",
+   "from_uri": "ukpga/2017/17/section/18/6/e",
+   "phrase": "section 72",
+   "snippet": "t the daily rate until the date on which the person complies with the section 72 notice or the section 72A notice or such earlier date as the Regulato",
+   "title": "",
+   "from_status": "live",
+   "target": "s72"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s72A`",
+   "confidence": "low",
+   "from": "s. 18(6)(e)",
+   "from_uri": "ukpga/2017/17/section/18/6/e",
+   "phrase": "section 72A",
+   "snippet": "e date on which the person complies with the section 72 notice or the section 72A notice or such earlier date as the Regulator may determine;",
+   "title": "",
+   "from_status": "live",
+   "target": "s72A"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 39",
+   "uri": "ukpga/2017/17/section/39",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation of Part 1"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

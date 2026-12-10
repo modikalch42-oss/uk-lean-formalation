@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/1-2/24",
+ "title": "Conveyancing Amendment (Scotland) Act 1938",
+ "valid": "2004-11-28",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 11,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

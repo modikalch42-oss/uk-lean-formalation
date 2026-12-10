@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2018/15",
+ "title": "Nuclear Safeguards Act 2018",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 106,
+  "refs": 7,
+  "skipped_provisions": 43,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 106
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

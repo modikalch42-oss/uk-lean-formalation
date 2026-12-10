@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39-40/95",
+ "title": "An Act to indemnify all Persons who have printed, published or dispersed, or who shall publish or disperse any Papers printed under the Authority of the Commissioners of Head Officers of any Public Boards, from all Penalties incurred by reason of the Name and Places of Abode of the Printer of such Papers not being printed thereon.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,49 @@
+{
+ "act": "ukpga/1999/2",
+ "title": "Social Security Contributions (Transfer of Functions, etc. ) Act 1999",
+ "valid": "2026-07-08",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 932,
+  "refs": 84,
+  "skipped_provisions": 558,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 874
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1999_2.s7` has been deprecated: s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1999/2/section/7)",
+   "hint": "s. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1999/2/section/7",
+   "context": "stale",
+   "from": "s. 28(5)(h)",
+   "from_uri": "ukpga/1999/2/section/28/5/h",
+   "phrase": "section 7",
+   "snippet": "section 7,",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 8",
+   "uri": "ukpga/1999/2/section/8",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Decisions by officers of Board."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 4 para. 3",
+   "uri": "ukpga/1999/2/schedule/4/paragraph/3",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Recovery of contributions where income tax recovery provisions not applicable"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

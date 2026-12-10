@@ -1,0 +1,75 @@
+{
+ "act": "ukpga/1992/60",
+ "title": "Sea Fish (Conservation) Act 1992",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 7,
+  "skipped_provisions": 13,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(10)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 3(3)",
+   "from_uri": "ukpga/1992/60/section/3/3",
+   "phrase": "subsection (10)(b)",
+   "snippet": "In subsection (10)(b) (revocation and suspension of licences) at the end there shall be add",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(10).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_60.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/60/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/60/section/1",
+   "context": "commencement",
+   "from": "s. 11(1)",
+   "from_uri": "ukpga/1992/60/section/11/1",
+   "phrase": "Sections 1(2), (4) and (5), 3 and 5",
+   "snippet": "Sections 1(2), (4) and (5), 3 and 5 above shall not come into force until the end of the period of one mo",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_60.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/60/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/60/section/1",
+   "context": "commencement",
+   "from": "s. 11(1)",
+   "from_uri": "ukpga/1992/60/section/11/1",
+   "phrase": "Sections 1(2), (4) and (5), 3 and 5",
+   "snippet": "Sections 1(2), (4) and (5), 3 and 5 above shall not come into force until the end of the period of one mo",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_60.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/60/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/60/section/1",
+   "context": "commencement",
+   "from": "s. 11(1)",
+   "from_uri": "ukpga/1992/60/section/11/1",
+   "phrase": "Sections 1(2), (4) and (5), 3 and 5",
+   "snippet": "Sections 1(2), (4) and (5), 3 and 5 above shall not come into force until the end of the period of one mo",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

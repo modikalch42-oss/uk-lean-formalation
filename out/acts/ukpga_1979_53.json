@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/53",
+ "title": "Charging Orders Act 1979",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 101,
+  "refs": 31,
+  "skipped_provisions": 5,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

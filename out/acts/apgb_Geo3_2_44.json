@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/44",
+ "title": "An Act for repairing and widening the Roads from a certain Place near Bolton in the Moors, to Leigh; and thence to the Guide Post near Golbourne Dale, and to the South End of Newton Bridge; and from the said Guide Post to Winwick; and from Newton, by Parr Stocks, to the Guide Post in Parr in the County Palatine of Lancaster.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

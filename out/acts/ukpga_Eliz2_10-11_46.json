@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/10-11/46",
+ "title": "Transport Act 1962",
+ "valid": "2024-10-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1017,
+  "refs": 81,
+  "skipped_provisions": 197,
+  "relative_refs": 70,
+  "adjusted_levels": 0,
+  "live_provisions": 890
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

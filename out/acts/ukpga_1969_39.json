@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1969/39",
+ "title": "Age of Majority (Scotland) Act 1969",
+ "valid": "2014-08-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 27,
+  "refs": 2,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

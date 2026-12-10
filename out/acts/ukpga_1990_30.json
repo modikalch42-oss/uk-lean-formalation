@@ -1,0 +1,141 @@
+{
+ "act": "ukpga/1990/30",
+ "title": "Government Trading Act 1990",
+ "valid": "1991-02-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 167,
+  "refs": 0,
+  "skipped_provisions": 170,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 167
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2A",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/2A",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p2A` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2B",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/2B",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p2B` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4A",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/4A",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p4A` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 5",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 6",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p6` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 7",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p7` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 8",
+   "from_uri": "ukpga/1990/30/schedule/1/paragraph/8",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_30.sch1.p8` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

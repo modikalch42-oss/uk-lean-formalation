@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/69",
+ "title": "Justices of the Peace Act 1968",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 48,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

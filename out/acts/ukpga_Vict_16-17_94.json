@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/16-17/94",
+ "title": "Entail Amendment Act",
+ "valid": "2002-12-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 25,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

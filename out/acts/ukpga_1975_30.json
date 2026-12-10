@@ -1,0 +1,102 @@
+{
+ "act": "ukpga/1975/30",
+ "title": "Local Government (Scotland) Act 1975",
+ "valid": "2023-04-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 865,
+  "refs": 134,
+  "skipped_provisions": 120,
+  "relative_refs": 93,
+  "adjusted_levels": 0,
+  "live_provisions": 574
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 2 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(1A)`: The environment does not contain `UKLaw.Provision.«sp(1A)»`, so it is not possible to project the field `sp(1A)` from an expression\n  s2.«ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 3(1)",
+   "from_uri": "ukpga/1975/30/section/3/1",
+   "phrase": "section 1(6) or 2(1) (1A) or (3)",
+   "snippet": "assessor shall, upon making an alteration in the valuation roll under section 1(6) or 2(1) (1A) or (3) of this Act or upon deleting lands and heritages therefrom in pursuan",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(1).sp(1A)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 2 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(3)`: The environment does not contain `UKLaw.Provision.«sp(3)»`, so it is not possible to project the field `sp(3)` from an expression\n  s2.«ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 3(1)",
+   "from_uri": "ukpga/1975/30/section/3/1",
+   "phrase": "section 1(6) or 2(1) (1A) or (3)",
+   "snippet": "assessor shall, upon making an alteration in the valuation roll under section 1(6) or 2(1) (1A) or (3) of this Act or upon deleting lands and heritages therefrom in pursuan",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(1).sp(3)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1975_30.sch4.p2` has been deprecated: Sch. 4 para. 2 — version ended 2002-10-23 (https://www.legislation.gov.uk/ukpga/1975/30/schedule/4/paragraph/2)",
+   "hint": "Sch. 4 para. 2: version ended 2002-10-23",
+   "target_uri": "ukpga/1975/30/schedule/4/paragraph/2",
+   "context": "stale",
+   "from": "s. 37(1) [list item 14]",
+   "from_uri": "",
+   "phrase": "paragraph 2 of Schedule 4",
+   "snippet": "“year”, except in paragraph 2 of Schedule 4, means the financial year of a local authority;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_30.sch3.p3` has been deprecated: Sch. 3 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/30/schedule/3/paragraph/3)",
+   "hint": "Sch. 3 para. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/30/schedule/3/paragraph/3",
+   "context": "stale",
+   "from": "Sch. 3 para. 25(5)",
+   "from_uri": "ukpga/1975/30/schedule/3/paragraph/25/5",
+   "phrase": "paragraph 3",
+   "snippet": "he power to borrow by way of temporary loan or overdraft conferred by paragraph 3 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "p3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_30.sch3.p10` has been deprecated: Sch. 3 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/30/schedule/3/paragraph/10)",
+   "hint": "Sch. 3 para. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/30/schedule/3/paragraph/10",
+   "context": "stale",
+   "from": "Sch. 3 para. 31 [list item 10]",
+   "from_uri": "",
+   "phrase": "paragraph 10 or 11",
+   "snippet": "” means any authority to whom a local authority may make a loan under paragraph 10 or 11 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "p10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_30.sch3.p11` has been deprecated: Sch. 3 para. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/30/schedule/3/paragraph/11)",
+   "hint": "Sch. 3 para. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/30/schedule/3/paragraph/11",
+   "context": "stale",
+   "from": "Sch. 3 para. 31 [list item 10]",
+   "from_uri": "",
+   "phrase": "paragraph 10 or 11",
+   "snippet": "” means any authority to whom a local authority may make a loan under paragraph 10 or 11 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "p11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/62",
+ "title": "An Act for extending the Provisions of an Act, made in the Thirty-fourth Year of the Reign of His present Majesty, intituled, An Act for directing the Appointment of Commissioners to administer certain Oaths and Declarations, required by Law to be taken and made by Persons offering to vote at the Election of Members to serve in Parliament, to all Oaths now required by Law to be taken by Voters at Elections for Members to serve in Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

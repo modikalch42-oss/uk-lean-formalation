@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/2010/9",
+ "title": "Child Poverty Act 2010",
+ "valid": "2016-05-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 223,
+  "refs": 16,
+  "skipped_provisions": 15,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 171
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_9.s8` has been deprecated: s. 8 — marked as repealed (https://www.legislation.gov.uk/ukpga/2010/9/section/8)",
+   "hint": "s. 8: marked as repealed",
+   "target_uri": "ukpga/2010/9/section/8",
+   "context": "stale",
+   "from": "s. A1B(1)",
+   "from_uri": "ukpga/2010/9/section/A1B/1",
+   "phrase": "section 8",
+   "snippet": "The body established by section 8 of this Act continues in existence.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_9.s30.«ss(2)»` has been deprecated: s. 30(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/9/section/30/2)",
+   "hint": "s. 30(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/9/section/30/2",
+   "context": "stale",
+   "from": "s. 30(1)",
+   "from_uri": "ukpga/2010/9/section/30/1",
+   "phrase": "subsections (2) to (4)",
+   "snippet": "Except as provided by subsections (2) to (4), the provisions of this Act extend to England and Wales, Scotland and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_9.pt2` has been deprecated: Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/9/part/2)",
+   "hint": "Pt. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/9/part/2",
+   "context": "commencement",
+   "from": "s. 31(1)",
+   "from_uri": "ukpga/2010/9/section/31/1",
+   "phrase": "Part 2",
+   "snippet": "This Act, except Part 2 and section 26, comes into force on the day on which this Act is pass",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_9.pt2` has been deprecated: Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/9/part/2)",
+   "hint": "Pt. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/9/part/2",
+   "context": "commencement",
+   "from": "s. 31(2)",
+   "from_uri": "ukpga/2010/9/section/31/2",
+   "phrase": "Part 2",
+   "snippet": "Part 2 and section 26 come into force at the end of the period of 2 months b",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

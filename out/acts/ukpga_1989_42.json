@@ -1,0 +1,250 @@
+{
+ "act": "ukpga/1989/42",
+ "title": "Local Government and Housing Act 1989",
+ "valid": "2026-10-05",
+ "unapplied_effects": 44,
+ "stats": {
+  "provisions": 3238,
+  "refs": 459,
+  "skipped_provisions": 831,
+  "relative_refs": 247,
+  "adjusted_levels": 0,
+  "live_provisions": 2353
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 18(3A)",
+   "from_uri": "ukpga/1989/42/section/18/3An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_42.s18.«ss(3A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 10 para. 9(2)(e)",
+   "from_uri": "ukpga/1989/42/schedule/10/crossheading/the-assured-periodic-tenancy/paragraph/9/2/en2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_42.sch10.p9.«sp(2)».«p(e)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 10 para. 9(2)(e)",
+   "from_uri": "ukpga/1989/42/schedule/10/crossheading/the-assured-periodic-tenancy/paragraph/9/2/en3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_42.sch10.p9.«sp(2)».«p(e)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s13.«ss(4)».«p(b)»` has been deprecated: s. 13(4)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/13/4/b)",
+   "hint": "s. 13(4)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/13/4/b",
+   "context": "stale",
+   "from": "s. 13(4)(h)",
+   "from_uri": "ukpga/1989/42/section/13/4/h",
+   "phrase": "paragraphs (b) to (g)",
+   "snippet": "a sub-committee appointed by a committee falling within any of paragraphs (b) to (g) above or such a sub-committee as is so prescribed.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.pt4` has been deprecated: Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/part/IV)",
+   "hint": "Pt. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/part/IV",
+   "context": "stale",
+   "from": "s. 75 [list item 4]",
+   "from_uri": "",
+   "phrase": "Part IV",
+   "snippet": "Part IV - Supplementary provisions.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s249.«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 94(2)",
+   "from_uri": "ukpga/1989/42/section/94/2",
+   "phrase": "subsection (6) of section 249",
+   "snippet": "using authority shall not make an application under subsection (2) or subsection (6) of section 249 (application to Secretary of State to make or revoke order extinguish",
+   "title": "",
+   "from_status": "live",
+   "target": "s249.ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s249.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 94(4)",
+   "from_uri": "ukpga/1989/42/section/94/4",
+   "phrase": "subsection (2) of section 249",
+   "snippet": "Where an order under subsection (2) of section 249 (order extinguishing right to use vehicles) has been made on an appli",
+   "title": "",
+   "from_status": "live",
+   "target": "s249.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s250.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 94(4)",
+   "from_uri": "ukpga/1989/42/section/94/4",
+   "phrase": "subsection (1) of section 250",
+   "snippet": "l housing authority by virtue of this section, any compensation under subsection (1) of section 250 (compensation for loss of access to highway) is payable by them inste",
+   "title": "",
+   "from_status": "live",
+   "target": "s250.ss(1)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 24 exists but has no Pt. 2",
+   "lean": "Invalid field `pt2`: The environment does not contain `UKLaw.Provision.pt2`, so it is not possible to project the field `pt2` from an expression\n  s24\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "Part II of section 24",
+   "snippet": " 1 and 2, 9, 10, 13 to 20 above, Parts II to V (with the exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160,",
+   "title": "",
+   "from_status": "live",
+   "target": "s24.pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s140` has been deprecated: s. 140 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/140)",
+   "hint": "s. 140: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/140",
+   "context": "commencement",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194",
+   "snippet": " exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194, except in so far as it relates to paragraphs 104 to 106 of Schedule ",
+   "title": "",
+   "from_status": "live",
+   "target": "s140"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s160` has been deprecated: s. 160 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/160)",
+   "hint": "s. 160: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/160",
+   "context": "commencement",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194",
+   "snippet": " exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194, except in so far as it relates to paragraphs 104 to 106 of Schedule ",
+   "title": "",
+   "from_status": "live",
+   "target": "s160"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s164` has been deprecated: s. 164 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/164)",
+   "hint": "s. 164: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/164",
+   "context": "commencement",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194",
+   "snippet": " exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194, except in so far as it relates to paragraphs 104 to 106 of Schedule ",
+   "title": "",
+   "from_status": "live",
+   "target": "s164"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s180` has been deprecated: s. 180 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/180)",
+   "hint": "s. 180: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/180",
+   "context": "commencement",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194",
+   "snippet": " exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194, except in so far as it relates to paragraphs 104 to 106 of Schedule ",
+   "title": "",
+   "from_status": "live",
+   "target": "s180"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s182` has been deprecated: s. 182 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/182)",
+   "hint": "s. 182: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/182",
+   "context": "commencement",
+   "from": "s. 195(2)",
+   "from_uri": "ukpga/1989/42/section/195/2",
+   "phrase": "sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194",
+   "snippet": " exception in Part II of section 24), VII and VIII and (in this Part) sections 140 to 145, 156, 159, 160, 162, 164, 165, 168 to 173, 175 to 180, 182 and 183, 185, 186 and 194, except in so far as it relates to paragraphs 104 to 106 of Schedule ",
+   "title": "",
+   "from_status": "live",
+   "target": "s182"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s140` has been deprecated: s. 140 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/140)",
+   "hint": "s. 140: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/140",
+   "context": "stale",
+   "from": "s. 195(4)",
+   "from_uri": "ukpga/1989/42/section/195/4",
+   "phrase": "sections 36(9), 140 to 145, 150 to 152, 153, 155, 157, 159, 161, 166, 168, 170, 171, 176 to 182, 185, 190, 192, 194(1), 194(4)",
+   "snippet": "Subject to subsection (5) below, this Act, except Parts I and II and sections 36(9), 140 to 145, 150 to 152, 153, 155, 157, 159, 161, 166, 168, 170, 171, 176 to 182, 185, 190, 192, 194(1), 194(4) and this section, extendsto England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s140"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_42.s182` has been deprecated: s. 182 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/42/section/182)",
+   "hint": "s. 182: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/42/section/182",
+   "context": "stale",
+   "from": "s. 195(4)",
+   "from_uri": "ukpga/1989/42/section/195/4",
+   "phrase": "sections 36(9), 140 to 145, 150 to 152, 153, 155, 157, 159, 161, 166, 168, 170, 171, 176 to 182, 185, 190, 192, 194(1), 194(4)",
+   "snippet": "Subject to subsection (5) below, this Act, except Parts I and II and sections 36(9), 140 to 145, 150 to 152, 153, 155, 157, 159, 161, 166, 168, 170, 171, 176 to 182, 185, 190, 192, 194(1), 194(4) and this section, extendsto England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s182"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 169",
+   "uri": "ukpga/1989/42/section/169",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Powers of local authorities and Secretary of State as respects services etc. for owners and occupiers of houses for work on them."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 18(3A)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 18(3A)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

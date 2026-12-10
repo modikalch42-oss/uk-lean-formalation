@@ -1,0 +1,138 @@
+{
+ "act": "ukpga/1978/44",
+ "title": "Employment Protection (Consolidation) Act 1978",
+ "valid": "2007-08-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 955,
+  "refs": 22,
+  "skipped_provisions": 3,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s138.«ss(1)»` has been deprecated: s. 138(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/138/1)",
+   "hint": "s. 138(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/138/1",
+   "context": "stale",
+   "from": "s. 138(7)",
+   "from_uri": "ukpga/1978/44/section/138/7",
+   "phrase": "subsection (1)",
+   "snippet": "isions of this Act in relation to Crown employment in accordance with subsection (1)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s19` has been deprecated: s. 19 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/19)",
+   "hint": "s. 19: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/19",
+   "context": "stale",
+   "from": "s. 138A(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "sections 19 to 22 and 31A",
+   "snippet": "in Part II, sections 19 to 22 and 31A;",
+   "title": "",
+   "from_status": "live",
+   "target": "s19"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s22` has been deprecated: s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/22)",
+   "hint": "s. 22: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/22",
+   "context": "stale",
+   "from": "s. 138A(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "sections 19 to 22 and 31A",
+   "snippet": "in Part II, sections 19 to 22 and 31A;",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s31A` has been deprecated: s. 31A — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/31A)",
+   "hint": "s. 31A: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/31A",
+   "context": "stale",
+   "from": "s. 138A(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "sections 19 to 22 and 31A",
+   "snippet": "in Part II, sections 19 to 22 and 31A;",
+   "title": "",
+   "from_status": "live",
+   "target": "s31A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s53` has been deprecated: s. 53 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/53)",
+   "hint": "s. 53: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/53",
+   "context": "stale",
+   "from": "s. 138A(1) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 53",
+   "snippet": "in Part IV, section 53;",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s57A` has been deprecated: s. 57A — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/57A)",
+   "hint": "s. 57A: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/57A",
+   "context": "stale",
+   "from": "s. 138A(1) [list item 5]",
+   "from_uri": "",
+   "phrase": "sections 57A",
+   "snippet": "Part V, except sections 57A 57AA, and 80;",
+   "title": "",
+   "from_status": "live",
+   "target": "s57A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s53` has been deprecated: s. 53 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/53)",
+   "hint": "s. 53: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/53",
+   "context": "stale",
+   "from": "s. 139(1)",
+   "from_uri": "ukpga/1978/44/section/139/1",
+   "phrase": "section 53",
+   "snippet": "The provisions of Parts I, II, III, V and VIII, and this Part and section 53 shall apply to relevant members of House of Commons staff as they app",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_44.s139A.«ss(1)»` has been deprecated: s. 139A(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/44/section/139A/1)",
+   "hint": "s. 139A(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/44/section/139A/1",
+   "context": "stale",
+   "from": "s. 139A(3)",
+   "from_uri": "ukpga/1978/44/section/139A/3",
+   "phrase": "subsection (1)",
+   "snippet": "For the purposes of the application of the enactments applied by subsection (1) in relation to a relevant member of the House of Lords staff—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 34",
+   "detail": "repealed/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1978/26",
+ "title": "Suppression of Terrorism Act 1978",
+ "valid": "2010-04-12",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 131,
+  "refs": 22,
+  "skipped_provisions": 33,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 124
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_26.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/26/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/26/section/2",
+   "context": "stale",
+   "from": "Sch. 1 para. 13A(a)",
+   "from_uri": "ukpga/1978/26/schedule/1/paragraph/13A/a",
+   "phrase": "section 2",
+   "snippet": "section 2 (causing explosion likely to endanger life or property);",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_26.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/26/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/26/section/3",
+   "context": "stale",
+   "from": "Sch. 1 para. 13A(b)",
+   "from_uri": "ukpga/1978/26/schedule/1/paragraph/13A/b",
+   "phrase": "section 3",
+   "snippet": "section 3 (doing any act with intent to cause such an explosion, conspiring to ",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

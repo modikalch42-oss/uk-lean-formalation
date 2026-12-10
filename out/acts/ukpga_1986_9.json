@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/9",
+ "title": "Law Reform (Parent and Child) (Scotland) Act 1986",
+ "valid": "2021-06-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 131,
+  "refs": 7,
+  "skipped_provisions": 55,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 109
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

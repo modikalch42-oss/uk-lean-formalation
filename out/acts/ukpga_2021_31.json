@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/31",
+ "title": "Telecommunications (Security) Act 2021",
+ "valid": "2022-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 115,
+  "refs": 22,
+  "skipped_provisions": 89,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

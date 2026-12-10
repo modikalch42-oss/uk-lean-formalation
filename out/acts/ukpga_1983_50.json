@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1983/50",
+ "title": "Companies (Beneficial Interests) Act 1983",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 11,
+  "skipped_provisions": 10,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 50
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

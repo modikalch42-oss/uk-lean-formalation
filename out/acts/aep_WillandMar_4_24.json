@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/4/24",
+ "title": "Estreats (Personal Representatives) Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XVI",
+   "uri": "aep/WillandMar/4/24/section/XVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Recital that 16 & 17 Car. II. c. 3. is expired."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

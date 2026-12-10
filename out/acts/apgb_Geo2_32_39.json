@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/39",
+ "title": "An Act for repairing and widening the Roads from the East End of the Town of Chard, to the South End of West Moor; and from the West End of the Yeovil Turnpike Road, through Ilmister, to Kenny Gate; and from the West End of Pease Marsb Lane, to Horton Elm; and from Saint Rane Hill to Ilmister; and from White Cross, to Chillington Down; and from a Place called Three Oaks, over Ilford Bridges, to Bridge Cross, in the County of Somerset.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

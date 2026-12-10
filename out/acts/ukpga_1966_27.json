@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1966/27",
+ "title": "Building Control Act 1966",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 130,
+  "refs": 39,
+  "skipped_provisions": 0,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 129
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 2",
+   "uri": "ukpga/1966/27/section/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Work below cost limit."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

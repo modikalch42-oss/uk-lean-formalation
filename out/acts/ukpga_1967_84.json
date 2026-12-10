@@ -1,0 +1,84 @@
+{
+ "act": "ukpga/1967/84",
+ "title": "Sea Fish (Conservation) Act 1967",
+ "valid": "2026-03-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 407,
+  "refs": 192,
+  "skipped_provisions": 52,
+  "relative_refs": 64,
+  "adjusted_levels": 0,
+  "live_provisions": 391
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 22A(6)",
+   "from_uri": "ukpga/1967/84/section/22A/6n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1967_84.s22A.«ss(6)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_84.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/84/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/84/section/13",
+   "context": "stale",
+   "from": "s. 23(4)(e)",
+   "from_uri": "ukpga/1967/84/section/23/4/e",
+   "phrase": "sections 13, 16, 17 and 18",
+   "snippet": "sections 13, 16, 17 and 18,",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_84.s17` has been deprecated: s. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/84/section/17)",
+   "hint": "s. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/84/section/17",
+   "context": "stale",
+   "from": "s. 23(4)(e)",
+   "from_uri": "ukpga/1967/84/section/23/4/e",
+   "phrase": "sections 13, 16, 17 and 18",
+   "snippet": "sections 13, 16, 17 and 18,",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_84.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/84/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/84/section/13",
+   "context": "stale",
+   "from": "s. 24(2)(b)",
+   "from_uri": "ukpga/1967/84/section/24/2/b",
+   "phrase": "sections 11(1) and 13",
+   "snippet": "section 2, sections 11(1) and 13, so far as they relate to an offence under section 2, and section 16,",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 22A(6)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 22A(6)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

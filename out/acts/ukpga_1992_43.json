@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1992/43",
+ "title": "Competition and Service (Utilities) Act 1992",
+ "valid": "2010-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 196,
+  "refs": 28,
+  "skipped_provisions": 115,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 168
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_43.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/43/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/43/section/20",
+   "context": "stale",
+   "from": "s. 54(2)(a)",
+   "from_uri": "ukpga/1992/43/section/54/2/a",
+   "phrase": "sections 20 to 25",
+   "snippet": "sections 20 to 25;",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_43.s50` has been deprecated: s. 50 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/43/section/50)",
+   "hint": "s. 50: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/43/section/50",
+   "context": "stale",
+   "from": "s. 56(4)(c)",
+   "from_uri": "ukpga/1992/43/section/56/4/c",
+   "phrase": "sections 50 to 52",
+   "snippet": "sections 50 to 52;",
+   "title": "",
+   "from_status": "live",
+   "target": "s50"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_43.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/43/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/43/section/1",
+   "context": "stale",
+   "from": "s. 56(5)(a)",
+   "from_uri": "ukpga/1992/43/section/56/5/a",
+   "phrase": "sections 1 to 10, 49 and 54",
+   "snippet": "sections 1 to 10, 49 and 54;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_43.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/43/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/43/section/10",
+   "context": "stale",
+   "from": "s. 56(5)(a)",
+   "from_uri": "ukpga/1992/43/section/56/5/a",
+   "phrase": "sections 1 to 10, 49 and 54",
+   "snippet": "sections 1 to 10, 49 and 54;",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_43.s49` has been deprecated: s. 49 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/43/section/49)",
+   "hint": "s. 49: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/43/section/49",
+   "context": "stale",
+   "from": "s. 56(5)(a)",
+   "from_uri": "ukpga/1992/43/section/56/5/a",
+   "phrase": "sections 1 to 10, 49 and 54",
+   "snippet": "sections 1 to 10, 49 and 54;",
+   "title": "",
+   "from_status": "live",
+   "target": "s49"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

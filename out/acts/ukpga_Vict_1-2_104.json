@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/1-2/104",
+ "title": "An Act to authorize the County of Clare to borrow a Sum of Money for the Relief of the Creditors and others remaining unpaid by reason of the Default of the late Treasurer of the said County, to provide for the Repayment of the same, and to direct Proceedings to be taken in reference to the Default of such late Treasurer.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

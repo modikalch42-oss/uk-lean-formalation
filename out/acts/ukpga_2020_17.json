@@ -1,0 +1,287 @@
+{
+ "act": "ukpga/2020/17",
+ "title": "Sentencing Act 2020",
+ "valid": "2026-11-26",
+ "unapplied_effects": 328,
+ "stats": {
+  "provisions": 14315,
+  "refs": 2370,
+  "skipped_provisions": 4875,
+  "relative_refs": 833,
+  "adjusted_levels": 0,
+  "live_provisions": 14248
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_17.s313.«ss(3)».«p(b)»` has been deprecated: s. 313(3)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/17/section/313/3/b)",
+   "hint": "s. 313(3)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/17/section/313/3/b",
+   "context": "stale",
+   "from": "s. 317(4) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 313(3)(b) or (3A)(a)",
+   "snippet": "“corresponding drug trafficking offence” means an offence within section 313(3)(b) or (3A)(a);",
+   "title": "",
+   "from_status": "live",
+   "target": "s313.ss(3).p(b)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 17 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(7)`: The environment does not contain `UKLaw.Provision.«ss(7)»`, so it is not possible to project the field `ss(7)` from an expression\n  s17\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 340(2)(a)",
+   "from_uri": "ukpga/2020/17/section/340/2/a",
+   "phrase": "section 17(4) to (7)",
+   "snippet": "section 17(4) to (7);",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(7)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 21 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(4C)`: The environment does not contain `UKLaw.Provision.«ss(4C)»`, so it is not possible to project the field `ss(4C)` from an expression\n  s21\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 340(2)(b)",
+   "from_uri": "ukpga/2020/17/section/340/2/b",
+   "phrase": "section 21(4C)(e)",
+   "snippet": "section 21(4C)(e);",
+   "title": "",
+   "from_status": "live",
+   "target": "s21.ss(4C).p(e)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 22A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s22A`",
+   "confidence": "high",
+   "from": "s. 340(2)(c)",
+   "from_uri": "ukpga/2020/17/section/340/2/c",
+   "phrase": "section 22A",
+   "snippet": "section 22A;",
+   "title": "",
+   "from_status": "live",
+   "target": "s22A"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 27 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(10)`: The environment does not contain `UKLaw.Provision.«ss(10)»`, so it is not possible to project the field `ss(10)` from an expression\n  s27\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 340(2)(d)",
+   "from_uri": "ukpga/2020/17/section/340/2/d",
+   "phrase": "section 27(10)",
+   "snippet": "section 27(10);",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(10)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 348A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s348A.«ss(5)»`",
+   "confidence": "high",
+   "from": "s. 347A(3)",
+   "from_uri": "ukpga/2020/17/section/347A/3",
+   "phrase": "section 348A(5) and (6)",
+   "snippet": " apply in relation to electronic monitoring requirements (see instead section 348A(5) and (6)).",
+   "title": "",
+   "from_status": "live",
+   "target": "s348A.ss(5)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 348A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s348A.«ss(6)»`",
+   "confidence": "high",
+   "from": "s. 347A(3)",
+   "from_uri": "ukpga/2020/17/section/347A/3",
+   "phrase": "section 348A(5) and (6)",
+   "snippet": " apply in relation to electronic monitoring requirements (see instead section 348A(5) and (6)).",
+   "title": "",
+   "from_status": "live",
+   "target": "s348A.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_17.sch22.p24` has been deprecated: Sch. 22 para. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/17/schedule/22/paragraph/24)",
+   "hint": "Sch. 22 para. 24: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/17/schedule/22/paragraph/24",
+   "context": "commencement",
+   "from": "s. 418(4)",
+   "from_uri": "ukpga/2020/17/section/418/4",
+   "phrase": "paragraph 24 of Schedule 22",
+   "snippet": "h 1 so far as it relates to them) come into force at the same time as paragraph 24 of Schedule 22 (increase in magistrates' court's power to impose imprisonment etc).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch22.p24"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p23C`",
+   "confidence": "low",
+   "from": "Sch. 15 para. 23A",
+   "from_uri": "ukpga/2020/17/schedule/15/paragraph/23A",
+   "phrase": "paragraph 23C",
+   "snippet": "uted before IP completion day (see section 397(5))—This is subject to paragraph 23C.",
+   "title": "PROCEEDINGS INSTITUTED BEFORE IP COMPLETION DAY: OFFENCES UNDER THE LAW OF A MEMBER STATE",
+   "from_status": "live",
+   "target": "p23C"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 17 para. 31 exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  p31\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 17 para. 10(b)(ii)",
+   "from_uri": "ukpga/2020/17/schedule/17/paragraph/10/b/ii",
+   "phrase": "paragraph 31(2)",
+   "snippet": "paragraph 31(2) (person for electronic monitoring to be of prescribed description);",
+   "title": "",
+   "from_status": "live",
+   "target": "p31.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 17 para. 16 exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  p16\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 17 para. 10(c)",
+   "from_uri": "ukpga/2020/17/schedule/17/paragraph/10/c",
+   "phrase": "paragraph 16(2)",
+   "snippet": "in paragraph 16(2) (mental health treatment requirement), for the definition of “in-pati",
+   "title": "",
+   "from_status": "live",
+   "target": "p16.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 17 para. 31 exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  p31\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 17 para. 16(b)(ii)",
+   "from_uri": "ukpga/2020/17/schedule/17/paragraph/16/b/ii",
+   "phrase": "paragraph 31(2)",
+   "snippet": "paragraph 31(2) (person for electronic monitoring to be of prescribed description);",
+   "title": "",
+   "from_status": "live",
+   "target": "p31.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 17 para. 16 exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  p16\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 17 para. 16(c)",
+   "from_uri": "ukpga/2020/17/schedule/17/paragraph/16/c",
+   "phrase": "paragraph 16(2)",
+   "snippet": "in paragraph 16(2) (mental health treatment requirement), for the definition of “in-pati",
+   "title": "",
+   "from_status": "live",
+   "target": "p16.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 23 para. 18 exists but has no (4A)",
+   "lean": "Invalid field `sp(4A)`: The environment does not contain `UKLaw.Provision.«sp(4A)»`, so it is not possible to project the field `sp(4A)` from an expression\n  p18\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 23 para. 9(1)(b)",
+   "from_uri": "ukpga/2020/17/schedule/23/paragraph/9/1/b",
+   "phrase": "paragraph 18(4) or (4A)",
+   "snippet": "paragraph 18(4) or (4A) (curfew requirement).",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.sp(4A)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 23 para. 18 exists but has no (5)",
+   "lean": "Invalid field `sp(5)`: The environment does not contain `UKLaw.Provision.«sp(5)»`, so it is not possible to project the field `sp(5)` from an expression\n  p18\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 23 para. 9(2)(a)",
+   "from_uri": "ukpga/2020/17/schedule/23/paragraph/9/2/a",
+   "phrase": "paragraph 18(5)",
+   "snippet": "paragraph 18(5) (curfew requirement);",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.sp(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p20.«sp(3)»`",
+   "confidence": "low",
+   "from": "Sch. 23 para. 9(2)(b)",
+   "from_uri": "ukpga/2020/17/schedule/23/paragraph/9/2/b",
+   "phrase": "paragraph 20(3)",
+   "snippet": "paragraph 20(3) (exclusion requirement);",
+   "title": "",
+   "from_status": "live",
+   "target": "p20.sp(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p24.«sp(4)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 23 para. 9(2)(c)",
+   "from_uri": "ukpga/2020/17/schedule/23/paragraph/9/2/c",
+   "phrase": "paragraph 24(4)(a)",
+   "snippet": "paragraph 24(4)(a) (local authority residence requirement);",
+   "title": "",
+   "from_status": "live",
+   "target": "p24.sp(4).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p26.«sp(3)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 23 para. 9(2)(d)",
+   "from_uri": "ukpga/2020/17/schedule/23/paragraph/9/2/d",
+   "phrase": "paragraph 26(3)(a)",
+   "snippet": "paragraph 26(3)(a) (fostering requirement).",
+   "title": "",
+   "from_status": "live",
+   "target": "p26.sp(3).p(a)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 66",
+   "uri": "ukpga/2020/17/section/66",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Hostility"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 294",
+   "uri": "ukpga/2020/17/section/294",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Review hearings: power to amend community requirements etc"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 166(7)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 166(7)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 166(7)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

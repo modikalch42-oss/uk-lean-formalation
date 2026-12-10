@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/24-25/124",
+ "title": "Metropolitan Police (Receiver) Act 1861",
+ "valid": "2000-07-03",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

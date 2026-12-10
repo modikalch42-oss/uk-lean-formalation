@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/11-12/42",
+ "title": "Indictable Offences Act 1848",
+ "valid": "2009-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

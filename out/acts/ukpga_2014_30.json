@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/2014/30",
+ "title": "Taxation of Pensions Act 2014",
+ "valid": "2016-09-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 751,
+  "refs": 12,
+  "skipped_provisions": 466,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 748
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1 [list item 1]",
+   "from_uri": "",
+   "phrase": "Part 1",
+   "snippet": "Part 1 contains provision about flexibly accessing certain drawdown funds,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1 [list item 2]",
+   "from_uri": "",
+   "phrase": "Part 2",
+   "snippet": "Part 2 contains provision about removing certain restrictions relating to an",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 1 [list item 3]",
+   "from_uri": "",
+   "phrase": "Part 3",
+   "snippet": "Part 3 contains provision about authorising one-off pension payments not mad",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4`",
+   "confidence": "low",
+   "from": "s. 1 [list item 4]",
+   "from_uri": "",
+   "phrase": "Part 4",
+   "snippet": "Part 4 contains provision about charging the annual allowance charge, in cas",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5`",
+   "confidence": "low",
+   "from": "s. 1 [list item 5]",
+   "from_uri": "",
+   "phrase": "Part 5",
+   "snippet": "Part 5 contains further provision in connection with the taxation of pension",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "low",
+   "from": "s. 1 [list item 6]",
+   "from_uri": "",
+   "phrase": "Part 6",
+   "snippet": "Part 6 contains provision about the giving of information, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt7`",
+   "confidence": "low",
+   "from": "s. 1 [list item 7]",
+   "from_uri": "",
+   "phrase": "Part 7",
+   "snippet": "Part 7 contains provision about overseas pensions.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

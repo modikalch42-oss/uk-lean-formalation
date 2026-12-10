@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/9",
+ "title": "An Act for repealing the Duties now payable upon Beaver Skins imported, and for granting other Duties in lieu thereof; and for granting certain Duties upon the Exportation of Beaver Skins and Beaver Wool; and for taking off the Drawback allowed on the Exportation of such Skins.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

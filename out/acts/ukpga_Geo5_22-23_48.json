@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Geo5/22-23/48",
+ "title": "Town and Country Planning Act 1932",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 555,
+  "refs": 27,
+  "skipped_provisions": 77,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 555
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (ii) of subsection (2)”, but the provision with that number is s. 19(2)(ii)",
+   "lean": "Invalid field `p(ii)`: The environment does not contain `UKLaw.Provision.«p(ii)»`, so it is not possible to project the field `p(ii)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 19(4)",
+   "from_uri": "ukpga/Geo5/22-23/48/section/19/4/enacted",
+   "phrase": "paragraph (ii) of subsection (2)",
+   "snippet": "e of such provisions satisfactory to the Minister as are mentioned in paragraph (ii) of subsection (2) of this section, if and in so far as the continuance of any existing ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(ii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

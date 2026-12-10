@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2001/13",
+ "title": "House of Commons (Removal of Clergy Disqualification) Act 2001",
+ "valid": "2007-05-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 3,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

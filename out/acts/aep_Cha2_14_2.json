@@ -1,0 +1,34 @@
+{
+ "act": "aep/Cha2/14/2",
+ "title": "Streets, London and Westminster Act 1662",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VII",
+   "uri": "aep/Cha2/14/2/section/VII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Rates of Hire."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXI",
+   "uri": "aep/Cha2/14/2/section/XXI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "; All the Streets, &c. (Exception) to be paved, &c. at the Costs of the Householders."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

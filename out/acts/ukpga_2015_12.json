@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/12",
+ "title": "International Development (Official Development Assistance Target) Act 2015",
+ "valid": "2015-06-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 10,
+  "skipped_provisions": 1,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

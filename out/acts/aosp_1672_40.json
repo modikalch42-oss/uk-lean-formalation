@@ -1,0 +1,35 @@
+{
+ "act": "aosp/1672/40",
+ "title": "Courts Act 1672",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 2",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

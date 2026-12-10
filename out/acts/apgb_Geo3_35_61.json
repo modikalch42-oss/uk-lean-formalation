@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/61",
+ "title": "An Act for repealing an Act passed in the twelfth Year of the Reign of His present Majesty, intituled, An Act for the more effectual assessing and collecting of the Rates for the Relief of the Poor in the Parish of Saint Botolph Bishopsgate, in the Liberties of the City of London; for providing a Workhouse for the Reception of the Poor of the said Parish; and for the Employment, Maintenance and Regulation of the said Poor therein.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

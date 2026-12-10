@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1992/28",
+ "title": "Medicinal Products: Prescription by Nurses etc. Act 1992",
+ "valid": "2006-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 6,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_28.s2` has been deprecated: s. 2 — repealed (https://www.legislation.gov.uk/ukpga/1992/28/section/2)",
+   "hint": "s. 2: repealed",
+   "target_uri": "ukpga/1992/28/section/2",
+   "context": "stale",
+   "from": "s. 6(3)",
+   "from_uri": "ukpga/1992/28/section/6/3",
+   "phrase": "Section 2",
+   "snippet": "Section 2 above extends to England and Wales only and section 3 above extends t",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_28.s2` has been deprecated: s. 2 — repealed (https://www.legislation.gov.uk/ukpga/1992/28/section/2)",
+   "hint": "s. 2: repealed",
+   "target_uri": "ukpga/1992/28/section/2",
+   "context": "stale",
+   "from": "s. 6(4)",
+   "from_uri": "ukpga/1992/28/section/6/4",
+   "phrase": "sections 2 and 3",
+   "snippet": "This Act (except sections 2 and 3) extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

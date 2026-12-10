@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/16-17/48",
+ "title": "Births and Deaths Registration Act 1926",
+ "valid": "2021-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 4,
+  "skipped_provisions": 3,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

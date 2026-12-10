@@ -1,0 +1,75 @@
+{
+ "act": "ukpga/1984/22",
+ "title": "Public Health (Control of Disease) Act 1984",
+ "valid": "2024-11-07",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 686,
+  "refs": 175,
+  "skipped_provisions": 43,
+  "relative_refs": 82,
+  "adjusted_levels": 0,
+  "live_provisions": 594
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 74(b)(a)",
+   "from_uri": "ukpga/1984/22/section/74/b/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_22.s74.«p(b)».«sp(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 74(b)(b)",
+   "from_uri": "ukpga/1984/22/section/74/b/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_22.s74.«p(b)».«sp(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 74(b)(c)",
+   "from_uri": "ukpga/1984/22/section/74/b/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_22.s74.«p(b)».«sp(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 74(b)(a)",
+   "from_uri": "ukpga/1984/22/section/74/b/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_22.s74.«p(b)».«sp(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 74(b)(b)",
+   "from_uri": "ukpga/1984/22/section/74/b/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_22.s74.«p(b)».«sp(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

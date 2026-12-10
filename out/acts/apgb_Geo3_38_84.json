@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/84",
+ "title": "An Act to enable the Lords Commissioners of His Majesty's Treasury to issue Exchequer Bills, to a limited Amount, on the Credit of such Monies as shall arise by virtue of an Act of this Session, for granting an Aid and Contribution for the Prosecution of the War; and also on such Rates and Duties as may be granted by any Act of this Session for the better Protection of the Trade of this Kingdom; and for granting new and additional Duties of Customs on Goods imported and exported, and on the Tonnage of Ships entering Outwards or Inwards.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

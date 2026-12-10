@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2009/8",
+ "title": "Saving Gateway Accounts Act 2009 (repealed)",
+ "valid": "2011-02-16",
+ "unapplied_effects": 31,
+ "stats": {
+  "provisions": 33,
+  "refs": 0,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

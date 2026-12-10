@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2020/12",
+ "title": "Corporate Insolvency and Governance Act 2020",
+ "valid": "2026-10-16",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 2638,
+  "refs": 248,
+  "skipped_provisions": 946,
+  "relative_refs": 95,
+  "adjusted_levels": 0,
+  "live_provisions": 2600
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_12.sch8.pt2` has been deprecated: Sch. 8 Pt. 2 — repealed (https://www.legislation.gov.uk/ukpga/2020/12/schedule/8/part/2)",
+   "hint": "Sch. 8 Pt. 2: repealed",
+   "target_uri": "ukpga/2020/12/schedule/8/part/2",
+   "context": "stale",
+   "from": "Sch. 8 para. 2(1)",
+   "from_uri": "ukpga/2020/12/schedule/8/paragraph/2/1",
+   "phrase": "Part 2",
+   "snippet": "Northern Ireland may by regulations provide for any provision made by Part 2 of this Schedule to cease to have effect before the end of the releva",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

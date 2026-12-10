@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2006/49",
+ "title": "Road Safety Act 2006",
+ "valid": "2023-12-01",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 1148,
+  "refs": 58,
+  "skipped_provisions": 861,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 1069
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s34D`",
+   "confidence": "high",
+   "from": "s. 16(4)(b)",
+   "from_uri": "ukpga/2006/49/section/16/4/b",
+   "phrase": "section 34D",
+   "snippet": "no order shall be made under section 34D except by a magistrates' court acting for a local justice area (or, i",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s34D"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

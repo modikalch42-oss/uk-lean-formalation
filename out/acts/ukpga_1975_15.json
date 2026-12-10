@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1975/15",
+ "title": "Social Security (Northern Ireland) Act 1975",
+ "valid": "2020-01-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 90,
+  "refs": 8,
+  "skipped_provisions": 39,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 82
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s123.«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 158(2A)",
+   "from_uri": "ukpga/1975/15/section/158/2A",
+   "phrase": "Section 123(2)",
+   "snippet": "Section 123(2) above extends to Great Britain as well as Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s123.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

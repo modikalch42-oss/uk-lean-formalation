@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/30",
+ "title": "Modern Slavery Act 2015",
+ "valid": "2026-11-24",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 1586,
+  "refs": 392,
+  "skipped_provisions": 326,
+  "relative_refs": 184,
+  "adjusted_levels": 0,
+  "live_provisions": 1570
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

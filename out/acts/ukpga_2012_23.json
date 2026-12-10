@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2012/23",
+ "title": "Small Charitable Donations Act 2012",
+ "valid": "2019-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 257,
+  "refs": 68,
+  "skipped_provisions": 18,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 248
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s993`",
+   "confidence": "low",
+   "from": "s. 5(4)",
+   "from_uri": "ukpga/2012/23/section/5/4",
+   "phrase": "section 993",
+   "snippet": "In the application of section 993 for the purposes of subsection (3)—",
+   "title": "",
+   "from_status": "live",
+   "target": "s993"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

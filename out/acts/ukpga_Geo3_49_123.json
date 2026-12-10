@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/49/123",
+ "title": "An Act to explain and amend an Act made in the Forty-fifth Year of His present Majesty, for the Encouragement of Seamen, and for the better and more effectually manning His Majesty's Navy during the present War; and for the further Encouragement of Seamen, and for the better and more effectually providing for the Interest of the Royal Hospital for Soldiers at Chelsea; and to extend the Provisions of the said Act to Cases arising in consequence Hostilities commenced since the passing of the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

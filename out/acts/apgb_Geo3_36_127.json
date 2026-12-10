@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/127",
+ "title": "An Act for enabling the United Company of Merchants of England trading to the East Indies, to purchase Ground for building Warehouses upon, and to make a new Street from Petticoat Lane to White Street, instead of Gravel Lane in Petticoat Lane.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

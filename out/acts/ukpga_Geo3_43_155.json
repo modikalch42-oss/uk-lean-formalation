@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/43/155",
+ "title": "An Act to repeal an Act, passed in the last Session of Parliament, for establishing Regulations respecting Aliens arriving in this Kingdom, or resident therein; and for establishing, until Three Months after the Ratification of a Definitive Treaty of Peace, Regulations respecting Aliens arriving in this Kingdom, or residing therein, in certain Cases.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

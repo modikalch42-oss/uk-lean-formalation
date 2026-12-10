@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/4/98",
+ "title": "Confirmation of Executors (Scotland) Act 1823",
+ "valid": "2016-03-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

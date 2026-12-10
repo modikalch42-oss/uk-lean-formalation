@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/18/75",
+ "title": "An Act for making a Navigable Canal from the Town of Basingstoke, in the County of Southampton, to communicate with the River Wey, in the Parish of Chertsey, in the County of Surrey; and to the South East Side of the Turnpike Road in the Parish of Turgiss, in the said County of Southampton.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

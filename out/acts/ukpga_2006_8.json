@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/8",
+ "title": "Merchant Shipping (Pollution) Act 2006",
+ "valid": "2006-05-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 6,
+  "skipped_provisions": 6,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

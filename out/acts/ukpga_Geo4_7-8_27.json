@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/7-8/27",
+ "title": "An Act for repealing various Statutes in England relative to the Benefit of Clergy, and to Larceny and other Offences connected therewith, and to malicious Injuries to Property, and to Remedies against the Hundred.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

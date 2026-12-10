@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1982/47",
+ "title": "Duchy of Cornwall Management Act 1982",
+ "valid": "2008-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 83,
+  "refs": 13,
+  "skipped_provisions": 13,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 83
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 8(a) exists but has no (i)",
+   "lean": "Invalid field `sp(i)`: The environment does not contain `UKLaw.Provision.«sp(i)»`, so it is not possible to project the field `sp(i)` from an expression\n  «p(a)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 8(b)(i)",
+   "from_uri": "ukpga/1982/47/section/8/b/i",
+   "phrase": "sub-paragraph (i) of paragraph (a)",
+   "snippet": "a sanction or approval under the enactments mentioned in sub-paragraph (i) of paragraph (a) above; or",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

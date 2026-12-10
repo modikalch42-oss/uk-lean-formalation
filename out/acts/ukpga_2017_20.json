@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/20",
+ "title": "Neighbourhood Planning Act 2017",
+ "valid": "2026-11-26",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 490,
+  "refs": 78,
+  "skipped_provisions": 236,
+  "relative_refs": 36,
+  "adjusted_levels": 0,
+  "live_provisions": 490
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

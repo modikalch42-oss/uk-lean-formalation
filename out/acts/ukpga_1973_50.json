@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/1973/50",
+ "title": "Employment And Training Act 1973",
+ "valid": "2026-07-31",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 223,
+  "refs": 58,
+  "skipped_provisions": 27,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 184
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 8 exists but has no (6)",
+   "lean": "Invalid field `ss(6)`: The environment does not contain `UKLaw.Provision.«ss(6)»`, so it is not possible to project the field `ss(6)` from an expression\n  s8\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 13(4)(b)",
+   "from_uri": "ukpga/1973/50/section/13/4/b",
+   "phrase": "section 8(6) or 12(3)",
+   "snippet": "may, except in the case of an order made by virtue of section 8(6) or 12(3) of this Act, be varied or revoked by a subsequent order so made, so h",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_50.s12.«ss(3)»` has been deprecated: s. 12(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/50/section/12/3)",
+   "hint": "s. 12(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/50/section/12/3",
+   "context": "historic",
+   "from": "s. 13(4)(b)",
+   "from_uri": "ukpga/1973/50/section/13/4/b",
+   "phrase": "section 8(6) or 12(3)",
+   "snippet": "may, except in the case of an order made by virtue of section 8(6) or 12(3) of this Act, be varied or revoked by a subsequent order so made, so h",
+   "title": "",
+   "from_status": "live",
+   "target": "s12.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 4(5)(dd)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

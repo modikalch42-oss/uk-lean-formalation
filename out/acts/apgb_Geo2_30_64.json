@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/64",
+ "title": "An Act for enlarging the Terms and Powers granted by two Acts of Parliament of the first and seventeenth Years of the Reign of His present Majesty, for repairing and amending several Roads leading to and from the Borough of Evesham, in the County of Worcester; and for explaining and making more effectual the said Acts; and also for amending, widening and keeping in Repair several other Roads in the Counties of Worcester, Warwick and Gloucester.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

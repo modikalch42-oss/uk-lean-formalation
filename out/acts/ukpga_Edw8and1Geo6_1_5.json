@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/5",
+ "title": "Trunk Roads Act 1936",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 182,
+  "refs": 0,
+  "skipped_provisions": 77,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 182
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

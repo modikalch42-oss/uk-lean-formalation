@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/5/87",
+ "title": "Entail Provisions Act 1824",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 13,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

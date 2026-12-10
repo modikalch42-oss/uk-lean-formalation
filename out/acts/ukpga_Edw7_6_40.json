@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/Edw7/6/40",
+ "title": "Marriage with Foreigners Act 1906",
+ "valid": "2014-06-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

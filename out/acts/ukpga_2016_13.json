@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2016/13",
+ "title": "Northern Ireland (Stormont Agreement and Implementation Plan) Act 2016",
+ "valid": "2022-02-08",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 100,
+  "refs": 20,
+  "skipped_provisions": 22,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_13.s6` has been deprecated: s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/13/section/6)",
+   "hint": "s. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/13/section/6",
+   "context": "commencement",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/2016/13/section/11/2",
+   "phrase": "Sections 6 to 8",
+   "snippet": "Sections 6 to 8, section 10, this section and Schedules 1 and 2 come into force on th",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_13.sch1` has been deprecated: Sch. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/2016/13/schedule/1)",
+   "hint": "Sch. 1: marked as repealed",
+   "target_uri": "ukpga/2016/13/schedule/1",
+   "context": "commencement",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/2016/13/section/11/2",
+   "phrase": "Schedules 1 and 2",
+   "snippet": "Sections 6 to 8, section 10, this section and Schedules 1 and 2 come into force on the day on which this Act is passed.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

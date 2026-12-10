@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1989/31",
+ "title": "Human Organ Transplants Act 1989 (repealed)",
+ "valid": "2006-09-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 7,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1985/16",
+ "title": "National Heritage (Scotland) Act 1985",
+ "valid": "2013-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 312,
+  "refs": 46,
+  "skipped_provisions": 51,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 302
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_16.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/16/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/16/section/20",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(2)",
+   "from_uri": "ukpga/1985/16/schedule/1/paragraph/2/2",
+   "phrase": "section 20",
+   "snippet": "rded as Crown servants and the Board’s property shall not, subject to section 20 of this Act, be regarded as property of, or held on behalf of, the Cr",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_16.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/16/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/16/section/20",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(4)",
+   "from_uri": "ukpga/1985/16/schedule/1/paragraph/2/4",
+   "phrase": "section 20",
+   "snippet": "Subject to section 20 of this Act and to any other enactment the Board shall not be exempt ",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_16.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/16/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/16/section/20",
+   "context": "stale",
+   "from": "Sch. 1 para. 12(2)",
+   "from_uri": "ukpga/1985/16/schedule/1/paragraph/12/2",
+   "phrase": "section 20",
+   "snippet": "rded as Crown servants and the Board’s property shall not, subject to section 20 of this Act, be regarded as property of, or held on behalf of, the Cr",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_16.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/16/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/16/section/20",
+   "context": "stale",
+   "from": "Sch. 1 para. 12(4)",
+   "from_uri": "ukpga/1985/16/schedule/1/paragraph/12/4",
+   "phrase": "section 20",
+   "snippet": "Subject to section 20 of this Act and to any other enactment, the Board shall not be exempt",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

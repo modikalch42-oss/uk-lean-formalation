@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/48",
+ "title": "An Act to enable His Majesty's Post-Master-General of Ireland to purchase Premises for the Enlargement of the General Post Office in the City of Dublin.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

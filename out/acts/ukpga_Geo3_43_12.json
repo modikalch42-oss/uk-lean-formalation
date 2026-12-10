@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/43/12",
+ "title": "An Act to continue, until the First Day of January One thousand eight hundred and four, several Laws relating to the prohibiting the Exportation and permitting the Importation of Corn, and for allowing the Importation of other Articles of Provision without Payment of Duty; to the Relief of Captors of Prizes, with respect to the bringing and landing certain Prize Goods in this Kingdom; and to the regulating the Trade and Commerce to and from the Isle of Malta.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

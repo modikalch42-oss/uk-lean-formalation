@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/89",
+ "title": "An Act for transferring the Management of the Salt Duties to the Commissioners of Excise; and for repealing the Duties on Salt, and the Drawbacks, Allowances and Bounties paid thereout, and for granting other Duties, Drawbacks, Allowances and Bounties thereon.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

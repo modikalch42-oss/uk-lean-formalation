@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1971/54",
+ "title": "Land Registration and Land Charges Act 1971",
+ "valid": "1998-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 61,
+  "refs": 11,
+  "skipped_provisions": 39,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 56
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_54.s5` has been deprecated: s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/54/section/511.)",
+   "hint": "s. 5: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/54/section/511.",
+   "context": "commencement",
+   "from": "s. 15(5)",
+   "from_uri": "ukpga/1971/54/section/15/5",
+   "phrase": "sections  4, 5(1), 6 to 14",
+   "snippet": "The following provisions of this Act, namely sections  4, 5(1), 6 to 14 (except section 14(2)(b)), this section, Schedule 1 and Part I of Sch",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6`",
+   "confidence": "high",
+   "from": "s. 15(5)",
+   "from_uri": "ukpga/1971/54/section/15/5",
+   "phrase": "sections  4, 5(1), 6 to 14",
+   "snippet": "The following provisions of this Act, namely sections  4, 5(1), 6 to 14 (except section 14(2)(b)), this section, Schedule 1 and Part I of Sch",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

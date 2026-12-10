@@ -1,0 +1,88 @@
+{
+ "act": "ukpga/1997/29",
+ "title": "Local Government and Rating Act 1997",
+ "valid": "2024-11-16",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 316,
+  "refs": 56,
+  "skipped_provisions": 94,
+  "relative_refs": 34,
+  "adjusted_levels": 0,
+  "live_provisions": 289
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_29.pt2` has been deprecated: Pt. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1997/29/part/II)",
+   "hint": "Pt. 2: marked as repealed",
+   "target_uri": "ukpga/1997/29/part/II",
+   "context": "commencement",
+   "from": "s. 34(2)",
+   "from_uri": "ukpga/1997/29/section/34/2",
+   "phrase": "Part II",
+   "snippet": "Part II and paragraphs 4 to 10 and 21 of Schedule 3 are to come into force at",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_29.sch3.p21` has been deprecated: Sch. 3 para. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/29/schedule/3/paragraph/21)",
+   "hint": "Sch. 3 para. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/29/schedule/3/paragraph/21",
+   "context": "commencement",
+   "from": "s. 34(2)",
+   "from_uri": "ukpga/1997/29/section/34/2",
+   "phrase": "paragraphs 4 to 10 and 21 of Schedule 3",
+   "snippet": "Part II and paragraphs 4 to 10 and 21 of Schedule 3 are to come into force at the end of the period of two months beginni",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p21"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_29.s9` has been deprecated: s. 9 — marked as repealed (https://www.legislation.gov.uk/ukpga/1997/29/section/9)",
+   "hint": "s. 9: marked as repealed",
+   "target_uri": "ukpga/1997/29/section/9",
+   "context": "stale",
+   "from": "s. 35(2)",
+   "from_uri": "ukpga/1997/29/section/35/2",
+   "phrase": "Sections 1 to 4, 9 to 31",
+   "snippet": "Sections 1 to 4, 9 to 31 and Schedule 1 extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (3A)”, but the provision with that number is Sch. 2 para. 3(3A)",
+   "lean": "Unknown identifier `«ss(3A)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 3(3B)",
+   "from_uri": "ukpga/1997/29/schedule/2/paragraph/3/3B",
+   "phrase": "subsection (3A)",
+   "snippet": "In subsection (3A) above, the supply of food in the course of catering includes— and for",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3A)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (4)(a)”, but the provision with that number is Sch. 2 para. 3A(4)(a)",
+   "lean": "Unknown identifier `«ss(4)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 3A(5)",
+   "from_uri": "ukpga/1997/29/schedule/2/paragraph/3A/5",
+   "phrase": "subsection (4)(a)",
+   "snippet": "(2)(b) is met, by a body corporate or a partnership, the reference in subsection (4)(a) above to a person is to be treated as a reference to—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

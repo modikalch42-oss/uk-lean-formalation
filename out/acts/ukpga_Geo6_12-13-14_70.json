@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/70",
+ "title": "Docking and Nicking of Horses Act 1949",
+ "valid": "2007-04-06",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 21,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2011/21",
+ "title": "Education Act 2011",
+ "valid": "2018-07-09",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1525,
+  "refs": 44,
+  "skipped_provisions": 1241,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 1481
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_21.s77` has been deprecated: s. 77 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/21/section/77)",
+   "hint": "s. 77: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/21/section/77",
+   "context": "stale",
+   "from": "s. 82(1)(g)",
+   "from_uri": "ukpga/2011/21/section/82/1/g",
+   "phrase": "sections 76 and 77",
+   "snippet": "sections 76 and 77;",
+   "title": "",
+   "from_status": "live",
+   "target": "s77"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_21.s70` has been deprecated: s. 70 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/21/section/70)",
+   "hint": "s. 70: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/21/section/70",
+   "context": "historic",
+   "from": "s. 82(4)",
+   "from_uri": "ukpga/2011/21/section/82/4",
+   "phrase": "sections 69 and 70",
+   "snippet": "cure that, subject to any provision made by virtue of subsection (7), sections 69 and 70 and Schedule 18 are in force no later than the day after the day whic",
+   "title": "",
+   "from_status": "live",
+   "target": "s70"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

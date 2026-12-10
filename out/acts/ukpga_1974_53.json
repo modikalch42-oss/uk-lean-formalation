@@ -1,0 +1,68 @@
+{
+ "act": "ukpga/1974/53",
+ "title": "Rehabilitation of Offenders Act 1974",
+ "valid": "2026-10-01",
+ "unapplied_effects": 32,
+ "stats": {
+  "provisions": 620,
+  "refs": 172,
+  "skipped_provisions": 65,
+  "relative_refs": 111,
+  "adjusted_levels": 0,
+  "live_provisions": 586
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_53.s1.«ss(1)»` has been deprecated: s. 1(1) — repealed (for E+S+W) (https://www.legislation.gov.uk/ukpga/1974/53/section/1/1)",
+   "hint": "s. 1(1): repealed (for E+S+W)",
+   "target_uri": "ukpga/1974/53/section/1/1",
+   "context": "stale",
+   "from": "s. 1(1C)",
+   "from_uri": "ukpga/1974/53/section/1/1C",
+   "phrase": "Subsections (1) to (1B)",
+   "snippet": "Subsections (1) to (1B) are subject to subsections (2) and (5) to (8).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 2",
+   "uri": "ukpga/1974/53/section/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Rehabilitation of persons dealt with in service disciplinary proceedings."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)",
+   "detail": "repealed/- and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(4)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(4)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

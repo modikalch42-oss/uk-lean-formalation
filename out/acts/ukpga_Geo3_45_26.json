@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/26",
+ "title": "An Act for continuing several Laws relating to the permitting the Warehousing of Spirits in Ireland for Exportation, for charging a Duty on the same when taken out for Home Consumption, and for regulating the Exportation to Great Britain of Spirits not Warehoused, until the Twenty ninth Day of September One thousand eight hundred and five; to the prohibiting the Exportation from, and permitting the Importation to Great Britain of Corn, and for allowing the Importation of other Articles of Provision, without Payment of Duty, and to the prohibiting the Exportation from Ireland of Corn, or Potatoes, or other Provisions, and to the permitting the Importation into Ireland of Corn, Fish and Provisions, without Payment of Duty, until the Twenty- fifth Day of March One thousand eight hundred and six.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

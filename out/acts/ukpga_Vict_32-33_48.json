@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/32-33/48",
+ "title": "Companies Clauses Act 1869",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

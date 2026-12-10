@@ -1,0 +1,84 @@
+{
+ "act": "ukpga/2012/9",
+ "title": "Protection of Freedoms Act 2012",
+ "valid": "2026-09-30",
+ "unapplied_effects": 17,
+ "stats": {
+  "provisions": 2998,
+  "refs": 374,
+  "skipped_provisions": 1278,
+  "relative_refs": 135,
+  "adjusted_levels": 0,
+  "live_provisions": 2981
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 119(1)(e)",
+   "from_uri": "ukpga/2012/9/section/119/1/en1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2012_9.s119.«ss(1)».«p(e)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s63F.«ss(5)».«p(c)»`",
+   "confidence": "high",
+   "from": "s. 20(9)",
+   "from_uri": "ukpga/2012/9/section/20/9",
+   "phrase": "sections 63F(5)(c) and 63G",
+   "snippet": "The Commissioner also has functions under sections 63F(5)(c) and 63G (giving of consent in relation to the retention of certain section 63",
+   "title": "",
+   "from_status": "live",
+   "target": "s63F.ss(5).p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s63G`",
+   "confidence": "high",
+   "from": "s. 20(9)",
+   "from_uri": "ukpga/2012/9/section/20/9",
+   "phrase": "sections 63F(5)(c) and 63G",
+   "snippet": "The Commissioner also has functions under sections 63F(5)(c) and 63G (giving of consent in relation to the retention of certain section 63",
+   "title": "",
+   "from_status": "live",
+   "target": "s63G"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s63D`",
+   "confidence": "high",
+   "from": "s. 20(9)",
+   "from_uri": "ukpga/2012/9/section/20/9",
+   "phrase": "section 63D",
+   "snippet": "c) and 63G (giving of consent in relation to the retention of certain section 63D material).",
+   "title": "",
+   "from_status": "live",
+   "target": "s63D"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2012_9.s109` has been deprecated: s. 109 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2012/9/section/109)",
+   "hint": "s. 109: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2012/9/section/109",
+   "context": "stale",
+   "from": "s. 119(1)(h)",
+   "from_uri": "ukpga/2012/9/section/119/1/h",
+   "phrase": "sections 109 to 114",
+   "snippet": "sections 109 to 114,",
+   "title": "",
+   "from_status": "live",
+   "target": "s109"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1982/31",
+ "title": "Firearms Act 1982",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 9,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s16`",
+   "confidence": "low",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1982/31/section/2/3",
+   "phrase": "sections 16 to 20",
+   "snippet": "The provisions referred to in subsection (2)(b) above are sections 16 to 20 and section 47.",
+   "title": "",
+   "from_status": "live",
+   "target": "s16"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s20`",
+   "confidence": "low",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1982/31/section/2/3",
+   "phrase": "sections 16 to 20",
+   "snippet": "The provisions referred to in subsection (2)(b) above are sections 16 to 20 and section 47.",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s47`",
+   "confidence": "low",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1982/31/section/2/3",
+   "phrase": "section 47",
+   "snippet": "ions referred to in subsection (2)(b) above are sections 16 to 20 and section 47.",
+   "title": "",
+   "from_status": "live",
+   "target": "s47"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

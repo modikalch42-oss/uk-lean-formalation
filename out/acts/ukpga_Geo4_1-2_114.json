@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1-2/114",
+ "title": "An Act for the Conveyance, Surrender, and Assignment of Estates in Fee, for Lives, or Terms of Years, which shall be vested in Trust, or by way of Mortgage, in Idiots and Lunatics, not having been found such by Inquisition.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

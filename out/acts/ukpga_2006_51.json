@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2006/51",
+ "title": "Legislative and Regulatory Reform Act 2006",
+ "valid": "2024-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 360,
+  "refs": 135,
+  "skipped_provisions": 25,
+  "relative_refs": 83,
+  "adjusted_levels": 0,
+  "live_provisions": 349
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 13",
+   "uri": "ukpga/2006/51/section/13",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Consultation"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

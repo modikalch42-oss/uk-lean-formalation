@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/21",
+ "title": "Armed Forces Act 2016",
+ "valid": "2024-10-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 211,
+  "refs": 19,
+  "skipped_provisions": 166,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 210
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/57",
+ "title": "Public Registers and Records (Scotland) Act 1948",
+ "valid": "2018-03-12",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 21,
+  "refs": 2,
+  "skipped_provisions": 3,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

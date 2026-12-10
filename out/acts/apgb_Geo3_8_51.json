@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/51",
+ "title": "An Act for amending and widening several Roads leading from the Town of Bishop's Castle, and from Montgomery to the Turnpike Road at Westbury, and from Brocton to the Turnpike Road at Minsterley, in the several Counties of Salop, Radnor and Montgomery.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

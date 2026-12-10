@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/1975/21",
+ "title": "Criminal Procedure (Scotland) Act 1975",
+ "valid": "1996-04-01",
+ "unapplied_effects": 49,
+ "stats": {
+  "provisions": 873,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Pt. 2",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 237",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Pt. 2 Ch. ",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

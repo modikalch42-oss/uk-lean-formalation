@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/39",
+ "title": "Emergency Workers (Obstruction) Act 2006",
+ "valid": "2022-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 19,
+  "skipped_provisions": 2,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 54
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

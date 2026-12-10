@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/3/6",
+ "title": "An Act for continuing to His Majesty certain Duties on Sugar, Tobacco and Snuff, Foreign Spirits and Sweets, in Great Britain; and on Pensions, Offices and Personal Estates in England; and for receiving the Contributions of Persons receiving Pensions and holding Offices; for the Service of the Year One thousand eight hundred and twenty-two.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

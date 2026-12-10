@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/41/30",
+ "title": "An Act for explaining and amending an Act passed in the last Sesion of Parliament, intituled, An Act for erecting a Lazaret or Chetney Hill in the County of Kent, and for reducing into one Act the Laws relating to Quarantine, and for making further Provisions therein, as far as regard the Payment of the Tonnage Duty in the Islands of Guernsey, Jersey, Alderney, Sark or Man.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

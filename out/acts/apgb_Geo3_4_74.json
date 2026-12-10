@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/74",
+ "title": "An Act for amending and supplying the Deficiencies of an Act paid in the second Year of the Reign of His present Majesty King George the Third, intituled, An Act to amend and render more effectual, several Acts made for cleansing and enlightening the Streets of the Town of Kingston upon Hull, and for preventing Annoyances therein.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

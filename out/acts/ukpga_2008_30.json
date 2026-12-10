@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2008/30",
+ "title": "Pensions Act 2008",
+ "valid": "2026-06-29",
+ "unapplied_effects": 79,
+ "stats": {
+  "provisions": 2549,
+  "refs": 715,
+  "skipped_provisions": 654,
+  "relative_refs": 293,
+  "adjusted_levels": 0,
+  "live_provisions": 2501
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_30.s70` has been deprecated: s. 70 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/30/section/70)",
+   "hint": "s. 70: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/30/section/70",
+   "context": "historic",
+   "from": "s. 74(1)(a)",
+   "from_uri": "ukpga/2008/30/section/74/1/a",
+   "phrase": "section 70",
+   "snippet": "the effect of provision made under section 70 (maximum amount of contributions),",
+   "title": "",
+   "from_status": "live",
+   "target": "s70"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_30.s70` has been deprecated: s. 70 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/30/section/70)",
+   "hint": "s. 70: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/30/section/70",
+   "context": "stale",
+   "from": "s. 143(5)(c)",
+   "from_uri": "ukpga/2008/30/section/143/5/c",
+   "phrase": "section 14(2), 28(9), 67 or 70(4)",
+   "snippet": "an order under section 14(2), 28(9), 67 or 70(4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s70.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_30.sch5.p12.«sp(1)».«p(d)»` has been deprecated: Sch. 5 para. 12(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/30/schedule/5/paragraph/12/1/d)",
+   "hint": "Sch. 5 para. 12(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/30/schedule/5/paragraph/12/1/d",
+   "context": "stale",
+   "from": "Sch. 5 para. 14(3)(b)",
+   "from_uri": "ukpga/2008/30/schedule/5/paragraph/14/3/b",
+   "phrase": "paragraph 12(1)(b) to (d)",
+   "snippet": "the conditions in paragraph 12(1)(b) to (d) are met.",
+   "title": "",
+   "from_status": "live",
+   "target": "p12.sp(1).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

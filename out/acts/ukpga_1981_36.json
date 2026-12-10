@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1981/36",
+ "title": "Town and Country Planning (Minerals) Act 1981 (repealed 27.5.1997)",
+ "valid": "1997-05-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 51,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

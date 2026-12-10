@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/124",
+ "title": "An Act for rebuilding the Tron Church of the City of Glasgow; for opening certain Streets; for removing Obstructions in the Trongate Street; for building a Bridge over the River Clyde, opposite to the Salt Market Street; for regulating the Weight and Measure of Coals, and the Mode of carrying Wood and Timber on the Streets of the said City; for enlarging the Gaol or Tolbooth there; and for selling Part of the High or Calton Green, and also the Globe belonging to the Inner High Church and Parish of Glasgow.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

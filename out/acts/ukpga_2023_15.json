@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/15",
+ "title": "Public Order Act 2023",
+ "valid": "2026-02-12",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 713,
+  "refs": 174,
+  "skipped_provisions": 40,
+  "relative_refs": 122,
+  "adjusted_levels": 0,
+  "live_provisions": 713
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3Sess2/47/24",
+ "title": "An Act to explain and amend an Act, passed in the Thirty-ninth and Fortieth Year of His present Majesty, concerning the Disposition of certain Real and Personal Property of His Majesty, His Heirs and Successors, and also of the Real and Personal Property of Her Majesty, and of the Queen Consort for the Time being.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

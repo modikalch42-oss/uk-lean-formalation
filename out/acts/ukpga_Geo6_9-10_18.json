@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/18",
+ "title": "Statutory Orders (Special Procedure) Act 1945",
+ "valid": "2013-06-25",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 149,
+  "refs": 19,
+  "skipped_provisions": 20,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 146
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

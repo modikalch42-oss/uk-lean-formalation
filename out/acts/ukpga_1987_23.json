@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/23",
+ "title": "Register of Sasines Act 1987",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

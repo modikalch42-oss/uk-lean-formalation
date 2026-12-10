@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/31",
+ "title": "Warm Homes and Energy Conservation Act 2000",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 73,
+  "refs": 11,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

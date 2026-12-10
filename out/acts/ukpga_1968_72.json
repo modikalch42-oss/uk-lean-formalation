@@ -1,0 +1,211 @@
+{
+ "act": "ukpga/1968/72",
+ "title": "Town and Country Planning Act 1968",
+ "valid": "",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1444,
+  "refs": 333,
+  "skipped_provisions": 348,
+  "relative_refs": 120,
+  "adjusted_levels": 0,
+  "live_provisions": 1444
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s141.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 35(6) [list item 1]",
+   "from_uri": "",
+   "phrase": "sections 141(5) and 142(3)",
+   "snippet": "sections 141(5) and 142(3) (subsequent proceedings where such an objection made); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s141.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s142.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 35(6) [list item 1]",
+   "from_uri": "",
+   "phrase": "sections 141(5) and 142(3)",
+   "snippet": "sections 141(5) and 142(3) (subsequent proceedings where such an objection made); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s142.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s145.«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 35(6) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 145(4) and (5)",
+   "snippet": "section 145(4) and (5) (lapsing of compulsory purchase powers when objection under section 1",
+   "title": "",
+   "from_status": "live",
+   "target": "s145.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s145.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 35(6) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 145(4) and (5)",
+   "snippet": "section 145(4) and (5) (lapsing of compulsory purchase powers when objection under section 1",
+   "title": "",
+   "from_status": "live",
+   "target": "s145.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s140`",
+   "confidence": "low",
+   "from": "s. 35(6) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 140",
+   "snippet": ") and (5) (lapsing of compulsory purchase powers when objection under section 140 is successful),",
+   "title": "",
+   "from_status": "live",
+   "target": "s140"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 57(4)",
+   "from_uri": "ukpga/1968/72/section/57/4/enacted",
+   "phrase": "paragraphs (b) and (c)",
+   "snippet": "In the said section 1(6), paragraphs (b) and (c) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 57(4)",
+   "from_uri": "ukpga/1968/72/section/57/4/enacted",
+   "phrase": "paragraphs (b) and (c)",
+   "snippet": "In the said section 1(6), paragraphs (b) and (c) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s159.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(a)",
+   "from_uri": "ukpga/1968/72/section/70/3/a/enacted",
+   "phrase": "section 159(2)",
+   "snippet": "section 159(2) (decision on planning application in respect of operational land or a",
+   "title": "",
+   "from_status": "live",
+   "target": "s159.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s160.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(b)",
+   "from_uri": "ukpga/1968/72/section/70/3/b/enacted",
+   "phrase": "section 160(1)",
+   "snippet": "section 160(1) (decision of a government department refusing, or attaching condition",
+   "title": "",
+   "from_status": "live",
+   "target": "s160.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s161.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(c)",
+   "from_uri": "ukpga/1968/72/section/70/3/c/enacted",
+   "phrase": "section 161(2)",
+   "snippet": "section 161(2) (order revoking or modifying planning permission in respect of operat",
+   "title": "",
+   "from_status": "live",
+   "target": "s161.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s162.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(d)",
+   "from_uri": "ukpga/1968/72/section/70/3/d/enacted",
+   "phrase": "section 162(2)",
+   "snippet": "section 162(2) (order requiring discontinuance of use etc. of operational land), exc",
+   "title": "",
+   "from_status": "live",
+   "target": "s162.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s163.«ss(3)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(e)",
+   "from_uri": "ukpga/1968/72/section/70/3/e/enacted",
+   "phrase": "section 163(3)(b)",
+   "snippet": "section 163(3)(b) (compulsory purchase order with respect to land acquired by statutory",
+   "title": "",
+   "from_status": "live",
+   "target": "s163.ss(3).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s165.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 70(3)(f)",
+   "from_uri": "ukpga/1968/72/section/70/3/f/enacted",
+   "phrase": "section 165(3)",
+   "snippet": "section 165(3) (order extinguishing a right of way or rights of statutory undertaker",
+   "title": "",
+   "from_status": "live",
+   "target": "s165.ss(3)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 34",
+   "uri": "ukpga/1968/72/section/34/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Power of mortgagee to serve blight notice."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 35",
+   "uri": "ukpga/1968/72/section/35/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Extension of grounds of objection to blight notice."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 40",
+   "uri": "ukpga/1968/72/section/40/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "New provisions restricting demolition etc. of listed buildings."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

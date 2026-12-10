@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/53",
+ "title": "Chronically Sick and Disabled Persons (Northern Ireland) Act 1978",
+ "valid": "2022-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 135,
+  "refs": 41,
+  "skipped_provisions": 1,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/34/71",
+ "title": "An Act for supplying such of the French Islands as may be in His Majesty's Possession, with the several Sorts of Corn, Meal, Flour and Biscuit necessary for the Maintenance of the Inhabitants of the said Islands.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

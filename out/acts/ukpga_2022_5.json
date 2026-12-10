@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2022/5",
+ "title": "Dormant Assets Act 2022",
+ "valid": "2022-06-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 591,
+  "refs": 158,
+  "skipped_provisions": 91,
+  "relative_refs": 86,
+  "adjusted_levels": 0,
+  "live_provisions": 591
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4A`",
+   "confidence": "low",
+   "from": "s. 12(4)(a)",
+   "from_uri": "ukpga/2022/5/section/12/4/a",
+   "phrase": "Part 4A",
+   "snippet": "onnection with, the regulated activities covered by the institution’s Part 4A permission, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/10/86",
+ "title": "An Act for repairing and widening the Roads from the East Gate, in the Borough of King's Lynn, into the Parishes of Geyton and Grimstone, and to the Gate next Hillington, on Congham Common, and to the North End of Babingley Lane, in the County of Norfolk.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

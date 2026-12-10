@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/16",
+ "title": "Parliament (Joint Departments) Act 2007",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 88
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

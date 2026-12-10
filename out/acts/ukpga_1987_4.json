@@ -1,0 +1,96 @@
+{
+ "act": "ukpga/1987/4",
+ "title": "Ministry of Defence Police Act 1987",
+ "valid": "2026-09-29",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 304,
+  "refs": 40,
+  "skipped_provisions": 34,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 296
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(a)",
+   "from_uri": "ukpga/1987/4/section/2/5/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_4.s2.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(b)",
+   "from_uri": "ukpga/1987/4/section/2/5/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_4.s2.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(b) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_4.s2.«ss(5)».«p(b)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(b) [list item 3]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_4.s2.«ss(5)».«p(b)».li3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 7(1) exists but has no (2)(a)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  s7.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 8(3)",
+   "from_uri": "ukpga/1987/4/section/8/3",
+   "phrase": "section 7(1)(2)(a) and (6)",
+   "snippet": "The provisions of this Act, except section 7(1)(2)(a) and (6), extend to Northern Ireland, and section 7(2)(b) only so extends.",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(1).sp(2).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 7(1) exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  s7.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 8(3)",
+   "from_uri": "ukpga/1987/4/section/8/3",
+   "phrase": "section 7(1)(2)(a) and (6)",
+   "snippet": "The provisions of this Act, except section 7(1)(2)(a) and (6), extend to Northern Ireland, and section 7(2)(b) only so extends.",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(1).sp(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 2(5)(b) [list item 2]",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

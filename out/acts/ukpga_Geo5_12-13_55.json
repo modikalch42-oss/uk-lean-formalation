@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo5/12-13/55",
+ "title": "Constabulary (Ireland) Act 1922",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 50,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 50
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/12-13/55/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_12_13_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/12-13/55/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_12_13_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

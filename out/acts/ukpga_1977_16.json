@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/16",
+ "title": "New Towns (Scotland) Act 1977",
+ "valid": "1996-08-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 40,
+  "refs": 9,
+  "skipped_provisions": 13,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

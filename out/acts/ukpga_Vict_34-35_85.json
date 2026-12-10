@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/Vict/34-35/85",
+ "title": "Dean Forest (Mines) Act 1871",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Pt. 1",
+   "from_uri": "ukpga/Vict/34-35/85/part/I",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_34_35_85.pt1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/22",
+ "title": "An Act for adding certain Annuities granted in the Year one thousand seven hundred and fifty seven, to the Joint Stock of three per Centum Annuities, consolidated by the Acts of the twenty fifth, twenty eighth and twenty ninth Years of His present Majesty's Reign; and for carrying the several Duties therein mentioned to the Sinking Fund; and for charging the Annuities on single Lives, granted in the Year one thousand seven hundred and fifty seven, on the Produce of the said Fund.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/5",
+ "title": "New Towns and Urban Development Corporations Act 1985",
+ "valid": "2009-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 106,
+  "refs": 5,
+  "skipped_provisions": 66,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 94
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

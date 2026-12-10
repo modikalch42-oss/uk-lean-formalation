@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/45",
+ "title": "An Act to authorize the issuing of Exchequer Bills for the Payment of the Proprietors of Four Pounds per Centum Annuities in England and Ireland, who have not signified their Assents under the Acts passed in this Session, for transferring such Annuities into Reduced Annuities of Three Pounds Ten Shillings per Centum.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

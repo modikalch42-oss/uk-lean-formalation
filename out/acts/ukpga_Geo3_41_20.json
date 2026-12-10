@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/41/20",
+ "title": "An Act to extend, until the Twenty ninth Day of September One thousand eight hundred and one, the Provisions of an Act made in the Thirteenth Year of the Reign of His present Majesty, intituled, An Act for the better Cultivation, Improvement and Regulation of the Common Arable Fields, Wastes and Commons of Pasture, in this Kingdom, and for encouraging the Cultivation of Potatoes in Open and Common Field Lands.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

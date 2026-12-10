@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Geo6/9-10/73",
+ "title": "Hill Farming Act 1946",
+ "valid": "2026-09-15",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 211,
+  "refs": 11,
+  "skipped_provisions": 15,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 152
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. SECOND Pt. 4",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

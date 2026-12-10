@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2004/30",
+ "title": "Human Tissue Act 2004",
+ "valid": "2024-09-09",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 1503,
+  "refs": 548,
+  "skipped_provisions": 77,
+  "relative_refs": 275,
+  "adjusted_levels": 0,
+  "live_provisions": 1498
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (2)”, but the provision with that number is Sch. 2 para. 9B(2)",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 9B(3)",
+   "from_uri": "ukpga/2004/30/schedule/2/paragraph/9B/3",
+   "phrase": "subsection (2)",
+   "snippet": "A notice under subsection (2) may be—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

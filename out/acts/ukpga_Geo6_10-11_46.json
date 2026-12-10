@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/46",
+ "title": "Wellington Museum Act 1947",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 45,
+  "refs": 7,
+  "skipped_provisions": 0,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 42
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

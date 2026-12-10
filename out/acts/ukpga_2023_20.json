@@ -1,0 +1,92 @@
+{
+ "act": "ukpga/2023/20",
+ "title": "Neonatal Care (Leave and Pay) Act 2023",
+ "valid": "2025-01-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 150,
+  "refs": 5,
+  "skipped_provisions": 127,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 150
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/20/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_20.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/20/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_20.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/20/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_20.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(a)",
+   "from_uri": "ukpga/2023/20/section/1/a",
+   "phrase": "Part 1",
+   "snippet": "Part 1 creates a statutory entitlement to neonatal care leave,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1(b)",
+   "from_uri": "ukpga/2023/20/section/1/b",
+   "phrase": "Part 2",
+   "snippet": "Part 2 creates a statutory entitlement to neonatal care pay, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 1(c)",
+   "from_uri": "ukpga/2023/20/section/1/c",
+   "phrase": "Part 3",
+   "snippet": "Part 3 contains related amendments.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

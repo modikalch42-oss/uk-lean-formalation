@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/6-7/17",
+ "title": "Coin Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VII",
+   "uri": "aep/WillandMar/6-7/17/section/VII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Wardens, &c. in Bills of Mortality, and Justices of Peace in other Places, may break open Houses, &c. and search for Bullion;"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1990/35",
+ "title": "Enterprise and New Towns (Scotland) Act 1990",
+ "valid": "2017-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 666,
+  "refs": 199,
+  "skipped_provisions": 113,
+  "relative_refs": 103,
+  "adjusted_levels": 0,
+  "live_provisions": 656
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 13(1) exists but has no (a)(ii)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 13(1)",
+   "from_uri": "ukpga/1990/35/section/13/1",
+   "phrase": "subsection (1)(a)(ii), (b), (c), (l)",
+   "snippet": " with the approval of the Secretary of State, the powers mentioned in subsection (1)(a)(ii), (b), (c), (l) (in relation to forming or promoting companies but not in relation to",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a).sp(ii)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 13(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 13(1)",
+   "from_uri": "ukpga/1990/35/section/13/1",
+   "phrase": "subsection (1)(a)(ii), (b), (c), (l)",
+   "snippet": " with the approval of the Secretary of State, the powers mentioned in subsection (1)(a)(ii), (b), (c), (l) (in relation to forming or promoting companies but not in relation to",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 13(1) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 13(1)",
+   "from_uri": "ukpga/1990/35/section/13/1",
+   "phrase": "subsection (1)(a)(ii), (b), (c), (l)",
+   "snippet": " with the approval of the Secretary of State, the powers mentioned in subsection (1)(a)(ii), (b), (c), (l) (in relation to forming or promoting companies but not in relation to",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 13(1) exists but has no (l)",
+   "lean": "Invalid field `p(l)`: The environment does not contain `UKLaw.Provision.«p(l)»`, so it is not possible to project the field `p(l)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 13(1)",
+   "from_uri": "ukpga/1990/35/section/13/1",
+   "phrase": "subsection (1)(a)(ii), (b), (c), (l)",
+   "snippet": " with the approval of the Secretary of State, the powers mentioned in subsection (1)(a)(ii), (b), (c), (l) (in relation to forming or promoting companies but not in relation to",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(l)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

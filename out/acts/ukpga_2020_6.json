@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/6",
+ "title": "Contingencies Fund Act 2020",
+ "valid": "2020-03-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

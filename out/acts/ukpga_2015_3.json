@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/3",
+ "title": "Social Action, Responsibility and Heroism Act 2015",
+ "valid": "2015-04-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2012/20",
+ "title": "Prisons (Interference with Wireless Telegraphy) Act 2012",
+ "valid": "2018-06-27",
+ "unapplied_effects": 13,
+ "stats": {
+  "provisions": 91,
+  "refs": 27,
+  "skipped_provisions": 1,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

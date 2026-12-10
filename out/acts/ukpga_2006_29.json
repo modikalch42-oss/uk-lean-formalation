@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/2006/29",
+ "title": "Compensation Act 2006",
+ "valid": "2019-04-01",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 198,
+  "refs": 43,
+  "skipped_provisions": 3,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 195
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 9 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "high",
+   "from": "Sch. para. 1",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/1",
+   "phrase": "section 9",
+   "snippet": "In this Schedule “regulations” means regulations under section 9.",
+   "title": "Claims Management Regulations",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 4 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s4.«ss(1)».«p(c)»`",
+   "confidence": "high",
+   "from": "Sch. para. 3(1)",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/3/1",
+   "phrase": "section 4(1)(c)",
+   "snippet": "Regulator to waive the requirement for authorisation, as mentioned in section 4(1)(c), in specified cases or circumstances.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(c)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 6 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s6`",
+   "confidence": "high",
+   "from": "Sch. para. 3(2)(a)",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/3/2/a",
+   "phrase": "section 6",
+   "snippet": "if the Secretary of State intends to exempt the person under section 6, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 5 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s5.«ss(4)»`",
+   "confidence": "high",
+   "from": "Sch. para. 5(3)(a)",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/5/3/a",
+   "phrase": "section 5(4)",
+   "snippet": "o a provision of directions, guidance or a code given or issued under section 5(4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(4)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 5 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s5.«ss(9)»`",
+   "confidence": "high",
+   "from": "Sch. para. 7(1)(g)",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/7/g",
+   "phrase": "section 5(9) or (10)",
+   "snippet": "the Secretary of State is exercising functions of the Regulator under section 5(9) or (10), include provision permitting or requiring payment into the Consolida",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(9)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 5 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s5.«ss(10)»`",
+   "confidence": "high",
+   "from": "Sch. para. 7(1)(g)",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/7/g",
+   "phrase": "section 5(9) or (10)",
+   "snippet": "the Secretary of State is exercising functions of the Regulator under section 5(9) or (10), include provision permitting or requiring payment into the Consolida",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(10)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 8 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s8`",
+   "confidence": "high",
+   "from": "Sch. para. 15",
+   "from_uri": "ukpga/2006/29/schedule/paragraph/15",
+   "phrase": "section 8",
+   "snippet": "y make provision about the exercise by the Regulator of a power under section 8.",
+   "title": "Claims Management Regulations",
+   "from_status": "live",
+   "target": "s8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

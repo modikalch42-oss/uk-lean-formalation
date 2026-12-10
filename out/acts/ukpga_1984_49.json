@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1984/49",
+ "title": "Trade Union Act 1984 (repealed 16.10.1992)",
+ "valid": "1992-10-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 350,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

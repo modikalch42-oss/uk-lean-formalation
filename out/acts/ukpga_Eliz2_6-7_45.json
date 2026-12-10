@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/45",
+ "title": "Prevention of Fraud (Investments) Act 1958",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 253,
+  "refs": 18,
+  "skipped_provisions": 48,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 253
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

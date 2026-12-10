@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/Eliz2/8-9/65",
+ "title": "Administration of Justice Act 1960",
+ "valid": "2018-03-08",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 129,
+  "refs": 22,
+  "skipped_provisions": 7,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 104
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 5(1)(b) is in the text, but legislation.gov.uk tags it as s. 5(b) (nested at the wrong level)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 5(1A)",
+   "from_uri": "ukpga/Eliz2/8-9/65/section/5/1A",
+   "phrase": "subsection (1)(b)",
+   "snippet": "The court may make an order under subsection (1)(b) only if it thinks that it is in the interests of justice that the def",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 5(1)(a) is in the text, but legislation.gov.uk tags it as s. 5(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 5(3)",
+   "from_uri": "ukpga/Eliz2/8-9/65/section/5/3",
+   "phrase": "subsection (1)(a)",
+   "snippet": "An order under subsection (1)(a) of this section shall (unless the appeal has previously been disposed",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 5(1)(b) is in the text, but legislation.gov.uk tags it as s. 5(b) (nested at the wrong level)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 5(5)(a)",
+   "from_uri": "ukpga/Eliz2/8-9/65/section/5/5/a",
+   "phrase": "subsection (1)(b)",
+   "snippet": "the court has made an order under subsection (1)(b), or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 5(1)(a) is in the text, but legislation.gov.uk tags it as s. 5(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 5(5)(b)",
+   "from_uri": "ukpga/Eliz2/8-9/65/section/5/5/b",
+   "phrase": "subsection (1)(a)",
+   "snippet": "the court has made an order under subsection (1)(a) but the order has ceased to have effect by virtue of subsection (3) o",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

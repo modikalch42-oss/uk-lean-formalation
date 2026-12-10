@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/54-55/39",
+ "title": "Stamp Act 1891",
+ "valid": "2020-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 223,
+  "refs": 22,
+  "skipped_provisions": 2,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

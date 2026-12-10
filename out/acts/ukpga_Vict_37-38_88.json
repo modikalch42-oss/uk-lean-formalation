@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/37-38/88",
+ "title": "Births and Deaths Registration Act 1874",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 33,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

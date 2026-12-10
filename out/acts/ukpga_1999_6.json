@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1999/6",
+ "title": "Rating (Valuation) Act 1999",
+ "valid": "1999-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 3,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

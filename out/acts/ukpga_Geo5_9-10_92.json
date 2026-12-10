@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/9-10/92",
+ "title": "Aliens Restriction (Amendment) Act 1919",
+ "valid": "2004-09-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,259 @@
+{
+ "act": "ukpga/1999/18",
+ "title": "Adoption (Intercountry Aspects) Act 1999",
+ "valid": "2011-07-15",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 102,
+  "refs": 8,
+  "skipped_provisions": 35,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 81
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch3`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1999/18/schedule/1/part/chapter/IV/crossheading/article-22/paragraph/1",
+   "phrase": "Chapter III",
+   "snippet": " may be performed by public authorities or by bodies accredited under Chapter III, to the extent permitted by the law of its State.",
+   "title": "Procedural Requirements in Intercountry Adoption",
+   "from_status": "prospective",
+   "target": "ch3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(a)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(b)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(c)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2(a)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2(b)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(a)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(b)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(c)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(a)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(b)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

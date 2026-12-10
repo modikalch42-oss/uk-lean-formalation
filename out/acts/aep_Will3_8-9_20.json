@@ -1,0 +1,34 @@
+{
+ "act": "aep/Will3/8-9/20",
+ "title": "Bank of England Act 1696",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 70,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XXX",
+   "uri": "aep/Will3/8-9/20/section/XXX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Recital of 5 & 6 W. & M. c. 28. § 25."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XLIII",
+   "uri": "aep/Will3/8-9/20/section/XLIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "The said Monies to be paid out to the Bank and others entitled to the same, and not divertible."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

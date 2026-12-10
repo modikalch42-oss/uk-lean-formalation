@@ -1,0 +1,19 @@
+{
+ "act": "apgb/Geo3/13/81",
+ "title": "Inclosure Act 1773",
+ "valid": "2014-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/41/1",
+ "title": "An Act to suspend, until the Twenty fifth Day of March One thousand eight hundred and one, so much of an Act made in the last Session of Parliament, intituled, An Act to prevent, until the Sixth Day of November One thousand eight hundred and one, and from thence to the End of Six Weeks from the Commencement of the then next Session of Parliament, the manufacturing of any Fine Flour from Wheat or other Grain, and the making of any Bread solely from the Fine Flour of Wheat; and to repeal an Act passed in the Thirty sixth Year of the Reign of His present Majesty, for permitting Bakers to make and sell certain Sorts of Bread, and to make more effectual Provision for the same; as relates to other Grain than Wheat; and for indemnifying Persons who may have dressed, sold, or used any Meal or Flour of such other Grain finer than is prescribed by the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

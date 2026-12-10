@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/2013/6",
+ "title": "Electoral Registration and Administration Act 2013",
+ "valid": "2024-09-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 483,
+  "refs": 38,
+  "skipped_provisions": 340,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 472
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_6.s1.«ss(3)»` has been deprecated: s. 1(3) — repealed (https://www.legislation.gov.uk/ukpga/2013/6/section/1/3)",
+   "hint": "s. 1(3): repealed",
+   "target_uri": "ukpga/2013/6/section/1/3",
+   "context": "stale",
+   "from": "s. 1(5)",
+   "from_uri": "ukpga/2013/6/section/1/5",
+   "phrase": "Subsections (3) and (4)",
+   "snippet": "Subsections (3) and (4) cease to have effect at the end of the period of 5 years beginning wi",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_6.s1.«ss(4)»` has been deprecated: s. 1(4) — repealed (https://www.legislation.gov.uk/ukpga/2013/6/section/1/4)",
+   "hint": "s. 1(4): repealed",
+   "target_uri": "ukpga/2013/6/section/1/4",
+   "context": "stale",
+   "from": "s. 1(5)",
+   "from_uri": "ukpga/2013/6/section/1/5",
+   "phrase": "Subsections (3) and (4)",
+   "snippet": "Subsections (3) and (4) cease to have effect at the end of the period of 5 years beginning wi",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9D`",
+   "confidence": "high",
+   "from": "s. 7(2A)",
+   "from_uri": "ukpga/2013/6/section/7/2A",
+   "phrase": "section 9D",
+   "snippet": " not include the power to modify any provision or abolish the duty in section 9D so far as the provision or duty applies in relation to a register of ",
+   "title": "",
+   "from_status": "live",
+   "target": "s9D"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_6.sch1.p2.«sp(1)»` has been deprecated: Sch. 1 para. 2(1) — repealed (https://www.legislation.gov.uk/ukpga/2013/6/schedule/1/paragraph/2/1)",
+   "hint": "Sch. 1 para. 2(1): repealed",
+   "target_uri": "ukpga/2013/6/schedule/1/paragraph/2/1",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(3)",
+   "from_uri": "ukpga/2013/6/schedule/1/paragraph/2/3",
+   "phrase": "Sub-paragraphs (1) and (2)",
+   "snippet": "Sub-paragraphs (1) and (2) cease to have effect at the end of the period of 5 years beginning wi",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_6.sch1.p2.«sp(2)»` has been deprecated: Sch. 1 para. 2(2) — repealed (https://www.legislation.gov.uk/ukpga/2013/6/schedule/1/paragraph/2/2)",
+   "hint": "Sch. 1 para. 2(2): repealed",
+   "target_uri": "ukpga/2013/6/schedule/1/paragraph/2/2",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(3)",
+   "from_uri": "ukpga/2013/6/schedule/1/paragraph/2/3",
+   "phrase": "Sub-paragraphs (1) and (2)",
+   "snippet": "Sub-paragraphs (1) and (2) cease to have effect at the end of the period of 5 years beginning wi",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

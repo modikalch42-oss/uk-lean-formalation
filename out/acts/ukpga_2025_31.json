@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/31",
+ "title": "Border Security, Asylum and Immigration Act 2025",
+ "valid": "2026-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1219,
+  "refs": 256,
+  "skipped_provisions": 438,
+  "relative_refs": 124,
+  "adjusted_levels": 0,
+  "live_provisions": 1219
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

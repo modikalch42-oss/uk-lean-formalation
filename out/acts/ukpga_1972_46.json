@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/1972/46",
+ "title": "Housing (Financial Provisions) (Scotland) Act 1972",
+ "valid": "2006-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 49,
+  "refs": 7,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s8`",
+   "confidence": "high",
+   "from": "s. 78(1) [list item 6]",
+   "from_uri": "",
+   "phrase": "section 8",
+   "snippet": " of such houses on the relevant date, except that for the purposes of section 8 of this Act for the year 1971–72 it means such number as the Secretar",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s58`",
+   "confidence": "high",
+   "from": "s. 78(1) [list item 8]",
+   "from_uri": "",
+   "phrase": "sections 58 and 59",
+   "snippet": "” has the same meaning as in the Act of 1966, except that, subject to sections 58 and 59 of this Act, it does not include the Scottish Special Housing Associa",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s59`",
+   "confidence": "high",
+   "from": "s. 78(1) [list item 8]",
+   "from_uri": "",
+   "phrase": "sections 58 and 59",
+   "snippet": "” has the same meaning as in the Act of 1966, except that, subject to sections 58 and 59 of this Act, it does not include the Scottish Special Housing Associa",
+   "title": "",
+   "from_status": "live",
+   "target": "s59"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s32`",
+   "confidence": "high",
+   "from": "s. 78(1) [list item 16]",
+   "from_uri": "",
+   "phrase": "section 32",
+   "snippet": "“a service charge” means any charge referred to in section 32 of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s33.«ss(3)»`",
+   "confidence": "high",
+   "from": "s. 78(1) [list item 18]",
+   "from_uri": "",
+   "phrase": "section 33(3)",
+   "snippet": "“supplementary charge” has the meaning assigned to it by section 33(3) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s33.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s23`",
+   "confidence": "high",
+   "from": "s. 78(3)",
+   "from_uri": "ukpga/1972/46/section/78/3",
+   "phrase": "section 23",
+   "snippet": "expenditure is to be accounted for in that account in accordance with section 23 of this Act, and any reference to the number of such houses or any pa",
+   "title": "",
+   "from_status": "live",
+   "target": "s23"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5`",
+   "confidence": "high",
+   "from": "s. 81(2)",
+   "from_uri": "ukpga/1972/46/section/81/2",
+   "phrase": "Part V",
+   "snippet": "The Housing (Scotland) Acts 1966 to 1971 and this Act (except Part V) may be cited together as the Housing (Scotland) Acts 1966 to 1972, ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

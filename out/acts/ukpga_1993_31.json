@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/31",
+ "title": "Road Traffic (Driving Instruction by Disabled Persons) Act 1993",
+ "valid": "2015-06-08",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 47,
+  "refs": 0,
+  "skipped_provisions": 34,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

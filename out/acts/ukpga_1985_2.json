@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/2",
+ "title": "Elections (Northern Ireland) Act 1985",
+ "valid": "2023-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 22,
+  "skipped_provisions": 11,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

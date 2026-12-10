@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2026/20",
+ "title": "Crime and Policing Act 2026",
+ "valid": "2026-12-07",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 6041,
+  "refs": 1056,
+  "skipped_provisions": 2377,
+  "relative_refs": 340,
+  "adjusted_levels": 0,
+  "live_provisions": 6024
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2026_20.s121` has been deprecated: s. 121 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2026/20/section/121)",
+   "hint": "s. 121: not current at the revised-version date",
+   "target_uri": "ukpga/2026/20/section/121",
+   "context": "stale",
+   "from": "s. 254(5)",
+   "from_uri": "ukpga/2026/20/section/254/5",
+   "phrase": "Section 121",
+   "snippet": "Section 121 extends to Scotland and Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s121"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2026_20.s126` has been deprecated: s. 126 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2026/20/section/126)",
+   "hint": "s. 126: not current at the revised-version date",
+   "target_uri": "ukpga/2026/20/section/126",
+   "context": "stale",
+   "from": "s. 254(8)(r)",
+   "from_uri": "ukpga/2026/20/section/254/8/r",
+   "phrase": "section 126",
+   "snippet": "section 126;",
+   "title": "",
+   "from_status": "live",
+   "target": "s126"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2026_20.pt5.ch5` has been deprecated: Pt. 5 Ch. 5 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2026/20/part/5/chapter/5)",
+   "hint": "Pt. 5 Ch. 5: not current at the revised-version date",
+   "target_uri": "ukpga/2026/20/part/5/chapter/5",
+   "context": "commencement",
+   "from": "s. 255(7)",
+   "from_uri": "ukpga/2026/20/section/255/7",
+   "phrase": "Chapter 5 of Part 5",
+   "snippet": "Sections 35, 48 and 49, and Chapter 5 of Part 5 (except section 125(2) and (3)) come into force—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5.ch5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

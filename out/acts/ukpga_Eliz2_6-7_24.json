@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/24",
+ "title": "Land Drainage (Scotland) Act 1958",
+ "valid": "2017-12-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 189,
+  "refs": 14,
+  "skipped_provisions": 15,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 188
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

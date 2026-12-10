@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/54/104",
+ "title": "An Act for maintaining and keeping in Repair certain Roads and Bridges made in Scotland, for the Purpose of Military Communication; and for making more effectual Provision for maintaining and repairing Roads made, and Bridges built, in Scotland, under the Authority of the Parliamentary Commissioners for Highland Roads and Bridges.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

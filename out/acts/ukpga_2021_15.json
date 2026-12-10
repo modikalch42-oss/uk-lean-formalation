@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/15",
+ "title": "British Library Board (Power to Borrow) Act 2021",
+ "valid": "2021-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/44",
+ "title": "Crown Proceedings Act 1947",
+ "valid": "2025-02-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 253,
+  "refs": 8,
+  "skipped_provisions": 37,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 229
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

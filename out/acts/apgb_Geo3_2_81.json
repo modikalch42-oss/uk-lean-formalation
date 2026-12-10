@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/81",
+ "title": "An Act for widening, repairing and amending the Road from Hosket, by Yowes Bridge, to Cockermouth, and from thence by Lorton, over Whinlatter, to Keswick, in the County of Cumberland; and from Keswick, by Dummail Rays and Ambleside, to Kirby in Kendal in the County of Westmorland; and from Plumbgarth's Cross, near Kirby in Kendel aforesaid, to the Lake called Windermore, in the County of Westmorland; and from Keswick aforesaid, to the Town of Penrith, in the County of Cumberland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/69",
+ "title": "Civic Amenities Act 1967",
+ "valid": "2024-11-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

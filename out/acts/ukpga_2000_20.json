@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/20",
+ "title": "Government Resources and Accounts Act 2000",
+ "valid": "2020-12-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 424,
+  "refs": 117,
+  "skipped_provisions": 70,
+  "relative_refs": 78,
+  "adjusted_levels": 0,
+  "live_provisions": 399
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

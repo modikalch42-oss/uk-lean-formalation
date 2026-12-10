@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/32",
+ "title": "An Act for applying the Money granted, in this Session of Parliament, for carrying on an additional Building for a more commodious Passage to the House of Commons, from Saint Margaret's Lane and Old Palace Yard.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

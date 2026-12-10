@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/6",
+ "title": "An Act for suspending, until the First Day of August One thousand eight hundred and four, the Operation of an Act, made in the last Session of Parliament, to continue and amend Two Acts, made in the Parliament of Ireland, for restraining the Negociation of Promissory Notes and Inland Bills of Exchange, under a limited Sum, within Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,330 @@
+{
+ "act": "ukpga/1998/47",
+ "title": "Northern Ireland Act 1998",
+ "valid": "2026-11-12",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 3951,
+  "refs": 1124,
+  "skipped_provisions": 405,
+  "relative_refs": 546,
+  "adjusted_levels": 0,
+  "live_provisions": 3792
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 2 para. 3(b)",
+   "from_uri": "ukpga/1998/47/schedule/2/paragraph/3/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_47.sch2.p3.«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 10(g)(i)",
+   "from_uri": "ukpga/1998/47/schedule/2/paragraph/10/g/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_47.sch2.p10.«p(g)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 10(g)(ii)",
+   "from_uri": "ukpga/1998/47/schedule/2/paragraph/10/g/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_47.sch2.p10.«p(g)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 23(a)",
+   "from_uri": "ukpga/1998/47/schedule/3/paragraph/23/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p23.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 23(b)",
+   "from_uri": "ukpga/1998/47/schedule/3/paragraph/23/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p23.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p14A` has been deprecated: Sch. 3 para. 14A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/schedule/3/paragraph/14A)",
+   "hint": "Sch. 3 para. 14A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/schedule/3/paragraph/14A",
+   "context": "stale",
+   "from": "s. 4(6)(a)",
+   "from_uri": "ukpga/1998/47/section/4/6/a",
+   "phrase": "paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3",
+   "snippet": "any of paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p14A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p15A` has been deprecated: Sch. 3 para. 15A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/schedule/3/paragraph/15A)",
+   "hint": "Sch. 3 para. 15A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/schedule/3/paragraph/15A",
+   "context": "stale",
+   "from": "s. 4(6)(a)",
+   "from_uri": "ukpga/1998/47/section/4/6/a",
+   "phrase": "paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3",
+   "snippet": "any of paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p15A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p17` has been deprecated: Sch. 3 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/schedule/3/paragraph/17)",
+   "hint": "Sch. 3 para. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/schedule/3/paragraph/17",
+   "context": "stale",
+   "from": "s. 4(6)(a)",
+   "from_uri": "ukpga/1998/47/section/4/6/a",
+   "phrase": "paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3",
+   "snippet": "any of paragraphs 9 to 12, 14A to 15A and 17 of Schedule 3; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s16C.«ss(8)»` has been deprecated: s. 16C(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/16C/8)",
+   "hint": "s. 16C(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/16C/8",
+   "context": "stale",
+   "from": "s. 16C(2)",
+   "from_uri": "ukpga/1998/47/section/16C/2",
+   "phrase": "subsections (7) and (8)",
+   "snippet": "purposes of sections 16A and 16B and this section—(this is subject to subsections (7) and (8)).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.sch3.p17` has been deprecated: Sch. 3 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/schedule/3/paragraph/17)",
+   "hint": "Sch. 3 para. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/schedule/3/paragraph/17",
+   "context": "stale",
+   "from": "s. 85(1)",
+   "from_uri": "ukpga/1998/47/section/85/1",
+   "phrase": "paragraphs 9 to 17 of Schedule 3",
+   "snippet": "ling with any matter falling within a description specified in any of paragraphs 9 to 17 of Schedule 3 (a “relevant matter”), including—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s72` has been deprecated: s. 72 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/72)",
+   "hint": "s. 72: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/72",
+   "context": "stale",
+   "from": "s. 96(1)",
+   "from_uri": "ukpga/1998/47/section/96/1",
+   "phrase": "section 17(4), 25, 26, 27, 31(3) or (6), 38(6), 72(2) or 74(5)",
+   "snippet": "An order under section 17(4), 25, 26, 27, 31(3) or (6), 38(6), 72(2) or 74(5) shall be made by statutory instrument which shall be subject to annul",
+   "title": "",
+   "from_status": "live",
+   "target": "s72.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s18.«ss(1)».«p(d)»` has been deprecated: s. 18(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/18/1/d)",
+   "hint": "s. 18(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/18/1/d",
+   "context": "stale",
+   "from": "Sch. 4A para. 2(2)(a)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/2/2/a",
+   "phrase": "subsection (1)(c) and (d) of section 18",
+   "snippet": "subsection (1)(c) and (d) of section 18; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(1).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s18.«ss(1)».«p(d)»` has been deprecated: s. 18(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/18/1/d)",
+   "hint": "s. 18(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/18/1/d",
+   "context": "stale",
+   "from": "Sch. 4A para. 6(2)(a)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/6/2/a",
+   "phrase": "subsection (1)(c) and (d) of section 18",
+   "snippet": "subsection (1)(c) and (d) of section 18; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(1).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s18.«ss(1)».«p(d)»` has been deprecated: s. 18(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/18/1/d)",
+   "hint": "s. 18(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/18/1/d",
+   "context": "stale",
+   "from": "Sch. 4A para. 9(2)(a)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/9/2/a",
+   "phrase": "subsection (1)(c) and (d) of section 18",
+   "snippet": "subsection (1)(c) and (d) of section 18; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(1).p(d)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (1)(a)”, but the provision with that number is Sch. 4A para. 10(1)(a)",
+   "lean": "Unknown identifier `«ss(1)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 4A para. 10(2)(a)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/10/2/a",
+   "phrase": "subsection (1)(a)",
+   "snippet": "so much of subsection (1)(a) as relates to the procedures for the appointment of persons as junior",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (2)”, but the provision with that number is Sch. 4A para. 10(2)",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "Sch. 4A para. 10(2)(b)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/10/2/b",
+   "phrase": "subsection (2)",
+   "snippet": "subsection (2) (so that, in particular, the relevant junior Ministerial office shall",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "low",
+   "from": "Sch. 4A para. 10(2)(c)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/10/2/c",
+   "phrase": "subsection (3)",
+   "snippet": "subsection (3); and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "Sch. 4A para. 10(2)(d)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/10/2/d",
+   "phrase": "subsection (5)",
+   "snippet": "subsection (5).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s18.«ss(1)».«p(d)»` has been deprecated: s. 18(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/18/1/d)",
+   "hint": "s. 18(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/18/1/d",
+   "context": "stale",
+   "from": "Sch. 4A para. 11C(2)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/11C/2",
+   "phrase": "subsection (1)(c) and (d) of section 18",
+   "snippet": "The references to Ministerial offices in subsection (1)(c) and (d) of section 18 shall be taken to include the relevant Ministerial office.",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(1).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_47.s16A.«ss(2)»` has been deprecated: s. 16A(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/47/section/16A/2)",
+   "hint": "s. 16A(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/47/section/16A/2",
+   "context": "stale",
+   "from": "Sch. 4A para. 11E(10)",
+   "from_uri": "ukpga/1998/47/schedule/4A/paragraph/11E/10",
+   "phrase": "section 16A(2)",
+   "snippet": "nister ceases to hold office at any time, otherwise than by virtue of section 16A(2), the office shall be filled by applying sub-paragraphs (3) to (8) wit",
+   "title": "",
+   "from_status": "live",
+   "target": "s16A.ss(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 65",
+   "uri": "ukpga/1998/47/section/65",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Audit."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 96",
+   "uri": "ukpga/1998/47/section/96",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Orders and regulations."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 23",
+   "uri": "ukpga/1998/47/schedule/3/paragraph/23",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Reserved matters"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 9A para. 3",
+   "uri": "ukpga/1998/47/schedule/9A/paragraph/3",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Tenure of members"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 9B para. 2",
+   "uri": "ukpga/1998/47/schedule/9B/paragraph/2",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Tenure of office"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 9C para. 2",
+   "uri": "ukpga/1998/47/schedule/9C/paragraph/2",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Tenure of office"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3(a)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/35",
+ "title": "An Act for making Compensation to the Proprietors of such Lands and Hereditaments as have been purchased upon the Sea Coasts in the Counties of Kent, Sussex and Southampton, on which Forts and Batteries have been erected for Defence of the said Coasts, in pursuance of an Act passed in the second Year of the Reign of His present Majesty; and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

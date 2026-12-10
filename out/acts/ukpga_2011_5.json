@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2011/5",
+ "title": "Postal Services Act 2011",
+ "valid": "2025-01-01",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 3310,
+  "refs": 440,
+  "skipped_provisions": 1074,
+  "relative_refs": 162,
+  "adjusted_levels": 0,
+  "live_provisions": 3294
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(a) or (b)”, but the provision with that number is s. 31 [list item 1](1)(a)",
+   "lean": "Unknown identifier `«p(1)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 31 [list item 1](2)",
+   "from_uri": "",
+   "phrase": "paragraph (1)(a) or (b)",
+   "snippet": "y of other postal packets every Monday to Friday to the places within paragraph (1)(a) or (b).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(a) or (b)”, but the provision with that number is s. 31 [list item 1](1)(b)",
+   "lean": "Unknown identifier `«p(1)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 31 [list item 1](2)",
+   "from_uri": "",
+   "phrase": "paragraph (1)(a) or (b)",
+   "snippet": "y of other postal packets every Monday to Friday to the places within paragraph (1)(a) or (b).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

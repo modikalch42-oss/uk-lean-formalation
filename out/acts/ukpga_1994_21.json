@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1994/21",
+ "title": "Coal Industry Act 1994",
+ "valid": "2026-04-06",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 2669,
+  "refs": 557,
+  "skipped_provisions": 1018,
+  "relative_refs": 271,
+  "adjusted_levels": 0,
+  "live_provisions": 2647
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

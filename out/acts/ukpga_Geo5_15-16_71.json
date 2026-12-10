@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/71",
+ "title": "Public Health Act 1925",
+ "valid": "2024-01-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 96,
+  "refs": 10,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

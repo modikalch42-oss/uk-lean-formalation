@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/35",
+ "title": "National Insurance Contributions (Rate Ceilings) Act 2015",
+ "valid": "2015-12-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,367 @@
+{
+ "act": "ukpga/1980/66",
+ "title": "Highways Act 1980",
+ "valid": "2026-09-14",
+ "unapplied_effects": 128,
+ "stats": {
+  "provisions": 5322,
+  "refs": 2074,
+  "skipped_provisions": 403,
+  "relative_refs": 972,
+  "adjusted_levels": 0,
+  "live_provisions": 5197
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 223(5A)(a)",
+   "from_uri": "ukpga/1980/66/section/223/5A/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_66.s223.«ss(5A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 2(2)",
+   "from_uri": "ukpga/1980/66/section/2/2",
+   "phrase": "subsection (1)",
+   "snippet": "cial road provided by the Ministeror by a strategic highways company, subsection (1) above has effect subject to any provision of the order directing that",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1980/66/section/2/3",
+   "phrase": "subsection (1)",
+   "snippet": "port for London becomes the highway authority for a road by virtue of subsection (1) above, the road shall become a GLA road.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s64.«ss(5)»` has been deprecated: s. 64(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/section/64/5)",
+   "hint": "s. 64(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/section/64/5",
+   "context": "stale",
+   "from": "s. 68(2)",
+   "from_uri": "ukpga/1980/66/section/68/2",
+   "phrase": "Subsections (2) to (5) of section 64",
+   "snippet": "Subsections (2) to (5) of section 64 above apply in relation to works mentioned in subsection (1) above as",
+   "title": "",
+   "from_status": "live",
+   "target": "s64.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s139.«ss(4)»` has been deprecated: s. 139(4) — repealed (https://www.legislation.gov.uk/ukpga/1980/66/section/139/4)",
+   "hint": "s. 139(4): repealed",
+   "target_uri": "ukpga/1980/66/section/139/4",
+   "context": "stale",
+   "from": "s. 139(9)(a)",
+   "from_uri": "ukpga/1980/66/section/139/9/a",
+   "phrase": "subsection (4)",
+   "snippet": "that each of the requirements of subsection (4) above had been complied with; or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s139.«ss(4)»` has been deprecated: s. 139(4) — repealed (https://www.legislation.gov.uk/ukpga/1980/66/section/139/4)",
+   "hint": "s. 139(4): repealed",
+   "target_uri": "ukpga/1980/66/section/139/4",
+   "context": "stale",
+   "from": "s. 140(9)",
+   "from_uri": "ukpga/1980/66/section/140/9",
+   "phrase": "section 139(4)",
+   "snippet": "The owner of a skip is not guilty of an offence under section 139(4) above of failing to secure that a condition relating to the siting of",
+   "title": "",
+   "from_status": "live",
+   "target": "s139.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s140.«ss(3)»` has been deprecated: s. 140(3) — repealed (https://www.legislation.gov.uk/ukpga/1980/66/section/140/3)",
+   "hint": "s. 140(3): repealed",
+   "target_uri": "ukpga/1980/66/section/140/3",
+   "context": "stale",
+   "from": "s. 140(9)",
+   "from_uri": "ukpga/1980/66/section/140/9",
+   "phrase": "subsection (3) or (4)",
+   "snippet": "with if the failure resulted from the repositioning of the skip under subsection (3) or (4) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 140A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(20)`: The environment does not contain `UKLaw.Provision.«ss(20)»`, so it is not possible to project the field `ss(20)` from an expression\n  s140A\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 140B(4)",
+   "from_uri": "ukpga/1980/66/section/140B/4",
+   "phrase": "Subsections (4) and (8) to (20) of section 140A",
+   "snippet": "Subsections (4) and (8) to (20) of section 140A apply in relation to regulations under subsection (1) of this section",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s140A.ss(20)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 171A exists but has no (10)",
+   "lean": "Invalid field `ss(10)`: The environment does not contain `UKLaw.Provision.«ss(10)»`, so it is not possible to project the field `ss(10)` from an expression\n  s171A\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 171B(6)",
+   "from_uri": "ukpga/1980/66/section/171B/6",
+   "phrase": "Subsections (6) and (10) to (22) of section 171A",
+   "snippet": "Subsections (6) and (10) to (22) of section 171A apply in relation to regulations under subsection (1) of this section",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s171A.ss(10)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 171A exists but has no (22)",
+   "lean": "Invalid field `ss(22)`: The environment does not contain `UKLaw.Provision.«ss(22)»`, so it is not possible to project the field `ss(22)` from an expression\n  s171A\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 171B(6)",
+   "from_uri": "ukpga/1980/66/section/171B/6",
+   "phrase": "Subsections (6) and (10) to (22) of section 171A",
+   "snippet": "Subsections (6) and (10) to (22) of section 171A apply in relation to regulations under subsection (1) of this section",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s171A.ss(22)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 247 exists but has no (3)",
+   "lean": "Invalid field `ss(3)`: The environment does not contain `UKLaw.Provision.«ss(3)»`, so it is not possible to project the field `ss(3)` from an expression\n  s247\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 250(2)",
+   "from_uri": "ukpga/1980/66/section/250/2",
+   "phrase": "subsections (1) to (3) of section 247",
+   "snippet": "thority may acquire by agreement or compulsorily that other land; and subsections (1) to (3) of section 247 above apply in relation to this subsection as they apply in relation ",
+   "title": "",
+   "from_status": "live",
+   "target": "s247.ss(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 247 exists but has no (4)",
+   "lean": "Invalid field `ss(4)`: The environment does not contain `UKLaw.Provision.«ss(4)»`, so it is not possible to project the field `ss(4)` from an expression\n  s247\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 250(3)",
+   "from_uri": "ukpga/1980/66/section/250/3",
+   "phrase": "section 247(1) to (4)",
+   "snippet": "In section 247(1) to (4) above references to acquisition of land include references to compuls",
+   "title": "",
+   "from_status": "live",
+   "target": "s247.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s22` has been deprecated: s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/section/22)",
+   "hint": "s. 22: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/section/22",
+   "context": "stale",
+   "from": "s. 307(1)",
+   "from_uri": "ukpga/1980/66/section/307/1",
+   "phrase": "sections 21, 22, 28, 73, 74, 109, 110, 121(2), 126,  and 292",
+   "snippet": "Tribunal.The provisions of this Act to which this section applies are sections 21, 22, 28, 73, 74, 109, 110, 121(2), 126,  and 292.",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s193` has been deprecated: s. 193 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/section/193)",
+   "hint": "s. 193: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/section/193",
+   "context": "stale",
+   "from": "s. 307(7)",
+   "from_uri": "ukpga/1980/66/section/307/7",
+   "phrase": "section 193",
+   "snippet": "In determining the amount of compensation payable under section 193 or section 200(2) above, the Upper Tribunal shall take into account a",
+   "title": "",
+   "from_status": "live",
+   "target": "s193"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s200` has been deprecated: s. 200 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/section/200)",
+   "hint": "s. 200: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/section/200",
+   "context": "stale",
+   "from": "s. 307(7)",
+   "from_uri": "ukpga/1980/66/section/307/7",
+   "phrase": "section 200(2)",
+   "snippet": "n determining the amount of compensation payable under section 193 or section 200(2) above, the Upper Tribunal shall take into account any benefit accruin",
+   "title": "",
+   "from_status": "live",
+   "target": "s200.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/section/20",
+   "context": "stale",
+   "from": "s. 325(1)(d)",
+   "from_uri": "ukpga/1980/66/section/325/1/d",
+   "phrase": "sections 10, 14, 14B, 18, 20, 26, 27, 108(1), 118, 118A, 118B(4), 119, 119A, 119B(4), 119D",
+   "snippet": "ose conferred by any of the following provisions of this Act, namely, sections 10, 14, 14B, 18, 20, 26, 27, 108(1), 118, 118A, 118B(4), 119, 119A, 119B(4), 119D 120, 124 and 266B and paragraph 2 of Schedule 21.",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_66.pt8A` has been deprecated: Pt. 8A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/66/part/8A)",
+   "hint": "Pt. 8A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/66/part/8A",
+   "context": "historic",
+   "from": "s. 325(2)(a)",
+   "from_uri": "ukpga/1980/66/section/325/2/a",
+   "phrase": "Part 8A",
+   "snippet": "A) below or regulations made by the National Assembly for Wales under Part 8A or regulations made by the Welsh Ministers under section 281B, or",
+   "title": "",
+   "from_status": "live",
+   "target": "pt8A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(1)».«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 5",
+   "from_uri": "ukpga/1980/66/schedule/1/paragraph/5",
+   "phrase": "paragraph (1)(b)",
+   "snippet": " the expiration of the period specified in the notice in pursuance of paragraph (1)(b) above, the Minister, the strategic highways company or the local high",
+   "title": "Orders",
+   "from_status": "live",
+   "target": "p(1).p(b)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(b)”, but the provision with that number is Sch. 1 para. 7(1)(b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 7(1)(a)",
+   "from_uri": "ukpga/1980/66/schedule/1/paragraph/7/1/a",
+   "phrase": "paragraph (1)(b)",
+   "snippet": "aph 3 above within the period specified in the notice in pursuance of paragraph (1)(b) above or, if that period has been extended by a subsequent notice und",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 para. 10 has no (b) directly; the provision is now Sch. 1 para. 10(1)(b) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  p10\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 12",
+   "from_uri": "ukpga/1980/66/schedule/1/paragraph/12",
+   "phrase": "paragraph 10(b)",
+   "snippet": " the expiration of the period specified in the notice in pursuance of paragraph 10(b) above, the Minister or theother highway authority by whom the notice ",
+   "title": "Schemes Under Sections 16 and 106(3)",
+   "from_status": "live",
+   "target": "p10.p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 para. 10 has no (b) directly; the provision is now Sch. 1 para. 10(1)(b) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  p10\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 14(1)(a)",
+   "from_uri": "ukpga/1980/66/schedule/1/paragraph/14/1/a",
+   "phrase": "paragraph 10(b)",
+   "snippet": "ph 11 above within the period specified in the notice in pursuance of paragraph 10(b) above or, if that period has been extended by a subsequent notice und",
+   "title": "",
+   "from_status": "live",
+   "target": "p10.p(b)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 290",
+   "uri": "ukpga/1980/66/section/290",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Supplementary provisions as to powers of entry for the purpose of survey."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 329",
+   "uri": "ukpga/1980/66/section/329",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Further provision as to interpretation."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)»\nPossible interpretations:\n  s180.«ss(2)» : Provision\n  \n  s179.«ss(2)» : Provision\n  \n  s178.«ss(2)» : Provision\n  \n  s176.«ss(2)» : Provision\n  \n  s174.«ss(2)» : Provision\n  \n  s171.«ss(2)» : Provision\n  \n  s165.«ss(2)» : Provision\n  \n  s163.«ss(2)» : Provision",
+   "endPos": {
+    "column": 282,
+    "line": 10141
+   },
+   "fileName": "UKLaw/Acts/ukpga_1980_66.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 275,
+    "line": 10141
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)»\nPossible interpretations:\n  s180.«ss(4)» : Provision\n  \n  s179.«ss(4)» : Provision\n  \n  s178.«ss(4)» : Provision\n  \n  s176.«ss(4)» : Provision\n  \n  s174.«ss(4)» : Provision\n  \n  s171.«ss(4)» : Provision\n  \n  s165.«ss(4)» : Provision\n  \n  s163.«ss(4)» : Provision",
+   "endPos": {
+    "column": 282,
+    "line": 10142
+   },
+   "fileName": "UKLaw/Acts/ukpga_1980_66.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 275,
+    "line": 10142
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)»\nPossible interpretations:\n  s180.«ss(2)» : Provision\n  \n  s179.«ss(2)» : Provision\n  \n  s178.«ss(2)» : Provision\n  \n  s176.«ss(2)» : Provision\n  \n  s174.«ss(2)» : Provision\n  \n  s171.«ss(2)» : Provision\n  \n  s165.«ss(2)» : Provision\n  \n  s163.«ss(2)» : Provision",
+   "endPos": {
+    "column": 282,
+    "line": 10143
+   },
+   "fileName": "UKLaw/Acts/ukpga_1980_66.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 275,
+    "line": 10143
+   },
+   "severity": "error"
+  }
+ ],
+ "stderr": ""
+}

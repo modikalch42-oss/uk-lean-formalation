@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2006/35",
+ "title": "Fraud Act 2006",
+ "valid": "2023-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 278,
+  "refs": 23,
+  "skipped_provisions": 114,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 275
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_35.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/35/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/35/section/10",
+   "context": "stale",
+   "from": "s. 15(4)",
+   "from_uri": "ukpga/2006/35/section/15/4",
+   "phrase": "section 10",
+   "snippet": "Any amendment in section 10 or Schedule 1, and any related provision in section 14 or Schedule 2 ",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

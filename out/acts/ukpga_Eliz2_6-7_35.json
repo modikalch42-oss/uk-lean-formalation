@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/35",
+ "title": "Matrimonial Causes (Property and Maintenance) Act 1958",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

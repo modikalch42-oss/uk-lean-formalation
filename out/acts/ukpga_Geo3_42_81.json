@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/81",
+ "title": "An Act for amending so much of an Act, passed in the Seventh Year of the Reign of His present Majesty, as relates to the secreting, embezzling, or destroying any Letter or Packet sent by the Post; and for the better Protection of such Letters and Packets; and for more effectually preventing Letters and Packets being sent otherwise than by the Post.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

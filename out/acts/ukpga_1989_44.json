@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1989/44",
+ "title": "Opticians Act 1989",
+ "valid": "2025-01-01",
+ "unapplied_effects": 103,
+ "stats": {
+  "provisions": 1187,
+  "refs": 389,
+  "skipped_provisions": 22,
+  "relative_refs": 209,
+  "adjusted_levels": 0,
+  "live_provisions": 1121
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_44.s31.«ss(2)»` has been deprecated: s. 31(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/44/section/31/2)",
+   "hint": "s. 31(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/44/section/31/2",
+   "context": "stale",
+   "from": "s. 31(1)",
+   "from_uri": "ukpga/1989/44/section/31/1",
+   "phrase": "subsection (2)",
+   "snippet": "Subject to subsection (2) below, the Council may make rules prohibiting or regulating—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(l)».«p(d)»`",
+   "confidence": "low",
+   "from": "s. 31(5)(b)",
+   "from_uri": "ukpga/1989/44/section/31/5/b",
+   "phrase": "subsection (l)(d)",
+   "snippet": "r the purpose of being given treatment in accordance with rules under subsection (l)(d) above, or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(l).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_44.s8B` has been deprecated: s. 8B — marked as repealed (https://www.legislation.gov.uk/ukpga/1989/44/section/8B)",
+   "hint": "s. 8B: marked as repealed",
+   "target_uri": "ukpga/1989/44/section/8B",
+   "context": "stale",
+   "from": "Sch. 1A para. 2(1)(ca)",
+   "from_uri": "ukpga/1989/44/schedule/1A/paragraph/2/1/ca",
+   "phrase": "section 8B",
+   "snippet": "g dispensing opticians from relevant European States maintained under section 8B above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s8B"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1971/30",
+ "title": "Unsolicited Goods and Services Act 1971",
+ "valid": "2014-06-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 79,
+  "refs": 13,
+  "skipped_provisions": 0,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

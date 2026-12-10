@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/25",
+ "title": "An Act for redeeming one fourth Part of the Joint Stock of Annuities established by an Act made in the third Year of His present Majesty's Reign, intituled, An Act for granting to His Majesty several additional Duties upon Wines imported into this Kingdom; and certain Duties upon all Cyder and Perry; and for raising the Sum of three millions five hundred thousand Pounds by way of Annuities and Lotteries, to be charged on the said Duties.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

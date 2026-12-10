@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/28",
+ "title": "Export Control Act 2002",
+ "valid": "2020-12-31",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 203,
+  "refs": 47,
+  "skipped_provisions": 16,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 202
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

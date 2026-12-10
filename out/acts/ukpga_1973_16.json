@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1973/16",
+ "title": "Education Act 1973",
+ "valid": "2010-05-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 5,
+  "skipped_provisions": 11,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(4)",
+   "from_uri": "ukpga/1973/16/section/1/4",
+   "phrase": "Part I",
+   "snippet": "The enactments mentioned in Schedule 2 to this Act (which includes in Part I certain enactments already spent or otherwise no longer required apar",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 exists but has no Pt. 3",
+   "lean": "Invalid field `pt3`: The environment does not contain `UKLaw.Provision.pt3`, so it is not possible to project the field `pt3` from an expression\n  sch2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(5)",
+   "from_uri": "ukpga/1973/16/section/1/5",
+   "phrase": "Part III of Schedule 2",
+   "snippet": "Subsection (1)(a) above and Part III of Schedule 2 to this Act shall not come into force until such date as may be appoi",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

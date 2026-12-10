@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/10/8",
+ "title": "An Act to amend certain Acts of the Parliament of Ireland relative to the Election of Members to serve in Parliament, and to regulate the Qualification of Persons entitled to vote at the Election of Knights of the Shire in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

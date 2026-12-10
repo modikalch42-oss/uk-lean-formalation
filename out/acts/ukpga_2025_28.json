@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2025/28",
+ "title": "Public Authorities (Fraud, Error and Recovery) Act 2025",
+ "valid": "2026-10-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1240,
+  "refs": 321,
+  "skipped_provisions": 263,
+  "relative_refs": 115,
+  "adjusted_levels": 0,
+  "live_provisions": 1240
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s118`",
+   "confidence": "low",
+   "from": "s. 7(2)(i)",
+   "from_uri": "ukpga/2025/28/section/7/2/i",
+   "phrase": "sections 10 to 14, 23 and 118",
+   "snippet": "sections 10 to 14, 23 and 118 (interpretation provisions), so far as necessary for the application ",
+   "title": "",
+   "from_status": "live",
+   "target": "s118"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

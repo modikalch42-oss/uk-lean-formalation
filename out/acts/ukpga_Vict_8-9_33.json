@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/8-9/33",
+ "title": "Railways Clauses Consolidation (Scotland) Act 1845",
+ "valid": "2017-12-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 246,
+  "refs": 2,
+  "skipped_provisions": 9,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 219
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

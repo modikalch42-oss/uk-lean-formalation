@@ -1,0 +1,19 @@
+{
+ "act": "aep/Hen8/25/20",
+ "title": "Appointment Of Bishops Act 1533",
+ "valid": "2021-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

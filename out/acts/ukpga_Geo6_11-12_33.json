@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/33",
+ "title": "Superannuation (Miscellaneous Provisions) Act 1948",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 67,
+  "refs": 21,
+  "skipped_provisions": 5,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

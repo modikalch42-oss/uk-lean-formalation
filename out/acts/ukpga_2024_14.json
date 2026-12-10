@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/14",
+ "title": "Post Office (Horizon System) Offences Act 2024",
+ "valid": "2024-05-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 164,
+  "refs": 24,
+  "skipped_provisions": 32,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 164
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

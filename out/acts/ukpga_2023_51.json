@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/51",
+ "title": "Worker Protection (Amendment of Equality Act 2010) Act 2023",
+ "valid": "2024-10-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 2,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

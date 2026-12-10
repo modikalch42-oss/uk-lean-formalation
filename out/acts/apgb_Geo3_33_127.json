@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/127",
+ "title": "An Act for repealing an Act made in the fourth Year of the Reign of His present Majesty, intituled, An Act for enlarging the Charitable Uses, extending the Objects and regulating the Application of the Rents and Profits of the Estates given by Sir William Harpur Knight, and Dame Alice his Wife, for the Benefit of the Poor, and other Objects of Charity of the Town of Bedford; and for the better Management and Disposition of the said Estates, and the Rents and Profits thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

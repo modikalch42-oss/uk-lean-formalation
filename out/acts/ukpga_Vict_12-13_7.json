@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/12-13/7",
+ "title": "An Act to authorize the Inclosure of certain Lands in pursuance of the Fourth Annual General Report of the Inclosure Commissioners for England and Wales. [Langwathby Moor - Cumberland. Pyrton - Oxford. Chorley Green - Chester. Bell, Swan, and Silverlace Greens - Suffolk. Bickerton Hills - Chester. Bramerton Common - Norfolk. Headley - Southampton. Oakworth Common - York. Buckland Newton - Dorset. Abbots Wood - Southampton. Black Torrington - Devon. Westwell Leacon - Kent. Holster Yard - Devon. Cowley Open Fields, The Marsh, Bullingdon Green, and Elder Stubbs - Oxford. Cradley - Hereford. Oatlands, Botley, and Osney - Oxford. Firbank Fells - Westmorland. Oxton - Nottingham. Dent - York, West Riding. Mansfield Woodhouse Forest - Nottingham. Cadishead Moss - Lancaster. Cefn Ertham Common - Brecknock]",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

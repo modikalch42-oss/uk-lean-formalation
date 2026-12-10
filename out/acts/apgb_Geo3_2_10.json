@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/10",
+ "title": "An Act for raising by Annuities, in manner therein mentioned, the Sum of twelve millions, to be charged on the Sinking Fund; and for applying the Surplus of certain Duties on Spirituous Liquors, and also the Monies arising from the Duties on Spirituous Liquors, granted by an Act of this Session of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/29-30/70",
+ "title": "An Act to extend the Provisions of the Acts for the Inclosure, Exchange, and Improvement of Land to certain Portions of the Forest of Dean called Walmore Common and The Bearce Common, and for authorizing Allotments in lieu of the Forestal Rights of Her Majesty in and over such Commons.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

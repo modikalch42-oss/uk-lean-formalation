@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/67",
+ "title": "Anguilla Act 1980",
+ "valid": "1995-11-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 2,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

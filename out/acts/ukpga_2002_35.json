@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/35",
+ "title": "Public Trustee (Liability and Fees) Act 2002",
+ "valid": "2002-11-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

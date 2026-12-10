@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/2003/33",
+ "title": "Waste and Emissions Trading Act 2003",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 629,
+  "refs": 217,
+  "skipped_provisions": 64,
+  "relative_refs": 128,
+  "adjusted_levels": 0,
+  "live_provisions": 624
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 37(2)",
+   "from_uri": "ukpga/2003/33/section/37/2/england+wales+ni",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2003_33.s37.«ss(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

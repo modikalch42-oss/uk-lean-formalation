@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1980/58",
+ "title": "Limitation Act 1980",
+ "valid": "2026-06-29",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 646,
+  "refs": 219,
+  "skipped_provisions": 75,
+  "relative_refs": 76,
+  "adjusted_levels": 0,
+  "live_provisions": 635
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_58.s34` has been deprecated: s. 34 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/58/section/34)",
+   "hint": "s. 34: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/58/section/34",
+   "context": "stale",
+   "from": "s. 10(5)",
+   "from_uri": "ukpga/1980/58/section/10/5",
+   "phrase": "sections 34, 37 and 38",
+   "snippet": "of this Act apply, but otherwise Parts II and III of this Act (except sections 34, 37 and 38) shall not apply for the purposes of this section.",
+   "title": "",
+   "from_status": "live",
+   "target": "s34"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_58.s33A` has been deprecated: s. 33A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/58/section/33A)",
+   "hint": "s. 33A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/58/section/33A",
+   "context": "stale",
+   "from": "s. 10A(2)",
+   "from_uri": "ukpga/1980/58/section/10A/2",
+   "phrase": "sections 32, 33A and 35",
+   "snippet": "An action referred to in subsection (1) shall be one to which sections 32, 33A and 35 of this Act apply, but otherwise Parts 2 and 3 of this Act (except se",
+   "title": "",
+   "from_status": "live",
+   "target": "s33A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

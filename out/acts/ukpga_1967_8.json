@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1967/8",
+ "title": "Plant Health Act 1967",
+ "valid": "2020-12-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 56,
+  "refs": 3,
+  "skipped_provisions": 7,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 3",
+   "uri": "ukpga/1967/8/section/3",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Control of spread of pests in Great Britain."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

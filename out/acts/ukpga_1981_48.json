@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1981/48",
+ "title": "Atomic Energy (Miscellaneous Provisions) Act 1981",
+ "valid": "2004-10-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 2,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_48.s1.«ss(6)»` has been deprecated: s. 1(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/48/section/1/6)",
+   "hint": "s. 1(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/48/section/1/6",
+   "context": "stale",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/1981/48/section/4/3",
+   "phrase": "subsections (6) to (8) of section 1",
+   "snippet": "This Act, except subsections (6) to (8) of section 1, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

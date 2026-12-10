@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/60",
+ "title": "An Act for repairing and widening the Road from the North End of Dapdon Wharf, in the Parish of Stoke, next Guldeford [Guildford], through Guldeford to Andrew's Cross, and to Alford Bars, in the County of Surrey, and from thence to Saint Mary's Gate in Arundel in the County of Sussex.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1969/27",
+ "title": "Vehicle and Driving Licences Act 1969",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 76,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_27.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/27/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/27/section/1",
+   "context": "stale",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1969/27/section/2/3",
+   "phrase": "section 1",
+   "snippet": "r diminution of emoluments which is attributable to the provisions of section 1 of this Act; and any such regulations may include provision for the d",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

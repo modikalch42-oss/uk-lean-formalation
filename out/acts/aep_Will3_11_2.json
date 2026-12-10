@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/11/2",
+ "title": "Crown Lands (Forfeited Estates) Act 1698",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 154,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 154
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VII",
+   "uri": "aep/Will3/11/2/section/VII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Trustees to take Oaths appointed by 1 W. & M. c. 8. § 12. and Oath herein mentioned."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

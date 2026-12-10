@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/15",
+ "title": "An Act for continuing an Act of this present Session of Parliament, intituled, An Act to prohibit, for a limited Time, the making of Low Wines and Spirits from Wheat, Barley, Malt, or any other Sort of Grain; or from any Meal or Flour.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

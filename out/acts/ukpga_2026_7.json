@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/7",
+ "title": "Medical Training (Prioritisation) Act 2026",
+ "valid": "2026-03-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 89,
+  "refs": 15,
+  "skipped_provisions": 4,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 89
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

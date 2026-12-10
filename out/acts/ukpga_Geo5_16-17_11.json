@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/16-17/11",
+ "title": "Law of Property (Amendment) Act 1926",
+ "valid": "2025-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

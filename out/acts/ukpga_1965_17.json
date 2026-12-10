@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/17",
+ "title": "Museum of London Act 1965",
+ "valid": "2008-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 100,
+  "refs": 18,
+  "skipped_provisions": 2,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/17-18/36",
+ "title": "Landlord and Tenant Act 1927",
+ "valid": "2025-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 161,
+  "refs": 5,
+  "skipped_provisions": 42,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 152
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

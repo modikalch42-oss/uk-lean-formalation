@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/1-2/34",
+ "title": "Leasehold Property (Repairs) Act 1938",
+ "valid": "1995-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 2,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

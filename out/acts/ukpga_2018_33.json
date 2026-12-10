@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2018/33",
+ "title": "Courts and Tribunals (Judiciary and Functions of Staff) Act 2018",
+ "valid": "2020-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 135,
+  "refs": 4,
+  "skipped_provisions": 108,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 135
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/33/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_33.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/33/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_33.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

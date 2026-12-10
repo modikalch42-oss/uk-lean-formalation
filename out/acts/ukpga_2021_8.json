@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/8",
+ "title": "Non-Domestic Rating (Lists) Act 2021",
+ "valid": "2024-11-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

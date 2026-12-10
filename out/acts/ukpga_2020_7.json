@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/7",
+ "title": "Coronavirus Act 2020",
+ "valid": "2026-09-17",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1852,
+  "refs": 503,
+  "skipped_provisions": 272,
+  "relative_refs": 170,
+  "adjusted_levels": 0,
+  "live_provisions": 1263
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

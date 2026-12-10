@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1978/31",
+ "title": "Theft Act 1978",
+ "valid": "2007-01-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 5,
+  "skipped_provisions": 2,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_31.s5.«ss(3)»` has been deprecated: s. 5(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/31/section/5/3)",
+   "hint": "s. 5(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/31/section/5/3",
+   "context": "stale",
+   "from": "s. 7(3)",
+   "from_uri": "ukpga/1978/31/section/7/3",
+   "phrase": "section 5(3)",
+   "snippet": "This Act except section 5(3), shall not extent to Scotland; and except for that subsection, and su",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

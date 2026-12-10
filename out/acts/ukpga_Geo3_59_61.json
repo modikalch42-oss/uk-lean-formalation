@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/59/61",
+ "title": "An Act to enable Counties and Stewartries in Scotland to give aid to Royal Burghs situated therein, for the purpose of improving, enlarging or rebuilding their Gaols; or to improve, enlarge or rebuild Common Gaols of Counties and Stewartries which are not the Gaols of Royal Burghs.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

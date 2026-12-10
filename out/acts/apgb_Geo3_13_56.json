@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/56",
+ "title": "An Act for the more effectually restraining the retailing of distilled Spirituous Liquors; and for preventing the forging or counterfeiting any Stamp or Seal used for marking Silks, Callicoes, Linens and Stuffs, to be printed, painted, stained or dyed in Great Britain.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

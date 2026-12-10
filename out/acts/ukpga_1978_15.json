@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/15",
+ "title": "Solomon Islands Act 1978",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 71,
+  "refs": 15,
+  "skipped_provisions": 7,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/41/7",
+ "title": "An Act for repealing the Rates and Duties of Postage in Great Britain, and granting other Rates and Duties in lieu thereof, and on Letters conveyed to or from any Part of the United Kingdom from or to any Place out of the said Kingdom, and by Packet Boats from or to the Ports of Holyhead and Milford Haven.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

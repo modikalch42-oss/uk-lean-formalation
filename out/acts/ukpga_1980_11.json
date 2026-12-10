@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/11",
+ "title": "Protection of Trading Interests Act 1980",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 70,
+  "refs": 35,
+  "skipped_provisions": 11,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 69
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

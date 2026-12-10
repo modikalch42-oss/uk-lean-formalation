@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/1989/21",
+ "title": "Antarctic Minerals Act 1989",
+ "valid": "1995-11-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

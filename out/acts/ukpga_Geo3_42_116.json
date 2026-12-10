@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/116",
+ "title": "An Act for consolidating the Provisions of the several Acts passed for the Redemption and Sale of the Land Tax, into One Act, and for making further Provision for the Redemption and Sale thereof; and for removing Doubts respecting the Right of Persons claiming to vote at Elections for Knights of the Shire and other Members to serve in Parliament, in respect of Messuages, Lands, or Tenements, the Land Tax upon which shall have been redeemed or purchased.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

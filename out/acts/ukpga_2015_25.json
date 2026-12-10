@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/2015/25",
+ "title": "Recall of MPs Act 2015",
+ "valid": "2023-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1475,
+  "refs": 396,
+  "skipped_provisions": 134,
+  "relative_refs": 140,
+  "adjusted_levels": 0,
+  "live_provisions": 1467
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 7(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 7(4)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 7(4)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

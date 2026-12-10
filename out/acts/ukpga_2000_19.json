@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/2000/19",
+ "title": "Child Support, Pensions and Social Security Act 2000",
+ "valid": "2016-04-06",
+ "unapplied_effects": 25,
+ "stats": {
+  "provisions": 1023,
+  "refs": 48,
+  "skipped_provisions": 474,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 747
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s39C.«ss(4)»`",
+   "confidence": "high",
+   "from": "s. 39(2)(a)",
+   "from_uri": "ukpga/2000/19/section/39/2/a",
+   "phrase": "sections 39(3) and 39C(4)",
+   "snippet": "sections 39(3) and 39C(4) (widowed mother’s allowance and widowed parent’s allowance);",
+   "title": "",
+   "from_status": "live",
+   "target": "s39C.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s48BB.«ss(7)»`",
+   "confidence": "high",
+   "from": "s. 39(2)(b)",
+   "from_uri": "ukpga/2000/19/section/39/2/b",
+   "phrase": "sections 48BB(7), 48C(3) and 51(3)",
+   "snippet": "sections 48BB(7), 48C(3) and 51(3) (Category B retirement pensions); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s48BB.ss(7)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s48C.«ss(3)»`",
+   "confidence": "high",
+   "from": "s. 39(2)(b)",
+   "from_uri": "ukpga/2000/19/section/39/2/b",
+   "phrase": "sections 48BB(7), 48C(3) and 51(3)",
+   "snippet": "sections 48BB(7), 48C(3) and 51(3) (Category B retirement pensions); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s48C.ss(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 51 exists but has no (3)",
+   "lean": "Invalid field `ss(3)`: The environment does not contain `UKLaw.Provision.«ss(3)»`, so it is not possible to project the field `ss(3)` from an expression\n  s51\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 39(2)(b)",
+   "from_uri": "ukpga/2000/19/section/39/2/b",
+   "phrase": "sections 48BB(7), 48C(3) and 51(3)",
+   "snippet": "sections 48BB(7), 48C(3) and 51(3) (Category B retirement pensions); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s51.ss(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 5 para. 4 exists but has no (3)",
+   "lean": "Invalid field `sp(3)`: The environment does not contain `UKLaw.Provision.«sp(3)»`, so it is not possible to project the field `sp(3)` from an expression\n  sch5.p4\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 39(2)(c)",
+   "from_uri": "ukpga/2000/19/section/39/2/c",
+   "phrase": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5",
+   "snippet": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5 (deferred pensions).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p4.sp(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 5 exists but has no para. 5A(2)",
+   "lean": "Invalid field `p5A`: The environment does not contain `UKLaw.Provision.p5A`, so it is not possible to project the field `p5A` from an expression\n  sch5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 39(2)(c)",
+   "from_uri": "ukpga/2000/19/section/39/2/c",
+   "phrase": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5",
+   "snippet": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5 (deferred pensions).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p5A.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 5 exists but has no para. 5A(3)",
+   "lean": "Invalid field `p5A`: The environment does not contain `UKLaw.Provision.p5A`, so it is not possible to project the field `p5A` from an expression\n  sch5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 39(2)(c)",
+   "from_uri": "ukpga/2000/19/section/39/2/c",
+   "phrase": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5",
+   "snippet": "paragraphs 4(3), 5A(2) and (3) and 6(3) and (4) of Schedule 5 (deferred pensions).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p5A.sp(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

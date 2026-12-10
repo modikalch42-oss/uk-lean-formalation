@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2004/11",
+ "title": "Gangmasters (Licensing) Act 2004",
+ "valid": "2026-04-07",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 356,
+  "refs": 65,
+  "skipped_provisions": 37,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 324
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 para. 19",
+   "uri": "ukpga/2004/11/schedule/2/paragraph/19",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Application of Act to Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

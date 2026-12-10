@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1982/10",
+ "title": "Industrial Training Act 1982",
+ "valid": "2018-05-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 338,
+  "refs": 147,
+  "skipped_provisions": 27,
+  "relative_refs": 86,
+  "adjusted_levels": 0,
+  "live_provisions": 325
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s52`",
+   "confidence": "low",
+   "from": "s. 18(2)",
+   "from_uri": "ukpga/1982/10/section/18/2",
+   "phrase": "section 52",
+   "snippet": "For the purposes of section 52, any act done by the employed earner for the purposes of and in conne",
+   "title": "",
+   "from_status": "live",
+   "target": "s52"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s53`",
+   "confidence": "low",
+   "from": "s. 18(3)",
+   "from_uri": "ukpga/1982/10/section/18/3",
+   "phrase": "section 53",
+   "snippet": "For the purposes of section 53, a vehicle (within the meaning of that section) which is operated by ",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s54`",
+   "confidence": "low",
+   "from": "s. 18(4)",
+   "from_uri": "ukpga/1982/10/section/18/4",
+   "phrase": "section 54",
+   "snippet": "For the purposes of section 54, any premises at which an employed earner is for the time being emplo",
+   "title": "",
+   "from_status": "live",
+   "target": "s54"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

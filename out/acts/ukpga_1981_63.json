@@ -1,0 +1,96 @@
+{
+ "act": "ukpga/1981/63",
+ "title": "Betting and Gaming Duties Act 1981",
+ "valid": "2026-04-01",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 253,
+  "refs": 10,
+  "skipped_provisions": 21,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_63.sch3.p16` has been deprecated: Sch. 3 para. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/1981/63/schedule/3/paragraph/16)",
+   "hint": "Sch. 3 para. 16: marked as repealed",
+   "target_uri": "ukpga/1981/63/schedule/3/paragraph/16",
+   "context": "stale",
+   "from": "s. 27",
+   "from_uri": "ukpga/1981/63/section/27",
+   "phrase": "paragraph 16 of Schedule 3",
+   "snippet": "—Where an offence under  paragraph 16 of Schedule 3 to this Act has been committed by a body corporate, every person who ",
+   "title": "Offences by bodies corporate.",
+   "from_status": "live",
+   "target": "sch3.p16"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_63.s26H` has been deprecated: s. 26H — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/63/section/26H)",
+   "hint": "s. 26H: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/63/section/26H",
+   "context": "stale",
+   "from": "s. 32(3)",
+   "from_uri": "ukpga/1981/63/part/III/section/32/3n1",
+   "phrase": "section 26H(4)",
+   "snippet": "But in the case of an order under section 26H(4) which has the effect of adding to the class of activities in respect ",
+   "title": "",
+   "from_status": "live",
+   "target": "s26H.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_63.s29` has been deprecated: s. 29 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/63/section/29)",
+   "hint": "s. 29: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/63/section/29",
+   "context": "stale",
+   "from": "s. 35(3)(b)",
+   "from_uri": "ukpga/1981/63/section/35/3/b",
+   "phrase": "sections 29 and 30",
+   "snippet": "sections 29 and 30;",
+   "title": "",
+   "from_status": "live",
+   "target": "s29"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_63.s30` has been deprecated: s. 30 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/63/section/30)",
+   "hint": "s. 30: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/63/section/30",
+   "context": "stale",
+   "from": "s. 35(3)(b)",
+   "from_uri": "ukpga/1981/63/section/35/3/b",
+   "phrase": "sections 29 and 30",
+   "snippet": "sections 29 and 30;",
+   "title": "",
+   "from_status": "live",
+   "target": "s30"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_63.sch4.p15` has been deprecated: Sch. 4 para. 15 — marked as repealed (https://www.legislation.gov.uk/ukpga/1981/63/schedule/4/paragraph/15)",
+   "hint": "Sch. 4 para. 15: marked as repealed",
+   "target_uri": "ukpga/1981/63/schedule/4/paragraph/15",
+   "context": "stale",
+   "from": "s. 35(3)(d)",
+   "from_uri": "ukpga/1981/63/section/35/3/d",
+   "phrase": "paragraph 15 of Schedule 4",
+   "snippet": "paragraph 15 of Schedule 4;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p15"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 32(3)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

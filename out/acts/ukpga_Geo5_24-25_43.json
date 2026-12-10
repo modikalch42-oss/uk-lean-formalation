@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/24-25/43",
+ "title": "National Maritime Museum Act 1934",
+ "valid": "1993-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

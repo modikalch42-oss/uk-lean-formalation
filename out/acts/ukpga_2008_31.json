@@ -1,0 +1,55 @@
+{
+ "act": "ukpga/2008/31",
+ "title": "Dormant Bank and Building Society Accounts Act 2008",
+ "valid": "2024-01-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 528,
+  "refs": 121,
+  "skipped_provisions": 101,
+  "relative_refs": 51,
+  "adjusted_levels": 0,
+  "live_provisions": 513
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_31.s18` has been deprecated: s. 18 — repealed (https://www.legislation.gov.uk/ukpga/2008/31/section/18)",
+   "hint": "s. 18: repealed",
+   "target_uri": "ukpga/2008/31/section/18",
+   "context": "stale",
+   "from": "s. 18A(4)(c)",
+   "from_uri": "ukpga/2008/31/section/18A/4/c",
+   "phrase": "section 18",
+   "snippet": "distributions to social investment wholesalers (within the meaning of section 18);",
+   "title": "",
+   "from_status": "live",
+   "target": "s18"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(cb)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. A1",
+   "from_uri": "ukpga/2008/31/schedule/1/paragraph/A1",
+   "phrase": "paragraphs (a) to (cb)",
+   "snippet": "ection 5(1) (objects incidental or conducive to anything mentioned in paragraphs (a) to (cb)) to include the provision to government departments of information, a",
+   "title": "Provision to be made in articles of association of reclaim fund",
+   "from_status": "live",
+   "target": "p(cb)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 6",
+   "uri": "ukpga/2008/31/section/6",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Interpretation of Part 1"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

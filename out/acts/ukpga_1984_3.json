@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1984/3",
+ "title": "Occupiers' Liability Act 1984",
+ "valid": "2010-01-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 4,
+  "skipped_provisions": 7,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

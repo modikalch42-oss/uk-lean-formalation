@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/1980/60",
+ "title": "Civil Aviation Act 1980",
+ "valid": "2009-10-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 145,
+  "refs": 31,
+  "skipped_provisions": 37,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 127
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_60.s8.«ss(8)»` has been deprecated: s. 8(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/60/section/8/8)",
+   "hint": "s. 8(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/60/section/8/8",
+   "context": "commencement",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/1980/60/section/5/2",
+   "phrase": "section 8(8) or (9)",
+   "snippet": "ment of accounts prepared by the successor company in accordance with section 8(8) or (9) of this Act in respect of the Board’s final accounting period.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_60.s8.«ss(9)»` has been deprecated: s. 8(9) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/60/section/8/9)",
+   "hint": "s. 8(9): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/60/section/8/9",
+   "context": "commencement",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/1980/60/section/5/2",
+   "phrase": "section 8(8) or (9)",
+   "snippet": "ment of accounts prepared by the successor company in accordance with section 8(8) or (9) of this Act in respect of the Board’s final accounting period.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(9)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_60.s8.«ss(9)»` has been deprecated: s. 8(9) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/60/section/8/9)",
+   "hint": "s. 8(9): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/60/section/8/9",
+   "context": "stale",
+   "from": "s. 5(3)(b)",
+   "from_uri": "ukpga/1980/60/section/5/3/b",
+   "phrase": "section 8(9)",
+   "snippet": "in any other event, to the period mentioned in section 8(9) of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(9)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_60.s24` has been deprecated: s. 24 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/60/section/2425.)",
+   "hint": "s. 24: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/60/section/2425.",
+   "context": "stale",
+   "from": "s. 31(2)",
+   "from_uri": "ukpga/1980/60/section/31/2",
+   "phrase": "sections 24 and 25",
+   "snippet": "This Act, except sections 24 and 25, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s24"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s25`",
+   "confidence": "high",
+   "from": "s. 31(2)",
+   "from_uri": "ukpga/1980/60/section/31/2",
+   "phrase": "sections 24 and 25",
+   "snippet": "This Act, except sections 24 and 25, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

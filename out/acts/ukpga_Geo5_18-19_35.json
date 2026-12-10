@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/Geo5/18-19/35",
+ "title": "Easter Act 1928",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

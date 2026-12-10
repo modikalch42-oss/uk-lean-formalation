@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/62",
+ "title": "An Act for repairing and widening the High Road, leading from Ashborne in the County of Derby, to the Town of Leek in the County of Stafford, and from Ryecroft Gate upon Rushton Common, to Congleton in the County of Chester; and also the Road leading from Blyth Marsh in the County of Stafford, through Cheadle, Oakamoor and Blore, to the Turnpike Road, from Ashborne to Buxton near Thorp in the County of Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

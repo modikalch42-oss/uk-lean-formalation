@@ -1,0 +1,97 @@
+{
+ "act": "ukpga/1989/22",
+ "title": "Road Traffic (Driver Licensing and Information Systems) Act 1989",
+ "valid": "2017-12-28",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 400,
+  "refs": 36,
+  "skipped_provisions": 146,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 360
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(a)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(b)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(c)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(d)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/dn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(e)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/en2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(f)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/fn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 8(g)",
+   "from_uri": "ukpga/1989/22/schedule/5/crossheading/definitions/paragraph/8/gn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_22.sch5.p8.«p(g)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

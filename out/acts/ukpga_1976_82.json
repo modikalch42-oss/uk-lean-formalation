@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1976/82",
+ "title": "Sexual Offences (Amendment) Act 1976",
+ "valid": "2008-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) to (vii)”, but the provision with that number is s. 7(2)(a)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 7(2)(a)(ix)",
+   "from_uri": "ukpga/1976/82/section/7/2/a/ix",
+   "phrase": "paragraphs (i) to (vii)",
+   "snippet": " attempt, conspiracy or incitement to commit an offence within any of paragraphs (i) to (vii);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) to (vii)”, but the provision with that number is s. 7(2)(a)(vii)",
+   "lean": "Unknown identifier `«p(vii)»`",
+   "confidence": "low",
+   "from": "s. 7(2)(a)(ix)",
+   "from_uri": "ukpga/1976/82/section/7/2/a/ix",
+   "phrase": "paragraphs (i) to (vii)",
+   "snippet": " attempt, conspiracy or incitement to commit an offence within any of paragraphs (i) to (vii);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(vii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

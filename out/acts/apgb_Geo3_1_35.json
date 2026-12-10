@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/35",
+ "title": "An Act for amending the Road from Sacred Gate, in the Parish of Thorngumbald, to Pattrington Creek, or Haven; and from the Guide Post in Winestead, to Frodingham Gate, in or near Widow Branton's Farm, in the County of York; and for scouring and cleansing the said Creek or Haven.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

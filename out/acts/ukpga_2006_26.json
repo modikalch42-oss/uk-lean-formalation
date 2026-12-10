@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/26",
+ "title": "Commons Act 2006",
+ "valid": "2026-03-25",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1110,
+  "refs": 261,
+  "skipped_provisions": 203,
+  "relative_refs": 175,
+  "adjusted_levels": 0,
+  "live_provisions": 1106
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/1998/17",
+ "title": "Petroleum Act 1998",
+ "valid": "2026-09-30",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 1623,
+  "refs": 549,
+  "skipped_provisions": 230,
+  "relative_refs": 289,
+  "adjusted_levels": 0,
+  "live_provisions": 1550
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 31(1)",
+   "from_uri": "ukpga/1998/17/section/31/1",
+   "phrase": "paragraph (a), (b) or (c)",
+   "snippet": " financial arrangements) have been made by a person or persons within paragraph (a), (b) or (c) to ensure that a satisfactory abandonment programme will be carried o",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 34(3)",
+   "from_uri": "ukpga/1998/17/section/34/3",
+   "phrase": "paragraph (b) or (c)",
+   "snippet": "en within paragraph  (e) (but no other paragraph) of section 30(1) or paragraph (b) or (c) (but not paragraph (a)) of section 30(2) shall have a duty to secure ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 34(3)",
+   "from_uri": "ukpga/1998/17/section/34/3",
+   "phrase": "paragraph (b) or (c)",
+   "snippet": "en within paragraph  (e) (but no other paragraph) of section 30(1) or paragraph (b) or (c) (but not paragraph (a)) of section 30(2) shall have a duty to secure ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 34(3)",
+   "from_uri": "ukpga/1998/17/section/34/3",
+   "phrase": "paragraph (a)",
+   "snippet": "no other paragraph) of section 30(1) or paragraph (b) or (c) (but not paragraph (a)) of section 30(2) shall have a duty to secure that a programme is car",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c).p(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (ii)”, but the provision with that number is Sch. 2 para. 3(a)(ii)",
+   "lean": "Unknown identifier `«p(ii)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 3(a)(iii)",
+   "from_uri": "ukpga/1998/17/schedule/2/paragraph/3/a/iii",
+   "phrase": "paragraph (ii)",
+   "snippet": " (b) may be inspected during the period specified in the notice under paragraph (ii);",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

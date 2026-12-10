@@ -1,0 +1,453 @@
+{
+ "act": "ukpga/2004/35",
+ "title": "Pensions Act 2004",
+ "valid": "2026-07-31",
+ "unapplied_effects": 113,
+ "stats": {
+  "provisions": 7534,
+  "refs": 2702,
+  "skipped_provisions": 978,
+  "relative_refs": 1010,
+  "adjusted_levels": 0,
+  "live_provisions": 7403
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 1](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_35.s73.li1.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 1](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_35.s73.li1.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73(7)(a)",
+   "from_uri": "ukpga/2004/35/section/73/7/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_35.s73.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73(7)(b)",
+   "from_uri": "ukpga/2004/35/section/73/7/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_35.s73.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s288` has been deprecated: s. 288 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/288)",
+   "hint": "s. 288: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/288",
+   "context": "stale",
+   "from": "s. 93(2)(j)",
+   "from_uri": "ukpga/2004/35/section/93/2/j",
+   "phrase": "section 288",
+   "snippet": "the power to grant or revoke authorisation under section 288,",
+   "title": "",
+   "from_status": "live",
+   "target": "s288"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s289` has been deprecated: s. 289 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/289)",
+   "hint": "s. 289: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/289",
+   "context": "stale",
+   "from": "s. 93(2)(k)",
+   "from_uri": "ukpga/2004/35/section/93/2/k",
+   "phrase": "section 289",
+   "snippet": "the power to grant or revoke approval under section 289,",
+   "title": "",
+   "from_status": "live",
+   "target": "s289"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s293` has been deprecated: s. 293 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/293)",
+   "hint": "s. 293: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/293",
+   "context": "stale",
+   "from": "s. 93(2)(l)",
+   "from_uri": "ukpga/2004/35/section/93/2/l",
+   "phrase": "section 293(5)",
+   "snippet": "the power to issue a notice under section 293(5),",
+   "title": "",
+   "from_status": "live",
+   "target": "s293.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s104` has been deprecated: s. 104 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/35/section/104)",
+   "hint": "s. 104: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/35/section/104",
+   "context": "stale",
+   "from": "s. 93(5)(a)",
+   "from_uri": "ukpga/2004/35/section/93/5/a",
+   "phrase": "sections 99 to 104",
+   "snippet": "sections 99 to 104 (the remaining provisions concerning the procedure in relation to the",
+   "title": "",
+   "from_status": "live",
+   "target": "s104"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s288` has been deprecated: s. 288 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/288)",
+   "hint": "s. 288: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/288",
+   "context": "stale",
+   "from": "s. 96(6)(e)",
+   "from_uri": "ukpga/2004/35/section/96/6/e",
+   "phrase": "section 288",
+   "snippet": "the power to grant or revoke authorisation under section 288;",
+   "title": "",
+   "from_status": "live",
+   "target": "s288"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s289` has been deprecated: s. 289 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/289)",
+   "hint": "s. 289: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/289",
+   "context": "stale",
+   "from": "s. 96(6)(f)",
+   "from_uri": "ukpga/2004/35/section/96/6/f",
+   "phrase": "section 289",
+   "snippet": "the power to grant or revoke approval under section 289;",
+   "title": "",
+   "from_status": "live",
+   "target": "s289"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s293` has been deprecated: s. 293 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/293)",
+   "hint": "s. 293: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/293",
+   "context": "stale",
+   "from": "s. 96(6)(g)",
+   "from_uri": "ukpga/2004/35/section/96/6/g",
+   "phrase": "section 293(5)",
+   "snippet": "the power to issue a notice under section 293(5);",
+   "title": "",
+   "from_status": "live",
+   "target": "s293.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s174` has been deprecated: s. 174 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/35/section/174)",
+   "hint": "s. 174: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/35/section/174",
+   "context": "stale",
+   "from": "s. 173(1)(b)",
+   "from_uri": "ukpga/2004/35/section/173/1/b",
+   "phrase": "section 174 or 175",
+   "snippet": "contributions levied under section 174 or 175 (initial and pension protection levies),",
+   "title": "",
+   "from_status": "live",
+   "target": "s174"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 9 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt9\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 306(2)(g)",
+   "from_uri": "ukpga/2004/35/section/306/2/g",
+   "phrase": "Chapter 1",
+   "snippet": "Part 2 (other than Chapter 1), any subordinate legislation made under that Part and any direction ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt9.ch1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s292` has been deprecated: s. 292 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/292)",
+   "hint": "s. 292: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/292",
+   "context": "stale",
+   "from": "s. 306(2)(m)",
+   "from_uri": "ukpga/2004/35/section/306/2/m",
+   "phrase": "section 292",
+   "snippet": "any ring-fencing notice issued by the Regulator under section 292;",
+   "title": "",
+   "from_status": "live",
+   "target": "s292"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.sch4.p11` has been deprecated: Sch. 4 para. 11 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/schedule/4/paragraph/11)",
+   "hint": "Sch. 4 para. 11: marked as repealed",
+   "target_uri": "ukpga/2004/35/schedule/4/paragraph/11",
+   "context": "stale",
+   "from": "s. 310 [list item 1](n)",
+   "from_uri": "",
+   "phrase": "paragraph 11 of Schedule 4",
+   "snippet": "paragraph 11 of Schedule 4 (the Pensions Regulator Tribunal: evidence);",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s116` has been deprecated: s. 116 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/35/section/116)",
+   "hint": "s. 116: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/35/section/116",
+   "context": "stale",
+   "from": "s. 314(b)",
+   "from_uri": "ukpga/2004/35/section/314/b",
+   "phrase": "section 116",
+   "snippet": "section 116 (power to provide for contravention of regulations under that Part to",
+   "title": "",
+   "from_status": "live",
+   "target": "s116"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.pt7` has been deprecated: Pt. 7 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/part/7)",
+   "hint": "Pt. 7: marked as repealed",
+   "target_uri": "ukpga/2004/35/part/7",
+   "context": "stale",
+   "from": "s. 318(4)",
+   "from_uri": "ukpga/2004/35/section/318/4",
+   "phrase": "Parts 1, 2 and 4 to 7",
+   "snippet": " relation to occupational pension schemes, extend for the purposes of Parts 1, 2 and 4 to 7 and this Part the meaning of “employer” to include—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p21.«p(b)»`",
+   "confidence": "low",
+   "from": "s. 323(2)(a)(ii)",
+   "from_uri": "ukpga/2004/35/section/323/2/a/ii",
+   "phrase": "paragraph (b)",
+   "snippet": " Schedule 1, paragraphs 1 to 19, 20(1) to (3) and (7), 21 (other than paragraph (b)), 22 to 25 and 27 to 35, and section 3 so far as it relates to those ",
+   "title": "",
+   "from_status": "live",
+   "target": "p21.p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.sch4` has been deprecated: Sch. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/schedule/4)",
+   "hint": "Sch. 4: marked as repealed",
+   "target_uri": "ukpga/2004/35/schedule/4",
+   "context": "stale",
+   "from": "s. 323(2)(a)(iii)",
+   "from_uri": "ukpga/2004/35/section/323/2/a/iii",
+   "phrase": "Schedule 4",
+   "snippet": "Schedule 4,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s104` has been deprecated: s. 104 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/35/section/104)",
+   "hint": "s. 104: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/35/section/104",
+   "context": "stale",
+   "from": "Sch. 1 para. 18(3)(a)",
+   "from_uri": "ukpga/2004/35/schedule/1/paragraph/18/3/a",
+   "phrase": "sections 93 to 104",
+   "snippet": "sections 93 to 104 (procedure in relation to the regulatory functions) and any correspon",
+   "title": "",
+   "from_status": "live",
+   "target": "s104"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s288` has been deprecated: s. 288 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/288)",
+   "hint": "s. 288: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/288",
+   "context": "stale",
+   "from": "Sch. 1 para. 20(5)(h)",
+   "from_uri": "ukpga/2004/35/schedule/1/paragraph/20/5/h",
+   "phrase": "section 288",
+   "snippet": "the power to grant or revoke authorisation under section 288;",
+   "title": "",
+   "from_status": "live",
+   "target": "s288"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s289` has been deprecated: s. 289 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/289)",
+   "hint": "s. 289: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/289",
+   "context": "stale",
+   "from": "Sch. 1 para. 20(5)(i)",
+   "from_uri": "ukpga/2004/35/schedule/1/paragraph/20/5/i",
+   "phrase": "section 289",
+   "snippet": "the power to grant or revoke approval under section 289;",
+   "title": "",
+   "from_status": "live",
+   "target": "s289"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s293` has been deprecated: s. 293 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/293)",
+   "hint": "s. 293: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/293",
+   "context": "stale",
+   "from": "Sch. 1 para. 20(5)(j)",
+   "from_uri": "ukpga/2004/35/schedule/1/paragraph/20/5/j",
+   "phrase": "section 293(5)",
+   "snippet": "the power to issue a notice under section 293(5);",
+   "title": "",
+   "from_status": "live",
+   "target": "s293.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.s292` has been deprecated: s. 292 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/section/292)",
+   "hint": "s. 292: marked as repealed",
+   "target_uri": "ukpga/2004/35/section/292",
+   "context": "stale",
+   "from": "Sch. 2 para. 43",
+   "from_uri": "ukpga/2004/35/schedule/2/paragraph/43",
+   "phrase": "section 292",
+   "snippet": "The power to issue a ring-fencing notice under section 292.",
+   "title": "Functions under this Act",
+   "from_status": "live",
+   "target": "s292"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_35.sch7.p25B.«sp(1)».«p(d)»` has been deprecated: Sch. 7 para. 25B(1)(d) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/35/schedule/7/paragraph/25B/1/d)",
+   "hint": "Sch. 7 para. 25B(1)(d): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/35/schedule/7/paragraph/25B/1/d",
+   "context": "stale",
+   "from": "Sch. 7 para. 25D(3)(b)",
+   "from_uri": "ukpga/2004/35/schedule/7/paragraph/25D/3/b",
+   "phrase": "paragraph 25B(1)(b) to (d)",
+   "snippet": "the conditions in paragraph 25B(1)(b) to (d) are met in relation to the applicant.",
+   "title": "",
+   "from_status": "live",
+   "target": "p25B.sp(1).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 7 para. 28(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 7 para. 28(2)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)».«p(b)»\nPossible interpretations:\n  s209.«ss(4)».«p(b)» : Provision\n  \n  s115.«ss(4)».«p(b)» : Provision\n  \n  s112.«ss(4)».«p(b)» : Provision",
+   "endPos": {
+    "column": 405,
+    "line": 12849
+   },
+   "fileName": "UKLaw/Acts/ukpga_2004_35.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 391,
+    "line": 12849
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)».«p(d)»\nPossible interpretations:\n  s209.«ss(4)».«p(d)» : Provision\n  \n  s112.«ss(4)».«p(d)» : Provision",
+   "endPos": {
+    "column": 405,
+    "line": 12850
+   },
+   "fileName": "UKLaw/Acts/ukpga_2004_35.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 391,
+    "line": 12850
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(6)»\nPossible interpretations:\n  s209.«ss(6)» : Provision\n  \n  s119.«ss(6)» : Provision\n  \n  s113.«ss(6)» : Provision\n  \n  s112.«ss(6)» : Provision\n  \n  s108.«ss(6)» : Provision",
+   "endPos": {
+    "column": 398,
+    "line": 12853
+   },
+   "fileName": "UKLaw/Acts/ukpga_2004_35.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 391,
+    "line": 12853
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(7)»\nPossible interpretations:\n  s209.«ss(7)» : Provision\n  \n  s112.«ss(7)» : Provision\n  \n  s108.«ss(7)» : Provision",
+   "endPos": {
+    "column": 398,
+    "line": 12854
+   },
+   "fileName": "UKLaw/Acts/ukpga_2004_35.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 391,
+    "line": 12854
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(8)»\nPossible interpretations:\n  s209.«ss(8)» : Provision\n  \n  s112.«ss(8)» : Provision",
+   "endPos": {
+    "column": 398,
+    "line": 12855
+   },
+   "fileName": "UKLaw/Acts/ukpga_2004_35.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 391,
+    "line": 12855
+   },
+   "severity": "error"
+  }
+ ],
+ "stderr": ""
+}

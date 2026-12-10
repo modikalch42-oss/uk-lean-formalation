@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/15",
+ "title": "Reverter of Sites Act 1987",
+ "valid": "2012-03-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 120,
+  "refs": 28,
+  "skipped_provisions": 15,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 119
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

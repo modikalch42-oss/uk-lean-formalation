@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2010/31",
+ "title": "Finance (No. 2) Act 2010",
+ "valid": "2012-07-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 323,
+  "refs": 72,
+  "skipped_provisions": 79,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 308
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s67A.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 4(3)(a)",
+   "from_uri": "ukpga/2010/31/section/4/3/a",
+   "phrase": "section 67A(1)",
+   "snippet": "the announcement for the purposes of section 67A(1) is to be taken to have been made on 22 June 2010, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s67A.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

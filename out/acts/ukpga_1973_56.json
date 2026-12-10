@@ -1,0 +1,182 @@
+{
+ "act": "ukpga/1973/56",
+ "title": "Land Compensation (Scotland) Act 1973",
+ "valid": "2017-12-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 790,
+  "refs": 243,
+  "skipped_provisions": 61,
+  "relative_refs": 131,
+  "adjusted_levels": 0,
+  "live_provisions": 765
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5(3)",
+   "from_uri": "ukpga/1973/56/section/5/3n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1973_56.s5.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 34(3)",
+   "from_uri": "ukpga/1973/56/section/34/3n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1973_56.s34.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_56.s12` has been deprecated: s. 12 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/56/section/12)",
+   "hint": "s. 12: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/56/section/12",
+   "context": "stale",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1973/56/section/3/2",
+   "phrase": "section 12",
+   "snippet": "Subject to the provisions of this section and of section 12 below, no claim shall be made before the expiration of twelve months ",
+   "title": "",
+   "from_status": "live",
+   "target": "s12"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s21`",
+   "confidence": "high",
+   "from": "s. 4(3)(b)",
+   "from_uri": "ukpga/1973/56/section/4/3/b",
+   "phrase": "section 21 or 25",
+   "snippet": "which have been carried out under section 21 or 25 below;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 5(3)",
+   "from_uri": "ukpga/1973/56/section/5/3n1",
+   "phrase": "subsection (2)",
+   "snippet": "Notwithstanding subsection (2) above-",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 5(4)",
+   "from_uri": "ukpga/1973/56/section/5/4",
+   "phrase": "subsection (2)",
+   "snippet": "of for any development other than such development as is mentioned in subsection (2) above; and, if planning permission has been granted in respect of the",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_56.s12` has been deprecated: s. 12 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/56/section/12)",
+   "hint": "s. 12: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/56/section/12",
+   "context": "stale",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1973/56/section/17/2",
+   "phrase": "sections 2(1), 11(1) and 12(2)",
+   "snippet": "For the purposes of sections 2(1), 11(1) and 12(2) above an interest acquired or disposed of, or a tenancy granted, purs",
+   "title": "",
+   "from_status": "live",
+   "target": "s12.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_56.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/56/section/2023.)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/56/section/2023.",
+   "context": "stale",
+   "from": "s. 24(2)",
+   "from_uri": "ukpga/1973/56/section/24/2",
+   "phrase": "section 20(2)",
+   "snippet": "y agreement—if the interest of the seller is of the kind mentioned in section 20(2) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s20.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 5 exists but has no (2)",
+   "lean": "Invalid field `ss(2)`: The environment does not contain `UKLaw.Provision.«ss(2)»`, so it is not possible to project the field `ss(2)` from an expression\n  s5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 32(8)(a)",
+   "from_uri": "ukpga/1973/56/section/32/8/a",
+   "phrase": "section 5(2), (3) and (4)",
+   "snippet": "nterest in the land acquired assessed on the assumptions mentioned in section 5(2), (3) and (4) above, (including any sum included as compensation for disturbance), ",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 5 exists but has no (2)",
+   "lean": "Invalid field `ss(2)`: The environment does not contain `UKLaw.Provision.«ss(2)»`, so it is not possible to project the field `ss(2)` from an expression\n  s5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 50(5)",
+   "from_uri": "ukpga/1973/56/section/50/5",
+   "phrase": "section 5(2), (3) and (4)",
+   "snippet": "tue of this section shall be assessed on the assumptions mentioned in section 5(2), (3) and (4) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 8",
+   "uri": "ukpga/1973/56/section/8",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Other restrictions on compensation."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 44",
+   "uri": "ukpga/1973/56/section/44",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Compensation in respect of agricultural holdings."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 61",
+   "uri": "ukpga/1973/56/section/61",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Construction of section 6 of Railway Clauses Consolidation (Scotland) Act 1845."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 5(3)(a)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 5(3)(b)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

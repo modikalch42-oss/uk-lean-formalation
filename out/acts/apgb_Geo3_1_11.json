@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/11",
+ "title": "An Act to enable His Majesty to make Leases, and Copies of Offices, Lands and Hereditaments, Parcel of His Duchy of Cornwall, or annexed to the same; and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

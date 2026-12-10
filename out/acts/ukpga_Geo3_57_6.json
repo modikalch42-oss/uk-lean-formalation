@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/6",
+ "title": "Treason Act 1817 (repealed 30.9.1998)",
+ "valid": "1998-09-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

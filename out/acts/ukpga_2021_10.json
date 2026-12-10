@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/10",
+ "title": "Trade Act 2021",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 541,
+  "refs": 120,
+  "skipped_provisions": 52,
+  "relative_refs": 60,
+  "adjusted_levels": 0,
+  "live_provisions": 540
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

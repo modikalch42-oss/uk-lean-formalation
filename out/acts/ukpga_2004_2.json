@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2004/2",
+ "title": "European Parliamentary and Local Elections (Pilots) Act 2004",
+ "valid": "2004-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 130,
+  "refs": 17,
+  "skipped_provisions": 3,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 130
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s89.«ss(1)»`",
+   "confidence": "low",
+   "from": "Sch. para. 2(2)(a)",
+   "from_uri": "ukpga/2004/2/schedule/paragraph/2/2/a",
+   "phrase": "section 89(1)",
+   "snippet": "section 89(1), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s89.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s89.«ss(6)»`",
+   "confidence": "low",
+   "from": "Sch. para. 2(2)(b)",
+   "from_uri": "ukpga/2004/2/schedule/paragraph/2/2/b",
+   "phrase": "section 89(6)",
+   "snippet": "e period within which a casual vacancy must be filled in pursuance of section 89(6),",
+   "title": "",
+   "from_status": "live",
+   "target": "s89.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

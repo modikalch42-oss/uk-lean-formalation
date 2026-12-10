@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/53",
+ "title": "An Act for repairing and widening the Roads from Grantham, in the County of Lincoln, through Bottesford and Bingham, to Nottingham Trent Bridge; and from Chappel Bar, near the West End of the Town of Nottingham, to Saint Mary's Bridge, in the Town of Derby; and from the Guide Post in the Parish of Lenton, to Sawley Ferry.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

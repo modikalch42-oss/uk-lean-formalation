@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/8-9/28",
+ "title": "Receipt of Exchequer Act 1696",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. V",
+   "uri": "aep/Will3/8-9/28/section/V/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "First Clerk of Auditor, Clerk of the Pells, and Tellers, to take an Oath for due Performance of Duty."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

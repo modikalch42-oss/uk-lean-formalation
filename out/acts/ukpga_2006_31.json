@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2006/31",
+ "title": "International Development (Reporting and Transparency) Act 2006",
+ "valid": "2015-06-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 102,
+  "refs": 24,
+  "skipped_provisions": 0,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 101
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "low",
+   "from": "Sch. para. 6",
+   "from_uri": "ukpga/2006/31/schedule/paragraph/6",
+   "phrase": "sub-paragraphs (a) and (e)",
+   "snippet": "also to be expressed as a percentage of the whole amount mentioned in sub-paragraphs (a) and (e) respectively of paragraph 1.",
+   "title": "Information to be included in annual report",
+   "from_status": "live",
+   "target": "sp(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(e)»`",
+   "confidence": "low",
+   "from": "Sch. para. 6",
+   "from_uri": "ukpga/2006/31/schedule/paragraph/6",
+   "phrase": "sub-paragraphs (a) and (e)",
+   "snippet": "also to be expressed as a percentage of the whole amount mentioned in sub-paragraphs (a) and (e) respectively of paragraph 1.",
+   "title": "Information to be included in annual report",
+   "from_status": "live",
+   "target": "sp(e)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

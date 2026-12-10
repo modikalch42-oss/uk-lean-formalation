@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2012/11",
+ "title": "Scotland Act 2012",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 557,
+  "refs": 45,
+  "skipped_provisions": 401,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 539
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2012_11.s26` has been deprecated: s. 26 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2012/11/section/26)",
+   "hint": "s. 26: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2012/11/section/26",
+   "context": "stale",
+   "from": "s. 44(3)(a)",
+   "from_uri": "ukpga/2012/11/section/44/3/a",
+   "phrase": "sections 25(1) to (6) and 26",
+   "snippet": "sections 25(1) to (6) and 26;",
+   "title": "",
+   "from_status": "live",
+   "target": "s26"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

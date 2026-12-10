@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/23",
+ "title": "An Act for paving and regulating Rosemary Lane, from the Parish of Saint Botolph Aldgate, to Cable Street; also the said Cable Street, the Footpath in Back Lane, Part of the Precinct of Well Close, the Street leading from Nigtingale Lane to Ratcliffe Cross, Butcher Row and Brook Street, and the several Streets, Lanes and Passages opening into the same; and for removing all Obstructions and Annoyances therefrom, and preventing the like for the future.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

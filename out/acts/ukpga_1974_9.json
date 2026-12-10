@@ -1,0 +1,105 @@
+{
+ "act": "ukpga/1974/9",
+ "title": "Pensions (Increase) Act 1974",
+ "valid": "2009-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 12,
+  "skipped_provisions": 13,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1974/9/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1974_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1974/9/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1974_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1974/9/schedule/part/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1974_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p5`",
+   "confidence": "low",
+   "from": "Sch. para. 17",
+   "from_uri": "ukpga/1974/9/schedule/paragraph/17",
+   "phrase": "paragraph 5",
+   "snippet": "The number mentioned in paragraph 5 of this Schedule is that produced by dividing by 12 the sum of 10.4 m",
+   "title": "Calculation of numbers mentioned in paragraphs 5, 7, 14 and 16 above",
+   "from_status": "live",
+   "target": "p5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p7`",
+   "confidence": "low",
+   "from": "Sch. para. 18",
+   "from_uri": "ukpga/1974/9/schedule/paragraph/18",
+   "phrase": "paragraph 7",
+   "snippet": "The number mentioned in paragraph 7 and paragraph 16 of this Schedule is that produced by dividing by 12 ",
+   "title": "Calculation of numbers mentioned in paragraphs 5, 7, 14 and 16 above",
+   "from_status": "live",
+   "target": "p7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p16`",
+   "confidence": "low",
+   "from": "Sch. para. 18",
+   "from_uri": "ukpga/1974/9/schedule/paragraph/18",
+   "phrase": "paragraph 16",
+   "snippet": "The number mentioned in paragraph 7 and paragraph 16 of this Schedule is that produced by dividing by 12 the product of 6.",
+   "title": "Calculation of numbers mentioned in paragraphs 5, 7, 14 and 16 above",
+   "from_status": "live",
+   "target": "p16"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p14`",
+   "confidence": "low",
+   "from": "Sch. para. 19",
+   "from_uri": "ukpga/1974/9/schedule/paragraph/19",
+   "phrase": "paragraph 14",
+   "snippet": "The number mentioned in paragraph 14 of this Schedule is that produced by applying paragraph 17 of this Sc",
+   "title": "Calculation of numbers mentioned in paragraphs 5, 7, 14 and 16 above",
+   "from_status": "live",
+   "target": "p14"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

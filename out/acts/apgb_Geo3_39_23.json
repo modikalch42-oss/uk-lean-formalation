@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39/23",
+ "title": "An Act to repeal certain Parts of Three Acts made in the thirty seventh and thirty eighth Years of the Reign of His present Majesty, for raising a Provisional Force of Cavalry; and for making further Provision respecting such part of the Provisional Cavalry of this Kingdom as is now actually called out and embodied.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

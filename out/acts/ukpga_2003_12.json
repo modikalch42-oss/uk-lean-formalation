@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/2003/12",
+ "title": "Northern Ireland Assembly (Elections and Periods of Suspension) Act 2003",
+ "valid": "2016-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 84,
+  "refs": 18,
+  "skipped_provisions": 37,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 83
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s31.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 7(1)(a)(i)",
+   "from_uri": "ukpga/2003/12/section/7/1/a/i",
+   "phrase": "section 31(2)",
+   "snippet": "section 31(2),",
+   "title": "",
+   "from_status": "live",
+   "target": "s31.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s96.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 7(1)(a)(ii)",
+   "from_uri": "ukpga/2003/12/section/7/1/a/ii",
+   "phrase": "section 96(2)",
+   "snippet": "the word “31(2),” in section 96(2), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s96.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s96.«ss(2A)»`",
+   "confidence": "low",
+   "from": "s. 7(1)(a)(iii)",
+   "from_uri": "ukpga/2003/12/section/7/1/a/iii",
+   "phrase": "section 96(2A) to (2D)",
+   "snippet": "section 96(2A) to (2D),",
+   "title": "",
+   "from_status": "live",
+   "target": "s96.ss(2A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s96.«ss(2D)»`",
+   "confidence": "low",
+   "from": "s. 7(1)(a)(iii)",
+   "from_uri": "ukpga/2003/12/section/7/1/a/iii",
+   "phrase": "section 96(2A) to (2D)",
+   "snippet": "section 96(2A) to (2D),",
+   "title": "",
+   "from_status": "live",
+   "target": "s96.ss(2D)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/6",
+ "title": "An Act to enable His Royal Highness George Prince of Wales, to grant Leases of certain Lands and Premises called Prince's Meadows, in the Parish of Lambeth, in the County of Surrey, Parcel of His said Royal Highness's Duchy of Cornwall, for the Purpose of building thereon.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,31 @@
+{
+ "act": "aep/WillandMar/5-6/15",
+ "title": "Mutiny Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. II",
+   "from_uri": "aep/WillandMar/5-6/15/section/IIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_WillandMar_5_6_15.sII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

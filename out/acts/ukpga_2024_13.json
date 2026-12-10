@@ -1,0 +1,67 @@
+{
+ "act": "ukpga/2024/13",
+ "title": "Digital Markets, Competition and Consumers Act 2024",
+ "valid": "2026-10-29",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 6633,
+  "refs": 1411,
+  "skipped_provisions": 1866,
+  "relative_refs": 643,
+  "adjusted_levels": 0,
+  "live_provisions": 6633
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 48 exists but has no (5)",
+   "lean": "Invalid field `ss(5)`: The environment does not contain `UKLaw.Provision.«ss(5)»`, so it is not possible to project the field `ss(5)` from an expression\n  s48\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 292(7)(b)",
+   "from_uri": "ukpga/2024/13/section/292/7/b",
+   "phrase": "section 48(5)",
+   "snippet": "section 48(5) (power to exclude services from scope of Chapter 4 of Part 1).",
+   "title": "",
+   "from_status": "live",
+   "target": "s48.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch3`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/2024/13/schedule/1/paragraph/1",
+   "phrase": "Chapters 3 and 4",
+   "snippet": "This Schedule applies for the purposes of Chapters 3 and 4 in relation to—",
+   "title": "Application of Schedule",
+   "from_status": "live",
+   "target": "ch3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/2024/13/schedule/1/paragraph/1",
+   "phrase": "Chapters 3 and 4",
+   "snippet": "This Schedule applies for the purposes of Chapters 3 and 4 in relation to—",
+   "title": "Application of Schedule",
+   "from_status": "live",
+   "target": "ch4"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 24",
+   "uri": "ukpga/2024/13/section/24",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Consultation in relation to a conduct requirement"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

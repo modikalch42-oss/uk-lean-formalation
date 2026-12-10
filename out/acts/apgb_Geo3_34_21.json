@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/34/21",
+ "title": "An Act for granting Annuities to satisfy certain Navy and Victualling Bills; and for providing for the regular Payment of all Navy and Victualling Bills that shall be issued in future.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

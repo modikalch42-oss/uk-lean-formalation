@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/19",
+ "title": "Trustee Act 1925",
+ "valid": "2022-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 411,
+  "refs": 33,
+  "skipped_provisions": 8,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 356
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

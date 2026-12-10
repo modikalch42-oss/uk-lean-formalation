@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1971/39",
+ "title": "Rating Act 1971",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 51,
+  "refs": 13,
+  "skipped_provisions": 5,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 50
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

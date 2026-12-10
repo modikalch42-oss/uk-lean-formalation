@@ -1,0 +1,232 @@
+{
+ "act": "ukpga/Geo6/11-12/38",
+ "title": "Companies Act 1948",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3305,
+  "refs": 203,
+  "skipped_provisions": 172,
+  "relative_refs": 155,
+  "adjusted_levels": 0,
+  "live_provisions": 3305
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. FIRST()",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn4/group/TABLE/part/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 1",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn4/group/TABLEn4/group/TABLE/part/paragraph/1/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 2",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn4/group/TABLEn4/group/TABLE/part/paragraph/2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. FIRST()",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn5/group/TABLE/part/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 1",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn5/group/TABLEn5/group/TABLE/part/paragraph/1/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 2",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn5/group/TABLEn5/group/TABLE/part/paragraph/2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 3",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn5/group/TABLEn5/group/TABLE/part/paragraph/3/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. FIRST() para. 4",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn5/group/TABLEn5/group/TABLE/part/paragraph/4/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schFIRST.ptenacted.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. EIGHTH Pt. 1",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/EIGHTH/part/I/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_38.schEIGHTH.pt1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 170(4)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/170/4/enacted",
+   "phrase": "paragraph (c)",
+   "snippet": " be a liability also to indemnify all persons against liability under paragraph (c) thereof, and any such liability imposed by the said paragraph (a) sha",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 188(2)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/188/2/enacted",
+   "phrase": "paragraph (a)",
+   "snippet": "in relation to the making of an order against any person by virtue of paragraph (a) thereof, includes the court before which he is convicted, as well as ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(f)»`",
+   "confidence": "low",
+   "from": "s. 328(2)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/328/2/enacted",
+   "phrase": "paragraph (f)",
+   "snippet": "of any property in circumstances which amount to a misdemeanour under paragraph (f)) of subsection (1) of this section, every person who takes in pawn or",
+   "title": "",
+   "from_status": "live",
+   "target": "p(f)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 372(4)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/372/4/enacted",
+   "phrase": "paragraphs (b) and (c)",
+   "snippet": "ases to act before it has been fully complied with, the references in paragraphs (b) and (c) thereof to the receiver shall (subject to the next following subsecti",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 372(4)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/372/4/enacted",
+   "phrase": "paragraphs (b) and (c)",
+   "snippet": "ases to act before it has been fully complied with, the references in paragraphs (b) and (c) thereof to the receiver shall (subject to the next following subsecti",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(ii)»`",
+   "confidence": "low",
+   "from": "s. 441(2)",
+   "from_uri": "ukpga/Geo6/11-12/38/section/441/2/enacted",
+   "phrase": "paragraph (ii)",
+   "snippet": "ontrol of the company, except that no such order as is referred to in paragraph (ii) thereof shall be made by virtue of this subsection.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ii)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(i)»`",
+   "confidence": "low",
+   "from": "Sch. EIGHTH para. 5(3)",
+   "from_uri": "ukpga/Geo6/11-12/38/schedule/EIGHTH/paragraph/5/3/enacted",
+   "phrase": "sub-paragraph (i)",
+   "snippet": "sets under each heading whose amount is arrived at in accordance with sub-paragraph (i) of this paragraph, there shall be shown",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(i)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 328",
+   "uri": "ukpga/Geo6/11-12/38/section/328/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Offences by officers of companies in liquidation."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. FIRST Pt. 1 para. 23",
+   "uri": "ukpga/Geo6/11-12/38/schedule/FIRST/group/TABLEn1/group/TABLE/part/I/crossheading/transfer-of-shares/paragraph/23/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Regulations for Management of a Company limited by Shares, not being a Private Company."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. EIGHTH para. 10",
+   "uri": "ukpga/Geo6/11-12/38/schedule/EIGHTH/paragraph/10/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "General Provisions as to Balance Sheet and Profit and Loss Account."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

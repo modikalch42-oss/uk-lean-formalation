@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2001/19",
+ "title": "Armed Forces Act 2001",
+ "valid": "2009-10-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 311,
+  "refs": 33,
+  "skipped_provisions": 64,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 179
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_19.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/19/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/19/section/1",
+   "context": "stale",
+   "from": "s. 39(3)(a)",
+   "from_uri": "ukpga/2001/19/section/39/3/a",
+   "phrase": "section 1",
+   "snippet": "section 1,",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_19.s37` has been deprecated: s. 37 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/19/section/37)",
+   "hint": "s. 37: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/19/section/37",
+   "context": "stale",
+   "from": "s. 39(3)(d)",
+   "from_uri": "ukpga/2001/19/section/39/3/d",
+   "phrase": "section 37",
+   "snippet": "section 37,",
+   "title": "",
+   "from_status": "live",
+   "target": "s37"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_19.sch6.pt4` has been deprecated: Sch. 6 Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/19/schedule/6/part/4)",
+   "hint": "Sch. 6 Pt. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/19/schedule/6/part/4",
+   "context": "stale",
+   "from": "s. 39(3)(f)",
+   "from_uri": "ukpga/2001/19/section/39/3/f",
+   "phrase": "Parts 4 and 5 of Schedule 6",
+   "snippet": "Parts 4 and 5 of Schedule 6, and section 34 so far as relating to those Parts, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

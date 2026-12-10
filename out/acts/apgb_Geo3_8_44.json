@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/44",
+ "title": "An Act to amend and render more effectual an Act made in the Second Year of the Reign of His present Majesty, for supplying the Town of Halifax with Water; and for better paving, cleansing and lighting the Streets and other Places there; and for removing all Nuisances, Incroachments and Obstructions within the said Town, and preventing the like for the future.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

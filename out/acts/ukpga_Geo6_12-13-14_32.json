@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Geo6/12-13-14/32",
+ "title": "Special Roads Act 1949",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 266,
+  "refs": 18,
+  "skipped_provisions": 49,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 266
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 16",
+   "uri": "ukpga/Geo6/12-13-14/32/section/16/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Supplementary provisions as to procedure"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

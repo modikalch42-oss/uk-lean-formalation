@@ -1,0 +1,165 @@
+{
+ "act": "ukpga/1967/88",
+ "title": "Leasehold Reform Act 1967",
+ "valid": "2026-06-29",
+ "unapplied_effects": 169,
+ "stats": {
+  "provisions": 1185,
+  "refs": 426,
+  "skipped_provisions": 248,
+  "relative_refs": 194,
+  "adjusted_levels": 0,
+  "live_provisions": 1120
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(1A)(i)",
+   "from_uri": "ukpga/1967/88/part/I/crossheading/enfranchisement/section/9/1A/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1967_88.s9.«ss(1A)».«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(1A)(ii)",
+   "from_uri": "ukpga/1967/88/part/I/crossheading/enfranchisement/section/9/1A/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1967_88.s9.«ss(1A)».«p(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 7",
+   "from_uri": "ukpga/1967/88/section/7",
+   "phrase": "paragraph (b)",
+   "snippet": "In paragraph (b) above any reference to a person’s son or daughter includes a referenc",
+   "title": "Rights of members of family succeeding to tenancy on death.",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i)”, but the provision with that number is s. 10(2)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 10(2)(ii)",
+   "from_uri": "ukpga/1967/88/section/10/2/ii",
+   "phrase": "paragraph (i)",
+   "snippet": "virtue of any grant, reservation or agreement made as is mentioned in paragraph (i) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 4 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  s4.«ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/1967/88/section/11/2",
+   "phrase": "section 4(1)(b) and (c) and (6)",
+   "snippet": "r this purpose the annual rent shall be calculated in accordance with section 4(1)(b) and (c) and (6) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 4 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s4.«ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/1967/88/section/11/2",
+   "phrase": "section 4(1)(b) and (c) and (6)",
+   "snippet": "r this purpose the annual rent shall be calculated in accordance with section 4(1)(b) and (c) and (6) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_88.s16.«ss(1)».«p(a)»` has been deprecated: s. 16(1)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/88/section/16/1/a)",
+   "hint": "s. 16(1)(a): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/88/section/16/1/a",
+   "context": "stale",
+   "from": "s. 16(2)",
+   "from_uri": "ukpga/1967/88/section/16/2",
+   "phrase": "subsection (1)(a) or (b)",
+   "snippet": "Where—subsection (1)(a) or (b) above shall not apply to exclude any right under this Part of this Ac",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 18",
+   "from_uri": "ukpga/1967/88/section/18",
+   "phrase": "paragraph (b)",
+   "snippet": "In paragraph (b) above any reference to a person’s son or daughter includes a referenc",
+   "title": "Residential rights (exclusion of enfranchisement or extension).",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 19",
+   "from_uri": "ukpga/1967/88/section/19",
+   "phrase": "paragraph (b)",
+   "snippet": "hts transferred to a local authority or other body as contemplated by paragraph (b) above, as references to that authority or body.",
+   "title": "Retention of management powers for general benefit of neighbourhood.",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s49`",
+   "confidence": "low",
+   "from": "s. 22(4)",
+   "from_uri": "ukpga/1967/88/section/22/4",
+   "phrase": "section 49",
+   "snippet": "pondence; but, without prejudice to the generality of that subsection section 49 (which provides for the determination of questions arising between ve",
+   "title": "",
+   "from_status": "live",
+   "target": "s49"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)»\nPossible interpretations:\n  s18.«ss(4)» : Provision\n  \n  s17.«ss(4)» : Provision",
+   "endPos": {
+    "column": 83,
+    "line": 2002
+   },
+   "fileName": "UKLaw/Acts/ukpga_1967_88.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 76,
+    "line": 2002
+   },
+   "severity": "error"
+  }
+ ],
+ "stderr": ""
+}

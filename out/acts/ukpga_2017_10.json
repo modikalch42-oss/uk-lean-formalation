@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2017/10",
+ "title": "Finance Act 2017",
+ "valid": "2026-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1547,
+  "refs": 399,
+  "skipped_provisions": 575,
+  "relative_refs": 145,
+  "adjusted_levels": 0,
+  "live_provisions": 1546
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s237A`",
+   "confidence": "low",
+   "from": "s. 24(6)",
+   "from_uri": "ukpga/2017/10/section/24/6",
+   "phrase": "section 237A",
+   "snippet": " have effect for the purposes of determining whether a person meets a section 237A condition in a period of three years ending on or after 8 March 2017.",
+   "title": "",
+   "from_status": "live",
+   "target": "s237A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

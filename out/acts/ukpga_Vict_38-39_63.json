@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Vict/38-39/63",
+ "title": "Sale of Food and Drugs Act 1875",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 61,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 22",
+   "uri": "ukpga/Vict/38-39/63/section/22/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Power to justices to have articles of food and drug analysed"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

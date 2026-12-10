@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/8",
+ "title": "Seafarers (Wages and Working Conditions) Act 2023",
+ "valid": "2026-10-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 410,
+  "refs": 140,
+  "skipped_provisions": 0,
+  "relative_refs": 76,
+  "adjusted_levels": 0,
+  "live_provisions": 402
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

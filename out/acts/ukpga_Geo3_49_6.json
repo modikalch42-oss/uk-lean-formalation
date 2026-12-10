@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/49/6",
+ "title": "An Act for the Relief of Prisoners in Custody for Non-payment of Money pursuant to Orders of Courts of Equity.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

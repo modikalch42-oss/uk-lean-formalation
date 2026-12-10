@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/39",
+ "title": "Insolvency Act 2000",
+ "valid": "2018-08-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 306,
+  "refs": 8,
+  "skipped_provisions": 217,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 295
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,155 @@
+{
+ "act": "ukpga/1995/25",
+ "title": "Environment Act 1995",
+ "valid": "2026-07-16",
+ "unapplied_effects": 42,
+ "stats": {
+  "provisions": 5221,
+  "refs": 837,
+  "skipped_provisions": 1394,
+  "relative_refs": 473,
+  "adjusted_levels": 0,
+  "live_provisions": 4392
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(5)(i)",
+   "from_uri": "ukpga/1995/25/section/5/5/i",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_25.s5.«ss(5)».«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 40(9)",
+   "from_uri": "ukpga/1995/25/section/40/9",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_25.s40.«ss(9)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 41(1)(f)",
+   "from_uri": "ukpga/1995/25/section/41/1/fn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_25.s41.«ss(1)».«p(f)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 53(4)",
+   "from_uri": "ukpga/1995/25/section/53/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_25.s53.«ss(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 114(2)(a)(viii)",
+   "from_uri": "ukpga/1995/25/part/V/crossheading/appeals/section/114/2/a/viiin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_25.s114.«ss(2)».«p(a)».«sp(viii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_25.s22.«ss(3)»` has been deprecated: s. 22(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/25/section/22/3)",
+   "hint": "s. 22(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/25/section/22/3",
+   "context": "stale",
+   "from": "s. 56(2)(b)",
+   "from_uri": "ukpga/1995/25/section/56/2/b",
+   "phrase": "section 22(3)(a)(iv)",
+   "snippet": "in section 22(3)(a)(iv) above the reference to an islands council shall be construed as a ref",
+   "title": "",
+   "from_status": "live",
+   "target": "s22.ss(3).p(a).sp(iv)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s11A`",
+   "confidence": "high",
+   "from": "s. 62(2)",
+   "from_uri": "ukpga/1995/25/section/62/2",
+   "phrase": "section 11A",
+   "snippet": "The duty imposed by subsection (1) of the section 11A inserted by subsection (1) above shall take effect, in the case of an",
+   "title": "",
+   "from_status": "live",
+   "target": "s11A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_25.sch22.p76` has been deprecated: Sch. 22 para. 76 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/25/schedule/22/paragraph/76)",
+   "hint": "Sch. 22 para. 76: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/25/schedule/22/paragraph/76",
+   "context": "commencement",
+   "from": "s. 125(3)",
+   "from_uri": "ukpga/1995/25/section/125/3",
+   "phrase": "paragraphs 76(8)(a) and 135 of Schedule 22",
+   "snippet": "ubsection (2) above and except for this section, section 74 above and paragraphs 76(8)(a) and 135 of Schedule 22 to this Act (which come into force on the passing of this Act) and th",
+   "title": "",
+   "from_status": "live",
+   "target": "sch22.p76.sp(8).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_25.sch10.p22.«sp(1)»` has been deprecated: Sch. 10 para. 22(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/25/schedule/10/paragraph/22/1)",
+   "hint": "Sch. 10 para. 22(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/25/schedule/10/paragraph/22/1",
+   "context": "commencement",
+   "from": "s. 125(3)",
+   "from_uri": "ukpga/1995/25/section/125/3",
+   "phrase": "sub-paragraph (1) of paragraph 22 of Schedule 10",
+   "snippet": " (which come into force on the passing of this Act) and the repeal of sub-paragraph (1) of paragraph 22 of Schedule 10 to this Act (which comes into force in accordance with sub-paragraph ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch10.p22.sp(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_25.s16.«ss(7)»` has been deprecated: s. 16(7) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1995/25/section/16/7)",
+   "hint": "s. 16(7): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1995/25/section/16/7",
+   "context": "historic",
+   "from": "Sch. 4 para. 1(4)",
+   "from_uri": "ukpga/1995/25/schedule/4/paragraph/1/4",
+   "phrase": "subsections (7) and (8) of section 16",
+   "snippet": "rtue of sub-paragraph (3) above may include provision determining—and subsections (7) and (8) of section 16 of this Act shall apply in relation to so much of an order under this",
+   "title": "",
+   "from_status": "live",
+   "target": "s16.ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 114(2)(a)(ix)",
+   "detail": "live/E+W and repealed/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 20 para. 4(3)(d)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

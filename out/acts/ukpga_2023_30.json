@@ -1,0 +1,69 @@
+{
+ "act": "ukpga/2023/30",
+ "title": "Finance (No. 2) Act 2023",
+ "valid": "2026-07-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 7675,
+  "refs": 1623,
+  "skipped_provisions": 1906,
+  "relative_refs": 661,
+  "adjusted_levels": 0,
+  "live_provisions": 7615
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 49",
+   "uri": "ukpga/2023/30/section/49",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Excise duty point and payment"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 54",
+   "uri": "ukpga/2023/30/section/54",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Small producer relief: discounted rates"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 111",
+   "uri": "ukpga/2023/30/section/111",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Drawback"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 180A",
+   "uri": "ukpga/2023/30/section/180A",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Section 180: further provision"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 206",
+   "uri": "ukpga/2023/30/section/206",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Additional top-up amounts where recalculations required"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 40",
+   "uri": "ukpga/2023/30/schedule/3/paragraph/40",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Tax treatment of financing costs and income"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 14 para. 26",
+   "uri": "ukpga/2023/30/schedule/14/paragraph/26",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Determinations where self-assessment return not submitted"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

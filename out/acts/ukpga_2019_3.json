@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/3",
+ "title": "Counter-Terrorism and Border Security Act 2019",
+ "valid": "2023-12-20",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 1600,
+  "refs": 358,
+  "skipped_provisions": 500,
+  "relative_refs": 117,
+  "adjusted_levels": 0,
+  "live_provisions": 1586
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

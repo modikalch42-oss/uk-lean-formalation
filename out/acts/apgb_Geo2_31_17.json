@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/17",
+ "title": "An Act to explain, amend and render more effectual an Act passed in the twenty ninth Year of the Reign of His present Majesty, intituled, An Act for appointing a sufficient Number of Constables for the Service of the City and Liberty of Westminster; and to compel proper Persons to take upon them the Office of Jurymen, to present Nuisances and other Offences within the said City and Liberty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

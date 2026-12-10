@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/39",
+ "title": "An Act to explain, amend and render more effectual two several Acts of Parliament, made in the second and third Years of His present Majesty, for paving, cleansing and lighting the Squares, Streets and Lanes within the City and Liberty of Westminster, and other Places therein mentioned, and for preventing Annoyances therein, and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

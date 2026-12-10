@@ -1,0 +1,262 @@
+{
+ "act": "ukpga/Edw7/7/24",
+ "title": "Limited Partnerships Act 1907",
+ "valid": "2025-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 986,
+  "refs": 324,
+  "skipped_provisions": 32,
+  "relative_refs": 136,
+  "adjusted_levels": 0,
+  "live_provisions": 944
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/7/24/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/7/24/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/7/24/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/7/24/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s6.«ss(3B)»` has been deprecated: s. 6(3B) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/6/3B)",
+   "hint": "s. 6(3B): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/6/3B",
+   "context": "stale",
+   "from": "s. 6A(A1)",
+   "from_uri": "ukpga/Edw7/7/24/section/6A/A1",
+   "phrase": "section 6(3B)",
+   "snippet": "tner appoints a person to wind up the limited partnership pursuant to section 6(3B).",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3B)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s8A.«ss(2)».«p(a)»` has been deprecated: s. 8A(2)(a) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/8A/2/a)",
+   "hint": "s. 8A(2)(a): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/8A/2/a",
+   "context": "stale",
+   "from": "s. 8A(2A)",
+   "from_uri": "ukpga/Edw7/7/24/section/8A/2A",
+   "phrase": "subsection (2)(a)",
+   "snippet": "The details referred to in subsection (2)(a) about the general nature of the partnership business may be given by ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s1097A`",
+   "confidence": "low",
+   "from": "s. 8G(3)(b)(i)",
+   "from_uri": "ukpga/Edw7/7/24/section/8G/3/b/i",
+   "phrase": "section 1097A",
+   "snippet": "esponding to the provision that must be included in regulations under section 1097A by virtue of subsections (6) and (6A) of that section;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1097A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s1097B`",
+   "confidence": "low",
+   "from": "s. 8Q(4)(b)(i)",
+   "from_uri": "ukpga/Edw7/7/24/section/8Q/4/b/i",
+   "phrase": "section 1097B",
+   "snippet": "esponding to the provision that must be included in regulations under section 1097B by virtue of subsections (7) and (8) of that section;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1097B"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s1097B`",
+   "confidence": "low",
+   "from": "s. 8W(4)(b)(i)",
+   "from_uri": "ukpga/Edw7/7/24/section/8W/4/b/i",
+   "phrase": "section 1097B",
+   "snippet": "esponding to the provision that must be included in regulations under section 1097B by virtue of subsections (7) and (8) of that section;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1097B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s6.«ss(3A)»` has been deprecated: s. 6(3A) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/6/3A)",
+   "hint": "s. 6(3A): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/6/3A",
+   "context": "stale",
+   "from": "s. 29(1)",
+   "from_uri": "ukpga/Edw7/7/24/section/29/1",
+   "phrase": "section 6(3A) or (3B)",
+   "snippet": "hat there has been a failure to wind up the limited partnership under section 6(3A) or (3B) properly or at all, the court may make any order it considers appropr",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s6.«ss(3B)»` has been deprecated: s. 6(3B) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/6/3B)",
+   "hint": "s. 6(3B): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/6/3B",
+   "context": "stale",
+   "from": "s. 29(1)",
+   "from_uri": "ukpga/Edw7/7/24/section/29/1",
+   "phrase": "section 6(3A) or (3B)",
+   "snippet": "hat there has been a failure to wind up the limited partnership under section 6(3A) or (3B) properly or at all, the court may make any order it considers appropr",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3B)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s6.«ss(3A)»` has been deprecated: s. 6(3A) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/6/3A)",
+   "hint": "s. 6(3A): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/6/3A",
+   "context": "stale",
+   "from": "s. 29(1)(a)",
+   "from_uri": "ukpga/Edw7/7/24/section/29/1/a",
+   "phrase": "section 6(3A) or (3B)",
+   "snippet": "for the purposes of enforcing the duty in section 6(3A) or (3B),",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Edw7_7_24.s6.«ss(3B)»` has been deprecated: s. 6(3B) — repealed (https://www.legislation.gov.uk/ukpga/Edw7/7/24/section/6/3B)",
+   "hint": "s. 6(3B): repealed",
+   "target_uri": "ukpga/Edw7/7/24/section/6/3B",
+   "context": "stale",
+   "from": "s. 29(1)(a)",
+   "from_uri": "ukpga/Edw7/7/24/section/29/1/a",
+   "phrase": "section 6(3A) or (3B)",
+   "snippet": "for the purposes of enforcing the duty in section 6(3A) or (3B),",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3B)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "Sch. para. 1(a)",
+   "from_uri": "ukpga/Edw7/7/24/schedule/paragraph/1/a",
+   "phrase": "Part 2",
+   "snippet": "Part 2 sets out the required information about a partner (or proposed partne",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "Sch. para. 1(b)",
+   "from_uri": "ukpga/Edw7/7/24/schedule/paragraph/1/b",
+   "phrase": "Part 3",
+   "snippet": "Part 3 sets out the required information about a registered officer (or prop",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4`",
+   "confidence": "low",
+   "from": "Sch. para. 1(c)",
+   "from_uri": "ukpga/Edw7/7/24/schedule/paragraph/1/c",
+   "phrase": "Part 4",
+   "snippet": "Part 4 sets out the required information about a named contact (or proposed ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 6(1A)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(3A)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(3B)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(3D)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8A(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 16(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 16(2)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

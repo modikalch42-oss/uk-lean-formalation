@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1976/39",
+ "title": "Divorce (Scotland) Act 1976",
+ "valid": "2014-12-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 91,
+  "refs": 22,
+  "skipped_provisions": 14,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 84
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_39.s5` has been deprecated: s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/39/section/5)",
+   "hint": "s. 5: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/39/section/5",
+   "context": "commencement",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/1976/39/section/1/1",
+   "phrase": "sections 5(1) and 13",
+   "snippet": "ng provisions of this Act that .References in this Act (other than in sections 5(1) and 13 of this Act) to an action for divorce are to be construed as referenc",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_39.s8` has been deprecated: s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/39/section/8)",
+   "hint": "s. 8: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/39/section/8",
+   "context": "stale",
+   "from": "s. 14(2)",
+   "from_uri": "ukpga/1976/39/section/14/2",
+   "phrase": "section 8",
+   "snippet": "This Act except section 8 shall come into operation on 1st January 1977.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1980/29",
+ "title": "Concessionary Travel For Handicapped Persons (Scotland) Act 1980",
+ "valid": "2005-09-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 2,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 2(1) has no (c) directly; the provision is now s. 2(1) [list item 1](c) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 2(2)",
+   "from_uri": "ukpga/1980/29/section/2/2",
+   "phrase": "subsection (1)(c)",
+   "snippet": "The power to make regulations under subsection (1)(c) above shall be exercisable by statutory instrument which shall be sub",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

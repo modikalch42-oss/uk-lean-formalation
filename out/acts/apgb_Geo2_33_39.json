@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/39",
+ "title": "An Act for repairing and widening the Road from the Turnpike Road near the West End of the Town of Chesterfield, to Matlock Bridge; and also the Road leading out of the said Road over Darley Bridge, to Cross Green; and also the Road leading out of the last mentioned Road, to the Turnpike Road near Rowesly Bridge, in the County of Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

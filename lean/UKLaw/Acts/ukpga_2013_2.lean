@@ -1,0 +1,98 @@
+import UKLaw.Core
+/-!
+# Statute Law (Repeals) Act 2013
+Generated from https://www.legislation.gov.uk/ukpga/2013/2/data.xml (revised text as at 2013-01-31; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_2013_2
+
+def «s1» : Provision := live "ukpga/2013/2/section/1"
+def «s2» : Provision := live "ukpga/2013/2/section/2"
+def «s2».«ss(1)» : Provision := live "ukpga/2013/2/section/2/1"
+def «s2».«ss(2)» : Provision := live "ukpga/2013/2/section/2/2"
+def «s3» : Provision := live "ukpga/2013/2/section/3"
+def «s3».«ss(1)» : Provision := live "ukpga/2013/2/section/3/1"
+def «s3».«ss(2)» : Provision := live "ukpga/2013/2/section/3/2"
+def «sch1» : Provision := live "ukpga/2013/2/schedule/1"
+def «sch1».«pt1» : Provision := live "ukpga/2013/2/schedule/1/part/1"
+def «sch1».«pt1».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/1"
+def «sch1».«pt1».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/2"
+def «sch1».«pt1».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/3"
+def «sch1».«pt1».«ch4» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/4"
+def «sch1».«pt1».«ch5» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/5"
+def «sch1».«pt1».«ch6» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/6"
+def «sch1».«pt1».«ch7» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/7"
+def «sch1».«pt1».«ch8» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/8"
+def «sch1».«pt1».«ch9» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/9"
+def «sch1».«pt1».«ch10» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/10"
+def «sch1».«pt1».«ch11» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/11"
+def «sch1».«pt1».«ch12» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/12"
+def «sch1».«pt1».«ch13» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/13"
+def «sch1».«pt1».«ch14» : Provision := live "ukpga/2013/2/schedule/1/part/1/chapter/14"
+def «sch1».«pt2» : Provision := live "ukpga/2013/2/schedule/1/part/2"
+def «sch1».«pt2».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/1"
+def «sch1».«pt2».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/2"
+def «sch1».«pt2».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/3"
+def «sch1».«pt2».«ch4» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/4"
+def «sch1».«pt2».«ch5» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/5"
+def «sch1».«pt2».«ch6» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/6"
+def «sch1».«pt2».«ch7» : Provision := live "ukpga/2013/2/schedule/1/part/2/chapter/7"
+def «sch1».«pt3» : Provision := live "ukpga/2013/2/schedule/1/part/3"
+def «sch1».«pt3».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/1"
+def «sch1».«pt3».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/2"
+def «sch1».«pt3».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/3"
+def «sch1».«pt3».«ch4» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/4"
+def «sch1».«pt3».«ch5» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/5"
+def «sch1».«pt3».«ch6» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/6"
+def «sch1».«pt3».«ch7» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/7"
+def «sch1».«pt3».«ch8» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/8"
+def «sch1».«pt3».«ch9» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/9"
+def «sch1».«pt3».«ch10» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/10"
+def «sch1».«pt3».«ch11» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/11"
+def «sch1».«pt3».«ch12» : Provision := live "ukpga/2013/2/schedule/1/part/3/chapter/12"
+def «sch1».«pt4» : Provision := live "ukpga/2013/2/schedule/1/part/4"
+def «sch1».«pt4».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/1"
+def «sch1».«pt4».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/2"
+def «sch1».«pt4».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/3"
+def «sch1».«pt4».«ch4» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/4"
+def «sch1».«pt4».«ch5» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/5"
+def «sch1».«pt4».«ch6» : Provision := live "ukpga/2013/2/schedule/1/part/4/chapter/6"
+def «sch1».«pt5» : Provision := live "ukpga/2013/2/schedule/1/part/5"
+def «sch1».«pt6» : Provision := live "ukpga/2013/2/schedule/1/part/6"
+def «sch1».«pt6».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/6/chapter/1"
+def «sch1».«pt6».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/6/chapter/2"
+def «sch1».«pt6».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/6/chapter/3"
+def «sch1».«pt6».«ch4» : Provision := live "ukpga/2013/2/schedule/1/part/6/chapter/4"
+def «sch1».«pt6».«ch5» : Provision := live "ukpga/2013/2/schedule/1/part/6/chapter/5"
+def «sch1».«pt7» : Provision := live "ukpga/2013/2/schedule/1/part/7"
+def «sch1».«pt8» : Provision := live "ukpga/2013/2/schedule/1/part/8"
+def «sch1».«pt8».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/8/chapter/1"
+def «sch1».«pt8».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/8/chapter/2"
+def «sch1».«pt9» : Provision := live "ukpga/2013/2/schedule/1/part/9"
+def «sch1».«pt9».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/9/chapter/1"
+def «sch1».«pt9».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/9/chapter/2"
+def «sch1».«pt9».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/9/chapter/3"
+def «sch1».«pt10» : Provision := live "ukpga/2013/2/schedule/1/part/10"
+def «sch1».«pt10».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/10/chapter/1"
+def «sch1».«pt10».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/10/chapter/2"
+def «sch1».«pt10».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/10/chapter/3"
+def «sch1».«pt11» : Provision := live "ukpga/2013/2/schedule/1/part/11"
+def «sch1».«pt11».«ch1» : Provision := live "ukpga/2013/2/schedule/1/part/11/chapter/1"
+def «sch1».«pt11».«ch2» : Provision := live "ukpga/2013/2/schedule/1/part/11/chapter/2"
+def «sch1».«pt11».«ch3» : Provision := live "ukpga/2013/2/schedule/1/part/11/chapter/3"
+def «sch2» : Provision := live "ukpga/2013/2/schedule/2"
+def «sch2».«p1» : Provision := live "ukpga/2013/2/schedule/2/paragraph/1"
+def «sch2».«p2» : Provision := live "ukpga/2013/2/schedule/2/paragraph/2"
+def «sch2».«p2».«p(a)» : Provision := live "ukpga/2013/2/schedule/2/paragraph/2/a"
+def «sch2».«p2».«sp(a)» : Provision := «sch2».«p2».«p(a)»
+def «sch2».«p2».«p(b)» : Provision := live "ukpga/2013/2/schedule/2/paragraph/2/b"
+def «sch2».«p2».«sp(b)» : Provision := «sch2».«p2».«p(b)»
+def «sch2».«p2».«p(c)» : Provision := live "ukpga/2013/2/schedule/2/paragraph/2/c"
+def «sch2».«p2».«sp(c)» : Provision := «sch2».«p2».«p(c)»
+end UKLaw.ukpga_2013_2
+
+namespace UKLaw.ukpga_2013_2.«s2».«ss(1)»
+example := cite «sch2»
+end UKLaw.ukpga_2013_2.«s2».«ss(1)»

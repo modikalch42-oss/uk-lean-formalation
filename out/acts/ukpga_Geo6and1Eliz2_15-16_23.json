@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/23",
+ "title": "Miners’ Welfare Act 1952",
+ "valid": "2009-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 122,
+  "refs": 7,
+  "skipped_provisions": 10,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 119
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

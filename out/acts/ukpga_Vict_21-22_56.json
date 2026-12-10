@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/21-22/56",
+ "title": "Confirmation of Executors (Scotland) Act 1858",
+ "valid": "2024-06-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 44,
+  "refs": 6,
+  "skipped_provisions": 1,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

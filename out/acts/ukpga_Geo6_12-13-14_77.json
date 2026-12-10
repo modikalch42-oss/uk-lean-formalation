@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Geo6/12-13-14/77",
+ "title": "Armed Forces (Housing Loans) Act 1949",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_77.s1.«ss(1)»` has been deprecated: s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/77/section/1/1)",
+   "hint": "s. 1(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/12-13-14/77/section/1/1",
+   "context": "historic",
+   "from": "s. 1(3)",
+   "from_uri": "ukpga/Geo6/12-13-14/77/section/1/3",
+   "phrase": "subsection (1)",
+   "snippet": "tion shall have effect as respects the repayment of sums issued under subsection (1) of this section, that is to say— ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

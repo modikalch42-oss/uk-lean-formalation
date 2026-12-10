@@ -1,0 +1,168 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21" NumberOfProvisions="198" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="2.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted</dc:identifier><dc:title>Victims and Prisoners Act 2024</dc:title><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2024-06-04</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/2024/21/resources" title="More Resources"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/notes" href="http://www.legislation.gov.uk/ukpga/2024/21/notes" title="Explanatory Notes"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/notes/toc" href="http://www.legislation.gov.uk/ukpga/2024/21/notes/contents" title="Explanatory Notes Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/2024/21/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/2024/21/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/2024/21/body/enacted" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/2024/21/schedules/enacted" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/2024/21/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68/2024-06-17" title="2024-06-17"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2024/21/section/68" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/ukpga/2024/21/enacted" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/ukpga/2024/21/section/67/enacted" title="Provision; Section 67"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/ukpga/2024/21/section/67/enacted" title="Provision; Section 67"/><atom:link rel="next" href="http://www.legislation.gov.uk/ukpga/2024/21/section/69/enacted" title="Provision; Section 69"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/ukpga/2024/21/section/69/enacted" title="Provision; Section 69"/>
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="2024"/><ukm:Number Value="21"/><ukm:EnactmentDate Date="2024-05-24"/><ukm:ISBN Value="9780105702634"/><ukm:UnappliedEffects><ukm:UnappliedEffect AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2024/21" RequiresApplied="true" AffectingProvisions="s. 10(2)(b)" AffectingNumber="19" AffectingYear="2026" EffectId="key-56235be82a8720b765b36da16313647b" Modified="2026-08-17T11:49:21Z" AffectedYear="2024" AffectedNumber="21" AffectedClass="UnitedKingdomPublicGeneralAct" AffectingClass="UnitedKingdomPublicGeneralAct" AffectedProvisions="s. 11(8A)" Type="inserted" Row="38" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2026/19" URI="http://www.legislation.gov.uk/id/effect/key-56235be82a8720b765b36da16313647b"><ukm:AffectedTitle>Victims and Prisoners Act 2024</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-11-8A" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/11/8A" FoundRef="section-11">s. 11(8A)</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Victims and Courts Act 2026</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-10-2-b" URI="http://www.legislation.gov.uk/id/ukpga/2026/19/section/10/2/b">s. 10(2)(b)</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="section-18-1" URI="http://www.legislation.gov.uk/id/ukpga/2026/19/section/18/1">s. 18(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect AffectingURI="http://www.legislation.gov.uk/id/ukpga/2026/19" Modified="2026-08-17T11:49:21Z" EffectId="key-787c4401cc17c2eea2b19cb1cd9a9b83" URI="http://www.legislation.gov.uk/id/effect/key-787c4401cc17c2eea2b19cb1cd9a9b83" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2024/21" AffectingNumber="19" AffectedClass="UnitedKingdomPublicGeneralAct" Row="41" AffectedProvisions="s. 11A" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectingYear="2026" AffectingClass="UnitedKingdomPublicGeneralAct" AffectingProvisions="s. 10(3)" AffectedNumber="21" Type="inserted" AffectedYear="2024" RequiresApplied="true"><ukm:AffectedTitle>Victims and Prisoners Act 2024</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section xmlns:err="http://www.legislation.gov.uk/namespaces/error" Ref="section-11A" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/11A" err:Ref="Section missing in legislation" Missing="true">s. 11A</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Victims and Courts Act 2026</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-10-3" URI="http://www.legislation.gov.uk/id/ukpga/2026/19/section/10/3">s. 10(3)</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="section-18-1" URI="http://www.legislation.gov.uk/id/ukpga/2026/19/section/18/1">s. 18(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect AffectingProvisions="s. 26(6)(e)" AffectingYear="2026" Modified="2026-12-01T13:17:00Z" AffectedNumber="21" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2026/2" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" Type="omitted" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2024/21" AffectedYear="2024" AffectingNumber="2" AffectedClass="UnitedKingdomPublicGeneralAct" Row="211" AffectingClass="UnitedKingdomPublicGeneralAct" URI="http://www.legislation.gov.uk/id/effect/key-6d3e7796d33f72c8482dd0df3c1a98ce" EffectId="key-6d3e7796d33f72c8482dd0df3c1a98ce" AffectedProvisions="s. 68(2)" RequiresApplied="true"><ukm:AffectedTitle>Victims and Prisoners Act 2024</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-68-2" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/2">s. 68(2)</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Sentencing Act 2026</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-26-6-e" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/26/6/e">s. 26(6)(e)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-26-7" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/26/7">s. 26(7)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-49-1" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/49/1">s. 49(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect></ukm:UnappliedEffects></ukm:PrimaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2024/21/pdfs/ukpgaen_20240021_en.pdf" Date="2025-06-05" Title="Explanatory Note" Size="1304951"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2024/21/pdfs/ukpga_20240021_en.pdf" Date="2024-06-04" Size="1708540" Print="true"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="199"/>
+									<ukm:BodyParagraphs Value="118"/>
+									<ukm:ScheduleParagraphs Value="81"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary><Body DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/body" NumberOfProvisions="118"><Part DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/part/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/part/4" NumberOfProvisions="32" id="part-4"><Number>Part 4</Number><Title>Prisoners</Title><Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/part/4/crossheading/extension-of-home-detention-curfew/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/part/4/crossheading/extension-of-home-detention-curfew" NumberOfProvisions="1" id="part-4-crossheading-extension-of-home-detention-curfew"><Title>Extension of home detention curfew</Title><P1group><Title>Extension of home detention curfew</Title><P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68" id="section-68">
+<Pnumber>68</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/1" id="section-68-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 246 of the Criminal Justice Act 2003 (release of prisoners on licence before required to do so) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/2" id="section-68-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (1), after “fixed-term prisoner” insert <InlineAmendment>“, other than one to whom section 244ZA, 244A, 246A, 247, 247A or 247B or paragraph 4 or 24 of Schedule 20B applies,”</InlineAmendment>.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3" id="section-68-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In subsection (4)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3/a" id="section-68-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>omit paragraphs (a) to (ab);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3/b" id="section-68-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>after paragraph (ab) insert—</Text>
+<BlockAmendment Context="main" Format="double" TargetClass="primary" TargetSubClass="unknown">
+<P3>
+<Pnumber>ac</Pnumber>
+<P3para>
+<Text>the prisoner is one to whom section 244ZA would apply if—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>section 244ZA(4)(c), (5)(c) and (6)(c) were omitted,</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the reference in section 244ZA(5)(a) to section 262 of the Sentencing Code were read as including a reference to section 96 of the PCC(S)A 2000, and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>the reference in section 244ZA(6)(a) to section 250 of the Sentencing Code were read as including a reference to section 91 of the PCC(S)A 2000,</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3/c" id="section-68-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph (g) for “at any time” substitute <InlineAmendment>“during the currency of the sentence”</InlineAmendment>;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3/d" id="section-68-3-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>for paragraph (ga) substitute—</Text>
+<BlockAmendment Context="main" Format="double" TargetClass="primary" TargetSubClass="unknown">
+<P3>
+<Pnumber>ga</Pnumber>
+<P3para>
+<Text>the following apply—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the prisoner has been released on licence under this section in relation to a previous sentence and has been recalled to prison under section 255(1)(a) (and the revocation of the licence has not been cancelled under section 255(3)), and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the requisite custodial period in relation to the previous sentence ended less than 2 years before the day on which the current sentence began,</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3>
+<Pnumber>gb</Pnumber>
+<P3para>
+<Text>the following apply—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the prisoner has been released on licence under section 34A of the Criminal Justice Act 1991 in relation to a previous sentence and has been recalled to prison under section 38A(1)(a) of that Act (and the revocation of the licence has not been cancelled under section 38A(3) of that Act), and</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the requisite custodial period in relation to the previous sentence ended less than 2 years before the day on which the current sentence began,</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/3/e/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/3/e" id="section-68-3-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>omit paragraph (ha) (but not the “or” at the end of it).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2024/21/section/68/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/68/4" id="section-68-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Omit subsection (4ZA).</Text>
+</P2para>
+</P2>
+</P1para>
+</P1></P1group></Pblock></Part></Body></Primary></Legislation>

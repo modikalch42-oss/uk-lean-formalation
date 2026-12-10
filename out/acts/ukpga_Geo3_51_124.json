@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/124",
+ "title": "An Act further to extend and render more effectual certain Provisions of an Act passed in the Twelfth Year of the Reign of His late Majesty King George the First, intituled, An Act to prevent frivolous and vexatious Arrests; and of an Act passed in the Fifth Year of the Reign of His Majesty King George the Second, to explain, amend and render more effectual the said former Act; and of Two Acts passed in the Nineteenth and Forty-third Years of the Reign of His present Majesty, extending the Provisions of the said former Acts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

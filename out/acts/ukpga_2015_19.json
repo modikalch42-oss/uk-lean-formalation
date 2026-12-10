@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/19",
+ "title": "Armed Forces (Service Complaints and Financial Assistance) Act 2015",
+ "valid": "2016-05-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 164,
+  "refs": 9,
+  "skipped_provisions": 84,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 164
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

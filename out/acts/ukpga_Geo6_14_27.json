@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/Geo6/14/27",
+ "title": "Arbitration Act 1950",
+ "valid": "2010-06-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 211,
+  "refs": 6,
+  "skipped_provisions": 12,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 69
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 10(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 10(3)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 10(3)(b)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1971/3",
+ "title": "Guardianship of Minors Act 1971",
+ "valid": "1991-10-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 170,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 15(1)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

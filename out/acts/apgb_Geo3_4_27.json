@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/27",
+ "title": "An Act for granting for a limited Time, a Liberty to carry Rice from His Majesty's Provinces of South Carolina and Georgia, directly to any Part of America to the Southward of the said Provinces, subject to the like Duty as is now paid on the Exportation of Rice from the said Colonies, to Places in Europe situate to the Southward of Cape Finislerre.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

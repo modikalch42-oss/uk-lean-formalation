@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/53",
+ "title": "An Act for repairing and widening the Roads leading from Kelfall, in the County of Salop, to Whiston Cross, and from thence over Burnhill Green Rudge Heath, by the Two New Inns, and to a Place called High Gate Warren in the County of Stafford.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

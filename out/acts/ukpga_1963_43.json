@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1963/43",
+ "title": "Animal Boarding Establishments Act 1963",
+ "valid": "2022-06-08",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 47,
+  "refs": 5,
+  "skipped_provisions": 5,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 43
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1963_43.s1.«ss(1)»` has been deprecated: s. 1(1) — repealed (https://www.legislation.gov.uk/ukpga/1963/43/section/1/1)",
+   "hint": "s. 1(1): repealed",
+   "target_uri": "ukpga/1963/43/section/1/1",
+   "context": "historic",
+   "from": "s. 1(8)",
+   "from_uri": "ukpga/1963/43/section/1/8",
+   "phrase": "subsection (1)",
+   "snippet": "Any person who contravenes the provisions of subsection (1) of this section shall be guilty of an offence; and if any condition s",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

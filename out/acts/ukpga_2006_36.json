@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2006/36",
+ "title": "Wireless Telegraphy Act 2006",
+ "valid": "2026-04-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 2506,
+  "refs": 695,
+  "skipped_provisions": 321,
+  "relative_refs": 244,
+  "adjusted_levels": 0,
+  "live_provisions": 2474
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 80(2)(b)",
+   "from_uri": "ukpga/2006/36/section/80/2/b",
+   "phrase": "paragraph (c) or (d)",
+   "snippet": "by virtue of paragraph (c) or (d), to a broadcast made from a structure or other object in waters in a ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 80(2)(b)",
+   "from_uri": "ukpga/2006/36/section/80/2/b",
+   "phrase": "paragraph (c) or (d)",
+   "snippet": "by virtue of paragraph (c) or (d), to a broadcast made from a structure or other object in waters in a ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

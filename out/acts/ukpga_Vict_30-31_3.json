@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/30-31/3",
+ "title": "British North America Act 1867",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 257,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 247
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

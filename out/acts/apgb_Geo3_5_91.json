@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/5/91",
+ "title": "An Act for vesting certain Glebe Lands, belonging to the Rectory of the Parish Church of Stain Christopher, in the City of London, in the Governor and Company of the Bank of England; and for making a Recompence to the Rector of the said parish, and his Successors, in lieu thereof; and for obviating certain Doubts in an Act passed in the thirty third Year of the Reign of His late Majesty, for widening certain Streets, Lanes and Passages, within the City of London.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

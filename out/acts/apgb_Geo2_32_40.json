@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/40",
+ "title": "An Act for repairing several Roads leading to the Town of Bridgewater, in the County of Somerset; and for amending and rendering more effectual several Acts for amending several Roads from the Cities of Gloucester and Bristol, and several other Roads in the said Acts mentioned, in the Counties of Somerset and Gloucester.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

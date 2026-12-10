@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/34",
+ "title": "Rating (Coronavirus) and Directors Disqualification (Dissolved Companies) Act 2021",
+ "valid": "2022-02-15",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 80,
+  "refs": 8,
+  "skipped_provisions": 45,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 80
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

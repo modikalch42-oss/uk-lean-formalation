@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/87",
+ "title": "An Act to enable the Lord High Treasurer, or Commissioners of His Majesty's Treasury of Ireland for the Time being, to sell, lease, convey, or dispose of the Parliament House in the City of Dublin, and all the Premises and Appurtenances thereunto belonging, to the Governor and Company of the Bank of Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

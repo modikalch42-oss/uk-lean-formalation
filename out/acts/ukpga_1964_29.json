@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1964/29",
+ "title": "Continental Shelf Act 1964",
+ "valid": "2021-11-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 2,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

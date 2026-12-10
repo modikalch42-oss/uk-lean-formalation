@@ -1,0 +1,150 @@
+{
+ "act": "ukpga/2009/10",
+ "title": "Finance Act 2009",
+ "valid": "2026-10-02",
+ "unapplied_effects": 41,
+ "stats": {
+  "provisions": 5464,
+  "refs": 588,
+  "skipped_provisions": 2286,
+  "relative_refs": 208,
+  "adjusted_levels": 0,
+  "live_provisions": 4799
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_10.sch35` has been deprecated: Sch. 35 — marked as repealed (https://www.legislation.gov.uk/ukpga/2009/10/schedule/35)",
+   "hint": "Sch. 35: marked as repealed",
+   "target_uri": "ukpga/2009/10/schedule/35",
+   "context": "stale",
+   "from": "s. 72",
+   "from_uri": "ukpga/2009/10/section/72",
+   "phrase": "Schedule 35",
+   "snippet": "Schedule 35 contains provision for and in connection with a special annual allowa",
+   "title": "Special annual allowance charge etc",
+   "from_status": "live",
+   "target": "sch35"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_10.sch22.p11.«sp(5)»` has been deprecated: Sch. 22 para. 11(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/10/schedule/22/paragraph/11/5)",
+   "hint": "Sch. 22 para. 11(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/10/schedule/22/paragraph/11/5",
+   "context": "stale",
+   "from": "Sch. 22 para. 15(2)",
+   "from_uri": "ukpga/2009/10/schedule/22/paragraph/15/2",
+   "phrase": "paragraph 11(1)(a), (2), (4) and (5)",
+   "snippet": "made by this Part of this Schedule (other than the amendments made by paragraph 11(1)(a), (2), (4) and (5)) have effect, and are to be treated as always having had effect, in r",
+   "title": "",
+   "from_status": "live",
+   "target": "p11.sp(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s59A.«ss(3)»`",
+   "confidence": "high",
+   "from": "Sch. 53 para. 1(2)(b)",
+   "from_uri": "ukpga/2009/10/schedule/53/paragraph/1/2/b",
+   "phrase": "section 59A(3) or (4)",
+   "snippet": "ch would have been payable as a payment on account if the claim under section 59A(3) or (4) had not been made.",
+   "title": "",
+   "from_status": "live",
+   "target": "s59A.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s59A.«ss(4)»`",
+   "confidence": "high",
+   "from": "Sch. 53 para. 1(2)(b)",
+   "from_uri": "ukpga/2009/10/schedule/53/paragraph/1/2/b",
+   "phrase": "section 59A(3) or (4)",
+   "snippet": "ch would have been payable as a payment on account if the claim under section 59A(3) or (4) had not been made.",
+   "title": "",
+   "from_status": "live",
+   "target": "s59A.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6C`",
+   "confidence": "high",
+   "from": "Sch. 55 para. 19(3)(a)",
+   "from_uri": "ukpga/2009/10/schedule/55/paragraph/19/3/a",
+   "phrase": "section 6C or 6D",
+   "snippet": " return or returns (as the case may be in relation to penalties under section 6C or 6D), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s6C"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6D`",
+   "confidence": "high",
+   "from": "Sch. 55 para. 19(3)(a)",
+   "from_uri": "ukpga/2009/10/schedule/55/paragraph/19/3/a",
+   "phrase": "section 6C or 6D",
+   "snippet": " return or returns (as the case may be in relation to penalties under section 6C or 6D), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s6D"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_10.sch61.p27` has been deprecated: Sch. 61 para. 27 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/10/schedule/61/paragraph/27)",
+   "hint": "Sch. 61 para. 27: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/10/schedule/61/paragraph/27",
+   "context": "stale",
+   "from": "Sch. 61 para. 29(1)(c)",
+   "from_uri": "ukpga/2009/10/schedule/61/paragraph/29/1/c",
+   "phrase": "paragraphs 24, 25, 27 and 28",
+   "snippet": "paragraphs 24, 25, 27 and 28.",
+   "title": "",
+   "from_status": "live",
+   "target": "p27"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 54 para. 12E",
+   "uri": "ukpga/2009/10/schedule/54/paragraph/12E",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "VAT: special provision as to period for which amount carries interest"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 55 para. 15",
+   "uri": "ukpga/2009/10/schedule/55/paragraph/15",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Penalty for failure to make returns etc"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 35 para. 1(8)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 35 para. 1(8)(b)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 35 para. 8(4D)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 35 para. 8(4D)(b)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

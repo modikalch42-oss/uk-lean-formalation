@@ -1,0 +1,19 @@
+{
+ "act": "aep/Cha2/30/1",
+ "title": "Taxation Act 1678",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

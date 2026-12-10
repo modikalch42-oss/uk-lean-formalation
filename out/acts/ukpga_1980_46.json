@@ -1,0 +1,295 @@
+{
+ "act": "ukpga/1980/46",
+ "title": "Solicitors (Scotland) Act 1980",
+ "valid": "2026-07-01",
+ "unapplied_effects": 349,
+ "stats": {
+  "provisions": 1753,
+  "refs": 638,
+  "skipped_provisions": 66,
+  "relative_refs": 345,
+  "adjusted_levels": 0,
+  "live_provisions": 1628
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 40(1)(a)",
+   "from_uri": "ukpga/1980/46/part/III/crossheading/powers-of-council-to-intervene/section/40/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_46.s40.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 40(1)(b)",
+   "from_uri": "ukpga/1980/46/part/III/crossheading/powers-of-council-to-intervene/section/40/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_46.s40.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 has no p1 directly; the provision is now Sch. 3 Pt. 1 para. 1 (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p1`: The environment does not contain `UKLaw.Provision.p1`, so it is not possible to project the field `p1` from an expression\n  sch3\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 37A(1)(a)",
+   "from_uri": "ukpga/1980/46/section/37A/1/a",
+   "phrase": "paragraph 1 of Schedule 3",
+   "snippet": "solicitor who is required by paragraph 1 of Schedule 3 (as read with section 43(7)) to pay an annual contribution on behalf ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_46.s47.«ss(1)»` has been deprecated: s. 47(1) — repealed (https://www.legislation.gov.uk/ukpga/1980/46/section/47/1)",
+   "hint": "s. 47(1): repealed",
+   "target_uri": "ukpga/1980/46/section/47/1",
+   "context": "stale",
+   "from": "s. 47(2)",
+   "from_uri": "ukpga/1980/46/section/47/2",
+   "phrase": "subsection (1)",
+   "snippet": "Any permission given by the Council for the purposes of subsection (1) may be given for such period and subject to such conditions as the Co",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_46.s53.«ss(1)».«p(c)»` has been deprecated: s. 53(1)(c) — repealed (https://www.legislation.gov.uk/ukpga/1980/46/section/53/1/c)",
+   "hint": "s. 53(1)(c): repealed",
+   "target_uri": "ukpga/1980/46/section/53/1/c",
+   "context": "stale",
+   "from": "s. 53(2)(bc)(i)",
+   "from_uri": "ukpga/1980/46/section/53/2/bc/i",
+   "phrase": "subsection (1)(c) or (d)",
+   "snippet": "s been convicted, or has been found to have failed, as referred to in subsection (1)(c) or (d), and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_46.s53.«ss(1)».«p(c)»` has been deprecated: s. 53(1)(c) — repealed (https://www.legislation.gov.uk/ukpga/1980/46/section/53/1/c)",
+   "hint": "s. 53(1)(c): repealed",
+   "target_uri": "ukpga/1980/46/section/53/1/c",
+   "context": "historic",
+   "from": "s. 53(3A)(b)",
+   "from_uri": "ukpga/1980/46/section/53/3A/b",
+   "phrase": "subsection (1)(c), (ca) or (d)",
+   "snippet": " body has, since the date of the conviction or failure referred to in subsection (1)(c), (ca) or (d), ceased to be recognised as an incorporated practice by virtue of sec",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_46.s53.«ss(1)».«p(c)»` has been deprecated: s. 53(1)(c) — repealed (https://www.legislation.gov.uk/ukpga/1980/46/section/53/1/c)",
+   "hint": "s. 53(1)(c): repealed",
+   "target_uri": "ukpga/1980/46/section/53/1/c",
+   "context": "stale",
+   "from": "s. 54(1B)(c)",
+   "from_uri": "ukpga/1980/46/section/54/1B/c",
+   "phrase": "section 53(1)(b) or (c)",
+   "snippet": "where the decision was made because of the circumstances mentioned in section 53(1)(b) or (c), any decision under section 53(2) or (5).",
+   "title": "",
+   "from_status": "live",
+   "target": "s53.ss(1).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54A(1) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 54A(3)(a)",
+   "from_uri": "ukpga/1980/46/section/54A/3/a",
+   "phrase": "subsection (1)(a)",
+   "snippet": "a decision under subsection (1)(a) quashing the Council's determination upholding the complaint;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54A(1) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 54A(3)(b)",
+   "from_uri": "ukpga/1980/46/section/54A/3/b",
+   "phrase": "subsection (1)(c)",
+   "snippet": "a decision under subsection (1)(c) quashing or varying a direction by the Council that the solicitor pay",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54A(1) exists but has no (f)",
+   "lean": "Invalid field `p(f)`: The environment does not contain `UKLaw.Provision.«p(f)»`, so it is not possible to project the field `p(f)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 54A(3)(c)",
+   "from_uri": "ukpga/1980/46/section/54A/3/c",
+   "phrase": "subsection (1)(f)",
+   "snippet": "a decision under subsection (1)(f) directing the solicitor to pay compensation;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(f)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54A(2) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 54A(3)(d)",
+   "from_uri": "ukpga/1980/46/section/54A/3/d",
+   "phrase": "subsection (2)(b)",
+   "snippet": "a decision under subsection (2)(b) not to direct the solicitor to pay compensation;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54A(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 54A(3)(e)",
+   "from_uri": "ukpga/1980/46/section/54A/3/e",
+   "phrase": "subsection (2)(c)",
+   "snippet": "a decision under subsection (2)(c) confirming the Council's decision not to uphold the complaint;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(c)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "Sch. 3 Pt. 1 para. 1A(1)(2) is in the text, but legislation.gov.uk tags it as Sch. 3 Pt. 1 para. 1A(2) (nested at the wrong level)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 3 Pt. 1 para. 1A(4)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1A/4",
+   "phrase": "Subparagraphs (2), (6) and (8) of paragraph (1)",
+   "snippet": "Subparagraphs (2), (6) and (8) of paragraph (1) shall not apply.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 Pt. 1 para. 1A(1) exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 Pt. 1 para. 1A(4)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1A/4",
+   "phrase": "Subparagraphs (2), (6) and (8) of paragraph (1)",
+   "snippet": "Subparagraphs (2), (6) and (8) of paragraph (1) shall not apply.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).sp(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 Pt. 1 para. 1A(1) exists but has no (8)",
+   "lean": "Invalid field `sp(8)`: The environment does not contain `UKLaw.Provision.«sp(8)»`, so it is not possible to project the field `sp(8)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 Pt. 1 para. 1A(4)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1A/4",
+   "phrase": "Subparagraphs (2), (6) and (8) of paragraph (1)",
+   "snippet": "Subparagraphs (2), (6) and (8) of paragraph (1) shall not apply.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).sp(8)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(2A)»`",
+   "confidence": "high",
+   "from": "Sch. 3 Pt. 1 para. 1C(2)(b)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1C/2/b",
+   "phrase": "sub-paragraphs (2), (2A), (6) and (9)",
+   "snippet": "sub-paragraphs (2), (2A), (6) and (9).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(6)»`",
+   "confidence": "low",
+   "from": "Sch. 3 Pt. 1 para. 1C(2)(b)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1C/2/b",
+   "phrase": "sub-paragraphs (2), (2A), (6) and (9)",
+   "snippet": "sub-paragraphs (2), (2A), (6) and (9).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(9)»`",
+   "confidence": "low",
+   "from": "Sch. 3 Pt. 1 para. 1C(2)(b)",
+   "from_uri": "ukpga/1980/46/schedule/3/paragraph/1C/2/b",
+   "phrase": "sub-paragraphs (2), (2A), (6) and (9)",
+   "snippet": "sub-paragraphs (2), (2A), (6) and (9).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(9)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 43",
+   "uri": "ukpga/1980/46/section/43",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Guarantee Fund"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 62A",
+   "uri": "ukpga/1980/46/section/62A",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Council’s power to recover expenses incurred under section. . . 45 or 46."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 45(2)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 45(2)(b)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 47(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 47(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 53(1)(c)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

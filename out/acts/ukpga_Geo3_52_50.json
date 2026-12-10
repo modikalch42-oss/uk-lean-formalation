@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/52/50",
+ "title": "An Act to continue until Three Months after the Commencement of the next Session of Parliament, and amend an Act of the last Session of Parliament, for making more effectual Provision for preventing the current Gold Coin of the Realm from being paid or accepted for a greater Value than the current Value of such Coin; for preventing any Note or Bill of the Governor and Company of the Bank of England from being received for any smaller Sum than the Sum therein specified; and for staying Proceedings upon any Distress by tender of such Notes; and to extend the same to Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

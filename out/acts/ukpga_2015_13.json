@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/13",
+ "title": "Mutuals' Deferred Shares Act 2015",
+ "valid": "2020-06-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 56,
+  "refs": 8,
+  "skipped_provisions": 2,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 56
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

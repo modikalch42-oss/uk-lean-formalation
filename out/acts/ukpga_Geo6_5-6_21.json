@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/5-6/21",
+ "title": "Finance Act 1942",
+ "valid": "2004-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 81,
+  "refs": 12,
+  "skipped_provisions": 12,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

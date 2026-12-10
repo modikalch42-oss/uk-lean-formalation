@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/56",
+ "title": "Maintenance Orders (Reciprocal Enforcement) Act 1992",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 71,
+  "refs": 0,
+  "skipped_provisions": 58,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

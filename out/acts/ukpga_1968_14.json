@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1968/14",
+ "title": "Public Expenditure and Receipts Act 1968",
+ "valid": "2016-07-12",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 21,
+  "refs": 6,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_14.sch3` has been deprecated: Sch. 3 — repealed (https://www.legislation.gov.uk/ukpga/1968/14/schedule/3)",
+   "hint": "Sch. 3: repealed",
+   "target_uri": "ukpga/1968/14/schedule/3",
+   "context": "stale",
+   "from": "s. 5(1)",
+   "from_uri": "ukpga/1968/14/section/5/1",
+   "phrase": "Schedule 3",
+   "snippet": "ents required or regulated by the enactments mentioned in column 1 of Schedule 3 to this Act a net return corresponding more nearly with the cost of t",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_14.sch3` has been deprecated: Sch. 3 — repealed (https://www.legislation.gov.uk/ukpga/1968/14/schedule/3)",
+   "hint": "Sch. 3: repealed",
+   "target_uri": "ukpga/1968/14/schedule/3",
+   "context": "stale",
+   "from": "s. 5(2)(b)",
+   "from_uri": "ukpga/1968/14/section/5/2/b",
+   "phrase": "Schedule 3",
+   "snippet": "he powers (including any enactment amending an enactment mentioned in Schedule 3 to this Act); and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

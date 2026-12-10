@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1969/29",
+ "title": "Tanzania Act 1969",
+ "valid": "1995-11-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 43,
+  "refs": 5,
+  "skipped_provisions": 9,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

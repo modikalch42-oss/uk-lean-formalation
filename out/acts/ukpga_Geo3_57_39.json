@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/39",
+ "title": "An Act to extend certain Provisions of the Acts of the Thirty sixth and Fifty-second Years of the Reign of His present Majesty to Matters of Charity and Friendly Societies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

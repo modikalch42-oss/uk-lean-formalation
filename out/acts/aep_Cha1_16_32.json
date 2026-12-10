@@ -1,0 +1,41 @@
+{
+ "act": "aep/Cha1/16/32",
+ "title": "Taxation (No. 8) Act 1640",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. III",
+   "uri": "aep/Cha1/16/32/section/III/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Persons of the Degree of a Baron or Baroness, and above, and all other Persons as well Ecclesiastical as Temporal, Fraternities, &c. (after Payment of Debts) to pay towards the said £400,000."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. IV",
+   "uri": "aep/Cha1/16/32/section/IV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Real and Copyhold Estates, Offices, and other Profits, to pay Proportion of Monies charged upon Counties according as the same shall be divided and set upon each Town, &c."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. X",
+   "uri": "aep/Cha1/16/32/section/X/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to meet and call Persons named in Precept to appear before them."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,296 @@
+{
+ "act": "ukpga/1988/50",
+ "title": "Housing Act 1988",
+ "valid": "2026-10-26",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 3792,
+  "refs": 812,
+  "skipped_provisions": 685,
+  "relative_refs": 439,
+  "adjusted_levels": 0,
+  "live_provisions": 2953
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 1 para. 12(1)(da)",
+   "from_uri": "ukpga/1988/50/schedule/1/paragraph/12/1/dan1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_50.sch1.p12.«sp(1)».«p(da)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s1.«ss(6)»` has been deprecated: s. 1(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/50/section/1/6)",
+   "hint": "s. 1(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/50/section/1/6",
+   "context": "stale",
+   "from": "s. 1(1)(c)",
+   "from_uri": "ukpga/1988/50/section/1/1/c",
+   "phrase": "subsection (6)",
+   "snippet": "the tenancy is not one which, by virtue of subsection (2) or subsection (6) below, cannot be an assured tenancy.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s6` has been deprecated: s. 6 — repealed (https://www.legislation.gov.uk/ukpga/1988/50/section/6)",
+   "hint": "s. 6: repealed",
+   "target_uri": "ukpga/1988/50/section/6",
+   "context": "historic",
+   "from": "s. 10(2)",
+   "from_uri": "ukpga/1988/50/section/10/2",
+   "phrase": "section 6",
+   "snippet": "time, in respect of the separate accommodation; and the provisions of section 6 above shall have effect accordingly.",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s50` has been deprecated: s. 50 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/50/section/50/england+wales)",
+   "hint": "s. 50: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/50/section/50/england+wales",
+   "context": "stale",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1988/50/section/52/1/a/england+wales",
+   "phrase": "section 50 or 51",
+   "snippet": "a grant under section 50 or 51 above, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s50"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s51` has been deprecated: s. 51 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/50/section/51/england+wales)",
+   "hint": "s. 51: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/50/section/51/england+wales",
+   "context": "stale",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1988/50/section/52/1/a/england+wales",
+   "phrase": "section 50 or 51",
+   "snippet": "a grant under section 50 or 51 above, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s51"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s464.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 131(7)(b)",
+   "from_uri": "ukpga/1988/50/section/131/7/b",
+   "phrase": "section 464(5)",
+   "snippet": "or letting in a form which does not take account of the amendments of section 464(5) by subsections (2) and (3) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "s464.ss(5)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 34 exists but has no (4A)(a)",
+   "lean": "Invalid field `ss(4A)`: The environment does not contain `UKLaw.Provision.«ss(4A)»`, so it is not possible to project the field `ss(4A)` from an expression\n  s34\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 133(3)(c)",
+   "from_uri": "ukpga/1988/50/section/133/3/c",
+   "phrase": "subsection (4A)(a) to (c) and (d) of section 34",
+   "snippet": "in the application of subsection (4A)(a) to (c) and (d) of section 34 or section 43 to any consent required by virtue of this section, any ",
+   "title": "",
+   "from_status": "live",
+   "target": "s34.ss(4A).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 34 exists but has no (4A)(c)",
+   "lean": "Invalid field `ss(4A)`: The environment does not contain `UKLaw.Provision.«ss(4A)»`, so it is not possible to project the field `ss(4A)` from an expression\n  s34\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 133(3)(c)",
+   "from_uri": "ukpga/1988/50/section/133/3/c",
+   "phrase": "subsection (4A)(a) to (c) and (d) of section 34",
+   "snippet": "in the application of subsection (4A)(a) to (c) and (d) of section 34 or section 43 to any consent required by virtue of this section, any ",
+   "title": "",
+   "from_status": "live",
+   "target": "s34.ss(4A).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 34 exists but has no (4A)(d)",
+   "lean": "Invalid field `ss(4A)`: The environment does not contain `UKLaw.Provision.«ss(4A)»`, so it is not possible to project the field `ss(4A)` from an expression\n  s34\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 133(3)(c)",
+   "from_uri": "ukpga/1988/50/section/133/3/c",
+   "phrase": "subsection (4A)(a) to (c) and (d) of section 34",
+   "snippet": "in the application of subsection (4A)(a) to (c) and (d) of section 34 or section 43 to any consent required by virtue of this section, any ",
+   "title": "",
+   "from_status": "live",
+   "target": "s34.ss(4A).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s118` has been deprecated: s. 118 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/50/section/118)",
+   "hint": "s. 118: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/50/section/118",
+   "context": "stale",
+   "from": "s. 141(5)",
+   "from_uri": "ukpga/1988/50/section/141/5",
+   "phrase": "sections 118, 128, 132, 134, 135 and 137",
+   "snippet": "Parts I, III and IV of this Act and this Part, except sections 118, 128, 132, 134, 135 and 137 onwards, extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s118"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s137` has been deprecated: s. 137 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/50/section/137)",
+   "hint": "s. 137: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/50/section/137",
+   "context": "stale",
+   "from": "s. 141(5)",
+   "from_uri": "ukpga/1988/50/section/141/5",
+   "phrase": "sections 118, 128, 132, 134, 135 and 137",
+   "snippet": "Parts I, III and IV of this Act and this Part, except sections 118, 128, 132, 134, 135 and 137 onwards, extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s137"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “Subsection (1)”, but the provision with that number is Sch. 1 para. 8(1)",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 8(1A)",
+   "from_uri": "ukpga/1988/50/schedule/1/paragraph/8/1A",
+   "phrase": "Subsection (1)",
+   "snippet": "Subsection (1) is subject to sub-paragraphs (2B) to (2D) and (5) to (7).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s20B.«ss(2)»` has been deprecated: s. 20B(2) — repealed (https://www.legislation.gov.uk/ukpga/1988/50/section/20B/2)",
+   "hint": "s. 20B(2): repealed",
+   "target_uri": "ukpga/1988/50/section/20B/2",
+   "context": "stale",
+   "from": "Sch. 2A para. 5A",
+   "from_uri": "ukpga/1988/50/schedule/2A/paragraph/5A",
+   "phrase": "section 20B(2) or (4)",
+   "snippet": " tenancy which ceases to be an assured shorthold tenancy by virtue of section 20B(2) or (4).",
+   "title": "Assured Tenancies: Non-Shortholds",
+   "from_status": "live",
+   "target": "s20B.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_50.s20B.«ss(4)»` has been deprecated: s. 20B(4) — repealed (https://www.legislation.gov.uk/ukpga/1988/50/section/20B/4)",
+   "hint": "s. 20B(4): repealed",
+   "target_uri": "ukpga/1988/50/section/20B/4",
+   "context": "stale",
+   "from": "Sch. 2A para. 5A",
+   "from_uri": "ukpga/1988/50/schedule/2A/paragraph/5A",
+   "phrase": "section 20B(2) or (4)",
+   "snippet": " tenancy which ceases to be an assured shorthold tenancy by virtue of section 20B(2) or (4).",
+   "title": "Assured Tenancies: Non-Shortholds",
+   "from_status": "live",
+   "target": "s20B.ss(4)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 8 para. 4 exists but has no (4)",
+   "lean": "Invalid field `sp(4)`: The environment does not contain `UKLaw.Provision.«sp(4)»`, so it is not possible to project the field `sp(4)` from an expression\n  p4\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 8 para. 9(1)(b)",
+   "from_uri": "ukpga/1988/50/schedule/8/paragraph/9/1/b",
+   "phrase": "paragraph 4(4)",
+   "snippet": "of the sums issued to him under paragraph 4(4) above and the sums received by him under paragraph 4(5) above and of ",
+   "title": "",
+   "from_status": "live",
+   "target": "p4.sp(4)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (3) and (6)”, but the provision with that number is Sch. 10 para. 6(3)",
+   "lean": "Unknown identifier `«p(3)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 6(7)",
+   "from_uri": "ukpga/1988/50/schedule/10/paragraph/6/7",
+   "phrase": "paragraphs (3) and (6)",
+   "snippet": "rovision shall be made by any regulations made for the purposes ofsub-paragraphs (3) and (6) above—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (3) and (6)”, but the provision with that number is Sch. 10 para. 6(6)",
+   "lean": "Unknown identifier `«p(6)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 6(7)",
+   "from_uri": "ukpga/1988/50/schedule/10/paragraph/6/7",
+   "phrase": "paragraphs (3) and (6)",
+   "snippet": "rovision shall be made by any regulations made for the purposes ofsub-paragraphs (3) and (6) above—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(3)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 16(1)(b)",
+   "from_uri": "ukpga/1988/50/schedule/10/paragraph/16/1/b",
+   "phrase": "sub-paragraph (3)",
+   "snippet": "the housing action trust, in a case falling within sub-paragraph (3),",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 13(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 14(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 14(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 39(9)",
+   "detail": "repealed/- and live/E"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 39(9)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 39(9)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 39(9)(c)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

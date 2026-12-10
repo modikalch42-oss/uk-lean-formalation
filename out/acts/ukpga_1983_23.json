@@ -1,0 +1,73 @@
+{
+ "act": "ukpga/1983/23",
+ "title": "Water Act 1983",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 147,
+  "refs": 57,
+  "skipped_provisions": 27,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 139
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_23.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/23/section/2)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/23/section/2",
+   "context": "stale",
+   "from": "s. 11(4)(a)",
+   "from_uri": "ukpga/1983/23/section/11/4/a",
+   "phrase": "sections 2 to 6",
+   "snippet": "sections 2 to 6;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6`",
+   "confidence": "high",
+   "from": "s. 11(4)(a)",
+   "from_uri": "ukpga/1983/23/section/11/4/a",
+   "phrase": "sections 2 to 6",
+   "snippet": "sections 2 to 6;",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 exists but has no para. 39",
+   "lean": "Invalid field `p39`: The environment does not contain `UKLaw.Provision.p39`, so it is not possible to project the field `p39` from an expression\n  sch3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(1)",
+   "from_uri": "ukpga/1983/23/schedule/2/paragraph/2/1",
+   "phrase": "paragraphs 39 to 39G of Schedule 3",
+   "snippet": "at interval being treated for the purposes of those paragraphs and of paragraphs 39 to 39G of Schedule 3 as an accounting year in relation to the Council.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p39"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 exists but has no para. 39G",
+   "lean": "Invalid field `p39G`: The environment does not contain `UKLaw.Provision.p39G`, so it is not possible to project the field `p39G` from an expression\n  sch3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(1)",
+   "from_uri": "ukpga/1983/23/schedule/2/paragraph/2/1",
+   "phrase": "paragraphs 39 to 39G of Schedule 3",
+   "snippet": "at interval being treated for the purposes of those paragraphs and of paragraphs 39 to 39G of Schedule 3 as an accounting year in relation to the Council.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p39G"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

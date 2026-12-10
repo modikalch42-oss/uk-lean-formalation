@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/5/81",
+ "title": "An Act for cleansing and lighting the Streets, Lanes and Passages, within the Towns of Manchester and Salford, in the County Palatine of Lancaster; and for providing Fire Engines and Fire Men; and for preventing Annoyances within the said Towns.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

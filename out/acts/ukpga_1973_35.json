@@ -1,0 +1,56 @@
+{
+ "act": "ukpga/1973/35",
+ "title": "Employment Agencies Act 1973",
+ "valid": "2026-10-05",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 153,
+  "refs": 29,
+  "skipped_provisions": 11,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 137
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1973/35/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1973_35.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1973/35/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1973_35.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_35.s13.«ss(7)».«p(b)»` has been deprecated: s. 13(7)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/35/section/13/7/b/england+wales)",
+   "hint": "s. 13(7)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/35/section/13/7/b/england+wales",
+   "context": "stale",
+   "from": "s. 13(7)",
+   "from_uri": "ukpga/1973/35/section/13/7/england+wales",
+   "phrase": "paragraph (b)",
+   "snippet": "This Act does not apply to—Provided that paragraph (b) of this subsection shall not be taken as exempting from the provision",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

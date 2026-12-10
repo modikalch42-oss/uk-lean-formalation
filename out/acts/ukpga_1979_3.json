@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/3",
+ "title": "Customs and Excise Duties (General Reliefs) Act 1979",
+ "valid": "2024-02-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 196,
+  "refs": 17,
+  "skipped_provisions": 19,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 164
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

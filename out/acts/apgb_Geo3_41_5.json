@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/41/5",
+ "title": "An Act for continuing, until the Expiration of Fourty Days after the Commencement of the First Session of Parliament that shall be begun and holden after the First Day of September One thousand eight hundred and one, several Laws relating to the prohibiting the Exportation, and permitting the Importation, of Corn and other Articles of Provision, without Payment of Duty; to the allowing the Use of Sugar in the brewing of Beer; to the reducing the Duties upon Spirits distilled from Melasses and Sugar; and to the prohibiting the making of Low Wines or Spirits from Wheat, and certain other Articles, in that Part of Great Britain called Scotland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

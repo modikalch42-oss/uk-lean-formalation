@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1966/28",
+ "title": "Docks and Harbours Act 1966",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 106,
+  "refs": 9,
+  "skipped_provisions": 25,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 96
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

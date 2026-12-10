@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/36-37/37",
+ "title": "Fairs Act 1873",
+ "valid": "2005-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 7,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

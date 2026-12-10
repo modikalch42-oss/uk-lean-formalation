@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1974/48",
+ "title": "Railways Act 1974",
+ "valid": "1994-07-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 9,
+  "skipped_provisions": 1,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_48.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/48/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/48/section/3",
+   "context": "stale",
+   "from": "s. 10(3)",
+   "from_uri": "ukpga/1974/48/section/10/3",
+   "phrase": "sections 3 and 8",
+   "snippet": "This Act, except sections 3 and 8, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_48.s8` has been deprecated: s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/48/section/8)",
+   "hint": "s. 8: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/48/section/8",
+   "context": "stale",
+   "from": "s. 10(3)",
+   "from_uri": "ukpga/1974/48/section/10/3",
+   "phrase": "sections 3 and 8",
+   "snippet": "This Act, except sections 3 and 8, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_48.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/48/section/2)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/48/section/2",
+   "context": "commencement",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/1974/48/section/10/4",
+   "phrase": "Sections 1, 2 and 3(7)",
+   "snippet": "Sections 1, 2 and 3(7) above shall come into force on 1st January 1975.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_48.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/48/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/48/section/3",
+   "context": "commencement",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/1974/48/section/10/4",
+   "phrase": "Sections 1, 2 and 3(7)",
+   "snippet": "Sections 1, 2 and 3(7) above shall come into force on 1st January 1975.",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

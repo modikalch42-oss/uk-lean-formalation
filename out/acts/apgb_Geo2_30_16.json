@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/16",
+ "title": "An Act to extend the Liberty granted by an Act of the twenty third Year of the Reign of His present Majesty, of importing Bar Iron from His Majesty's Colonies in America, into the Port of London, to the rest of the Ports of Great Britain; and for repealing certain Clauses in the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

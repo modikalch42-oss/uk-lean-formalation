@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/41-42/28",
+ "title": "Entail Amendment (Scotland) Act 1878",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

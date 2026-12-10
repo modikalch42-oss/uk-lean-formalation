@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Eliz2/4-5/44",
+ "title": "Magistrates’ Courts (Appeals From Binding Over Orders) Act 1956",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/Eliz2/4-5/44/section/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Right of appeal to quarter sessions."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

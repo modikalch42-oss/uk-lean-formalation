@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Will4/3-4/26",
+ "title": "An Act to repeal so much of an Act passed in the Parliament of Ireland in the Thirty-fourth Year of His Majesty King George the Third as imposes Fines on the Masters of Vessels lying in the River Liffey for having Fires on board.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

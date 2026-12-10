@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/61",
+ "title": "An Act for discharging the Inhabitants of the Town of Manchester, in the County Palatine of Lancaster, from the Custom of grinding their Corn and Grain, except Malt, at certain Water Corn Mills in the said Town, called The School Mills; and for making a proper Recompence to the Feoffees of such Mills.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

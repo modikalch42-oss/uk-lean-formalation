@@ -1,0 +1,313 @@
+{
+ "act": "ukpga/2007/27",
+ "title": "Serious Crime Act 2007",
+ "valid": "2026-09-30",
+ "unapplied_effects": 182,
+ "stats": {
+  "provisions": 3558,
+  "refs": 564,
+  "skipped_provisions": 1214,
+  "relative_refs": 166,
+  "adjusted_levels": 0,
+  "live_provisions": 3468
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s8.«ss(1)».«p(a)».«sp(iii)»` has been deprecated: s. 8(1)(a)(iii) — repealed (https://www.legislation.gov.uk/ukpga/2007/27/section/8/1/a/iii)",
+   "hint": "s. 8(1)(a)(iii): repealed",
+   "target_uri": "ukpga/2007/27/section/8/1/a/iii",
+   "context": "stale",
+   "from": "s. 8(1)(b)",
+   "from_uri": "ukpga/2007/27/section/8/1/b",
+   "phrase": "paragraph (a)(iii) to (vii)",
+   "snippet": "in the case of an application by a person listed in paragraph (a)(iii) to (vii), only if the person has consulted the Director of Public Prosecutions",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(iii)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 19A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s19A`",
+   "confidence": "high",
+   "from": "s. 8(2)(b)(i)",
+   "from_uri": "ukpga/2007/27/section/8/2/b/in1",
+   "phrase": "section 19 or 19A",
+   "snippet": "it is an application for an order under section 19 or 19A that is terrorism-related (see section 8A), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s19A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s8.«ss(1)».«p(a)»` has been deprecated: s. 8(1)(a) — repealed (https://www.legislation.gov.uk/ukpga/2007/27/section/8/1/a)",
+   "hint": "s. 8(1)(a): repealed",
+   "target_uri": "ukpga/2007/27/section/8/1/a",
+   "context": "stale",
+   "from": "s. 15A(2)(a)",
+   "from_uri": "ukpga/2007/27/section/15A/2/a",
+   "phrase": "section 8(1)(a)",
+   "snippet": "must specify a person listed in section 8(1)(a) as the person to whom a notification under Schedule 1A is to be given",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(1).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s8.«ss(1)».«p(a)».«sp(iii)»` has been deprecated: s. 8(1)(a)(iii) — repealed (https://www.legislation.gov.uk/ukpga/2007/27/section/8/1/a/iii)",
+   "hint": "s. 8(1)(a)(iii): repealed",
+   "target_uri": "ukpga/2007/27/section/8/1/a/iii",
+   "context": "stale",
+   "from": "s. 27(1A)",
+   "from_uri": "ukpga/2007/27/section/27/1A",
+   "phrase": "section 8(1)(a)(iii) to (vii)",
+   "snippet": "A person mentioned in section 8(1)(a)(iii) to (vii) may present a petition to the court for the winding up of a company, ",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(1).p(a).sp(iii)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5`",
+   "confidence": "low",
+   "from": "s. 74(2)(e)",
+   "from_uri": "ukpga/2007/27/section/74/2/e",
+   "phrase": "Part 5",
+   "snippet": "Part 5 (transfer of accreditation and training functions to National Policin",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt7`",
+   "confidence": "low",
+   "from": "s. 74(2)(g)",
+   "from_uri": "ukpga/2007/27/section/74/2/g",
+   "phrase": "Part 7",
+   "snippet": "Part 7 (amendments to other enactments).",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s78` has been deprecated: s. 78 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/78)",
+   "hint": "s. 78: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/78",
+   "context": "stale",
+   "from": "s. 93(1)(a)",
+   "from_uri": "ukpga/2007/27/section/93/1/a",
+   "phrase": "section 78(1) and (2)",
+   "snippet": "section 78(1) and (2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s78.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s78` has been deprecated: s. 78 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/78)",
+   "hint": "s. 78: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/78",
+   "context": "stale",
+   "from": "s. 93(1)(a)",
+   "from_uri": "ukpga/2007/27/section/93/1/a",
+   "phrase": "section 78(1) and (2)",
+   "snippet": "section 78(1) and (2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s78.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.sch7.pt1` has been deprecated: Sch. 7 Pt. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/2007/27/schedule/7/part/1)",
+   "hint": "Sch. 7 Pt. 1: marked as repealed",
+   "target_uri": "ukpga/2007/27/schedule/7/part/1",
+   "context": "stale",
+   "from": "s. 93(1)(d)",
+   "from_uri": "ukpga/2007/27/section/93/1/d",
+   "phrase": "Parts 1 and 2 of Schedule 7",
+   "snippet": "Parts 1 and 2 of Schedule 7 and section 73 so far as relating to those Parts.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s68.«ss(5)»` has been deprecated: s. 68(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/68/5)",
+   "hint": "s. 68(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/68/5",
+   "context": "stale",
+   "from": "s. 93(3)(a)",
+   "from_uri": "ukpga/2007/27/section/93/3/a",
+   "phrase": "section 68(5) and (6)",
+   "snippet": "section 68(5) and (6);",
+   "title": "",
+   "from_status": "live",
+   "target": "s68.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s68.«ss(6)»` has been deprecated: s. 68(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/68/6)",
+   "hint": "s. 68(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/68/6",
+   "context": "stale",
+   "from": "s. 93(3)(a)",
+   "from_uri": "ukpga/2007/27/section/93/3/a",
+   "phrase": "section 68(5) and (6)",
+   "snippet": "section 68(5) and (6);",
+   "title": "",
+   "from_status": "live",
+   "target": "s68.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s69.«ss(3)»` has been deprecated: s. 69(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/69/3)",
+   "hint": "s. 69(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/69/3",
+   "context": "stale",
+   "from": "s. 93(3)(b)",
+   "from_uri": "ukpga/2007/27/section/93/3/b",
+   "phrase": "section 69(3)",
+   "snippet": "section 69(3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s69.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s71.«ss(4)»` has been deprecated: s. 71(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/71/4)",
+   "hint": "s. 71(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/71/4",
+   "context": "stale",
+   "from": "s. 93(3)(c)",
+   "from_uri": "ukpga/2007/27/section/93/3/c",
+   "phrase": "section 71(4)",
+   "snippet": "section 71(4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s71.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s78` has been deprecated: s. 78 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/78)",
+   "hint": "s. 78: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/78",
+   "context": "stale",
+   "from": "s. 93(4)(a)",
+   "from_uri": "ukpga/2007/27/section/93/4/a",
+   "phrase": "section 78(3) and (4)",
+   "snippet": "section 78(3) and (4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s78.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_27.s78` has been deprecated: s. 78 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/27/section/78)",
+   "hint": "s. 78: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/27/section/78",
+   "context": "stale",
+   "from": "s. 93(4)(a)",
+   "from_uri": "ukpga/2007/27/section/93/4/a",
+   "phrase": "section 78(3) and (4)",
+   "snippet": "section 78(3) and (4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s78.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(a)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(a)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(a)(iii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(a)(iv)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(2)(b)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(2)(b)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(3)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 8(3)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 27(1A)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 27(1A)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

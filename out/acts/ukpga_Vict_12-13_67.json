@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/12-13/67",
+ "title": "Sequestration Act 1849",
+ "valid": "2014-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 2
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

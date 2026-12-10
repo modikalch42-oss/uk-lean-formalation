@@ -1,0 +1,39 @@
+{
+ "act": "aep/WillandMar/4/15",
+ "title": "Taxation (No. 3) Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. III",
+   "from_uri": "aep/WillandMar/4/15/section/IIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_WillandMar_4_15.sIII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. III",
+   "uri": "aep/WillandMar/4/15/section/IIIn1/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Duties upon East India Goods, &c. 2 W. &M. Sess. 2. c. 4. and the said Act continued till 10th Nov. 1697."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

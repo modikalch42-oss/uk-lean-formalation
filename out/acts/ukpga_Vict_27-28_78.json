@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/27-28/78",
+ "title": "Bank Notes (Ireland) Act 1864",
+ "valid": "2012-05-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

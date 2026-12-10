@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/75",
+ "title": "An Act to render more effectual an Act passed in the last Session of Parliament, for rebuilding the Parish Church of Allhallows on the Wall, in the City of London; and for rebuilding the House belonging to the Rector of the said Parish; and for purchasing several Pieces of Ground and Tenements thereon, to render the Passages to and from the said Church and House more commodious.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1986/66",
+ "title": "National Health Service (Amendment) Act 1986",
+ "valid": "2007-03-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 66,
+  "refs": 10,
+  "skipped_provisions": 6,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 1(5)",
+   "from_uri": "ukpga/1986/66/section/1/5",
+   "phrase": "paragraph (b)",
+   "snippet": "containing regulations made in the exercise of the power conferred by paragraph (b) shall not be made unless a draft of the instrument has been laid befo",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

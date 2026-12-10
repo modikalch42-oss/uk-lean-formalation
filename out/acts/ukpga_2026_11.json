@@ -1,0 +1,118 @@
+{
+ "act": "ukpga/2026/11",
+ "title": "Finance Act 2026",
+ "valid": "2026-11-18",
+ "unapplied_effects": 81,
+ "stats": {
+  "provisions": 5693,
+  "refs": 942,
+  "skipped_provisions": 2525,
+  "relative_refs": 366,
+  "adjusted_levels": 0,
+  "live_provisions": 5693
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 25",
+   "uri": "ukpga/2026/11/section/25",
+   "detail": "7 opening bracket(s) “(” never closed",
+   "title": "Loan charge settlement scheme"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 26",
+   "uri": "ukpga/2026/11/section/26",
+   "detail": "5 opening bracket(s) “(” never closed",
+   "title": "Loan charge settlement scheme: inheritance tax"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 27",
+   "uri": "ukpga/2026/11/section/27",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Loan charge settlement scheme: supplementary"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 50",
+   "uri": "ukpga/2026/11/section/50",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Pillar two"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 118",
+   "uri": "ukpga/2026/11/section/118",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Excise duty point and payment"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 178",
+   "uri": "ukpga/2026/11/section/178",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Anti-avoidance enactments"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 203",
+   "uri": "ukpga/2026/11/section/203",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Assessment etc of penalties: application of Schedule 36 to FA 2008"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 209",
+   "uri": "ukpga/2026/11/section/209",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Declaration in relation to privileged material"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 212",
+   "uri": "ukpga/2026/11/section/212",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Publication following an incorrect declaration"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 219",
+   "uri": "ukpga/2026/11/section/219",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commencement"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 228",
+   "uri": "ukpga/2026/11/section/228",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Registration conditions: interpretation"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 276",
+   "uri": "ukpga/2026/11/section/276",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "International cryptoasset reporting framework: connected matters"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 8 para. 32",
+   "uri": "ukpga/2026/11/schedule/8/paragraph/32",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Qualifying undertaxed profits tax"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 8 para. 53",
+   "uri": "ukpga/2026/11/schedule/8/paragraph/53",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Commencement"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

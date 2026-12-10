@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/118",
+ "title": "An Act for defraying the Charge of the Pay of the Militia of Ireland, until the Twenty-fifth Day of March One thousand eight hundred and three; and for holding Courts Martial on Serjeant Majors, Serjeants, Corporals, and Drummers, for Offences committed during the Time such Militia shall not be embodied.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

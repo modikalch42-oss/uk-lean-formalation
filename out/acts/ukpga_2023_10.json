@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/10",
+ "title": "UK Infrastructure Bank Act 2023",
+ "valid": "2023-05-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 99,
+  "refs": 10,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 99
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

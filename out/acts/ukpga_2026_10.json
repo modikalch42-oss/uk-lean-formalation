@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/10",
+ "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2026",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/70",
+ "title": "An Act for amending an Act passed in the thirtieth Year of the Reign of His present Majesty, intituled, An Act for taking down the Church and Tower belonging to the Parish of Saint John at Hackney in the County of Middlesex; and for building another Church and Tower for the Use of the said Parish; and for making an additional Cemetery or Church Yard; and for raising a further Sum of Money for completing the said Church, and other Works.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

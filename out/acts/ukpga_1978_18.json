@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1978/18",
+ "title": "Export Guarantees and Overseas Investment Act 1978 (repealed 23.10.1991)",
+ "valid": "1991-10-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1983/9",
+ "title": "Currency Act 1983",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 44,
+  "refs": 6,
+  "skipped_provisions": 25,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

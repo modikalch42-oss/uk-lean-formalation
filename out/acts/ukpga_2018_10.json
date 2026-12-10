@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2018/10",
+ "title": "Financial Guidance and Claims Act 2018",
+ "valid": "2026-09-30",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 991,
+  "refs": 163,
+  "skipped_provisions": 213,
+  "relative_refs": 70,
+  "adjusted_levels": 0,
+  "live_provisions": 991
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

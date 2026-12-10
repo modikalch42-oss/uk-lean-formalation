@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/6-7/2",
+ "title": "An Act to discontinue certain Actions under the Provisions of an Act of the Second Year of King William the Fourth, for regulating the Vend and Delivery of Coals in the Cities of London and Westminster, and in certain Parts of the adjacent Counties.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

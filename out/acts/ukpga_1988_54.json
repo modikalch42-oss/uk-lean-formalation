@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1988/54",
+ "title": "Road Traffic (Consequential Provisions) Act 1988",
+ "valid": "2010-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 331,
+  "refs": 3,
+  "skipped_provisions": 235,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 277
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

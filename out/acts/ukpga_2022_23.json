@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/2022/23",
+ "title": "Subsidy Control Act 2022",
+ "valid": "2024-01-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1271,
+  "refs": 422,
+  "skipped_provisions": 84,
+  "relative_refs": 216,
+  "adjusted_levels": 0,
+  "live_provisions": 1271
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(2)(a)",
+   "from_uri": "ukpga/2022/23/section/1/2/a",
+   "phrase": "Chapter 1",
+   "snippet": "Chapter 1 imposes duties to apply the subsidy control principles and energy and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(2)(b)",
+   "from_uri": "ukpga/2022/23/section/1/2/b",
+   "phrase": "Chapter 2",
+   "snippet": "Chapter 2 imposes prohibitions and other requirements;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 3",
+   "lean": "Invalid field `ch3`: The environment does not contain `UKLaw.Provision.ch3`, so it is not possible to project the field `ch3` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(2)(c)",
+   "from_uri": "ukpga/2022/23/section/1/2/c",
+   "phrase": "Chapter 3",
+   "snippet": "Chapter 3 provides for transparency requirements.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch3"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(3)(a)",
+   "from_uri": "ukpga/2022/23/section/1/3/a",
+   "phrase": "Chapter 2",
+   "snippet": "Chapter 2 contains exemptions relating to small amounts of assistance;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 3",
+   "lean": "Invalid field `ch3`: The environment does not contain `UKLaw.Provision.ch3`, so it is not possible to project the field `ch3` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(3)(b)",
+   "from_uri": "ukpga/2022/23/section/1/3/b",
+   "phrase": "Chapter 3",
+   "snippet": "Chapter 3 contains exemptions for natural disasters and other exceptional circu",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch3"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 4",
+   "lean": "Invalid field `ch4`: The environment does not contain `UKLaw.Provision.ch4`, so it is not possible to project the field `ch4` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(3)(c)",
+   "from_uri": "ukpga/2022/23/section/1/3/c",
+   "phrase": "Chapter 4",
+   "snippet": "Chapter 4 contains other miscellaneous exemptions.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

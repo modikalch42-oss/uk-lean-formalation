@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/54",
+ "title": "An Act for putting the Road from Clarges Street to Hyde Park Corner, and from the South End of Park Lane, to the North Side of Hertford Street, in the Parish of Saint George Hanover Square, in the County of Middlesex, now under the Direction of the Acts for repairing the Roads in the Parishes of Kensington, Chelsea, Fulham and Saint George Hanover Square, in the County of Middlesex, under the Management of the Commissioners for paving, cleansing and lighting, the Squares, Streets, Lanes and other Places in Westminster.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

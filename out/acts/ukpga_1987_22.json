@@ -1,0 +1,40 @@
+{
+ "act": "ukpga/1987/22",
+ "title": "Banking Act 1987 (repealed)",
+ "valid": "2001-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1667,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 84(11)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)(c)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

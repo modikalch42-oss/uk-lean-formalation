@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1970/30",
+ "title": "Conservation of Seals Act 1970",
+ "valid": "2021-03-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 97,
+  "refs": 8,
+  "skipped_provisions": 3,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 10(6)",
+   "from_uri": "ukpga/1970/30/section/10/6n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_30.s10.«ss(6)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

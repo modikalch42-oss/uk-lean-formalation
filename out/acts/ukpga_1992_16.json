@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1992/16",
+ "title": "Nurses, Midwives and Health Visitors Act 1992 (repealed 19.6.1997)",
+ "valid": "1997-06-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 89,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

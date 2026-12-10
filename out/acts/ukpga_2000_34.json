@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/34",
+ "title": "Race Relations (Amendment) Act 2000",
+ "valid": "2011-04-04",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 63,
+  "refs": 0,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

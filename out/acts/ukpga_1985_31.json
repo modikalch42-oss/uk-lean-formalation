@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1985/31",
+ "title": "Wildlife and Countryside (Amendment) Act 1985",
+ "valid": "2001-01-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 7,
+  "skipped_provisions": 16,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 2(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 2(11)",
+   "from_uri": "ukpga/1985/31/section/2/11",
+   "phrase": "subsection (1)(b)",
+   "snippet": "encement of this Act, whether the land in question was notified under subsection (1)(b) before or after that commencement.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 3(1) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1985/31/section/3/2",
+   "phrase": "subsection (1)(a)",
+   "snippet": "In subsection (1)(a)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

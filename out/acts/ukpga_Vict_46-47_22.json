@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/46-47/22",
+ "title": "Sea Fisheries Act 1883 (repealed 19.11.1998)",
+ "valid": "1998-11-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 81,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

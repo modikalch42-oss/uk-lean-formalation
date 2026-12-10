@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/45",
+ "title": "Parliamentary and other Pensions Act 1987",
+ "valid": "2013-04-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 105,
+  "refs": 4,
+  "skipped_provisions": 45,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

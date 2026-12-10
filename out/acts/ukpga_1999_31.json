@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1999/31",
+ "title": "Contracts (Rights of Third Parties) Act 1999",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 104,
+  "refs": 35,
+  "skipped_provisions": 5,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 103
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 6(2A)",
+   "from_uri": "ukpga/1999/31/section/6/2A",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1999_31.s6.«ss(2A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

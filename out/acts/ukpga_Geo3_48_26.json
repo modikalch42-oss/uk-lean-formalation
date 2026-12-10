@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/26",
+ "title": "An Act for granting to His Majesty, until the End of the next Session of Parliament, Duties of Customs on the Goods, Wares, and Merchandize therein enumerated, in furtherance of the Provisions of certain Orders in Council.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/21",
+ "title": "Victims and Prisoners Act 2024",
+ "valid": "2026-09-15",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 1185,
+  "refs": 204,
+  "skipped_provisions": 332,
+  "relative_refs": 105,
+  "adjusted_levels": 0,
+  "live_provisions": 1184
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

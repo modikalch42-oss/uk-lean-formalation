@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/23",
+ "title": "Access to Neighbouring Land Act 1992",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 26,
+  "skipped_provisions": 2,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 121
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

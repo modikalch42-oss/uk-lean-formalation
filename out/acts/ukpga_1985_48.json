@@ -1,0 +1,227 @@
+{
+ "act": "ukpga/1985/48",
+ "title": "Food and Environment Protection Act 1985",
+ "valid": "2018-05-24",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 698,
+  "refs": 122,
+  "skipped_provisions": 30,
+  "relative_refs": 60,
+  "adjusted_levels": 0,
+  "live_provisions": 666
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 2]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 3]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 4]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 5]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 6]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li6` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 7]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li7` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 8]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li8` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1)(b)",
+   "from_uri": "ukpga/1985/48/section/24/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1)(a)",
+   "from_uri": "ukpga/1985/48/section/24/1/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1)(b)",
+   "from_uri": "ukpga/1985/48/section/24/1/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 9]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li9` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 10]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li10` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 24(1) [list item 14]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.s24.«ss(1)».li14` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 4 Pt. 1",
+   "from_uri": "ukpga/1985/48/schedule/4/part/I",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_48.sch4.pt1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(1)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 4(3)",
+   "from_uri": "ukpga/1985/48/schedule/2/paragraph/4/3",
+   "phrase": "sub-paragraph (1)",
+   "snippet": "Nothing in sub-paragraph (2) affects the powers conferred by sub-paragraph (1).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 2",
+   "uri": "ukpga/1985/48/section/2",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Powers of Ministers when emergency order has been made."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 24(1)(a)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 24(1) [list item 11]",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 24(1) [list item 12]",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 24(1) [list item 13]",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

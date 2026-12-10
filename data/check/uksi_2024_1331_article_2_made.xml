@@ -1,0 +1,59 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/uksi/2024/1331/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/1331" NumberOfProvisions="10" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/uksi/2024/1331/article/2/made</dc:identifier><dc:title>The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2024-12-16</dc:modified><dc:subject scheme="SIheading">CRIMINAL LAW, ENGLAND AND WALES</dc:subject>
+					<dc:description>This Order amends section 246 of the Criminal Justice Act 2003 (“the 2003 Act”) and the Criminal Justice Act 2003 (Requisite and Minimum Custodial Periods) Order 2024 (“the 2024 Order”).</dc:description>
+					<atom:link rel="self" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/uksi/2024/1331/resources" title="More Resources"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/impacts" href="http://www.legislation.gov.uk/uksi/2024/1331/impacts" title="Impact Assessments"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum" href="http://www.legislation.gov.uk/uksi/2024/1331/memorandum" title="Explanatory Memorandum"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/memorandum/toc" href="http://www.legislation.gov.uk/uksi/2024/1331/memorandum/contents" title="Explanatory Memorandum Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/uksi/2024/1331/made" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/uksi/2024/1331/introduction/made" title="introduction"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/signature" href="http://www.legislation.gov.uk/uksi/2024/1331/signature/made" title="signature"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/note" href="http://www.legislation.gov.uk/uksi/2024/1331/note/made" title="note"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/uksi/2024/1331/body/made" title="body"/>
+					
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/uksi/2024/1331/contents/made" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2/2025-06-03" title="2025-06-03"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/uksi/2024/1331/article/2" title="current"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/supersedes" href="http://www.legislation.gov.uk/id/ukdsi/2024/9780348265729" title="The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024"/>
+					<atom:link rel="up" href="http://www.legislation.gov.uk/uksi/2024/1331/made" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/uksi/2024/1331/article/1/made" title="Provision; Article 1"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/uksi/2024/1331/article/1/made" title="Provision; Article 1"/><atom:link rel="next" href="http://www.legislation.gov.uk/uksi/2024/1331/article/3/made" title="Provision; Article 3"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/uksi/2024/1331/article/3/made" title="Provision; Article 3"/>
+					<ukm:SecondaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="secondary"/>
+<ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/>
+<ukm:DocumentStatus Value="final"/>
+<ukm:DocumentMinorType Value="order"/>
+</ukm:DocumentClassification><ukm:Year Value="2024"/><ukm:Number Value="1331"/><ukm:Made Date="2024-12-12"/><ukm:ISBN Value="9780348267235"/><ukm:UnappliedEffects><ukm:UnappliedEffect AffectingProvisions="s. 26(6)(f)" AffectingClass="UnitedKingdomPublicGeneralAct" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" Row="9" AffectedYear="2024" AffectedNumber="1331" AffectedProvisions="art. 2" Modified="2026-09-07T11:06:26Z" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2026/2" Type="omitted" AffectedClass="UnitedKingdomStatutoryInstrument" RequiresApplied="true" AffectingYear="2026" AffectedURI="http://www.legislation.gov.uk/id/uksi/2024/1331" EffectId="key-37a5f4cae8f1dcf3cae2488dee36af4e" AffectingNumber="2" URI="http://www.legislation.gov.uk/id/effect/key-37a5f4cae8f1dcf3cae2488dee36af4e"><ukm:AffectedTitle>The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="article-2" URI="http://www.legislation.gov.uk/id/uksi/2024/1331/article/2">art. 2</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Sentencing Act 2026</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-26-6-f" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/26/6/f">s. 26(6)(f)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-26-7" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/26/7">s. 26(7)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-49-1" URI="http://www.legislation.gov.uk/id/ukpga/2026/2/section/49/1">s. 49(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect></ukm:UnappliedEffects></ukm:SecondaryMetadata>
+					<ukm:Supersedes URI="http://www.legislation.gov.uk/id/ukdsi/2024/9780348265729"><dc:title>The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024</dc:title><ukm:DocumentMainType Value="UnitedKingdomDraftStatutoryInstrument"/><ukm:Year Value="2024"/><ukm:ISBN Value="9780348265729"/></ukm:Supersedes>
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/uksi/2024/1331/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2024/1331/pdfs/uksiem_20241331_en_001.pdf" Date="2024-12-16" Title="UK Explanatory Memorandum" Size="76070"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:PolicyEqualityStatements><ukm:PolicyEqualityStatement URI="http://www.legislation.gov.uk/uksi/2024/1331/pdfs/uksipes_20241331_en_001.pdf" Date="2024-12-16" Title="Policy Equality Statement" Size="84676"/></ukm:PolicyEqualityStatements><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/uksi/2024/1331/pdfs/uksi_20241331_en.pdf" Date="2024-12-16" Size="45464" Print="true"/></ukm:Alternatives>
+					<ukm:ImpactAssessments>
+									
+									<ukm:ImpactAssessment URI="http://www.legislation.gov.uk/ukia/2024/196/pdfs/ukia_20240196_en.pdf" Date="2024-12-16" Title="The Home Detention Curfew and Requisite and Minimum Custodial Periods (Amendment) Order 2024" Stage="Final" Department="Ministry of Justice" Year="2024" Number="196" Size="94316"/>
+								</ukm:ImpactAssessments>
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="10"/>
+									<ukm:BodyParagraphs Value="10"/>
+									<ukm:ScheduleParagraphs Value="0"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Secondary><Body DocumentURI="http://www.legislation.gov.uk/uksi/2024/1331/body/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/1331/body" NumberOfProvisions="10"><P1group><Title>Amendment to section 246 of the Criminal Justice Act 2003</Title><P1 DocumentURI="http://www.legislation.gov.uk/uksi/2024/1331/article/2/made" IdURI="http://www.legislation.gov.uk/id/uksi/2024/1331/article/2" id="article-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>In section 246(1)(a)<FootnoteRef Ref="f00002"/> of the Criminal Justice Act 2003, for “180” substitute <InlineAmendment>“365”</InlineAmendment>.</Text>
+</P1para>
+</P1></P1group></Body></Secondary><Footnotes><Footnote id="f00002">
+<FootnoteText>
+<Para>
+<Text>Section 246 was amended by paragraph 221 of Schedule 16 to the Armed Forces Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2006/52" id="c00004" Year="2006" Number="52" Class="UnitedKingdomPublicGeneralAct">2006 (c. 52)</Citation>, section 24 of the Criminal Justice and Immigration Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2008/4" id="c00005" Year="2008" Number="4" Class="UnitedKingdomPublicGeneralAct">2008 (c. 4)</Citation>, paragraph 7 of Schedule 1 to the Criminal Justice and Courts Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2015/2" id="c00006" Year="2015" Number="2" Class="UnitedKingdomPublicGeneralAct">2015 (c. 2)</Citation>, paragraph 224 of Schedule 24 to the Sentencing Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2020/17" id="c00007" Year="2020" Number="17" Class="UnitedKingdomPublicGeneralAct">2020 (c. 17)</Citation>, sections 110(9) and 112 of, and paragraph 23 of Schedule 10, paragraph 7 of Schedule 14 and paragraph 5 of Schedule 20, to the LASPO, section 132(5) of the Police, Crime, Sentencing and Courts Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2022/32" id="c00008" Year="2022" Number="32" Class="UnitedKingdomPublicGeneralAct">2022 (c. 32)</Citation>, section 68 of the Victims and Prisoners Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2024/21" id="c00009" Year="2024" Number="21" Class="UnitedKingdomPublicGeneralAct">2024 (c. 21)</Citation> and <Citation URI="http://www.legislation.gov.uk/id/ukpga/2023/390" id="c00010" Year="2023" Number="390" Class="UnitedKingdomPublicGeneralAct">2023/390</Citation>.</Text>
+</Para>
+</FootnoteText>
+</Footnote></Footnotes></Legislation>

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/1-2/7",
+ "title": "An Act to enable the Commissioners of Her Majesty's Woods, Forests, Land Revenues, Works, and Buildings to purchase Ground and Tenements required to complete the Site for the new Houses of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

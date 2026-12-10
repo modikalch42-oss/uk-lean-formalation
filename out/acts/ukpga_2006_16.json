@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2006/16",
+ "title": "Natural Environment and Rural Communities Act 2006",
+ "valid": "2026-06-17",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 2164,
+  "refs": 266,
+  "skipped_provisions": 608,
+  "relative_refs": 112,
+  "adjusted_levels": 0,
+  "live_provisions": 2074
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_16.pt7` has been deprecated: Pt. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/16/part/7)",
+   "hint": "Pt. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/16/part/7",
+   "context": "commencement",
+   "from": "s. 107(5)",
+   "from_uri": "ukpga/2006/16/section/107/5",
+   "phrase": "Part 7",
+   "snippet": "Part 7 (inland waterways) comes into force in accordance with provision made",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 104",
+   "uri": "ukpga/2006/16/section/104",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Power to make further provision"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

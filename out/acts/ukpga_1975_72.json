@@ -1,0 +1,145 @@
+{
+ "act": "ukpga/1975/72",
+ "title": "Children Act 1975",
+ "valid": "2013-06-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 618,
+  "refs": 97,
+  "skipped_provisions": 180,
+  "relative_refs": 52,
+  "adjusted_levels": 0,
+  "live_provisions": 526
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 35(10)",
+   "from_uri": "ukpga/1975/72/part/II/crossheading/custodianship-orders/section/35/10n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_72.s35.«ss(10)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 43(3)",
+   "from_uri": "ukpga/1975/72/part/II/crossheading/custodianship-orders/section/43/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_72.s43.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_72.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/72/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/72/section/1",
+   "context": "stale",
+   "from": "s. 40(3)(a)",
+   "from_uri": "ukpga/1975/72/section/40/3/a",
+   "phrase": "section 1",
+   "snippet": " and understanding and all other matters relevant to the operation of section 1 (principle on which questions relating to custody are to be decided) ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_72.s53` has been deprecated: s. 53 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/72/section/53)",
+   "hint": "s. 53: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/72/section/53",
+   "context": "stale",
+   "from": "s. 51(5)",
+   "from_uri": "ukpga/1975/72/section/51/5",
+   "phrase": "sections 52 and 53",
+   "snippet": "and) Act 1995; and “ residence order ” shall have the same meaning in sections 52 and 53 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_72.s53` has been deprecated: s. 53 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/72/section/53)",
+   "hint": "s. 53: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/72/section/53",
+   "context": "stale",
+   "from": "s. 55(1)",
+   "from_uri": "ukpga/1975/72/section/55/1",
+   "phrase": "sections 50 to 53",
+   "snippet": "In sections 50 to 53“child” means a person under the age of sixteen and “relative” means a",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s14`",
+   "confidence": "high",
+   "from": "s. 60(6)",
+   "from_uri": "ukpga/1975/72/section/60/6",
+   "phrase": "section 14",
+   "snippet": "to consent or refuse to consent to the making of an application under section 14 and the right to agree or refuse to agree to the making of an adoptio",
+   "title": "",
+   "from_status": "live",
+   "target": "s14"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s25`",
+   "confidence": "high",
+   "from": "s. 60(6)",
+   "from_uri": "ukpga/1975/72/section/60/6",
+   "phrase": "section 25",
+   "snippet": " refuse to agree to the making of an adoption order or an order under section 25; and regulations made under section 33(1) of the Children Act 1948 sh",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 68(2)",
+   "from_uri": "ukpga/1975/72/section/68/2",
+   "phrase": "paragraph (b)",
+   "snippet": "In subsection (1) of the said section 32, paragraph (b) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_72.s103` has been deprecated: s. 103 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/72/section/103)",
+   "hint": "s. 103: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/72/section/103",
+   "context": "stale",
+   "from": "s. 106(2)",
+   "from_uri": "ukpga/1975/72/section/106/2",
+   "phrase": "section 103",
+   "snippet": "nstrument containing regulations made by the Secretary of State under section 103 shall be subject to annulment in pursuance of a resolution of either ",
+   "title": "",
+   "from_status": "live",
+   "target": "s103"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 37",
+   "uri": "ukpga/1975/72/section/37",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Custodianship order on application for adoption or guardianship."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

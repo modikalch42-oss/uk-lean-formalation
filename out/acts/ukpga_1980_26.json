@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1980/26",
+ "title": "British Aerospace Act 1980",
+ "valid": "2013-03-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 87,
+  "refs": 18,
+  "skipped_provisions": 7,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 67
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_26.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/26/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/26/section/2",
+   "context": "commencement",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/1980/26/section/1/1",
+   "phrase": "section 2",
+   "snippet": "was entitled or subject immediately before that day shall (subject to section 2 of this Act and to the following provisions of this section) become b",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_26.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/26/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/26/section/3",
+   "context": "historic",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/1980/26/section/4/1",
+   "phrase": "section 3",
+   "snippet": "l value of the shares in the successor company issued in pursuance of section 3 of this Act is less than the aggregate amount of the former Governmen",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_26.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/26/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/26/section/10",
+   "context": "commencement",
+   "from": "s. 4(4)",
+   "from_uri": "ukpga/1980/26/section/4/4",
+   "phrase": "section 10(6)",
+   "snippet": "tatement of accounts prepared by British Aerospace in accordance with section 10(6) of this Act in respect of the last accounting year of British Aerospa",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_26.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/26/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/26/section/2",
+   "context": "stale",
+   "from": "s. 4(6)(b)",
+   "from_uri": "ukpga/1980/26/section/4/6/b",
+   "phrase": "section 2(b) and (c)",
+   "snippet": "the capital amounts mentioned in section 2(b) and (c) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_26.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/26/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/26/section/2",
+   "context": "stale",
+   "from": "s. 4(6)(b)",
+   "from_uri": "ukpga/1980/26/section/4/6/b",
+   "phrase": "section 2(b) and (c)",
+   "snippet": "the capital amounts mentioned in section 2(b) and (c) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

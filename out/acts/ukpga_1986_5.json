@@ -1,0 +1,214 @@
+{
+ "act": "ukpga/1986/5",
+ "title": "Agricultural Holdings Act 1986",
+ "valid": "2026-05-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1729,
+  "refs": 620,
+  "skipped_provisions": 338,
+  "relative_refs": 243,
+  "adjusted_levels": 2,
+  "live_provisions": 1614
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 8 para. 11(3)(a)",
+   "from_uri": "ukpga/1986/5/schedule/8/part/II/paragraph/11/3/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1986_5.sch8.p11.«sp(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 8 para. 11(3)(b)",
+   "from_uri": "ukpga/1986/5/schedule/8/part/II/paragraph/11/3/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1986_5.sch8.p11.«sp(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_5.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/5/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/5/section/58",
+   "context": "stale",
+   "from": "s. 49(1)",
+   "from_uri": "ukpga/1986/5/section/49/1",
+   "phrase": "Sections 50 to 58",
+   "snippet": "Sections 50 to 58 below (except sections 53(11) and 55(7) which are of general applicat",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_5.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/5/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/5/section/58",
+   "context": "stale",
+   "from": "s. 49(3)",
+   "from_uri": "ukpga/1986/5/section/49/3",
+   "phrase": "sections 50 to 58",
+   "snippet": "In this section and sections 50 to 58 below (and in Part I of Schedule 6 to this Act as applied by section ",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_5.sch6.pt1` has been deprecated: Sch. 6 Pt. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1986/5/schedule/6/part/I)",
+   "hint": "Sch. 6 Pt. 1: marked as repealed",
+   "target_uri": "ukpga/1986/5/schedule/6/part/I",
+   "context": "stale",
+   "from": "s. 49(3)",
+   "from_uri": "ukpga/1986/5/section/49/3",
+   "phrase": "Part I of Schedule 6",
+   "snippet": "In this section and sections 50 to 58 below (and in Part I of Schedule 6 to this Act as applied by section 50(4))—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_5.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/5/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/5/section/58",
+   "context": "stale",
+   "from": "s. 50(2)",
+   "from_uri": "ukpga/1986/5/section/50/2",
+   "phrase": "sections 49 to 58",
+   "snippet": "For the purposes of sections 49 to 58 of this Act, “eligible person” means  a close relative of the retirin",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_5.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/5/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/5/section/58",
+   "context": "stale",
+   "from": "s. 59(2)",
+   "from_uri": "ukpga/1986/5/section/59/2",
+   "phrase": "sections 49 to 58",
+   "snippet": "In sections 49 to 58 above ...—have the meanings given by section 49(3) above; and in thos",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 61(5)",
+   "from_uri": "ukpga/1986/5/section/61/5",
+   "phrase": "paragraph (b)",
+   "snippet": "he Tribunal shall if they are satisfied as to the matter mentioned in paragraph (b) but would, if it had been specified in the application, have been sat",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(f)»`",
+   "confidence": "low",
+   "from": "s. 61(5)",
+   "from_uri": "ukpga/1986/5/section/61/5",
+   "phrase": "paragraph (f)",
+   "snippet": "e application, have been satisfied also as to the matter mentioned in paragraph (f) include a statement to that effect in their decision.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(f)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 79(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 79(3)(a)",
+   "from_uri": "ukpga/1986/5/section/79/3/a",
+   "phrase": "subsection (2)(c)",
+   "snippet": "subsection (2)(c) shall not exclude that section from applying to any building erected ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 79(2) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 79(3)(b)",
+   "from_uri": "ukpga/1986/5/section/79/3/b",
+   "phrase": "subsection (2)(d)",
+   "snippet": "subsection (2)(d) shall not exclude that section from applying to any building acquired",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 5(2)",
+   "from_uri": "ukpga/1986/5/schedule/2/paragraph/5/2",
+   "phrase": "paragraph (b) or (c)",
+   "snippet": "ction with respect to, the rent of the new holding as is mentioned in paragraph (b) or (c) takes effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 7(3)",
+   "from_uri": "ukpga/1986/5/schedule/2/paragraph/7/3",
+   "phrase": "paragraph (b) or (c)",
+   "snippet": "respect to, the rent payable under the new tenancy as is mentioned in paragraph (b) or (c) takes effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 12(1A)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «p(b)»\nPossible interpretations:\n  «ss(5)».«p(b)» : Provision\n  \n  «ss(1)».«p(b)» : Provision",
+   "endPos": {
+    "column": 96,
+    "line": 2017
+   },
+   "fileName": "UKLaw/Acts/ukpga_1986_5.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 90,
+    "line": 2017
+   },
+   "severity": "error"
+  }
+ ],
+ "stderr": ""
+}

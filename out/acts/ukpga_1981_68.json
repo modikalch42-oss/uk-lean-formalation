@@ -1,0 +1,66 @@
+{
+ "act": "ukpga/1981/68",
+ "title": "Broadcasting Act 1981",
+ "valid": "1992-01-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 998,
+  "refs": 272,
+  "skipped_provisions": 96,
+  "relative_refs": 161,
+  "adjusted_levels": 0,
+  "live_provisions": 991
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 32(4)(a)",
+   "from_uri": "ukpga/1981/68/section/32/4/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_68.s32.«ss(4)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 32(4)(b)",
+   "from_uri": "ukpga/1981/68/section/32/4/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_68.s32.«ss(4)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 32(4)(c)",
+   "from_uri": "ukpga/1981/68/section/32/4/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_68.s32.«ss(4)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (4)”, but the provision with that number is Sch. 1 para. 1(4)",
+   "lean": "Unknown identifier `«p(4)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1(5)",
+   "from_uri": "ukpga/1981/68/schedule/1/paragraph/1/5",
+   "phrase": "paragraph (4)",
+   "snippet": "siders necessary for the performance by him of his duties under sub-v paragraph (4).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

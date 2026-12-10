@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/23",
+ "title": "An Act for rendering more effectual the Provisions in an Act made in the twelfth and thirteenth Years of the Reign of His late Majesty King William the Third, intituled, An Act for the further Limitation of the Crown, and better securing the Rights and Liberties of the Subject, relating to the Commissions and Salaries of Judges.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

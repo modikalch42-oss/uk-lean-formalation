@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/2015/8",
+ "title": "Pension Schemes Act 2015",
+ "valid": "2022-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 944,
+  "refs": 92,
+  "skipped_provisions": 480,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 926
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 8 exists but has no (3)(b)",
+   "lean": "Invalid field `ss(3)`: The environment does not contain `UKLaw.Provision.«ss(3)»`, so it is not possible to project the field `ss(3)` from an expression\n  s8\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 84(2)(a)",
+   "from_uri": "ukpga/2015/8/section/84/2/a",
+   "phrase": "section 8(3)(b), 9, 10, 11 or 21",
+   "snippet": "the first regulations under section 8(3)(b), 9, 10, 11 or 21,",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(3).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2015_8.s80` has been deprecated: s. 80 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2015/8/section/80)",
+   "hint": "s. 80: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2015/8/section/80",
+   "context": "stale",
+   "from": "s. 89(1)(d)",
+   "from_uri": "ukpga/2015/8/section/89/1/d",
+   "phrase": "section 80",
+   "snippet": "section 80;",
+   "title": "",
+   "from_status": "live",
+   "target": "s80"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

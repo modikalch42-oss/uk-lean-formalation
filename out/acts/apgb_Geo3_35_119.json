@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/119",
+ "title": "An Act to prohibit for a limited time the making of Low Wines or Spirits from Wheat, Barley, Malt or any other Sort of Grain, or from any Meal, Flour or Bran; and for permitting Home-made Spirits, deposited in the Warehouses for Exportation, to be taken out for Home Consumption, on Payment of Duty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

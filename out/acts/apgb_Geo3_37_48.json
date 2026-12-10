@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/48",
+ "title": "An Act for altering, amending and rendering more effectual two Acts, made in the eleventh and fifteenth Years of the Reign of His present Majesty, for the Regulation and Improvement of the Fisheries in the River Tweed, and the Rivers and Streams running into the same, and also within the Mouth or Entrance of the said River.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

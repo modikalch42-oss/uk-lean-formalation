@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/46",
+ "title": "An Act for repairing and widening the High Roads from Hinckley, to Woefull Bridge, and also from Hooash Lane, through Old Lane, and from Swannington to Lee Gutter; and from thence to Melbourn Common, and from Ibstock to Measham, in the Counties of Leicester and Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

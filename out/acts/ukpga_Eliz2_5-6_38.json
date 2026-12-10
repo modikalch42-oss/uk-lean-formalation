@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/5-6/38",
+ "title": "Housing and Town Development (Scotland) Act 1957",
+ "valid": "2003-06-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 126,
+  "refs": 1,
+  "skipped_provisions": 23,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 100
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

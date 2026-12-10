@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/75",
+ "title": "An Act for repairing and widening the Roads from the Town of Stockbridge in the County of Southampton, to the City of Winchester; and from the said City, through Bellmour Lane, to the Top of Steven's Castle Down, near the Town of Bishop's Waltham in the said County; and from the said City of Winchester, through Ottorborne, to Bargate, in the Town and County of the Town of Southampton.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

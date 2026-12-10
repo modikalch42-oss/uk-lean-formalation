@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2014/23",
+ "title": "Care Act 2014",
+ "valid": "2026-07-15",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 2478,
+  "refs": 628,
+  "skipped_provisions": 434,
+  "relative_refs": 290,
+  "adjusted_levels": 0,
+  "live_provisions": 2389
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2014_23.s56` has been deprecated: s. 56 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2014/23/section/56)",
+   "hint": "s. 56: not current at the revised-version date",
+   "target_uri": "ukpga/2014/23/section/56",
+   "context": "historic",
+   "from": "s. 53(6)",
+   "from_uri": "ukpga/2014/23/section/53/6",
+   "phrase": "sections 55 and 56",
+   "snippet": "ady subject to a regulatory regime comparable to that provided for by sections 55 and 56; and regulations made in such circumstances may, for example, make pr",
+   "title": "",
+   "from_status": "live",
+   "target": "s56"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2014_23.s54` has been deprecated: s. 54 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2014/23/section/54)",
+   "hint": "s. 54: not current at the revised-version date",
+   "target_uri": "ukpga/2014/23/section/54",
+   "context": "stale",
+   "from": "s. 56A(2)",
+   "from_uri": "ukpga/2014/23/section/56A/2",
+   "phrase": "sections 54 to 56",
+   "snippet": "rmation held by the Commission in connection with its functions under sections 54 to 56.",
+   "title": "",
+   "from_status": "live",
+   "target": "s54"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_2014_23.s56` has been deprecated: s. 56 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/2014/23/section/56)",
+   "hint": "s. 56: not current at the revised-version date",
+   "target_uri": "ukpga/2014/23/section/56",
+   "context": "stale",
+   "from": "s. 56A(2)",
+   "from_uri": "ukpga/2014/23/section/56A/2",
+   "phrase": "sections 54 to 56",
+   "snippet": "rmation held by the Commission in connection with its functions under sections 54 to 56.",
+   "title": "",
+   "from_status": "live",
+   "target": "s56"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

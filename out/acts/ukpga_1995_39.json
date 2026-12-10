@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1995/39",
+ "title": "Criminal Law (Consolidation) (Scotland) Act 1995",
+ "valid": "2024-08-28",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 712,
+  "refs": 209,
+  "skipped_provisions": 8,
+  "relative_refs": 146,
+  "adjusted_levels": 0,
+  "live_provisions": 634
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1",
+   "from_uri": "ukpga/1995/39/part/7/section/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_39.s1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2",
+   "from_uri": "ukpga/1995/39/part/7/section/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_39.s2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1995_39.s33` has been deprecated: s. 33 — version ended 2003-03-24 (https://www.legislation.gov.uk/ukpga/1995/39/section/33)",
+   "hint": "s. 33: version ended 2003-03-24",
+   "target_uri": "ukpga/1995/39/section/33",
+   "context": "stale",
+   "from": "s. 28(6)",
+   "from_uri": "ukpga/1995/39/section/28/6",
+   "phrase": "section 33",
+   "snippet": "ent which is an item subject to legal privilege within the meaning of section 33 of this Act; except that a lawyer may be required to furnish the name",
+   "title": "",
+   "from_status": "live",
+   "target": "s33"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1995_39.s33` has been deprecated: s. 33 — version ended 2003-03-24 (https://www.legislation.gov.uk/ukpga/1995/39/section/33)",
+   "hint": "s. 33: version ended 2003-03-24",
+   "target_uri": "ukpga/1995/39/section/33",
+   "context": "stale",
+   "from": "s. 28(11) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 33",
+   "snippet": "“premises” has the same meaning as in section 33 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s33"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1995_39.s35` has been deprecated: s. 35 — version ended 2003-03-24 (https://www.legislation.gov.uk/ukpga/1995/39/section/35)",
+   "hint": "s. 35: version ended 2003-03-24",
+   "target_uri": "ukpga/1995/39/section/35",
+   "context": "stale",
+   "from": "s. 53(4)",
+   "from_uri": "ukpga/1995/39/section/53/4",
+   "phrase": "Section 35(10) to (12)",
+   "snippet": "Section 35(10) to (12) of this Act extends also to England and Wales and sections 27 to 29 o",
+   "title": "",
+   "from_status": "live",
+   "target": "s35.ss(10)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1995_39.s35` has been deprecated: s. 35 — version ended 2003-03-24 (https://www.legislation.gov.uk/ukpga/1995/39/section/35)",
+   "hint": "s. 35: version ended 2003-03-24",
+   "target_uri": "ukpga/1995/39/section/35",
+   "context": "stale",
+   "from": "s. 53(4)",
+   "from_uri": "ukpga/1995/39/section/53/4",
+   "phrase": "Section 35(10) to (12)",
+   "snippet": "Section 35(10) to (12) of this Act extends also to England and Wales and sections 27 to 29 o",
+   "title": "",
+   "from_status": "live",
+   "target": "s35.ss(12)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1978/38",
+ "title": "Consumer Safety Act 1978",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 287,
+  "refs": 69,
+  "skipped_provisions": 28,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 287
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 9(4) [list item 7]",
+   "from_uri": "",
+   "phrase": "paragraph (a) or (b)",
+   "snippet": "re the disclosure occurred, was published in proceedings mentioned in paragraph (a) or (b) or in a warning mentioned in paragraph (e) of section 4(3) of this Ac",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 9(4) [list item 7]",
+   "from_uri": "",
+   "phrase": "paragraph (a) or (b)",
+   "snippet": "re the disclosure occurred, was published in proceedings mentioned in paragraph (a) or (b) or in a warning mentioned in paragraph (e) of section 4(3) of this Ac",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

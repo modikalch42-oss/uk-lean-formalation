@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/15",
+ "title": "Public Health (Scotland) Act 1945",
+ "valid": "2009-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

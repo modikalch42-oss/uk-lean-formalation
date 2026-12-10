@@ -1,0 +1,60 @@
+{
+ "act": "ukpga/1985/54",
+ "title": "Finance Act 1985",
+ "valid": "2022-04-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 503,
+  "refs": 34,
+  "skipped_provisions": 130,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 325
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch13`",
+   "confidence": "high",
+   "from": "s. 54(2)",
+   "from_uri": "ukpga/1985/54/section/54/2",
+   "phrase": "Schedule 13",
+   "snippet": "Schedule 13 to this Act has effect to supplement the provisions of this section.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_54.s71` has been deprecated: s. 71 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/54/section/71)",
+   "hint": "s. 71: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/54/section/71",
+   "context": "stale",
+   "from": "Sch. 21 para. 1(1)",
+   "from_uri": "ukpga/1985/54/schedule/21/paragraph/1/1",
+   "phrase": "subsection (1)(b) of section 71",
+   "snippet": "ue of assets and the aggregate market value of assets as mentioned in subsection (1)(b) of section 71 of this Act (in this Schedule referred to as “the principal section”)",
+   "title": "",
+   "from_status": "live",
+   "target": "s71.ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 25 para. 2(2)",
+   "from_uri": "ukpga/1985/54/schedule/25/paragraph/2/2",
+   "phrase": "paragraph (b)",
+   "snippet": "tax which accrued on the DLT disposal stands deferred as mentioned in paragraph (b), any reference in that sub-paragraph to the amount of realised develo",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/33",
+ "title": "Pension Schemes (Conversion of Guaranteed Minimum Pensions) Act 2022",
+ "valid": "2022-04-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 99,
+  "refs": 6,
+  "skipped_provisions": 84,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 99
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

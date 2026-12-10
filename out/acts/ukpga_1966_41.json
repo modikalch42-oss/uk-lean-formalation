@@ -1,0 +1,240 @@
+{
+ "act": "ukpga/1966/41",
+ "title": "Arbitration (International Investment Disputes) Act 1966",
+ "valid": "2010-04-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 63,
+  "refs": 5,
+  "skipped_provisions": 13,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 1",
+   "from_uri": "ukpga/1966/41/schedule/part/4/chapter/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 2",
+   "from_uri": "ukpga/1966/41/schedule/part/4/chapter/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 3",
+   "from_uri": "ukpga/1966/41/schedule/part/4/chapter/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 1",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 2",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 3",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 4",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 5",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Ch. 6",
+   "from_uri": "ukpga/1966/41/schedule/part/5/chapter/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_41.sch.ch6` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/6",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/7",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/8",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/9",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/10",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/41/schedule/part/11",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

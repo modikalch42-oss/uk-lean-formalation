@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/9",
+ "title": "Criminal Defence Service Act 2006",
+ "valid": "2020-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,2838 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42" NumberOfProvisions="55" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/1998/42/enacted</dc:identifier><dc:title>Human Rights Act 1998</dc:title><dc:subject>Civil and human rights</dc:subject><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2021-08-03</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/1998/42/resources" title="More Resources"/>
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/1998/42/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/1998/42/body/enacted" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/1998/42/schedules/enacted" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/1998/42/enacted/data.html" title="HTML5 snippet"/>
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/ukpga/1998/42/pdfs/ukpga_19980042_en.pdf" type="application/pdf" title="Original PDF"/>
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/1998/42/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/1998-11-09" title="1998-11-09"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/1998-11-24" title="1998-11-24"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2000-07-27" title="2000-07-27"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2000-10-02" title="2000-10-02"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2001-04-01" title="2001-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2001-11-26" title="2001-11-26"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2001-12-20" title="2001-12-20"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2003-08-19" title="2003-08-19"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2004-06-22" title="2004-06-22"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2005-04-01" title="2005-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2005-04-08" title="2005-04-08"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2006-01-12" title="2006-01-12"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2006-04-03" title="2006-04-03"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2007-05-03" title="2007-05-03"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2007-10-01" title="2007-10-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2009-03-28" title="2009-03-28"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2009-10-01" title="2009-10-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2009-10-31" title="2009-10-31"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2013-10-01" title="2013-10-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2014-04-01" title="2014-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2015-03-05" title="2015-03-05"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2015-04-01" title="2015-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2018-04-01" title="2018-04-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2020-01-30" title="2020-01-30"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2020-10-21" title="2020-10-21"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2020-12-31" title="2020-12-31"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2021-06-30" title="2021-06-30"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2024-04-25" title="2024-04-25"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2026-04-06" title="2026-04-06"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2026-10-01" title="2026-10-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42/2026-11-17" title="2026-11-17"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/1998/42" title="current"/>
+					
+					
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="1998"/><ukm:Number Value="42"/><ukm:EnactmentDate Date="1998-11-09"/><ukm:ISBN Value="0105442984"/><ukm:UnappliedEffects><ukm:UnappliedEffect EffectId="key-cdb9ca160d49749e125717a0b10f86fa" URI="http://www.legislation.gov.uk/id/effect/key-cdb9ca160d49749e125717a0b10f86fa" Modified="2026-10-30T10:37:56Z" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2024/21" Row="152" AffectingProvisions="s. 69" Type="excluded by 1997 c. 43, s. 34A (as inserted)" AffectedClass="UnitedKingdomPublicGeneralAct" AffectedYear="1998" AffectedURI="http://www.legislation.gov.uk/id/ukpga/1998/42" AffectedProvisions="s. 3" AffectedNumber="42" RequiresApplied="true" AffectingYear="2024" AffectingEffectsExtent="E+W" AffectingClass="UnitedKingdomPublicGeneralAct" AffectingNumber="21"><ukm:AffectedTitle>Human Rights Act 1998</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-3" URI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3">s. 3</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Victims and Prisoners Act 2024</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-69" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/69">s. 69</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="section-81-2" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/81/2">s. 81(2)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect Type="excluded by 2003 c. 44, s. 268A (as inserted)" Row="153" AffectingProvisions="s. 70" AffectedProvisions="s. 3" AffectedClass="UnitedKingdomPublicGeneralAct" AffectingClass="UnitedKingdomPublicGeneralAct" URI="http://www.legislation.gov.uk/id/effect/key-6ad57f87a77a6549ace4d032b5dd688a" AffectedNumber="42" AffectingNumber="21" AffectedURI="http://www.legislation.gov.uk/id/ukpga/1998/42" EffectId="key-6ad57f87a77a6549ace4d032b5dd688a" AffectingYear="2024" Modified="2026-10-30T10:37:56Z" AffectingEffectsExtent="E+W" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2024/21" AffectedYear="1998" RequiresApplied="true"><ukm:AffectedTitle>Human Rights Act 1998</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-3" URI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3">s. 3</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Victims and Prisoners Act 2024</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-70" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/70">s. 70</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="section-81-2" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/81/2">s. 81(2)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect AffectingClass="UnitedKingdomPublicGeneralAct" AffectedClass="UnitedKingdomPublicGeneralAct" AffectingEffectsExtent="E+W" Row="155" AffectingYear="2024" Comments="Contains power" RequiresApplied="true" Modified="2026-10-30T10:37:56Z" AffectedNumber="42" AffectingProvisions="s. 71" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2024/21" URI="http://www.legislation.gov.uk/id/effect/key-8c1b6237b348a88f50d78be67c971c63" EffectId="key-8c1b6237b348a88f50d78be67c971c63" AffectedURI="http://www.legislation.gov.uk/id/ukpga/1998/42" AffectedYear="1998" AffectingNumber="21" AffectedProvisions="s. 3" Type="excluded by 2012 c. 10, s. 128(7) (as inserted)"><ukm:AffectedTitle>Human Rights Act 1998</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-3" URI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3">s. 3</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Victims and Prisoners Act 2024</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-71" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/71">s. 71</ukm:Section></ukm:AffectingProvisions><ukm:CommencementAuthority><ukm:Section Ref="section-81-2" URI="http://www.legislation.gov.uk/id/ukpga/2024/21/section/81/2">s. 81(2)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect EffectId="key-0702f77246e4e3508ae2e259061b0e61" Modified="2023-09-18T10:34:15Z" URI="http://www.legislation.gov.uk/id/effect/key-0702f77246e4e3508ae2e259061b0e61" AffectingProvisions="s. 1(5)" AffectedProvisions="s. 3" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectingYear="2023" AffectingClass="UnitedKingdomPublicGeneralAct" AffectedClass="UnitedKingdomPublicGeneralAct" AffectedYear="1998" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2023/37" AffectedNumber="42" AffectingNumber="37" AffectedURI="http://www.legislation.gov.uk/id/ukpga/1998/42" Type="excluded" RequiresApplied="true" Row="5"><ukm:AffectedTitle>Human Rights Act 1998</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-3" URI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3">s. 3</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Illegal Migration Act 2023</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-1-5" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/1/5">s. 1(5)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-55-9" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/55/9">s. 55(9)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-68-1" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1">s. 68(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect></ukm:UnappliedEffects></ukm:PrimaryMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/1998/42/pdfs/ukpga_19980042_en.pdf" Date="2015-02-15"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="85"/>
+									<ukm:BodyParagraphs Value="22"/>
+									<ukm:ScheduleParagraphs Value="63"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary>
+<PrimaryPrelims DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/introduction/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/introduction">
+<Title>Human Rights Act 1998</Title>
+<Number>1998 Chapter 42</Number>
+<LongTitle>An Act to give further effect to rights and freedoms guaranteed under the European Convention on Human Rights; to make provision with respect to holders of certain judicial offices who become judges of the European Court of Human Rights; and for connected purposes.</LongTitle>
+<DateOfEnactment>
+<DateText>[9th November 1998]</DateText>
+</DateOfEnactment>
+<PrimaryPreamble>
+<EnactingText>
+<Para>
+<Text>B<SmallCaps>e it enacted</SmallCaps> by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—</Text>
+</Para>
+</EnactingText>
+</PrimaryPreamble>
+</PrimaryPrelims>
+<Body DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/body" NumberOfProvisions="22" NumberFormat="default">
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/introduction/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/introduction" NumberOfProvisions="2" id="crossheading-introduction">
+<Title>Introduction</Title>
+<P1group>
+<Title>The Convention Rights</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1" id="section-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/1" id="section-1-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this Act “the Convention rights” means the rights and fundamental freedoms set out in—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/1/a" id="section-1-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Articles 2 to 12 and 14 of the Convention,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/1/b" id="section-1-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>Articles 1 to 3 of the First Protocol, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/1/c" id="section-1-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>Articles 1 and 2 of the Sixth Protocol,</Text>
+</P3para>
+</P3>
+<Text>as read with Articles 16 to 18 of the Convention.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/2" id="section-1-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Those Articles are to have effect for the purposes of this Act subject to any designated derogation or reservation (as to which see sections 14 and 15).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/3" id="section-1-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The Articles are set out in Schedule 1.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/4" id="section-1-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The Secretary of State may by order make such amendments to this Act as he considers appropriate to reflect the effect, in relation to the United Kingdom, of a protocol.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/5" id="section-1-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In subsection (4) “protocol” means a protocol to the Convention—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/5/a" id="section-1-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>which the United Kingdom has ratified; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/5/b" id="section-1-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>which the United Kingdom has signed with a view to ratification.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/1/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/1/6" id="section-1-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>No amendment may be made by an order under subsection (4) so as to come into force before the protocol concerned is in force in relation to the United Kingdom.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Interpretation of Convention rights</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2" id="section-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/1" id="section-2-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>A court or tribunal determining a question which has arisen in connection with a Convention right must take into account any—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/1/a" id="section-2-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>judgment, decision, declaration or advisory opinion of the European Court of Human Rights,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/1/b" id="section-2-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>opinion of the Commission given in a report adopted under Article 31 of the Convention,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/1/c" id="section-2-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>decision of the Commission in connection with Article 26 or 27(2) of the Convention, or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/1/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/1/d" id="section-2-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>decision of the Committee of Ministers taken under Article 46 of the Convention,</Text>
+</P3para>
+</P3>
+<Text>whenever made or given, so far as, in the opinion of the court or tribunal, it is relevant to the proceedings in which that question has arisen.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/2" id="section-2-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Evidence of any judgment, decision, declaration or opinion of which account may have to be taken under this section is to be given in proceedings before any court or tribunal in such manner as may be provided by rules.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3" id="section-2-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In this section “rules” means rules of court or, in the case of proceedings before a tribunal, rules made for the purposes of this section—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3/a" id="section-2-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>by the Lord Chancellor or the Secretary of State, in relation to any proceedings outside Scotland;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3/b" id="section-2-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>by the Secretary of State, in relation to proceedings in Scotland; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3/c" id="section-2-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>by a Northern Ireland department, in relation to proceedings before a tribunal in Northern Ireland—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/c/i/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3/c/i" id="section-2-3-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>which deals with transferred matters; and</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/2/3/c/ii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/2/3/c/ii" id="section-2-3-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>for which no rules made under paragraph (a) are in force.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/legislation/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/legislation" NumberOfProvisions="3" id="crossheading-legislation">
+<Title>Legislation</Title>
+<P1group>
+<Title>Interpretation of legislation</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3" id="section-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3/1" id="section-3-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>So far as it is possible to do so, primary legislation and subordinate legislation must be read and given effect in a way which is compatible with the Convention rights.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3/2" id="section-3-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>This section—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3/2/a" id="section-3-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>applies to primary legislation and subordinate legislation whenever enacted;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3/2/b" id="section-3-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>does not affect the validity, continuing operation or enforcement of any incompatible primary legislation; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/3/2/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/3/2/c" id="section-3-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>does not affect the validity, continuing operation or enforcement of any incompatible subordinate legislation if (disregarding any possibility of revocation) primary legislation prevents removal of the incompatibility.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Declaration of incompatibility</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4" id="section-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/1" id="section-4-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Subsection (2) applies in any proceedings in which a court determines whether a provision of primary legislation is compatible with a Convention right.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/2" id="section-4-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If the court is satisfied that the provision is incompatible with a Convention right, it may make a declaration of that incompatibility.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/3" id="section-4-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Subsection (4) applies in any proceedings in which a court determines whether a provision of subordinate legislation, made in the exercise of a power conferred by primary legislation, is compatible with a Convention right.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/4" id="section-4-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>If the court is satisfied—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/4/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/4/a" id="section-4-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that the provision is incompatible with a Convention right, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/4/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/4/b" id="section-4-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that (disregarding any possibility of revocation) the primary legislation concerned prevents removal of the incompatibility,</Text>
+</P3para>
+</P3>
+<Text>it may make a declaration of that incompatibility.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5" id="section-4-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In this section “court” means—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5/a" id="section-4-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the House of Lords;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5/b" id="section-4-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the Judicial Committee of the Privy Council;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5/c" id="section-4-5-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the Courts-Martial Appeal Court;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5/d" id="section-4-5-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>in Scotland, the High Court of Justiciary sitting otherwise than as a trial court or the Court of Session;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/5/e/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/5/e" id="section-4-5-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>in England and Wales or Northern Ireland, the High Court or the Court of Appeal.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/6" id="section-4-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>A declaration under this section (“a declaration of incompatibility”)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/6/a" id="section-4-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>does not affect the validity, continuing operation or enforcement of the provision in respect of which it is given; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/4/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/4/6/b" id="section-4-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>is not binding on the parties to the proceedings in which it is made.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Right of Crown to intervene</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5" id="section-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/1" id="section-5-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Where a court is considering whether to make a declaration of incompatibility, the Crown is entitled to notice in accordance with rules of court.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/2" id="section-5-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In any case to which subsection (1) applies—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/2/a" id="section-5-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a Minister of the Crown (or a person nominated by him),</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/2/b" id="section-5-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a member of the Scottish Executive,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/2/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/2/c" id="section-5-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>a Northern Ireland Minister,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/2/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/2/d" id="section-5-2-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>a Northern Ireland department,</Text>
+</P3para>
+</P3>
+<Text>is entitled, on giving notice in accordance with rules of court, to be joined as a party to the proceedings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/3" id="section-5-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Notice under subsection (2) may be given at any time during the proceedings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/4" id="section-5-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>A person who has been made a party to criminal proceedings (other than in Scotland) as the result of a notice under subsection (2) may, with leave, appeal to the House of Lords against any declaration of incompatibility made in the proceedings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/5/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/5/5" id="section-5-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In subsection (4)—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“criminal proceedings” includes all proceedings before the Courts-Martial Appeal Court; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“leave” means leave granted by the court making the declaration of incompatibility or by the House of Lords.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/public-authorities/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/public-authorities" NumberOfProvisions="4" id="crossheading-public-authorities">
+<Title>Public authorities</Title>
+<P1group>
+<Title>Acts of public authorities</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6" id="section-6">
+<Pnumber>6</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/1" id="section-6-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>It is unlawful for a public authority to act in a way which is incompatible with a Convention right.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/2" id="section-6-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Subsection (1) does not apply to an act if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/2/a" id="section-6-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>as the result of one or more provisions of primary legislation, the authority could not have acted differently; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/2/b" id="section-6-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in the case of one or more provisions of, or made under, primary legislation which cannot be read or given effect in a way which is compatible with the Convention rights, the authority was acting so as to give effect to or enforce those provisions.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/3" id="section-6-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In this section “public authority” includes—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/3/a" id="section-6-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a court or tribunal, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/3/b" id="section-6-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any person certain of whose functions are functions of a public nature,</Text>
+</P3para>
+</P3>
+<Text>but does not include either House of Parliament or a person exercising functions in connection with proceedings in Parliament.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/4" id="section-6-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In subsection (3) “Parliament” does not include the House of Lords in its judicial capacity.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/5" id="section-6-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In relation to a particular act, a person is not a public authority by virtue only of subsection (3)(b) if the nature of the act is private.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/6" id="section-6-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>“An act” includes a failure to act but does not include a failure to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/6/a" id="section-6-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>introduce in, or lay before, Parliament a proposal for legislation; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/6/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/6/6/b" id="section-6-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>make any primary legislation or remedial order.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Proceedings</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7" id="section-7">
+<Pnumber>7</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/1" id="section-7-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>A person who claims that a public authority has acted (or proposes to act) in a way which is made unlawful by section 6(1) may—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/1/a" id="section-7-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>bring proceedings against the authority under this Act in the appropriate court or tribunal, or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/1/b" id="section-7-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>rely on the Convention right or rights concerned in any legal proceedings,</Text>
+</P3para>
+</P3>
+<Text>but only if he is (or would be) a victim of the unlawful act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/2" id="section-7-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (1)(a) “appropriate court or tribunal” means such court or tribunal as may be determined in accordance with rules; and proceedings against an authority include a counterclaim or similar proceeding.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/3" id="section-7-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If the proceedings are brought on an application for judicial review, the applicant is to be taken to have a sufficient interest in relation to the unlawful act only if he is, or would be, a victim of that act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/4" id="section-7-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>If the proceedings are made by way of a petition for judicial review in Scotland, the applicant shall be taken to have title and interest to sue in relation to the unlawful act only if he is, or would be, a victim of that act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/5" id="section-7-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Proceedings under subsection (1)(a) must be brought before the end of—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/5/a" id="section-7-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the period of one year beginning with the date on which the act complained of took place; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/5/b" id="section-7-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>such longer period as the court or tribunal considers equitable having regard to all the circumstances,</Text>
+</P3para>
+</P3>
+<Text>but that is subject to any rule imposing a stricter time limit in relation to the procedure in question.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/6" id="section-7-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In subsection (1)(b) “legal proceedings” includes—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/6/a" id="section-7-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>proceedings brought by or at the instigation of a public authority; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/6/b" id="section-7-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>an appeal against the decision of a court or tribunal.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/7" id="section-7-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>For the purposes of this section, a person is a victim of an unlawful act only if he would be a victim for the purposes of Article 34 of the Convention if proceedings were brought in the European Court of Human Rights in respect of that act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/8" id="section-7-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>Nothing in this Act creates a criminal offence.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9" id="section-7-9">
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>In this section “rules” means—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9/a" id="section-7-9-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in relation to proceedings before a court or tribunal outside Scotland, rules made by the Lord Chancellor or the Secretary of State for the purposes of this section or rules of court,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9/b" id="section-7-9-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in relation to proceedings before a court or tribunal in Scotland, rules made by the Secretary of State for those purposes,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9/c" id="section-7-9-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in relation to proceedings before a tribunal in Northern Ireland—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/c/i/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9/c/i" id="section-7-9-c-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>which deals with transferred matters; and</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/9/c/ii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/9/c/ii" id="section-7-9-c-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>for which no rules made under paragraph (a) are in force,</Text>
+</P4para>
+</P4>
+<Text>rules made by a Northern Ireland department for those purposes,</Text>
+</P3para>
+</P3>
+<Text>and includes provision made by order under section 1 of the <MarginNoteRef Ref="m00001"/>Courts and Legal Services Act 1990.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/10/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/10" id="section-7-10">
+<Pnumber>10</Pnumber>
+<P2para>
+<Text>In making rules, regard must be had to section 9.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/11/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/11" id="section-7-11">
+<Pnumber>11</Pnumber>
+<P2para>
+<Text>The Minister who has power to make rules in relation to a particular tribunal may, to the extent he considers it necessary to ensure that the tribunal can provide an appropriate remedy in relation to an act (or proposed act) of a public authority which is (or would be) unlawful as a result of section 6(1), by order add to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/11/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/11/a" id="section-7-11-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the relief or remedies which the tribunal may grant; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/11/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/11/b" id="section-7-11-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the grounds on which it may grant any of them.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/12/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/12" id="section-7-12">
+<Pnumber>12</Pnumber>
+<P2para>
+<Text>An order made under subsection (11) may contain such incidental, supplemental, consequential or transitional provision as the Minister making it considers appropriate.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/7/13/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/7/13" id="section-7-13">
+<Pnumber>13</Pnumber>
+<P2para>
+<Text>“The Minister” includes the Northern Ireland department concerned.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Judicial remedies</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8" id="section-8">
+<Pnumber>8</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/1" id="section-8-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In relation to any act (or proposed act) of a public authority which the court finds is (or would be) unlawful, it may grant such relief or remedy, or make such order, within its powers as it considers just and appropriate.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/2" id="section-8-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>But damages may be awarded only by a court which has power to award damages, or to order the payment of compensation, in civil proceedings.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/3" id="section-8-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>No award of damages is to be made unless, taking account of all the circumstances of the case, including—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/3/a" id="section-8-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any other relief or remedy granted, or order made, in relation to the act in question (by that or any other court), and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/3/b" id="section-8-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the consequences of any decision (of that or any other court) in respect of that act,</Text>
+</P3para>
+</P3>
+<Text>the court is satisfied that the award is necessary to afford just satisfaction to the person in whose favour it is made.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/4" id="section-8-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In determining—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/4/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/4/a" id="section-8-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>whether to award damages, or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/4/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/4/b" id="section-8-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the amount of an award,</Text>
+</P3para>
+</P3>
+<Text>the court must take into account the principles applied by the European Court of Human Rights in relation to the award of compensation under Article 41 of the Convention.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/5" id="section-8-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>A public authority against which damages are awarded is to be treated—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/5/a" id="section-8-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in Scotland, for the purposes of section 3 of the <MarginNoteRef Ref="m00002"/>Law Reform (Miscellaneous Provisions) (Scotland) Act 1940 as if the award were made in an action of damages in which the authority has been found liable in respect of loss or damage to the person to whom the award is made;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/5/b" id="section-8-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for the purposes of the <MarginNoteRef Ref="m00003"/>Civil Liability (Contribution) Act 1978 as liable in respect of damage suffered by the person to whom the award is made.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/8/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/8/6" id="section-8-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In this section—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“court” includes a tribunal;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“damages” means damages for an unlawful act of a public authority; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“unlawful” means unlawful under section 6(1).</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Judicial acts</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9" id="section-9">
+<Pnumber>9</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/1" id="section-9-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Proceedings under section 7(1)(a) in respect of a judicial act may be brought only—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/1/a" id="section-9-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>by exercising a right of appeal;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/1/b" id="section-9-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>on an application (in Scotland a petition) for judicial review; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/1/c" id="section-9-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in such other forum as may be prescribed by rules.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/2" id="section-9-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>That does not affect any rule of law which prevents a court from being the subject of judicial review.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/3" id="section-9-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In proceedings under this Act in respect of a judicial act done in good faith, damages may not be awarded otherwise than to compensate a person to the extent required by Article 5(5) of the Convention.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/4" id="section-9-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>An award of damages permitted by subsection (3) is to be made against the Crown; but no award may be made unless the appropriate person, if not a party to the proceedings, is joined.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/9/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/9/5" id="section-9-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In this section—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“appropriate person” means the Minister responsible for the court concerned, or a person or government department nominated by him;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“court” includes a tribunal;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“judge” includes a member of a tribunal, a justice of the peace and a clerk or other officer entitled to exercise the jurisdiction of a court;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“judicial act” means a judicial act of a court and includes an act done on the instructions, or on behalf, of a judge; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“rules” has the same meaning as in section 7(9).</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/remedial-action/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/remedial-action" NumberOfProvisions="1" id="crossheading-remedial-action">
+<Title>Remedial action</Title>
+<P1group>
+<Title>Power to take remedial action</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10" id="section-10">
+<Pnumber>10</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1" id="section-10-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>This section applies if—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1/a" id="section-10-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a provision of legislation has been declared under section 4 to be incompatible with a Convention right and, if an appeal lies—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/a/i/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1/a/i" id="section-10-1-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>all persons who may appeal have stated in writing that they do not intend to do so;</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/a/ii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1/a/ii" id="section-10-1-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the time for bringing an appeal has expired and no appeal has been brought within that time; or</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/a/iii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1/a/iii" id="section-10-1-a-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>an appeal brought within that time has been determined or abandoned; or</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/1/b" id="section-10-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>it appears to a Minister of the Crown or Her Majesty in Council that, having regard to a finding of the European Court of Human Rights made after the coming into force of this section in proceedings against the United Kingdom, a provision of legislation is incompatible with an obligation of the United Kingdom arising from the Convention.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/2" id="section-10-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If a Minister of the Crown considers that there are compelling reasons for proceeding under this section, he may by order make such amendments to the legislation as he considers necessary to remove the incompatibility.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/3" id="section-10-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If, in the case of subordinate legislation, a Minister of the Crown considers—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/3/a" id="section-10-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that it is necessary to amend the primary legislation under which the subordinate legislation in question was made, in order to enable the incompatibility to be removed, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/3/b" id="section-10-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that there are compelling reasons for proceeding under this section,</Text>
+</P3para>
+</P3>
+<Text>he may by order make such amendments to the primary legislation as he considers necessary.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/4" id="section-10-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>This section also applies where the provision in question is in subordinate legislation and has been quashed, or declared invalid, by reason of incompatibility with a Convention right and the Minister proposes to proceed under paragraph 2(b) of Schedule 2.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/5" id="section-10-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>If the legislation is an Order in Council, the power conferred by subsection (2) or (3) is exercisable by Her Majesty in Council.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/6" id="section-10-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In this section “legislation” does not include a Measure of the Church Assembly or of the General Synod of the Church of England.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/10/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/10/7" id="section-10-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>Schedule 2 makes further provision about remedial orders.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/other-rights-and-proceedings/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/other-rights-and-proceedings" NumberOfProvisions="3" id="crossheading-other-rights-and-proceedings">
+<Title>Other rights and proceedings</Title>
+<P1group>
+<Title>Safeguard for existing human rights</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/11/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/11" id="section-11">
+<Pnumber>11</Pnumber>
+<P1para>
+<Text>A person’s reliance on a Convention right does not restrict—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/11/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/11/a" id="section-11-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any other right or freedom conferred on him by or under any law having effect in any part of the United Kingdom; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/11/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/11/b" id="section-11-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>his right to make any claim or bring any proceedings which he could make or bring apart from sections 7 to 9.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Freedom of expression</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12" id="section-12">
+<Pnumber>12</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/1" id="section-12-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>This section applies if a court is considering whether to grant any relief which, if granted, might affect the exercise of the Convention right to freedom of expression.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/2" id="section-12-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If the person against whom the application for relief is made (“the respondent”) is neither present nor represented, no such relief is to be granted unless the court is satisfied—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/2/a" id="section-12-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that the applicant has taken all practicable steps to notify the respondent; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/2/b" id="section-12-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that there are compelling reasons why the respondent should not be notified.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/3" id="section-12-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>No such relief is to be granted so as to restrain publication before trial unless the court is satisfied that the applicant is likely to establish that publication should not be allowed.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/4" id="section-12-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The court must have particular regard to the importance of the Convention right to freedom of expression and, where the proceedings relate to material which the respondent claims, or which appears to the court, to be journalistic, literary or artistic material (or to conduct connected with such material), to—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/4/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/4/a" id="section-12-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the extent to which—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/4/a/i/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/4/a/i" id="section-12-4-a-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>the material has, or is about to, become available to the public; or</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/4/a/ii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/4/a/ii" id="section-12-4-a-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>it is, or would be, in the public interest for the material to be published;</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/4/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/4/b" id="section-12-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any relevant privacy code.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/12/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/12/5" id="section-12-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In this section—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“court” includes a tribunal; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“relief” includes any remedy or order (other than in criminal proceedings).</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Freedom of thought, conscience and religion</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/13/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/13" id="section-13">
+<Pnumber>13</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/13/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/13/1" id="section-13-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>If a court’s determination of any question arising under this Act might affect the exercise by a religious organisation (itself or its members collectively) of the Convention right to freedom of thought, conscience and religion, it must have particular regard to the importance of that right.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/13/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/13/2" id="section-13-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In this section “court” includes a tribunal.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/derogations-and-reservations/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/derogations-and-reservations" NumberOfProvisions="4" id="crossheading-derogations-and-reservations">
+<Title>Derogations and reservations</Title>
+<P1group>
+<Title>Derogations</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14" id="section-14">
+<Pnumber>14</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/1" id="section-14-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this Act “designated derogation” means—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/1/a" id="section-14-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the United Kingdom’s derogation from Article 5(3) of the Convention; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/1/b" id="section-14-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any derogation by the United Kingdom from an Article of the Convention, or of any protocol to the Convention, which is designated for the purposes of this Act in an order made by the Secretary of State.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/2" id="section-14-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The derogation referred to in subsection (1)(a) is set out in Part I of Schedule 3.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/3" id="section-14-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If a designated derogation is amended or replaced it ceases to be a designated derogation.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/4" id="section-14-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>But subsection (3) does not prevent the Secretary of State from exercising his power under subsection (1)(b) to make a fresh designation order in respect of the Article concerned.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/5" id="section-14-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>The Secretary of State must by order make such amendments to Schedule 3 as he considers appropriate to reflect—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/5/a" id="section-14-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any designation order; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/5/b" id="section-14-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the effect of subsection (3).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/14/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/14/6" id="section-14-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>A designation order may be made in anticipation of the making by the United Kingdom of a proposed derogation.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Reservations</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15" id="section-15">
+<Pnumber>15</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/1" id="section-15-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this Act “designated reservation” means—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/1/a" id="section-15-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the United Kingdom’s reservation to Article 2 of the First Protocol to the Convention; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/1/b" id="section-15-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any other reservation by the United Kingdom to an Article of the Convention, or of any protocol to the Convention, which is designated for the purposes of this Act in an order made by the Secretary of State.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/2" id="section-15-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The text of the reservation referred to in subsection (1)(a) is set out in Part II of Schedule 3.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/3" id="section-15-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If a designated reservation is withdrawn wholly or in part it ceases to be a designated reservation.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/4" id="section-15-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>But subsection (3) does not prevent the Secretary of State from exercising his power under subsection (1)(b) to make a fresh designation order in respect of the Article concerned.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/5" id="section-15-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>The Secretary of State must by order make such amendments to this Act as he considers appropriate to reflect—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/5/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/5/a" id="section-15-5-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any designation order; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/15/5/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/15/5/b" id="section-15-5-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the effect of subsection (3).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Period for which designated derogations have effect</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16" id="section-16">
+<Pnumber>16</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/1" id="section-16-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>If it has not already been withdrawn by the United Kingdom, a designated derogation ceases to have effect for the purposes of this Act—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/1/a" id="section-16-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in the case of the derogation referred to in section 14(1)(a), at the end of the period of five years beginning with the date on which section 1(2) came into force;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/1/b" id="section-16-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in the case of any other derogation, at the end of the period of five years beginning with the date on which the order designating it was made.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/2" id="section-16-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>At any time before the period—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/2/a" id="section-16-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>fixed by subsection (1)(a) or (b), or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/2/b" id="section-16-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>extended by an order under this subsection,</Text>
+</P3para>
+</P3>
+<Text>comes to an end, the Secretary of State may by order extend it by a further period of five years.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/3" id="section-16-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>An order under section 14(1)(b) ceases to have effect at the end of the period for consideration, unless a resolution has been passed by each House approving the order.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/4" id="section-16-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Subsection (3) does not affect—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/4/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/4/a" id="section-16-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>anything done in reliance on the order; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/4/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/4/b" id="section-16-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the power to make a fresh order under section 14(1)(b).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/5" id="section-16-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In subsection (3) “period for consideration” means the period of forty days beginning with the day on which the order was made.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/6" id="section-16-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In calculating the period for consideration, no account is to be taken of any time during which—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/6/a" id="section-16-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Parliament is dissolved or prorogued; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/6/b" id="section-16-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>both Houses are adjourned for more than four days.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/16/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/16/7" id="section-16-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>If a designated derogation is withdrawn by the United Kingdom, the Secretary of State must by order make such amendments to this Act as he considers are required to reflect that withdrawal.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Periodic review of designated reservations</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17" id="section-17">
+<Pnumber>17</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/1" id="section-17-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The appropriate Minister must review the designated reservation referred to in section 15(1)(a)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/1/a" id="section-17-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>before the end of the period of five years beginning with the date on which section 1(2) came into force; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/1/b" id="section-17-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if that designation is still in force, before the end of the period of five years beginning with the date on which the last report relating to it was laid under subsection (3).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/2" id="section-17-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The appropriate Minister must review each of the other designated reservations (if any)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/2/a" id="section-17-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>before the end of the period of five years beginning with the date on which the order designating the reservation first came into force; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/2/b" id="section-17-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if the designation is still in force, before the end of the period of five years beginning with the date on which the last report relating to it was laid under subsection (3).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/17/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/17/3" id="section-17-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The Minister conducting a review under this section must prepare a report on the result of the review and lay a copy of it before each House of Parliament.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/judges-of-the-european-court-of-human-rights/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/judges-of-the-european-court-of-human-rights" NumberOfProvisions="1" id="crossheading-judges-of-the-european-court-of-human-rights">
+<Title>Judges of the European Court of Human Rights</Title>
+<P1group>
+<Title>Appointment to European Court of Human Rights</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18" id="section-18">
+<Pnumber>18</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/1" id="section-18-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this section “judicial office” means the office of—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/1/a" id="section-18-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Lord Justice of Appeal, Justice of the High Court or Circuit judge, in England and Wales;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/1/b" id="section-18-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>judge of the Court of Session or sheriff, in Scotland;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/1/c" id="section-18-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>Lord Justice of Appeal, judge of the High Court or county court judge, in Northern Ireland.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/2" id="section-18-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The holder of a judicial office may become a judge of the European Court of Human Rights (“the Court”) without being required to relinquish his office.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/3" id="section-18-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>But he is not required to perform the duties of his judicial office while he is a judge of the Court.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4" id="section-18-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In respect of any period during which he is a judge of the Court—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/a" id="section-18-4-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a Lord Justice of Appeal or Justice of the High Court is not to count as a judge of the relevant court for the purposes of section 2(1) or 4(1) of the <MarginNoteRef Ref="m00004"/>Supreme Court Act 1981 (maximum number of judges) nor as a judge of the Supreme Court for the purposes of section 12(1) to (6) of that Act (salaries etc.);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/b" id="section-18-4-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a judge of the Court of Session is not to count as a judge of that court for the purposes of section 1(1) of the <MarginNoteRef Ref="m00005"/>Court of Session Act 1988 (maximum number of judges) or of section 9(1)(c) of the <MarginNoteRef Ref="m00006"/>Administration of Justice Act 1973 (“the 1973 Act”) (salaries etc.);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/c" id="section-18-4-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>a Lord Justice of Appeal or judge of the High Court in Northern Ireland is not to count as a judge of the relevant court for the purposes of section 2(1) or 3(1) of the <MarginNoteRef Ref="m00007"/>Judicature (Northern Ireland) Act 1978 (maximum number of judges) nor as a judge of the Supreme Court of Northern Ireland for the purposes of section 9(1)(d) of the 1973 Act (salaries etc.);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/d" id="section-18-4-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>a Circuit judge is not to count as such for the purposes of section 18 of the <MarginNoteRef Ref="m00008"/>Courts Act 1971 (salaries etc.);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/e/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/e" id="section-18-4-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>a sheriff is not to count as such for the purposes of section 14 of the <MarginNoteRef Ref="m00009"/>Sheriff Courts (Scotland) Act 1907 (salaries etc.);</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/4/f/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/4/f" id="section-18-4-f">
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>a county court judge of Northern Ireland is not to count as such for the purposes of section 106 of the <MarginNoteRef Ref="m00010"/>County Courts Act Northern Ireland) 1959 (salaries etc.).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/5" id="section-18-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>If a sheriff principal is appointed a judge of the Court, section 11(1) of the <MarginNoteRef Ref="m00011"/>Sheriff Courts (Scotland) Act 1971 (temporary appointment of sheriff principal) applies, while he holds that appointment, as if his office is vacant.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/6" id="section-18-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>Schedule 4 makes provision about judicial pensions in relation to the holder of a judicial office who serves as a judge of the Court.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/18/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/18/7" id="section-18-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>The Lord Chancellor or the Secretary of State may by order make such transitional provision (including, in particular, provision for a temporary increase in the maximum number of judges) as he considers appropriate in relation to any holder of a judicial office who has completed his service as a judge of the Court.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/parliamentary-procedure/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/parliamentary-procedure" NumberOfProvisions="1" id="crossheading-parliamentary-procedure">
+<Title>Parliamentary procedure</Title>
+<P1group>
+<Title>Statements of compatibility</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/19/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/19" id="section-19">
+<Pnumber>19</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/19/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/19/1" id="section-19-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>A Minister of the Crown in charge of a Bill in either House of Parliament must, before Second Reading of the Bill—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/19/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/19/1/a" id="section-19-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>make a statement to the effect that in his view the provisions of the Bill are compatible with the Convention rights (“a statement of compatibility”); or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/19/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/19/1/b" id="section-19-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>make a statement to the effect that although he is unable to make a statement of compatibility the government nevertheless wishes the House to proceed with the Bill.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/19/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/19/2" id="section-19-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The statement must be in writing and be published in such manner as the Minister making it considers appropriate.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/crossheading/supplemental/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/crossheading/supplemental" NumberOfProvisions="3" id="crossheading-supplemental">
+<Title>Supplemental</Title>
+<P1group>
+<Title>Orders etc. under this Act</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20" id="section-20">
+<Pnumber>20</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/1" id="section-20-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Any power of a Minister of the Crown to make an order under this Act is exercisable by statutory instrument.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/2" id="section-20-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The power of the Lord Chancellor or the Secretary of State to make rules (other than rules of court) under section 2(3) or 7(9) is exercisable by statutory instrument.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/3" id="section-20-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>Any statutory instrument made under section 14, 15 or 16(7) must be laid before Parliament.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/4" id="section-20-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>No order may be made by the Lord Chancellor or the Secretary of State under section 1(4), 7(11) or 16(2) unless a draft of the order has been laid before, and approved by, each House of Parliament.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/5" id="section-20-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Any statutory instrument made under section 18(7) or Schedule 4, or to which subsection (2) applies, shall be subject to annulment in pursuance of a resolution of either House of Parliament.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/6" id="section-20-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>The power of a Northern Ireland department to make—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/6/a" id="section-20-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>rules under section 2(3)(c) or 7(9)(c), or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/6/b" id="section-20-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>an order under section 7(11),</Text>
+</P3para>
+</P3>
+<Text>is exercisable by statutory rule for the purposes of the <MarginNoteRef Ref="m00012"/>Statutory Rules (Northern Ireland) Order 1979.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/7" id="section-20-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>Any rules made under section 2(3)(c) or 7(9)(c) shall be subject to negative resolution; and section 41(6) of the <MarginNoteRef Ref="m00013"/>Interpretation Act Northern Ireland) 1954 (meaning of “subject to negative resolution”) shall apply as if the power to make the rules were conferred by an Act of the Northern Ireland Assembly.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/20/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/20/8" id="section-20-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>No order may be made by a Northern Ireland department under section 7(11) unless a draft of the order has been laid before, and approved by, the Northern Ireland Assembly.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Interpretation, etc</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21" id="section-21">
+<Pnumber>21</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21/1" id="section-21-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this Act—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“amend” includes repeal and apply (with or without modifications);</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the appropriate Minister” means the Minister of the Crown having charge of the appropriate authorised government department (within the meaning of the <MarginNoteRef Ref="m00014"/>Crown Proceedings Act 1947);</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the Commission” means the European Commission of Human Rights;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the Convention” means the Convention for the Protection of Human Rights and Fundamental Freedoms, agreed by the Council of Europe at Rome on 4th November 1950 as it has effect for the time being in relation to the United Kingdom;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“declaration of incompatibility” means a declaration under section 4;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“Minister of the Crown” has the same meaning as in the Ministers of the <MarginNoteRef Ref="m00015"/>Crown Act 1975;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“Northern Ireland Minister” includes the First Minister and the deputy First Minister in Northern Ireland;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“primary legislation” means any—</Text>
+<OrderedList Decoration="parens" Type="alpha">
+<ListItem>
+<Para>
+<Text>public general Act;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>local and personal Act;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>private Act;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Measure of the Church Assembly;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Measure of the General Synod of the Church of England;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Order in Council—</Text>
+<OrderedList Type="roman" Decoration="parens">
+<ListItem>
+<Para>
+<Text>made in exercise of Her Majesty’s Royal Prerogative;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>made under section 38(1)(a) of the <MarginNoteRef Ref="m00016"/>Northern Ireland Constitution Act 1973 or the corresponding provision of the Northern Ireland Act 1998; or</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>amending an Act of a kind mentioned in paragraph (a), (b) or (c);</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+</OrderedList>
+<Text>and includes an order or other instrument made under primary legislation (otherwise than by the National Assembly for Wales, a member of the Scottish Executive, a Northern Ireland Minister or a Northern Ireland department) to the extent to which it operates to bring one or more provisions of that legislation into force or amends any primary legislation;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the First Protocol” means the protocol to the Convention agreed at Paris on 20th March 1952;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the Sixth Protocol” means the protocol to the Convention agreed at Strasbourg on 28th April 1983;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“the Eleventh Protocol” means the protocol to the Convention (restructuring the control machinery established by the Convention) agreed at Strasbourg on 11th May 1994;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“remedial order” means an order under section 10;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“subordinate legislation” means any—</Text>
+<OrderedList Decoration="parens" Type="alpha">
+<ListItem>
+<Para>
+<Text>Order in Council other than one—</Text>
+<OrderedList Type="roman" Decoration="parens">
+<ListItem>
+<Para>
+<Text>made in exercise of Her Majesty’s Royal Prerogative;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>made under section 38(1)(a) of the Northern Ireland Constitution Act 1973 or the corresponding provision of the Northern Ireland Act 1998; or</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>amending an Act of a kind mentioned in the definition of primary legislation;</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Act of the Scottish Parliament;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Act of the Parliament of Northern Ireland;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Measure of the Assembly established under section 1 of the <MarginNoteRef Ref="m00017"/>Northern Ireland Assembly Act 1973;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>Act of the Northern Ireland Assembly;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>order, rules, regulations, scheme, warrant, byelaw or other instrument made under primary legislation (except to the extent to which it operates to bring one or more provisions of that legislation into force or amends any primary legislation);</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>order, rules, regulations, scheme, warrant, byelaw or other instrument made under legislation mentioned in paragraph (b), (c), (d) or (e) or made under an Order in Council applying only to Northern Ireland;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>order, rules, regulations, scheme, warrant, byelaw or other instrument made by a member of the Scottish Executive, a Northern Ireland Minister or a Northern Ireland department in exercise of prerogative or other executive functions of Her Majesty which are exercisable by such a person on behalf of Her Majesty;</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“transferred matters” has the same meaning as in the Northern Ireland Act 1998; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“tribunal” means any tribunal in which legal proceedings may be brought.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21/2" id="section-21-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The references in paragraphs (b) and (c) of section 2(1) to Articles are to Articles of the Convention as they had effect immediately before the coming into force of the Eleventh Protocol.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21/3" id="section-21-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The reference in paragraph (d) of section 2(1) to Article 46 includes a reference to Articles 32 and 54 of the Convention as they had effect immediately before the coming into force of the Eleventh Protocol.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21/4" id="section-21-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>The references in section 2(1) to a report or decision of the Commission or a decision of the Committee of Ministers include references to a report or decision made as provided by paragraphs 3, 4 and 6 of Article 5 of the Eleventh Protocol (transitional provisions).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/21/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/21/5" id="section-21-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>Any liability under the <MarginNoteRef Ref="m00018"/>Army Act 1955, the <MarginNoteRef Ref="m00019"/>Air Force Act 1955 or the <MarginNoteRef Ref="m00020"/>Naval Discipline Act 1957 to suffer death for an offence is replaced by a liability to imprisonment for life or any less punishment authorised by those Acts; and those Acts shall accordingly have effect with the necessary modifications.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Short title, commencement, application and extent</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22" id="section-22">
+<Pnumber>22</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/1" id="section-22-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>This Act may be cited as the Human Rights Act 1998.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/2" id="section-22-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Sections 18, 20 and 21(5) and this section come into force on the passing of this Act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/3" id="section-22-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The other provisions of this Act come into force on such day as the Secretary of State may by order appoint; and different days may be appointed for different purposes.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/4" id="section-22-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>Paragraph (b) of subsection (1) of section 7 applies to proceedings brought by or at the instigation of a public authority whenever the act in question took place; but otherwise that subsection does not apply to an act taking place before the coming into force of that section.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/5" id="section-22-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>This Act binds the Crown.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/6" id="section-22-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>This Act extends to Northern Ireland.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/section/22/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/section/22/7" id="section-22-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>Section 21(5), so far as it relates to any provision contained in the <MarginNoteRef Ref="m00021"/>Army Act 1955, the <MarginNoteRef Ref="m00022"/>Air Force Act 1955 or the <MarginNoteRef Ref="m00023"/>Naval Discipline Act 1957, extends to any place to which that provision extends.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Pblock>
+</Body>
+<Schedules>
+<Title>SCHEDULES</Title>
+<Schedule DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1" NumberOfProvisions="23" NumberFormat="default" id="schedule-1">
+<Number>SCHEDULE 1</Number>
+<TitleBlock>
+<Title>The Articles</Title>
+</TitleBlock>
+<Reference>Section 1(3).</Reference>
+<ScheduleBody>
+<Part DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I" NumberOfProvisions="23" id="schedule-1-part-I">
+<Number>Part I</Number>
+<Title>The Convention</Title>
+<Chapter DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter" NumberOfProvisions="23" id="schedule-1-part-I-chapter">
+<Title>Rights and Freedoms</Title>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-life/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-life" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-right-to-life">
+<Number>Article 2</Number>
+<Title>Right to life</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-life/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-life/paragraph/1" id="schedule-1-part-I-chapter--crossheading-right-to-life_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone’s right to life shall be protected by law. No one shall be deprived of his life intentionally save in the execution of a sentence of a court following his conviction of a crime for which this penalty is provided by law.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-life/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-life/paragraph/2" id="schedule-1-part-I-chapter--crossheading-right-to-life_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>Deprivation of life shall not be regarded as inflicted in contravention of this Article when it results from the use of force which is no more than absolutely necessary:</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/2/a" id="schedule-1-paragraph-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in defence of any person from unlawful violence;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/2/b" id="schedule-1-paragraph-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in order to effect a lawful arrest or to prevent the escape of a person lawfully detained;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/2/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/2/c" id="schedule-1-paragraph-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in action lawfully taken for the purpose of quelling a riot or insurrection.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-torture/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-torture" id="schedule-1-part-I-chapter-crossheading-prohibition-of-torture">
+<Number>Article 3</Number>
+<Title>Prohibition of torture</Title>
+<P>
+<Text>No one shall be subjected to torture or to inhuman or degrading treatment or punishment.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-slavery-and-forced-labour/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-slavery-and-forced-labour" NumberOfProvisions="3" id="schedule-1-part-I-chapter-crossheading-prohibition-of-slavery-and-forced-labour">
+<Number>Article 4</Number>
+<Title>Prohibition of slavery and forced labour</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/1" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>No one shall be held in slavery or servitude.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/2" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>No one shall be required to perform forced or compulsory labour.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-3" shortId="schedule-1-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>For the purpose of this Article the term “forced or compulsory labour” shall not include:</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/a" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-3-a" shortId="schedule-1-paragraph-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any work required to be done in the ordinary course of detention imposed according to the provisions of Article 5 of this Convention or during conditional release from such detention;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/b" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-3-b" shortId="schedule-1-paragraph-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any service of a military character or, in case of conscientious objectors in countries where they are recognised, service exacted instead of compulsory military service;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/c" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-3-c" shortId="schedule-1-paragraph-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>any service exacted in case of an emergency or calamity threatening the life or well-being of the community;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/prohibition-of-slavery-and-forced-labour/paragraph/3/d" id="schedule-1-part-I-chapter--crossheading-prohibition-of-slavery-and-forced-labour_paragraph-3-d" shortId="schedule-1-paragraph-3-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>any work or service which forms part of normal civic obligations.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-liberty-and-security/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-liberty-and-security" NumberOfProvisions="5" id="schedule-1-part-I-chapter-crossheading-right-to-liberty-and-security">
+<Number>Article 5</Number>
+<Title>Right to liberty and security</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/1" id="schedule-1-part-I-chapter--crossheading-right-to-liberty-and-security_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone has the right to liberty and security of person. No one shall be deprived of his liberty save in the following cases and in accordance with a procedure prescribed by law:</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/a" id="schedule-1-paragraph-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the lawful detention of a person after conviction by a competent court;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/b" id="schedule-1-paragraph-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the lawful arrest or detention of a person for non-compliance with the lawful order of a court or in order to secure the fulfilment of any obligation prescribed by law;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/c" id="schedule-1-paragraph-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>the lawful arrest or detention of a person effected for the purpose of bringing him before the competent legal authority on reasonable suspicion of having committed an offence or when it is reasonably considered necessary to prevent his committing an offence or fleeing after having done so;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/d" id="schedule-1-paragraph-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>the detention of a minor by lawful order for the purpose of educational supervision or his lawful detention for the purpose of bringing him before the competent legal authority;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/e/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/e" id="schedule-1-paragraph-1-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>the lawful detention of persons for the prevention of the spreading of infectious diseases, of persons of unsound mind, alcoholics or drug addicts or vagrants;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/1/f/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/1/f" id="schedule-1-paragraph-1-f">
+<Pnumber>f</Pnumber>
+<P3para>
+<Text>the lawful arrest or detention of a person to prevent his effecting an unauthorised entry into the country or of a person against whom action is being taken with a view to deportation or extradition.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/2" id="schedule-1-part-I-chapter--crossheading-right-to-liberty-and-security_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>Everyone who is arrested shall be informed promptly, in a language which he understands, of the reasons for his arrest and of any charge against him.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-liberty-and-security/paragraph/3" id="schedule-1-part-I-chapter--crossheading-right-to-liberty-and-security_paragraph-3" shortId="schedule-1-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>Everyone arrested or detained in accordance with the provisions of paragraph 1(c) of this Article shall be brought promptly before a judge or other officer authorised by law to exercise judicial power and shall be entitled to trial within a reasonable time or to release pending trial. Release may be conditioned by guarantees to appear for trial.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/4" id="schedule-1-paragraph-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<Text>Everyone who is deprived of his liberty by arrest or detention shall be entitled to take proceedings by which the lawfulness of his detention shall be decided speedily by a court and his release ordered if the detention is not lawful.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/5" id="schedule-1-paragraph-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<Text>Everyone who has been the victim of arrest or detention in contravention of the provisions of this Article shall have an enforceable right to compensation.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-a-fair-trial/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-a-fair-trial" NumberOfProvisions="3" id="schedule-1-part-I-chapter-crossheading-right-to-a-fair-trial">
+<Number>Article 6</Number>
+<Title>Right to a fair trial</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/1" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>In the determination of his civil rights and obligations or of any criminal charge against him, everyone is entitled to a fair and public hearing within a reasonable time by an independent and impartial tribunal established by law. Judgment shall be pronounced publicly but the press and public may be excluded from all or part of the trial in the interest of morals, public order or national security in a democratic society, where the interests of juveniles or the protection of the private life of the parties so require, or to the extent strictly necessary in the opinion of the court in special circumstances where publicity would prejudice the interests of justice.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/2" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>Everyone charged with a criminal offence shall be presumed innocent until proved guilty according to law.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-3" shortId="schedule-1-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>Everyone charged with a criminal offence has the following minimum rights:</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/a" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-3-a" shortId="schedule-1-paragraph-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>to be informed promptly, in a language which he understands and in detail, of the nature and cause of the accusation against him;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/b" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-3-b" shortId="schedule-1-paragraph-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>to have adequate time and facilities for the preparation of his defence;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/c" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-3-c" shortId="schedule-1-paragraph-3-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>to defend himself in person or through legal assistance of his own choosing or, if he has not sufficient means to pay for legal assistance, to be given it free when the interests of justice so require;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-a-fair-trial/paragraph/3/d" id="schedule-1-part-I-chapter--crossheading-right-to-a-fair-trial_paragraph-3-d" shortId="schedule-1-paragraph-3-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>to examine or have examined witnesses against him and to obtain the attendance and examination of witnesses on his behalf under the same conditions as witnesses against him;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/paragraph/3/e/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/paragraph/3/e" id="schedule-1-paragraph-3-e">
+<Pnumber>e</Pnumber>
+<P3para>
+<Text>to have the free assistance of an interpreter if he cannot understand or speak the language used in court.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/no-punishment-without-law/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/no-punishment-without-law" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-no-punishment-without-law">
+<Number>Article 7</Number>
+<Title>No punishment without law</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/no-punishment-without-law/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/no-punishment-without-law/paragraph/1" id="schedule-1-part-I-chapter--crossheading-no-punishment-without-law_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>No one shall be held guilty of any criminal offence on account of any act or omission which did not constitute a criminal offence under national or international law at the time when it was committed. Nor shall a heavier penalty be imposed than the one that was applicable at the time the criminal offence was committed.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/no-punishment-without-law/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/no-punishment-without-law/paragraph/2" id="schedule-1-part-I-chapter--crossheading-no-punishment-without-law_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>This Article shall not prejudice the trial and punishment of any person for any act or omission which, at the time when it was committed, was criminal according to the general principles of law recognised by civilised nations.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-respect-for-private-and-family-life/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-respect-for-private-and-family-life" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-right-to-respect-for-private-and-family-life">
+<Number>Article 8</Number>
+<Title>Right to respect for private and family life</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-respect-for-private-and-family-life/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-respect-for-private-and-family-life/paragraph/1" id="schedule-1-part-I-chapter--crossheading-right-to-respect-for-private-and-family-life_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone has the right to respect for his private and family life, his home and his correspondence.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-respect-for-private-and-family-life/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/right-to-respect-for-private-and-family-life/paragraph/2" id="schedule-1-part-I-chapter--crossheading-right-to-respect-for-private-and-family-life_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>There shall be no interference by a public authority with the exercise of this right except such as is in accordance with the law and is necessary in a democratic society in the interests of national security, public safety or the economic well-being of the country, for the prevention of disorder or crime, for the protection of health or morals, or for the protection of the rights and freedoms of others.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-thought-conscience-and-religion/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-thought-conscience-and-religion" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-freedom-of-thought-conscience-and-religion">
+<Number>Article 9</Number>
+<Title>Freedom of thought, conscience and religion</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-thought-conscience-and-religion/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-thought-conscience-and-religion/paragraph/1" id="schedule-1-part-I-chapter--crossheading-freedom-of-thought-conscience-and-religion_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief and freedom, either alone or in community with others and in public or private, to manifest his religion or belief, in worship, teaching, practice and observance.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-thought-conscience-and-religion/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-thought-conscience-and-religion/paragraph/2" id="schedule-1-part-I-chapter--crossheading-freedom-of-thought-conscience-and-religion_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>Freedom to manifest one’s religion or beliefs shall be subject only to such limitations as are prescribed by law and are necessary in a democratic society in the interests of public safety, for the protection of public order, health or morals, or for the protection of the rights and freedoms of others.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-expression/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-expression" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-freedom-of-expression">
+<Number>Article 10</Number>
+<Title>Freedom of expression</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-expression/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-expression/paragraph/1" id="schedule-1-part-I-chapter--crossheading-freedom-of-expression_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone has the right to freedom of expression. This right shall include freedom to hold opinions and to receive and impart information and ideas without interference by public authority and regardless of frontiers. This Article shall not prevent States from requiring the licensing of broadcasting, television or cinema enterprises.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-expression/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-expression/paragraph/2" id="schedule-1-part-I-chapter--crossheading-freedom-of-expression_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>The exercise of these freedoms, since it carries with it duties and responsibilities, may be subject to such formalities, conditions, restrictions or penalties as are prescribed by law and are necessary in a democratic society, in the interests of national security, territorial integrity or public safety, for the prevention of disorder or crime, for the protection of health or morals, for the protection of the reputation or rights of others, for preventing the disclosure of information received in confidence, or for maintaining the authority and impartiality of the judiciary.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-assembly-and-association/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/freedom-of-assembly-and-association" NumberOfProvisions="2" id="schedule-1-part-I-chapter-crossheading-freedom-of-assembly-and-association">
+<Number>Article 11</Number>
+<Title>Freedom of assembly and association</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-assembly-and-association/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-assembly-and-association/paragraph/1" id="schedule-1-part-I-chapter--crossheading-freedom-of-assembly-and-association_paragraph-1" shortId="schedule-1-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>Everyone has the right to freedom of peaceful assembly and to freedom of association with others, including the right to form and to join trade unions for the protection of his interests.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-assembly-and-association/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter//crossheading/freedom-of-assembly-and-association/paragraph/2" id="schedule-1-part-I-chapter--crossheading-freedom-of-assembly-and-association_paragraph-2" shortId="schedule-1-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>No restrictions shall be placed on the exercise of these rights other than such as are prescribed by law and are necessary in a democratic society in the interests of national security or public safety, for the prevention of disorder or crime, for the protection of health or morals or for the protection of the rights and freedoms of others. This Article shall not prevent the imposition of lawful restrictions on the exercise of these rights by members of the armed forces, of the police or of the administration of the State.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-marry/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/right-to-marry" id="schedule-1-part-I-chapter-crossheading-right-to-marry">
+<Number>Article 12</Number>
+<Title>Right to marry</Title>
+<P>
+<Text>Men and women of marriageable age have the right to marry and to found a family, according to the national laws governing the exercise of this right.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-discrimination/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-discrimination" id="schedule-1-part-I-chapter-crossheading-prohibition-of-discrimination">
+<Number>Article 14</Number>
+<Title>Prohibition of discrimination</Title>
+<P>
+<Text>The enjoyment of the rights and freedoms set forth in this Convention shall be secured without discrimination on any ground such as sex, race, colour, language, religion, political or other opinion, national or social origin, association with a national minority, property, birth or other status.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/restrictions-on-political-activity-of-aliens/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/restrictions-on-political-activity-of-aliens" id="schedule-1-part-I-chapter-crossheading-restrictions-on-political-activity-of-aliens">
+<Number>Article 16</Number>
+<Title>Restrictions on political activity of aliens</Title>
+<P>
+<Text>Nothing in Articles 10, 11 and 14 shall be regarded as preventing the High Contracting Parties from imposing restrictions on the political activity of aliens.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-abuse-of-rights/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/prohibition-of-abuse-of-rights" id="schedule-1-part-I-chapter-crossheading-prohibition-of-abuse-of-rights">
+<Number>Article 17</Number>
+<Title>Prohibition of abuse of rights</Title>
+<P>
+<Text>Nothing in this Convention may be interpreted as implying for any State, group or person any right to engage in any activity or perform any act aimed at the destruction of any of the rights and freedoms set forth herein or at their limitation to a greater extent than is provided for in the Convention.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/limitation-on-use-of-restrictions-on-rights/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/I/chapter/crossheading/limitation-on-use-of-restrictions-on-rights" id="schedule-1-part-I-chapter-crossheading-limitation-on-use-of-restrictions-on-rights">
+<Number>Article 18</Number>
+<Title>Limitation on use of restrictions on rights</Title>
+<P>
+<Text>The restrictions permitted under this Convention to the said rights and freedoms shall not be applied for any purpose other than those for which they have been prescribed.</Text>
+</P>
+</Pblock>
+</Chapter>
+</Part>
+<Part DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/II/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/II" id="schedule-1-part-II">
+<Number>Part II</Number>
+<Title>The First Protocol</Title>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/II/crossheading/protection-of-property/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/II/crossheading/protection-of-property" id="schedule-1-part-II-crossheading-protection-of-property">
+<Number>Article 1</Number>
+<Title>Protection of property</Title>
+<P>
+<Text>Every natural or legal person is entitled to the peaceful enjoyment of his possessions. No one shall be deprived of his possessions except in the public interest and subject to the conditions provided for by law and by the general principles of international law.</Text>
+</P>
+<P>
+<Text>The preceding provisions shall not, however, in any way impair the right of a State to enforce such laws as it deems necessary to control the use of property in accordance with the general interest or to secure the payment of taxes or other contributions or penalties.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/II/crossheading/right-to-education/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/II/crossheading/right-to-education" id="schedule-1-part-II-crossheading-right-to-education">
+<Number>Article 2</Number>
+<Title>Right to education</Title>
+<P>
+<Text>No person shall be denied the right to education. In the exercise of any functions which it assumes in relation to education and to teaching, the State shall respect the right of parents to ensure such education and teaching in conformity with their own religious and philosophical convictions.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/II/crossheading/right-to-free-elections/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/II/crossheading/right-to-free-elections" id="schedule-1-part-II-crossheading-right-to-free-elections">
+<Number>Article 3</Number>
+<Title>Right to free elections</Title>
+<P>
+<Text>The High Contracting Parties undertake to hold free elections at reasonable intervals by secret ballot, under conditions which will ensure the free expression of the opinion of the people in the choice of the legislature.</Text>
+</P>
+</Pblock>
+</Part>
+<Part DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/III/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/III" id="schedule-1-part-III">
+<Number>Part III</Number>
+<Title>The Sixth Protocol</Title>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/III/crossheading/abolition-of-the-death-penalty/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/III/crossheading/abolition-of-the-death-penalty" id="schedule-1-part-III-crossheading-abolition-of-the-death-penalty">
+<Number>Article 1</Number>
+<Title>Abolition of the death penalty</Title>
+<P>
+<Text>The death penalty shall be abolished. No one shall be condemned to such penalty or executed.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/III/crossheading/death-penalty-in-time-of-war/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/1/part/III/crossheading/death-penalty-in-time-of-war" id="schedule-1-part-III-crossheading-death-penalty-in-time-of-war">
+<Number>Article 2</Number>
+<Title>Death penalty in time of war</Title>
+<P>
+<Text>A State may make provision in its law for the death penalty in respect of acts committed in time of war or of imminent threat of war; such penalty shall be applied only in the instances laid down in the law and in accordance with its provisions. The State shall communicate to the Secretary General of the Council of Europe the relevant provisions of that law.</Text>
+</P>
+</Pblock>
+</Part>
+</ScheduleBody>
+</Schedule>
+<Schedule DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2" NumberOfProvisions="6" NumberFormat="default" id="schedule-2">
+<Number>SCHEDULE 2</Number>
+<TitleBlock>
+<Title>Remedial Orders</Title>
+</TitleBlock>
+<Reference>Section 10.</Reference>
+<ScheduleBody>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/orders/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/orders" NumberOfProvisions="1" id="schedule-2-crossheading-orders">
+<Title>Orders</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1" id="schedule-2-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/1" id="schedule-2-paragraph-1-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>A remedial order may—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/1/a" id="schedule-2-paragraph-1-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>contain such incidental, supplemental, consequential or transitional provision as the person making it considers appropriate;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/1/b" id="schedule-2-paragraph-1-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>be made so as to have effect from a date earlier than that on which it is made;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/1/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/1/c" id="schedule-2-paragraph-1-1-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>make provision for the delegation of specific functions;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/1/d/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/1/d" id="schedule-2-paragraph-1-1-d">
+<Pnumber>d</Pnumber>
+<P3para>
+<Text>make different provision for different cases.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/2" id="schedule-2-paragraph-1-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The power conferred by sub-paragraph (1)(a) includes—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/2/a" id="schedule-2-paragraph-1-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>power to amend primary legislation (including primary legislation other than that which contains the incompatible provision); and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/2/b" id="schedule-2-paragraph-1-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>power to amend or revoke subordinate legislation (including subordinate legislation other than that which contains the incompatible provision).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/3" id="schedule-2-paragraph-1-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>A remedial order may be made so as to have the same extent as the legislation which it affects.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/1/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/1/4" id="schedule-2-paragraph-1-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>No person is to be guilty of an offence solely as a result of the retrospective effect of a remedial order.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/procedure/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/procedure" NumberOfProvisions="1" id="schedule-2-crossheading-procedure">
+<Title>Procedure</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/2" id="schedule-2-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>No remedial order may be made unless—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/2/a" id="schedule-2-paragraph-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a draft of the order has been approved by a resolution of each House of Parliament made after the end of the period of 60 days beginning with the day on which the draft was laid; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/2/b" id="schedule-2-paragraph-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>it is declared in the order that it appears to the person making it that, because of the urgency of the matter, it is necessary to make the order without a draft being so approved.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/orders-laid-in-draft/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/orders-laid-in-draft" NumberOfProvisions="1" id="schedule-2-crossheading-orders-laid-in-draft">
+<Title>Orders laid in draft</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3" id="schedule-2-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/1" id="schedule-2-paragraph-3-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>No draft may be laid under paragraph 2(a) unless—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/1/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/1/a" id="schedule-2-paragraph-3-1-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the person proposing to make the order has laid before Parliament a document which contains a draft of the proposed order and the required information; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/1/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/1/b" id="schedule-2-paragraph-3-1-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the period of 60 days, beginning with the day on which the document required by this sub-paragraph was laid, has ended.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/2" id="schedule-2-paragraph-3-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If representations have been made during that period, the draft laid under paragraph 2(a) must be accompanied by a statement containing—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/2/a" id="schedule-2-paragraph-3-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a summary of the representations; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/3/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/3/2/b" id="schedule-2-paragraph-3-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if, as a result of the representations, the proposed order has been changed, details of the changes.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/urgent-cases/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/urgent-cases" NumberOfProvisions="1" id="schedule-2-crossheading-urgent-cases">
+<Title>Urgent cases</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4" id="schedule-2-paragraph-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/1" id="schedule-2-paragraph-4-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>If a remedial order (“the original order”) is made without being approved in draft, the person making it must lay it before Parliament, accompanied by the required information, after it is made.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/2" id="schedule-2-paragraph-4-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>If representations have been made during the period of 60 days beginning with the day on which the original order was made, the person making it must (after the end of that period) lay before Parliament a statement containing—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/2/a" id="schedule-2-paragraph-4-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>a summary of the representations; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/2/b" id="schedule-2-paragraph-4-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if, as a result of the representations, he considers it appropriate to make changes to the original order, details of the changes.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/3" id="schedule-2-paragraph-4-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>If sub-paragraph (2)(b) applies, the person making the statement must—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/3/a" id="schedule-2-paragraph-4-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>make a further remedial order replacing the original order; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/3/b" id="schedule-2-paragraph-4-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>lay the replacement order before Parliament.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/4/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/4/4" id="schedule-2-paragraph-4-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>If, at the end of the period of 120 days beginning with the day on which the original order was made, a resolution has not been passed by each House approving the original or replacement order, the order ceases to have effect (but without that affecting anything previously done under either order or the power to make a fresh remedial order).</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/definitions/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/definitions" NumberOfProvisions="1" id="schedule-2-crossheading-definitions">
+<Title>Definitions</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/5" id="schedule-2-paragraph-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<Text>In this Schedule—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“representations” means representations about a remedial order (or proposed remedial order) made to the person making (or proposing to make) it and includes any relevant Parliamentary report or resolution; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“required information” means—</Text>
+<OrderedList Decoration="parens" Type="alpha">
+<ListItem>
+<Para>
+<Text>an explanation of the incompatibility which the order (or proposed order) seeks to remove, including particulars of the relevant declaration, finding or order; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>a statement of the reasons for proceeding under section 10 and for making an order in those terms.</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+</UnorderedList>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/crossheading/calculating-periods/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/crossheading/calculating-periods" NumberOfProvisions="1" id="schedule-2-crossheading-calculating-periods">
+<Title>Calculating periods</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/6" id="schedule-2-paragraph-6">
+<Pnumber>6</Pnumber>
+<P1para>
+<Text>In calculating any period for the purposes of this Schedule, no account is to be taken of any time during which—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/6/a" id="schedule-2-paragraph-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Parliament is dissolved or prorogued; or</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/2/paragraph/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/2/paragraph/6/b" id="schedule-2-paragraph-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>both Houses are adjourned for more than four days.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+</ScheduleBody>
+</Schedule>
+<Schedule DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/3" NumberFormat="default" id="schedule-3">
+<Number>SCHEDULE 3</Number>
+<TitleBlock>
+<Title>Derogation and Reservation</Title>
+</TitleBlock>
+<Reference>Sections 14 and 15.</Reference>
+<ScheduleBody>
+<Part DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/3/part/I/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/3/part/I" id="schedule-3-part-I">
+<Number>Part I</Number>
+<Title>Derogation</Title>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/3/part/I/crossheading/the-1988-notification/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/3/part/I/crossheading/the-1988-notification" id="schedule-3-part-I-crossheading-the-1988-notification">
+<Title>The 1988 notification</Title>
+<P>
+<Text>The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.</Text>
+</P>
+<P>
+<Text>There have been in the United Kingdom in recent years campaigns of organised terrorism connected with the affairs of Northern Ireland which have manifested themselves in activities which have included repeated murder, attempted murder, maiming, intimidation and violent civil disturbance and in bombing and fire raising which have resulted in death, injury and widespread destruction of property. As a result, a public emergency within the meaning of Article 15(1) of the Convention exists in the United Kingdom.</Text>
+</P>
+<P>
+<Text>The Government found it necessary in 1974 to introduce and since then, in cases concerning persons reasonably suspected of involvement in terrorism connected with the affairs of Northern Ireland, or of certain offences under the legislation, who have been detained for 48 hours, to exercise powers enabling further detention without charge, for periods of up to five days, on the authority of the Secretary of State. These powers are at present to be found in Section 12 of the Prevention of Terrorism (Temporary Provisions) Act 1984, Article 9 of the Prevention of Terrorism (Supplemental Temporary Provisions) Order 1984 and Article 10 of the Prevention of Terrorism (Supplemental Temporary Provisions) (Northern Ireland) Order 1984.</Text>
+</P>
+<P>
+<Text>Section 12 of the Prevention of Terrorism (Temporary Provisions) Act 1984 provides for a person whom a constable has arrested on reasonable grounds of suspecting him to be guilty of an offence under Section 1, 9 or 10 of the Act, or to be or to have been involved in terrorism connected with the affairs of Northern Ireland, to be detained in right of the arrest for up to 48 hours and thereafter, where the Secretary of State extends the detention period, for up to a further five days. Section 12 substantially re-enacted Section 12 of the Prevention of Terrorism (Temporary Provisions) Act 1976 which, in turn, substantially re-enacted Section 7 of the Prevention of Terrorism (Temporary Provisions) Act 1974.</Text>
+</P>
+<P>
+<Text>Article 10 of the Prevention of Terrorism (Supplemental Temporary Provisions) (Northern Ireland) Order 1984 (<Citation URI="http://www.legislation.gov.uk/id/uksi/1984/417" id="c00001" Class="UnitedKingdomStatutoryInstrument" Year="1984" Number="0417">SI 1984/417</Citation>) and Article 9 of the Prevention of Terrorism (Supplemental Temporary Provisions) Order 1984 (<Citation URI="http://www.legislation.gov.uk/id/uksi/1984/418" id="c00002" Class="UnitedKingdomStatutoryInstrument" Year="1984" Number="0418">SI 1984/418</Citation>) were both made under Sections 13 and 14 of and Schedule 3 to the 1984 Act and substantially re-enacted powers of detention in Orders made under the 1974 and 1976 Acts. A person who is being examined under Article 4 of either Order on his arrival in, or on seeking to leave, Northern Ireland or Great Britain for the purpose of determining whether he is or has been involved in terrorism connected with the affairs of Northern Ireland, or whether there are grounds for suspecting that he has committed an offence under Section 9 of the 1984 Act, may be detained under Article 9 or 10, as appropriate, pending the conclusion of his examination. The period of this examination may exceed 12 hours if an examining officer has reasonable grounds for suspecting him to be or to have been involved in acts of terrorism connected with the affairs of Northern Ireland.</Text>
+</P>
+<P>
+<Text>Where such a person is detained under the said Article 9 or 10 he may be detained for up to 48 hours on the authority of an examining officer and thereafter, where the Secretary of State extends the detention period, for up to a further five days.</Text>
+</P>
+<P>
+<Text>In its judgment of 29 November 1988 in the Case of <Emphasis>Brogan and Others</Emphasis>, the European Court of Human Rights held that there had been a violation of Article 5(3) in respect of each of the applicants, all of whom had been detained under Section 12 of the 1984 Act. The Court held that even the shortest of the four periods of detention concerned, namely four days and six hours, fell outside the constraints as to time permitted by the first part of Article 5(3). In addition, the Court held that there had been a violation of Article 5(5) in the case of each applicant.</Text>
+</P>
+<P>
+<Text>Following this judgment, the Secretary of State for the Home Department informed Parliament on 6 December 1988 that, against the background of the terrorist campaign, and the over-riding need to bring terrorists to justice, the Government did not believe that the maximum period of detention should be reduced. He informed Parliament that the Government were examining the matter with a view to responding to the judgment. On 22 December 1988, the Secretary of State further informed Parliament that it remained the Government’s wish, if it could be achieved, to find a judicial process under which extended detention might be reviewed and where appropriate authorised by a judge or other judicial officer. But a further period of reflection and consultation was necessary before the Government could bring forward a firm and final view.</Text>
+</P>
+<P>
+<Text>Since the judgment of 29 November 1988 as well as previously, the Government have found it necessary to continue to exercise, in relation to terrorism connected with the affairs of Northern Ireland, the powers described above enabling further detention without charge for periods of up to 5 days, on the authority of the Secretary of State, to the extent strictly required by the exigencies of the situation to enable necessary enquiries and investigations properly to be completed in order to decide whether criminal proceedings should be instituted. To the extent that the exercise of these powers may be inconsistent with the obligations imposed by the Convention the Government has availed itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice.</Text>
+</P>
+<P>
+<Text>Dated 23 December 1988.</Text>
+</P>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/3/part/I/crossheading/the-1989-notification/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/3/part/I/crossheading/the-1989-notification" id="schedule-3-part-I-crossheading-the-1989-notification">
+<Title>The 1989 notification</Title>
+<P>
+<Text>The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information.</Text>
+</P>
+<P>
+<Text>In his communication to the Secretary General of 23 December 1988, reference was made to the introduction and exercise of certain powers under section 12 of the Prevention of Terrorism (Temporary Provisions) Act 1984, Article 9 of the Prevention of Terrorism (Supplemental Temporary Provisions) Order 1984 and Article 10 of the Prevention of Terrorism (Supplemental Temporary Provisions) (Northern Ireland) Order 1984.</Text>
+</P>
+<P>
+<Text>These provisions have been replaced by section 14 of and paragraph 6 of Schedule 5 to the Prevention of Terrorism (Temporary Provisions) Act 1989, which make comparable provision. They came into force on 22 March 1989. A copy of these provisions is enclosed.</Text>
+</P>
+<P>
+<Text>The United Kingdom Permanent Representative avails himself of this opportunity to renew to the Secretary General the assurance of his highest consideration.</Text>
+</P>
+<P>
+<Text>23 March 1989.</Text>
+</P>
+</Pblock>
+</Part>
+<Part DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/3/part/II/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/3/part/II" id="schedule-3-part-II">
+<Number>Part II</Number>
+<Title>Reservation</Title>
+<P>
+<Text>At the time of signing the present (First) Protocol, I declare that, in view of certain provisions of the Education Acts in the United Kingdom, the principle affirmed in the second sentence of Article 2 is accepted by the United Kingdom only so far as it is compatible with the provision of efficient instruction and training, and the avoidance of unreasonable public expenditure.</Text>
+</P>
+<P>
+<Text>Dated 20 March 1952</Text>
+</P>
+<P>
+<Text>Made by the United Kingdom Permanent Representative to the Council of Europe.</Text>
+</P>
+</Part>
+</ScheduleBody>
+</Schedule>
+<Schedule DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4" NumberOfProvisions="4" NumberFormat="default" id="schedule-4">
+<Number>SCHEDULE 4</Number>
+<TitleBlock>
+<Title>Judicial Pensions</Title>
+</TitleBlock>
+<Reference>Section 18(6).</Reference>
+<ScheduleBody>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/crossheading/duty-to-make-orders-about-pensions/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/crossheading/duty-to-make-orders-about-pensions" NumberOfProvisions="1" id="schedule-4-crossheading-duty-to-make-orders-about-pensions">
+<Title>Duty to make orders about pensions</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1" id="schedule-4-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1/1" id="schedule-4-paragraph-1-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The appropriate Minister must by order make provision with respect to pensions payable to or in respect of any holder of a judicial office who serves as an ECHR judge.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1/2" id="schedule-4-paragraph-1-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>A pensions order must include such provision as the Minister making it considers is necessary to secure that—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1/2/a" id="schedule-4-paragraph-1-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an ECHR judge who was, immediately before his appointment as an ECHR judge, a member of a judicial pension scheme is entitled to remain as a member of that scheme;</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1/2/b" id="schedule-4-paragraph-1-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the terms on which he remains a member of the scheme are those which would have been applicable had he not been appointed as an ECHR judge; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/1/2/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/1/2/c" id="schedule-4-paragraph-1-2-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>entitlement to benefits payable in accordance with the scheme continues to be determined as if, while serving as an ECHR judge, his salary was that which would (but for section 18(4)) have been payable to him in respect of his continuing service as the holder of his judicial office.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/crossheading/contributions/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/crossheading/contributions" NumberOfProvisions="1" id="schedule-4-crossheading-contributions">
+<Title>Contributions</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/2" id="schedule-4-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>A pensions order may, in particular, make provision—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/2/a" id="schedule-4-paragraph-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for any contributions which are payable by a person who remains a member of a scheme as a result of the order, and which would otherwise be payable by deduction from his salary, to be made otherwise than by deduction from his salary as an ECHR judge; and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/2/b" id="schedule-4-paragraph-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for such contributions to be collected in such manner as may be determined by the administrators of the scheme.</Text>
+</P3para>
+</P3>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/crossheading/amendments-of-other-enactments/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/crossheading/amendments-of-other-enactments" NumberOfProvisions="1" id="schedule-4-crossheading-amendments-of-other-enactments">
+<Title>Amendments of other enactments</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/3" id="schedule-4-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>A pensions order may amend any provision of, or made under, a pensions Act in such manner and to such extent as the Minister making the order considers necessary or expedient to ensure the proper administration of any scheme to which it relates.</Text>
+</P1para>
+</P1>
+</Pblock>
+<Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/crossheading/definitions/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/crossheading/definitions" NumberOfProvisions="1" id="schedule-4-crossheading-definitions">
+<Title>Definitions</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/1998/42/schedule/4/paragraph/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/1998/42/schedule/4/paragraph/4" id="schedule-4-paragraph-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<Text>In this Schedule—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“appropriate Minister” means—</Text>
+<OrderedList Decoration="parens" Type="alpha">
+<ListItem>
+<Para>
+<Text>in relation to any judicial office whose jurisdiction is exercisable exclusively in relation to Scotland, the Secretary of State; and</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>otherwise, the Lord Chancellor;</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“ECHR judge” means the holder of a judicial office who is serving as a judge of the Court;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“judicial pension scheme” means a scheme established by and in accordance with a pensions Act;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“pensions Act” means—</Text>
+<OrderedList Decoration="parens" Type="alpha">
+<ListItem>
+<Para>
+<Text>the <MarginNoteRef Ref="m00024"/>County Courts Act Northern Ireland) 1959;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>the <MarginNoteRef Ref="m00025"/>Sheriffs' Pensions (Scotland) Act 1961;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>the <MarginNoteRef Ref="m00026"/>Judicial Pensions Act 1981; or</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>the <MarginNoteRef Ref="m00027"/>Judicial Pensions and Retirement Act 1993; and</Text>
+</Para>
+</ListItem>
+</OrderedList>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“pensions order” means an order made under paragraph 1.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P1para>
+</P1>
+</Pblock>
+</ScheduleBody>
+</Schedule>
+</Schedules>
+</Primary><MarginNotes><MarginNote id="m00001">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1990/41" id="c00003" Class="UnitedKingdomPublicGeneralAct" Year="1990" Number="0041">1990 c. 41</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00002">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1940/42" id="c00004" Class="UnitedKingdomPublicGeneralAct" Year="1940" Number="0042">1940 c. 42</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00003">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1978/47" id="c00005" Class="UnitedKingdomPublicGeneralAct" Year="1978" Number="0047">1978 c. 47</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00004">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1981/54" id="c00006" Class="UnitedKingdomPublicGeneralAct" Year="1981" Number="0054">1981 c. 54</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00005">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1988/36" id="c00007" Class="UnitedKingdomPublicGeneralAct" Year="1988" Number="0036">1988 c. 36</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00006">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1973/15" id="c00008" Class="UnitedKingdomPublicGeneralAct" Year="1973" Number="0015">1973 c. 15</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00007">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1978/23" id="c00009" Class="UnitedKingdomPublicGeneralAct" Year="1978" Number="0023">1978 c. 23</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00008">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1971/23" id="c00010" Class="UnitedKingdomPublicGeneralAct" Year="1971" Number="0023">1971 c. 23</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00009">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1907/51" id="c00011" Class="UnitedKingdomPublicGeneralAct" Year="1907" Number="0051">1907 c. 51</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00010">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/apni/1959/25" id="c00012" Class="NorthernIrelandParliamentAct" Year="1959" Number="0025">1959 c. 25 (N.I.)</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00011">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1971/58" id="c00013" Class="UnitedKingdomPublicGeneralAct" Year="1971" Number="0058">1971 c. 58</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00012">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/nisi/1979/1573" id="c00014" Class="NorthernIrelandOrderInCouncil" AlternativeNumber="N.I. 12" Year="1979" Number="1573">S.I. 1979/1573 (N.I. 12)</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00013">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/apni/1954/33" id="c00015" Class="NorthernIrelandParliamentAct" Year="1954" Number="0033">1954 c. 33 (N.I.)</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00014">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1947/44" id="c00016" Class="UnitedKingdomPublicGeneralAct" Year="1947" Number="0044">1947 c. 44</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00015">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1975/26" id="c00017" Class="UnitedKingdomPublicGeneralAct" Year="1975" Number="0026">1975 c. 26</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00016">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1973/36" id="c00018" Class="UnitedKingdomPublicGeneralAct" Year="1973" Number="0036">1973 c. 36</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00017">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1973/17" id="c00019" Class="UnitedKingdomPublicGeneralAct" Year="1973" Number="0017">1973 c. 17</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00018">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1955/18" id="c00020" Class="UnitedKingdomPublicGeneralAct" Year="1955" Number="0018">1955 c. 18</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00019">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1955/19" id="c00021" Class="UnitedKingdomPublicGeneralAct" Year="1955" Number="0019">1955 c. 19</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00020">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1957/53" id="c00022" Class="UnitedKingdomPublicGeneralAct" Year="1957" Number="0053">1957 c. 53</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00021">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1955/18" id="c00023" Class="UnitedKingdomPublicGeneralAct" Year="1955" Number="0018">1955 c. 18</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00022">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1955/19" id="c00024" Class="UnitedKingdomPublicGeneralAct" Year="1955" Number="0019">1955 c. 19</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00023">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1957/53" id="c00025" Class="UnitedKingdomPublicGeneralAct" Year="1957" Number="0053">1957 c. 53</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00024">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/apni/1959/25" id="c00026" Class="NorthernIrelandParliamentAct" Year="1959" Number="0025">1959 c. 25 (N.I.)</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00025">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1961/42" id="c00027" Class="UnitedKingdomPublicGeneralAct" Year="1961" Number="0042">1961 c. 42</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00026">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1981/20" id="c00028" Class="UnitedKingdomPublicGeneralAct" Year="1981" Number="0020">1981 c. 20</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00027">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1993/8" id="c00029" Class="UnitedKingdomPublicGeneralAct" Year="1993" Number="0008">1993 c. 8</Citation>.</Text>
+</Para>
+</MarginNote></MarginNotes></Legislation>

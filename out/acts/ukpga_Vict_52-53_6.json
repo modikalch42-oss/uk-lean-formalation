@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/52-53/6",
+ "title": "National Debt Act 1889",
+ "valid": "2004-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

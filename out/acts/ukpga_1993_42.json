@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1993/42",
+ "title": "Cardiff Bay Barrage Act 1993",
+ "valid": "2017-12-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 808,
+  "refs": 295,
+  "skipped_provisions": 20,
+  "relative_refs": 105,
+  "adjusted_levels": 0,
+  "live_provisions": 801
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 4(1)(e)(i)",
+   "from_uri": "ukpga/1993/42/schedule/3/paragraph/4/1/e/in1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_42.sch3.p4.«sp(1)».«p(e)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

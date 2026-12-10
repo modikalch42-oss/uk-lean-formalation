@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2004/23",
+ "title": "Public Audit (Wales) Act 2004",
+ "valid": "2026-09-30",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 959,
+  "refs": 224,
+  "skipped_provisions": 120,
+  "relative_refs": 136,
+  "adjusted_levels": 0,
+  "live_provisions": 876
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_23.s19` has been deprecated: s. 19 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/23/section/19)",
+   "hint": "s. 19: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/23/section/19",
+   "context": "stale",
+   "from": "s. 37(5)(b)",
+   "from_uri": "ukpga/2004/23/section/37/5/b",
+   "phrase": "sections 17 to 19",
+   "snippet": "sections 17 to 19;",
+   "title": "",
+   "from_status": "live",
+   "target": "s19"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

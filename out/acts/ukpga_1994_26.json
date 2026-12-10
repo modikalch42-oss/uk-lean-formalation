@@ -1,0 +1,74 @@
+{
+ "act": "ukpga/1994/26",
+ "title": "Trade Marks Act 1994",
+ "valid": "2025-07-10",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 2165,
+  "refs": 386,
+  "skipped_provisions": 487,
+  "relative_refs": 164,
+  "adjusted_levels": 0,
+  "live_provisions": 2141
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_26.s10.«ss(5)»` has been deprecated: s. 10(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/26/section/10/5)",
+   "hint": "s. 10(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/26/section/10/5",
+   "context": "stale",
+   "from": "Sch. 1 para. 11(a)",
+   "from_uri": "ukpga/1994/26/schedule/1/paragraph/11/a",
+   "phrase": "section 10(5)",
+   "snippet": "section 10(5) (definition of infringement: unauthorised application of mark to cert",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_26.s10.«ss(5)»` has been deprecated: s. 10(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/26/section/10/5)",
+   "hint": "s. 10(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/26/section/10/5",
+   "context": "stale",
+   "from": "Sch. 2 para. 13(a)",
+   "from_uri": "ukpga/1994/26/schedule/2/paragraph/13/a",
+   "phrase": "section 10(5)",
+   "snippet": "section 10(5) (definition of infringement: unauthorised application of mark to cert",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(5)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)(i) or (ii)”, but the provision with that number is Sch. 2B para. 29(1)(a)(i)",
+   "lean": "Unknown identifier `«sp(a)».«p(i)»`",
+   "confidence": "low",
+   "from": "Sch. 2B para. 29(1)(c)",
+   "from_uri": "ukpga/1994/26/schedule/2B/paragraph/29/1/c",
+   "phrase": "sub-paragraph (a)(i) or (ii)",
+   "snippet": "thin the period of nine months beginning with the date referred to in sub-paragraph (a)(i) or (ii).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a).p(i)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(ii)»`",
+   "confidence": "low",
+   "from": "Sch. 2B para. 29(1)(c)",
+   "from_uri": "ukpga/1994/26/schedule/2B/paragraph/29/1/c",
+   "phrase": "sub-paragraph (a)(i) or (ii)",
+   "snippet": "thin the period of nine months beginning with the date referred to in sub-paragraph (a)(i) or (ii).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(ii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Geo5/12-13/16",
+ "title": "Law of Property Act 1922",
+ "valid": "2026-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 198,
+  "refs": 5,
+  "skipped_provisions": 10,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 143
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 43(4)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/35",
+ "title": "An Act for draining and preserving certain Fen Lands lying in the South Level, Part of the Great Level of the Fens, commonly called Bedford Level, between Brandon River and Sams's Cut Drain; and for impowering the Governor, Bailiffs and Commonalty, of the Company of Conservators of the said Great Level, to sell certain Lands within the said Limits, commonly called Invested Lands.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

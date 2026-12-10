@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/14",
+ "title": "Pensions Dashboards (Prohibition of Indemnification) Act 2023",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 5,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/57",
+ "title": "An Act for repairing and widening the Roads from a Place called Littlegate, at the Top of Leadenham Hill, in the County of Lincoln, to the West End of Barnby Gate, in Newark upon Trent; and from the Guide Post at the Division of Kelham and Muskham Lanes, to Mansfield; and from Southwell to Oxton, in the County of Nottingham.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

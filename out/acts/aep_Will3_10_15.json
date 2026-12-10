@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/10/15",
+ "title": "Sedgmoor Drainage Act 1698",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/Will3/10/15/section/II/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Commissioners, before they cut Lands, &c. to compound with Owners; and in default of such Composition, Commissioners may determine Amount of Damage sustained."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

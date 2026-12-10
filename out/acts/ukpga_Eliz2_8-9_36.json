@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/8-9/36",
+ "title": "Game Laws (Amendment) Act 1960",
+ "valid": "2022-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 47,
+  "refs": 18,
+  "skipped_provisions": 8,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

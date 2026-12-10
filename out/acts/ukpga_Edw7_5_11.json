@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/5/11",
+ "title": "Railway Fires Act 1905",
+ "valid": "2022-01-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 4,
+  "skipped_provisions": 3,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

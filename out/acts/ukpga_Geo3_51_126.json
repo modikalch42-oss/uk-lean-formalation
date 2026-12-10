@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/126",
+ "title": "An Act to extend an Act made in the Eighteenth Year of His late Majesty King George the Second, to explain and amend the Laws touching the Elections of Knights of the Shire to serve in Parliament for England, respecting the Expences of Hustings and Poll Clerks, so far as regards the City of Westminster.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,112 @@
+{
+ "act": "ukpga/2005/19",
+ "title": "Gambling Act 2005",
+ "valid": "2026-11-27",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 5689,
+  "refs": 1706,
+  "skipped_provisions": 417,
+  "relative_refs": 606,
+  "adjusted_levels": 0,
+  "live_provisions": 5640
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2005_19.s36.«ss(3)»` has been deprecated: s. 36(3) — repealed (https://www.legislation.gov.uk/ukpga/2005/19/section/36/3)",
+   "hint": "s. 36(3): repealed",
+   "target_uri": "ukpga/2005/19/section/36/3",
+   "context": "stale",
+   "from": "s. 36(1)(b)",
+   "from_uri": "ukpga/2005/19/section/36/1/b",
+   "phrase": "subsections (2) and (3)",
+   "snippet": "subject to subsections (2) and (3), inside the United Kingdom, outside the United Kingdom, or partly ins",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 150 has no (a) directly; the provision is now s. 150(1)(a) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  s150\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 152(1)(a)",
+   "from_uri": "ukpga/2005/19/section/152/1/a",
+   "phrase": "section 150(a) to (e)",
+   "snippet": "of premises for activities of more than one of the kinds specified in section 150(a) to (e) (subject to sections 172 to 174 and subsection (2) below), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s150.p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 150 has no (e) directly; the provision is now s. 150(1)(e) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(e)`: The environment does not contain `UKLaw.Provision.«p(e)»`, so it is not possible to project the field `p(e)` from an expression\n  s150\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 152(1)(a)",
+   "from_uri": "ukpga/2005/19/section/152/1/a",
+   "phrase": "section 150(a) to (e)",
+   "snippet": "of premises for activities of more than one of the kinds specified in section 150(a) to (e) (subject to sections 172 to 174 and subsection (2) below), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s150.p(e)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 198(3)",
+   "from_uri": "ukpga/2005/19/section/198/3",
+   "phrase": "paragraphs (a) to (f)",
+   "snippet": "If a licensing authority consider that paragraphs (a) to (f) apply to some but not all of the grounds on which a review is sought,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(f)»`",
+   "confidence": "low",
+   "from": "s. 198(3)",
+   "from_uri": "ukpga/2005/19/section/198/3",
+   "phrase": "paragraphs (a) to (f)",
+   "snippet": "If a licensing authority consider that paragraphs (a) to (f) apply to some but not all of the grounds on which a review is sought,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(f)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 353",
+   "uri": "ukpga/2005/19/section/353",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Interpretation"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 11 para. 39",
+   "uri": "ukpga/2005/19/schedule/11/paragraph/39",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Small Society Lotteries"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 36(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 304(4)(a)",
+   "detail": "repealed/E+W and live/S"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

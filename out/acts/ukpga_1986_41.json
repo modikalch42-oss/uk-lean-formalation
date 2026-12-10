@@ -1,0 +1,97 @@
+{
+ "act": "ukpga/1986/41",
+ "title": "Finance Act 1986",
+ "valid": "2026-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1999,
+  "refs": 606,
+  "skipped_provisions": 382,
+  "relative_refs": 346,
+  "adjusted_levels": 0,
+  "live_provisions": 1802
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_41.s81` has been deprecated: s. 81 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/41/section/81)",
+   "hint": "s. 81: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/41/section/81",
+   "context": "stale",
+   "from": "s. 85(5)",
+   "from_uri": "ukpga/1986/41/section/85/5",
+   "phrase": "sections 81, 82 and 84",
+   "snippet": "In sections 81, 82 and 84 above and this section—",
+   "title": "",
+   "from_status": "live",
+   "target": "s81"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_41.s82` has been deprecated: s. 82 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/41/section/82)",
+   "hint": "s. 82: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/41/section/82",
+   "context": "stale",
+   "from": "s. 85(5)",
+   "from_uri": "ukpga/1986/41/section/85/5",
+   "phrase": "sections 81, 82 and 84",
+   "snippet": "In sections 81, 82 and 84 above and this section—",
+   "title": "",
+   "from_status": "live",
+   "target": "s82"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_41.s95.«ss(5)»` has been deprecated: s. 95(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/41/section/95/5)",
+   "hint": "s. 95(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/41/section/95/5",
+   "context": "stale",
+   "from": "s. 95A(5)",
+   "from_uri": "ukpga/1986/41/section/95A/5",
+   "phrase": "section 95(5)",
+   "snippet": "ositary receipt scheme are those specified (in relation to shares) in section 95(5) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s95.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_41.s97.«ss(6)»` has been deprecated: s. 97(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/41/section/97/6)",
+   "hint": "s. 97(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/41/section/97/6",
+   "context": "stale",
+   "from": "s. 97ZA(5)",
+   "from_uri": "ukpga/1986/41/section/97AA/5",
+   "phrase": "section 97(6)",
+   "snippet": "arance services scheme are those specified (in relation to shares) in section 97(6) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s97.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 80B(2) [list item 6](c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80B(2) [list item 8](c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. 2 Ch. Table",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. 2 Ch. Table",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

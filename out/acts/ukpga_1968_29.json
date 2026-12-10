@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/29",
+ "title": "Trade Descriptions Act 1968",
+ "valid": "2025-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 158,
+  "refs": 14,
+  "skipped_provisions": 16,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 123
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

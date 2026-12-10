@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1974/38",
+ "title": "Land Tenure Reform (Scotland) Act 1974",
+ "valid": "2017-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 140,
+  "refs": 36,
+  "skipped_provisions": 33,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 126
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 11(3E)(b)(ii)",
+   "from_uri": "ukpga/1974/38/section/11/3E/b/iin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_38.s11.«ss(3E)».«p(b)».«sp(ii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 1",
+   "from_uri": "ukpga/1974/38/schedule/6/paragraph/1n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_38.sch6.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 2",
+   "from_uri": "ukpga/1974/38/schedule/6/paragraph/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_38.sch6.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 3",
+   "from_uri": "ukpga/1974/38/schedule/6/paragraph/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_38.sch6.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 8(3A)(d) is in the text, but legislation.gov.uk tags it as s. 8(d) (nested at the wrong level)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(3A)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 8(3B)",
+   "from_uri": "ukpga/1974/38/section/8/3B",
+   "phrase": "subsection (3A)(d)",
+   "snippet": "An order under subsection (3A)(d) may—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3A).p(d)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 8(3A)(d) is in the text, but legislation.gov.uk tags it as s. 8(d) (nested at the wrong level)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(3A)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 8(3D)",
+   "from_uri": "ukpga/1974/38/section/8/3D",
+   "phrase": "subsection (3A)(d)",
+   "snippet": "An order under subsection (3A)(d)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3A).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

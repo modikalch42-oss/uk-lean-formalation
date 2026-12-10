@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/18",
+ "title": "House of Commons Members' Fund Act 2016",
+ "valid": "2016-08-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 101,
+  "refs": 16,
+  "skipped_provisions": 13,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 101
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2008/11",
+ "title": "Special Educational Needs (Information) Act 2008",
+ "valid": "2014-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_11.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/11/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/11/section/1",
+   "context": "commencement",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/2008/11/section/2/3",
+   "phrase": "Section 1",
+   "snippet": "Section 1 comes into force on such day as the Secretary of State may by order m",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

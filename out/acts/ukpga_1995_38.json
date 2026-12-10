@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/38",
+ "title": "Civil Evidence Act 1995",
+ "valid": "2025-10-06",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 155,
+  "refs": 11,
+  "skipped_provisions": 58,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

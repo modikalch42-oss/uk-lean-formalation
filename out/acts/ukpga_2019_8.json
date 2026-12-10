@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/8",
+ "title": "Parking (Code of Practice) Act 2019",
+ "valid": "2024-05-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 139,
+  "refs": 29,
+  "skipped_provisions": 21,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 139
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

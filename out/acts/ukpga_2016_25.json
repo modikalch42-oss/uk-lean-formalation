@@ -1,0 +1,210 @@
+{
+ "act": "ukpga/2016/25",
+ "title": "Investigatory Powers Act 2016",
+ "valid": "2026-09-30",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 6626,
+  "refs": 2051,
+  "skipped_provisions": 1258,
+  "relative_refs": 882,
+  "adjusted_levels": 1,
+  "live_provisions": 6583
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s75` has been deprecated: s. 75 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/75)",
+   "hint": "s. 75: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/75",
+   "context": "stale",
+   "from": "s. 60A(3)(b)",
+   "from_uri": "ukpga/2016/25/section/60A/3/b",
+   "phrase": "sections 70, 73 and 75",
+   "snippet": "sections 70, 73 and 75 and Schedule 4 (restrictions relating to certain relevant public auth",
+   "title": "",
+   "from_status": "live",
+   "target": "s75"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s75` has been deprecated: s. 75 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/75)",
+   "hint": "s. 75: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/75",
+   "context": "stale",
+   "from": "s. 61(3)(c)",
+   "from_uri": "ukpga/2016/25/section/61/3/c",
+   "phrase": "sections 70, 73 and 75",
+   "snippet": "sections 70, 73 and 75 and Schedule 4 (restrictions relating to certain relevant public auth",
+   "title": "",
+   "from_status": "live",
+   "target": "s75"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s75` has been deprecated: s. 75 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/75)",
+   "hint": "s. 75: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/75",
+   "context": "stale",
+   "from": "s. 61A(3)(b)",
+   "from_uri": "ukpga/2016/25/section/61A/3/b",
+   "phrase": "sections 70, 73 and 75",
+   "snippet": "sections 70, 73 and 75 and Schedule 4 (restrictions relating to certain relevant public auth",
+   "title": "",
+   "from_status": "live",
+   "target": "s75"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(6)»` has been deprecated: s. 73(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/6)",
+   "hint": "s. 73(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/6",
+   "context": "stale",
+   "from": "s. 267(2)",
+   "from_uri": "ukpga/2016/25/section/267/2",
+   "phrase": "sections 72(3) and 73(6)",
+   "snippet": "See sections 72(3) and 73(6) for the procedure for a statutory instrument containing regulations u",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(4)»` has been deprecated: s. 73(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/4)",
+   "hint": "s. 73(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/4",
+   "context": "stale",
+   "from": "s. 267(2)",
+   "from_uri": "ukpga/2016/25/section/267/2",
+   "phrase": "section 73(4)",
+   "snippet": "ons under section 71 to which section 72 applies or regulations under section 73(4) to which section 73(5) applies (enhanced affirmative procedure).",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(5)»` has been deprecated: s. 73(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/5)",
+   "hint": "s. 73(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/5",
+   "context": "stale",
+   "from": "s. 267(2)",
+   "from_uri": "ukpga/2016/25/section/267/2",
+   "phrase": "section 73(5)",
+   "snippet": " which section 72 applies or regulations under section 73(4) to which section 73(5) applies (enhanced affirmative procedure).",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(4)»` has been deprecated: s. 73(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/4)",
+   "hint": "s. 73(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/4",
+   "context": "stale",
+   "from": "s. 267(5)(e)",
+   "from_uri": "ukpga/2016/25/section/267/5/e",
+   "phrase": "section 73(4)",
+   "snippet": "regulations under section 73(4) to which section 73(5) does not apply,",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(5)»` has been deprecated: s. 73(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/5)",
+   "hint": "s. 73(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/5",
+   "context": "stale",
+   "from": "s. 267(5)(e)",
+   "from_uri": "ukpga/2016/25/section/267/5/e",
+   "phrase": "section 73(5)",
+   "snippet": "regulations under section 73(4) to which section 73(5) does not apply,",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(4)»` has been deprecated: s. 73(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/4)",
+   "hint": "s. 73(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/4",
+   "context": "stale",
+   "from": "s. 268(1)",
+   "from_uri": "ukpga/2016/25/section/268/1",
+   "phrase": "section 73(4)",
+   "snippet": "ns under section 71 to which section 72 applies and regulations under section 73(4) to which section 73(5) applies, the enhanced affirmative procedure is",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(5)»` has been deprecated: s. 73(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/5)",
+   "hint": "s. 73(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/5",
+   "context": "stale",
+   "from": "s. 268(1)",
+   "from_uri": "ukpga/2016/25/section/268/1",
+   "phrase": "section 73(5)",
+   "snippet": "which section 72 applies and regulations under section 73(4) to which section 73(5) applies, the enhanced affirmative procedure is as follows.",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_25.s73.«ss(5)»` has been deprecated: s. 73(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/25/section/73/5)",
+   "hint": "s. 73(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/25/section/73/5",
+   "context": "stale",
+   "from": "s. 268(2)(a)",
+   "from_uri": "ukpga/2016/25/section/268/2/a",
+   "phrase": "section 72(2) or 73(5)",
+   "snippet": "the Secretary of State has consulted under section 72(2) or 73(5) in relation to making such regulations,",
+   "title": "",
+   "from_status": "live",
+   "target": "s73.ss(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 262",
+   "uri": "ukpga/2016/25/section/262",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Postal definitions"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 25",
+   "uri": "ukpga/2016/25/schedule/3/paragraph/25",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Exceptions to section 56"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 78(3)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 78(4)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(3)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(4)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/56/130",
+ "title": "An Act to repeal an Act made in the Thirty-ninth and Fortieth Years of His present Majesty's Reign, intituled An Act to extend the Provisions of an Act made in the Seventeenth Year of the Reign of King George the Second, intituled `An Act to amend and make `more effectual the Laws relating to Rogues, Vagabonds and other `idle and disorderly Persons; and to Houses of Correction;' and to make other Provisions in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

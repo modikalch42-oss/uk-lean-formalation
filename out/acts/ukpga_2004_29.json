@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2004/29",
+ "title": "Highways (Obstruction by Body Corporate) Act 2004",
+ "valid": "2005-01-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 3,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s314`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/2004/29/section/1/2",
+   "phrase": "Section 314",
+   "snippet": "Section 314 applies by virtue of this section to any offence under section 137ZA(",
+   "title": "",
+   "from_status": "live",
+   "target": "s314"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s137ZA.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/2004/29/section/1/2",
+   "phrase": "section 137ZA(3)",
+   "snippet": "Section 314 applies by virtue of this section to any offence under section 137ZA(3) (offence of failing to comply with an order under section 137ZA(1)) c",
+   "title": "",
+   "from_status": "live",
+   "target": "s137ZA.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s137ZA.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/2004/29/section/1/2",
+   "phrase": "section 137ZA(1)",
+   "snippet": "er section 137ZA(3) (offence of failing to comply with an order under section 137ZA(1)) committed after the commencement of this Act, including one committe",
+   "title": "",
+   "from_status": "live",
+   "target": "s137ZA.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

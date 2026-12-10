@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1987/38",
+ "title": "Criminal Justice Act 1987",
+ "valid": "2024-10-14",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 381,
+  "refs": 103,
+  "skipped_provisions": 18,
+  "relative_refs": 58,
+  "adjusted_levels": 0,
+  "live_provisions": 355
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_38.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/38/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/38/section/4",
+   "context": "stale",
+   "from": "s. 13(2)",
+   "from_uri": "ukpga/1987/38/section/13/2",
+   "phrase": "sections 4 to 12",
+   "snippet": "The provisions of this Act to which this section applies are sections 4 to 12.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

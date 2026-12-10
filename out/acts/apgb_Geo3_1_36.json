@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/36",
+ "title": "An Act for discontinuing the Use of a Road in the Parish of Great Packington, in the County of Warwick; and for preventing the Trustees, appointed to put in Execution an Act passed in the thirty third Year of His late Majesty's Reign, for repairing the Road from Stone Bridge, to Castle Bromwich, from erecting a Gate or Turnpike between Stone Bridge and the Place where the Road turns off to Colosbill, in the County of Warwick.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/Geo6/14-15/65",
+ "title": "Reserve and Auxiliary Forces (Protection of Civil Interests) Act 1951",
+ "valid": "2026-05-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 652,
+  "refs": 51,
+  "skipped_provisions": 58,
+  "relative_refs": 42,
+  "adjusted_levels": 0,
+  "live_provisions": 596
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 27(1)(a)",
+   "from_uri": "ukpga/Geo6/14-15/65/part/III/crossheading/provisions-as-to-england-and-wales/section/27/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_65.s27.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 27(1)(b)",
+   "from_uri": "ukpga/Geo6/14-15/65/part/III/crossheading/provisions-as-to-england-and-wales/section/27/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_65.s27.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 27(1)(c)",
+   "from_uri": "ukpga/Geo6/14-15/65/part/III/crossheading/provisions-as-to-england-and-wales/section/27/1/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_65.s27.«ss(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 17(2)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

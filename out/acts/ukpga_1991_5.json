@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1991/5",
+ "title": "Ministerial and other Pensions and Salaries Act 1991",
+ "valid": "2021-03-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 6,
+  "skipped_provisions": 3,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_5.s4.«ss(3)»` has been deprecated: s. 4(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/5/section/4/3)",
+   "hint": "s. 4(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/5/section/4/3",
+   "context": "historic",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/1991/5/section/4/2",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3) below, the amount of the payment to which a person who has ceased to ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

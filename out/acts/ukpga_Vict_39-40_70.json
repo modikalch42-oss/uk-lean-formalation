@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Vict/39-40/70",
+ "title": "Sheriff Courts (Scotland) Act 1876",
+ "valid": "2015-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 1,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt8`",
+   "confidence": "low",
+   "from": "s. 3 [list item 4]",
+   "from_uri": "",
+   "phrase": "Part VIII",
+   "snippet": "“Sheriff clerk” includes sheriff clerk depute, and in Part VIII. of this Act means commissary clerk, in those cases in which such off",
+   "title": "",
+   "from_status": "live",
+   "target": "pt8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

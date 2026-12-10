@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2020/10",
+ "title": "Birmingham Commonwealth Games Act 2020",
+ "valid": "2021-11-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 681,
+  "refs": 193,
+  "skipped_provisions": 5,
+  "relative_refs": 71,
+  "adjusted_levels": 0,
+  "live_provisions": 681
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p38`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 10(a)",
+   "from_uri": "ukpga/2020/10/schedule/3/paragraph/10/a",
+   "phrase": "paragraph 38",
+   "snippet": "paragraph 38 (access to seized goods and documents);",
+   "title": "",
+   "from_status": "live",
+   "target": "p38"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p40`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 10(b)",
+   "from_uri": "ukpga/2020/10/schedule/3/paragraph/10/b",
+   "phrase": "paragraph 40",
+   "snippet": "paragraph 40 (appeals against detention of goods and documents).",
+   "title": "",
+   "from_status": "live",
+   "target": "p40"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

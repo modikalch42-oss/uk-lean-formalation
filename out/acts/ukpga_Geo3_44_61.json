@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/61",
+ "title": "An Act to amend Two Acts, made in the Eighteenth and Thirty ninth Years of His present Majesty, for the erecting a Court House for the holding of Sessions of the Peace in the City of Westminster; and for purchasing certain Buildings and Ground between Saint Margaret Street, Union Street and King Street, in the said City, for the Use of the Public.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

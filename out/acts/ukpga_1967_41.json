@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1967/41",
+ "title": "Marine, &c., Broadcasting (Offences) Act 1967 (repealed)",
+ "valid": "2007-02-08",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

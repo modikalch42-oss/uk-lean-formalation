@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/65",
+ "title": "An Act for cleansing, paving and lightening the Streets of the City of Bath, and Liberties thereof; and for regulating Chairmen; and also for the keeping a sufficient and well regulated Watch in the Night-time, in the said City and Liberties; and to oblige all Owners of Houses and other Buildings within the said City and Liberties, to bring down the Water from the Roofs of their Houses and other Buildings by proper Pipes, down the Sides or Walls of such Houses and Buildings; and also to oblige all Coal Carriages to pass by the Borough Walls of the said City during the Night Season.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

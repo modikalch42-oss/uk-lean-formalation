@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/24",
+ "title": "Wild Animals in Circuses Act 2019",
+ "valid": "2020-01-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 101,
+  "refs": 21,
+  "skipped_provisions": 1,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 101
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/42",
+ "title": "An Act for the ascertaining and collecting the Poor's Rates; and for the better ordering and regulating the Poor in the Parish of Saint Luke, in the County of Middlesex.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

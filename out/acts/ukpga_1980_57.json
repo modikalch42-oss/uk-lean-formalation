@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1980/57",
+ "title": "Imprisonment (Temporary Provisions) Act 1980",
+ "valid": "2020-12-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 21,
+  "refs": 5,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s3`",
+   "confidence": "high",
+   "from": "s. 8(9)",
+   "from_uri": "ukpga/1980/57/section/8/9",
+   "phrase": "section 3",
+   "snippet": "The expiry or repeal at any time of section 3 shall not affect the operation of that section in the case of a perso",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

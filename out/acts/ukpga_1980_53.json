@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1980/53",
+ "title": "Health Services Act 1980",
+ "valid": "2007-03-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 333,
+  "refs": 9,
+  "skipped_provisions": 113,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 164
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_53.s21` has been deprecated: s. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/53/section/21)",
+   "hint": "s. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/53/section/21",
+   "context": "stale",
+   "from": "s. 26(2)(c)",
+   "from_uri": "ukpga/1980/53/section/26/2/c",
+   "phrase": "section 21",
+   "snippet": "section 21;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

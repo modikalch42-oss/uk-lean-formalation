@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1984/57",
+ "title": "Co-operative Development Agency and Industrial Development Act 1984",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 4,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_57.s5.«ss(1)»` has been deprecated: s. 5(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/57/section/5/1)",
+   "hint": "s. 5(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/57/section/5/1",
+   "context": "stale",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/1984/57/section/5/2",
+   "phrase": "subsection (1)",
+   "snippet": " Part, being amendments consequential on the substitution effected by subsection (1) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_57.sch2.pt1` has been deprecated: Sch. 2 Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/57/schedule/2/part/I)",
+   "hint": "Sch. 2 Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/57/schedule/2/part/I",
+   "context": "stale",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/1984/57/section/8/2",
+   "phrase": "Parts I and II of Schedule 2",
+   "snippet": "...The repeals in Parts I and II of Schedule 2 together with so much of section 6 as relates to those repeals extend",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_57.sch2.pt2` has been deprecated: Sch. 2 Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/57/schedule/2/part/II)",
+   "hint": "Sch. 2 Pt. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/57/schedule/2/part/II",
+   "context": "stale",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/1984/57/section/8/2",
+   "phrase": "Parts I and II of Schedule 2",
+   "snippet": "...The repeals in Parts I and II of Schedule 2 together with so much of section 6 as relates to those repeals extend",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

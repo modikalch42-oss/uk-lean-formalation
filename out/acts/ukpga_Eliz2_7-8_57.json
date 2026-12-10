@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/57",
+ "title": "Street Offences Act 1959",
+ "valid": "2015-05-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 140,
+  "refs": 10,
+  "skipped_provisions": 90,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 132
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

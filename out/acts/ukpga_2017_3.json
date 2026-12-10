@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2017/3",
+ "title": "Policing and Crime Act 2017",
+ "valid": "2026-11-16",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 3309,
+  "refs": 410,
+  "skipped_provisions": 2219,
+  "relative_refs": 140,
+  "adjusted_levels": 0,
+  "live_provisions": 3292
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 68",
+   "uri": "ukpga/2017/3/section/68",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Offence of breach of pre-charge bail conditions relating to travel"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 171",
+   "uri": "ukpga/2017/3/section/171",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Power to provide for disregards and pardons for additional abolished offences: Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

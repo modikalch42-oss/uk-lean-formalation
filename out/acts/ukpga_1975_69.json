@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1975/69",
+ "title": "Scottish Development Agency Act 1975",
+ "valid": "2010-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 334,
+  "refs": 65,
+  "skipped_provisions": 15,
+  "relative_refs": 39,
+  "adjusted_levels": 0,
+  "live_provisions": 321
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 8",
+   "uri": "ukpga/1975/69/section/8",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Derelict land."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

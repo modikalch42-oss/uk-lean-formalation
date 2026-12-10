@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/55",
+ "title": "An Act to amend an Act, made in the Twenty fifth Year of His present Majesty, for better examining and auditing the Public Accounts of this Kingdom, and for enabling the Commissioners, in certain Cases, to allow of Vouchers although not stamped according to Law.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

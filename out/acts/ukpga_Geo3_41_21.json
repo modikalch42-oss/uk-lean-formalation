@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/41/21",
+ "title": "An Act for permitting East India Goods, prohibited to be worn or used in Great Britain, and warehoused in pursuance of an Act made in the Thirty ninth Year of the Reign of His present Majesty, to be removed by Land Carriage to certain Ports, for the purpose of being exported to the British Colonies or Plantations in the West Indies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

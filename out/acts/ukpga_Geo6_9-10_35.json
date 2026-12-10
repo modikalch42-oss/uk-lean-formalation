@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/35",
+ "title": "Buildings Restrictions (War-Time Contraventions) Act 1946",
+ "valid": "1997-05-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 82,
+  "refs": 11,
+  "skipped_provisions": 17,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 73
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

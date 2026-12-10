@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1999/14",
+ "title": "Protection of Children Act 1999",
+ "valid": "2014-04-22",
+ "unapplied_effects": 27,
+ "stats": {
+  "provisions": 85,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1999_14.s8` has been deprecated: s. 8 — repealed (https://www.legislation.gov.uk/ukpga/1999/14/section/8)",
+   "hint": "s. 8: repealed",
+   "target_uri": "ukpga/1999/14/section/8",
+   "context": "stale",
+   "from": "s. 14(4)",
+   "from_uri": "ukpga/1999/14/section/14/4",
+   "phrase": "Section 8",
+   "snippet": "Section 8 above and this section extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

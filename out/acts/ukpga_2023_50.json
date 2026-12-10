@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2023/50",
+ "title": "Online Safety Act 2023",
+ "valid": "2026-11-11",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 6362,
+  "refs": 2622,
+  "skipped_provisions": 735,
+  "relative_refs": 766,
+  "adjusted_levels": 0,
+  "live_provisions": 6345
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 125",
+   "uri": "ukpga/2023/50/section/125",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Notices under section 121(1): supplementary"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

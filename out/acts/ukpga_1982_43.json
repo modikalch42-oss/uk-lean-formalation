@@ -1,0 +1,141 @@
+{
+ "act": "ukpga/1982/43",
+ "title": "Local Government and Planning (Scotland) Act 1982",
+ "valid": "2016-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 570,
+  "refs": 32,
+  "skipped_provisions": 322,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 526
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 2(a)",
+   "from_uri": "ukpga/1982/43/schedule/2/paragraph/2/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch2.p2.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 2(b)",
+   "from_uri": "ukpga/1982/43/schedule/2/paragraph/2/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch2.p2.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 2(c)",
+   "from_uri": "ukpga/1982/43/schedule/2/paragraph/2/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch2.p2.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 7(a)",
+   "from_uri": "ukpga/1982/43/schedule/2/paragraph/7/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch2.p7.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 7(b)",
+   "from_uri": "ukpga/1982/43/schedule/2/paragraph/7/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch2.p7.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 37(a)",
+   "from_uri": "ukpga/1982/43/schedule/3/paragraph/37/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_43.sch3.p37.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_43.s33` has been deprecated: s. 33 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/43/section/33)",
+   "hint": "s. 33: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/43/section/33",
+   "context": "stale",
+   "from": "s. 35",
+   "from_uri": "ukpga/1982/43/section/35",
+   "phrase": "section 33(4) or 34(5)",
+   "snippet": "In any arbitration under section 33(4) or 34(5) of this Act—",
+   "title": "Arbitration under section 33(4) or 34(5).",
+   "from_status": "live",
+   "target": "s33.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_43.s34` has been deprecated: s. 34 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/43/section/34)",
+   "hint": "s. 34: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/43/section/34",
+   "context": "stale",
+   "from": "s. 35",
+   "from_uri": "ukpga/1982/43/section/35",
+   "phrase": "section 33(4) or 34(5)",
+   "snippet": "In any arbitration under section 33(4) or 34(5) of this Act—",
+   "title": "Arbitration under section 33(4) or 34(5).",
+   "from_status": "live",
+   "target": "s34.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_43.s33` has been deprecated: s. 33 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/43/section/33)",
+   "hint": "s. 33: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/43/section/33",
+   "context": "historic",
+   "from": "s. 35(b)",
+   "from_uri": "ukpga/1982/43/section/35/b",
+   "phrase": "section 33(2)",
+   "snippet": "ticable, have regard to the code of recommended practice issued under section 33(2), or as the case may be 34(3), of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s33.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s55.«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 69(2)",
+   "from_uri": "ukpga/1982/43/section/69/2",
+   "phrase": "section 55(2)",
+   "snippet": "Subject to section 55(2) of this Act, this Act (except this section) shall come into operation",
+   "title": "",
+   "from_status": "live",
+   "target": "s55.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

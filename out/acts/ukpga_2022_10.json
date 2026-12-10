@@ -1,0 +1,376 @@
+{
+ "act": "ukpga/2022/10",
+ "title": "Economic Crime (Transparency and Enforcement) Act 2022",
+ "valid": "2024-03-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1353,
+  "refs": 352,
+  "skipped_provisions": 366,
+  "relative_refs": 135,
+  "adjusted_levels": 0,
+  "live_provisions": 1310
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(1)»` has been deprecated: s. 12(1) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/1)",
+   "hint": "s. 12(1): repealed",
+   "target_uri": "ukpga/2022/10/section/12/1",
+   "context": "stale",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/2022/10/section/12/4n1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": "The steps that an overseas entity must take by virtue of subsection (1), (2) or (3) include giving a notice to any person that it knows, or has reasonabl",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(2)»` has been deprecated: s. 12(2) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/2)",
+   "hint": "s. 12(2): repealed",
+   "target_uri": "ukpga/2022/10/section/12/2",
+   "context": "stale",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/2022/10/section/12/4n1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": "The steps that an overseas entity must take by virtue of subsection (1), (2) or (3) include giving a notice to any person that it knows, or has reasonabl",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(3)»` has been deprecated: s. 12(3) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/3)",
+   "hint": "s. 12(3): repealed",
+   "target_uri": "ukpga/2022/10/section/12/3",
+   "context": "stale",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/2022/10/section/12/4n1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": "The steps that an overseas entity must take by virtue of subsection (1), (2) or (3) include giving a notice to any person that it knows, or has reasonabl",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(1)»` has been deprecated: s. 12(1) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/1)",
+   "hint": "s. 12(1): repealed",
+   "target_uri": "ukpga/2022/10/section/12/1",
+   "context": "stale",
+   "from": "s. 12(4)(b)",
+   "from_uri": "ukpga/2022/10/section/12/4/bn1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": " they are, to provide or confirm information of the kind mentioned in subsection (1), (2) or (3) so far as relating to the person, or a trust of which they are or wer",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(2)»` has been deprecated: s. 12(2) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/2)",
+   "hint": "s. 12(2): repealed",
+   "target_uri": "ukpga/2022/10/section/12/2",
+   "context": "stale",
+   "from": "s. 12(4)(b)",
+   "from_uri": "ukpga/2022/10/section/12/4/bn1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": " they are, to provide or confirm information of the kind mentioned in subsection (1), (2) or (3) so far as relating to the person, or a trust of which they are or wer",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(3)»` has been deprecated: s. 12(3) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/3)",
+   "hint": "s. 12(3): repealed",
+   "target_uri": "ukpga/2022/10/section/12/3",
+   "context": "stale",
+   "from": "s. 12(4)(b)",
+   "from_uri": "ukpga/2022/10/section/12/4/bn1",
+   "phrase": "subsection (1), (2) or (3)",
+   "snippet": " they are, to provide or confirm information of the kind mentioned in subsection (1), (2) or (3) so far as relating to the person, or a trust of which they are or wer",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(2)»` has been deprecated: s. 12(2) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/2)",
+   "hint": "s. 12(2): repealed",
+   "target_uri": "ukpga/2022/10/section/12/2",
+   "context": "stale",
+   "from": "s. 12(5)",
+   "from_uri": "ukpga/2022/10/section/12/5n1",
+   "phrase": "subsection (2) or (3)",
+   "snippet": "The steps that an overseas entity must take by virtue of subsection (2) or (3) also include giving a notice to any person that it knows, or has reas",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(3)»` has been deprecated: s. 12(3) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/3)",
+   "hint": "s. 12(3): repealed",
+   "target_uri": "ukpga/2022/10/section/12/3",
+   "context": "stale",
+   "from": "s. 12(5)",
+   "from_uri": "ukpga/2022/10/section/12/5n1",
+   "phrase": "subsection (2) or (3)",
+   "snippet": "The steps that an overseas entity must take by virtue of subsection (2) or (3) also include giving a notice to any person that it knows, or has reas",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(2)»` has been deprecated: s. 12(2) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/2)",
+   "hint": "s. 12(2): repealed",
+   "target_uri": "ukpga/2022/10/section/12/2",
+   "context": "stale",
+   "from": "s. 12(5)(b)",
+   "from_uri": "ukpga/2022/10/section/12/5/b",
+   "phrase": "subsection (2) or (3)",
+   "snippet": " they are, to provide or confirm information of the kind mentioned in subsection (2) or (3) so far as relating to the person, or a trust of which they are or wer",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(3)»` has been deprecated: s. 12(3) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/3)",
+   "hint": "s. 12(3): repealed",
+   "target_uri": "ukpga/2022/10/section/12/3",
+   "context": "stale",
+   "from": "s. 12(5)(b)",
+   "from_uri": "ukpga/2022/10/section/12/5/b",
+   "phrase": "subsection (2) or (3)",
+   "snippet": " they are, to provide or confirm information of the kind mentioned in subsection (2) or (3) so far as relating to the person, or a trust of which they are or wer",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(4)»` has been deprecated: s. 12(4) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/4)",
+   "hint": "s. 12(4): repealed",
+   "target_uri": "ukpga/2022/10/section/12/4",
+   "context": "stale",
+   "from": "s. 12(6)",
+   "from_uri": "ukpga/2022/10/section/12/6",
+   "phrase": "subsection (4) or (5)",
+   "snippet": "A notice under subsection (4) or (5) must require the person to whom it is given to comply with the notice",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(5)»` has been deprecated: s. 12(5) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/5)",
+   "hint": "s. 12(5): repealed",
+   "target_uri": "ukpga/2022/10/section/12/5",
+   "context": "stale",
+   "from": "s. 12(6)",
+   "from_uri": "ukpga/2022/10/section/12/6",
+   "phrase": "subsection (4) or (5)",
+   "snippet": "A notice under subsection (4) or (5) must require the person to whom it is given to comply with the notice",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(4)»` has been deprecated: s. 12(4) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/4)",
+   "hint": "s. 12(4): repealed",
+   "target_uri": "ukpga/2022/10/section/12/4",
+   "context": "stale",
+   "from": "s. 12(7)",
+   "from_uri": "ukpga/2022/10/section/12/7",
+   "phrase": "subsection (4) or (5)",
+   "snippet": "A person given a notice under subsection (4) or (5) is not required by that notice to disclose any information in respect",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s12.«ss(5)»` has been deprecated: s. 12(5) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/12/5)",
+   "hint": "s. 12(5): repealed",
+   "target_uri": "ukpga/2022/10/section/12/5",
+   "context": "stale",
+   "from": "s. 12(7)",
+   "from_uri": "ukpga/2022/10/section/12/7",
+   "phrase": "subsection (4) or (5)",
+   "snippet": "A person given a notice under subsection (4) or (5) is not required by that notice to disclose any information in respect",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s25.«ss(4)»` has been deprecated: s. 25(4) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/25/4)",
+   "hint": "s. 25(4): repealed",
+   "target_uri": "ukpga/2022/10/section/25/4",
+   "context": "stale",
+   "from": "s. 22(1)(d)(i)",
+   "from_uri": "ukpga/2022/10/section/22/1/d/i",
+   "phrase": "section 25(4)",
+   "snippet": "ns protecting material), other than information provided by virtue of section 25(4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s25.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s25.«ss(1)».«p(a)»` has been deprecated: s. 25(1)(a) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/25/1/a)",
+   "hint": "s. 25(1)(a): repealed",
+   "target_uri": "ukpga/2022/10/section/25/1/a",
+   "context": "stale",
+   "from": "s. 25(1)(c)",
+   "from_uri": "ukpga/2022/10/section/25/1/c",
+   "phrase": "paragraph (a)",
+   "snippet": "spection any address on the register that is not information to which paragraph (a) applies;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s25.«ss(1)».«p(a)»` has been deprecated: s. 25(1)(a) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/25/1/a)",
+   "hint": "s. 25(1)(a): repealed",
+   "target_uri": "ukpga/2022/10/section/25/1/a",
+   "context": "stale",
+   "from": "s. 25(4)",
+   "from_uri": "ukpga/2022/10/section/25/4n1",
+   "phrase": "subsection (1)(a) or (1)(c)",
+   "snippet": "Regulations under subsection (1)(a) or (1)(c) may provide that information is not to be made unavailable for public",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2022_10.s25.«ss(1)».«p(b)»` has been deprecated: s. 25(1)(b) — repealed (https://www.legislation.gov.uk/ukpga/2022/10/section/25/1/b)",
+   "hint": "s. 25(1)(b): repealed",
+   "target_uri": "ukpga/2022/10/section/25/1/b",
+   "context": "stale",
+   "from": "s. 25(5)",
+   "from_uri": "ukpga/2022/10/section/25/5n1",
+   "phrase": "subsection (1)(b) or (d)",
+   "snippet": "The circumstances that may be specified under subsection (1)(b) or (d) by way of an exception to a restriction on disclosure include circums",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 para. 18(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  p18.«sp(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 9(3)(b)(ii)",
+   "from_uri": "ukpga/2022/10/schedule/2/paragraph/9/3/b/ii",
+   "phrase": "paragraph 18(1)(b) or (2)(b)",
+   "snippet": "ity that is part of a chain of legal entities such as is described in paragraph 18(1)(b) or (2)(b) that includes L,",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.sp(1).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 12(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(4)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(4)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(5)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(5)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(6)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 25(7)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

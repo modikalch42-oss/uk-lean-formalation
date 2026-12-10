@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/3/61",
+ "title": "An Act to regulate the Performance of certain Contracts, and to authorize the Courts of Chancery and Exchequer to make Orders in Cases which may arise out of the Conversion of certain Annuities of Five Pounds per Centum per Annum into Annuities of Four Pounds per Centum per Annum; and for paying off such Proprietors of Five Pounds per Centum Annuities as shall dissent from receiving Four Pounds per Centum Annuities in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

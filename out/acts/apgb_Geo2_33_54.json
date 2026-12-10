@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/54",
+ "title": "An Act for raising Money for finishing and completing the Repair of Leeds Bridge, in the County of York, and for the purchasing and taking down the Houses and Buildings, which straiten and obstruct the Passage to and over the said Bridge.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

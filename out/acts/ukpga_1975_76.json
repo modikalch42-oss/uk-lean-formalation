@@ -1,0 +1,39 @@
+{
+ "act": "ukpga/1975/76",
+ "title": "Local Land Charges Act 1975",
+ "valid": "2024-11-04",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 182,
+  "refs": 32,
+  "skipped_provisions": 11,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 172
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(i)»`",
+   "confidence": "low",
+   "from": "s. 10(3)",
+   "from_uri": "ukpga/1975/76/section/10/3",
+   "phrase": "sub-paragraph (i)",
+   "snippet": "For the purposes of this section—and for the purposes of sub-paragraph (i) above, a qualified liability contract is a contract containing a term",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

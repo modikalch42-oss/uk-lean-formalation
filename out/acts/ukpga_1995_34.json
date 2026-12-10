@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1995/34",
+ "title": "Child Support Act 1995",
+ "valid": "2009-06-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 126,
+  "refs": 15,
+  "skipped_provisions": 41,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 102
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_34.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/34/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/34/section/10",
+   "context": "historic",
+   "from": "s. 26(4)(a)",
+   "from_uri": "ukpga/1995/34/section/26/4/a",
+   "phrase": "section 10",
+   "snippet": "the first regulations made under section 10;",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_34.s24` has been deprecated: s. 24 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/34/section/24)",
+   "hint": "s. 24: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/34/section/24",
+   "context": "historic",
+   "from": "s. 26(4)(c)",
+   "from_uri": "ukpga/1995/34/section/26/4/c",
+   "phrase": "section 24",
+   "snippet": "the first regulations made under section 24.",
+   "title": "",
+   "from_status": "live",
+   "target": "s24"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_34.s17` has been deprecated: s. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/34/section/17)",
+   "hint": "s. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/34/section/17",
+   "context": "stale",
+   "from": "s. 30(6)(a)",
+   "from_uri": "ukpga/1995/34/section/30/6/a",
+   "phrase": "sections 17, 27 and 29",
+   "snippet": "sections 17, 27 and 29,",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_34.sch3.p1` has been deprecated: Sch. 3 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/34/schedule/3/paragraph/1)",
+   "hint": "Sch. 3 para. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/34/schedule/3/paragraph/1",
+   "context": "stale",
+   "from": "s. 30(6)(c)",
+   "from_uri": "ukpga/1995/34/section/30/6/c",
+   "phrase": "paragraphs 1, 18, 19 and 20 of Schedule 3",
+   "snippet": "paragraphs 1, 18, 19 and 20 of Schedule 3,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_34.sch3.p18` has been deprecated: Sch. 3 para. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/34/schedule/3/paragraph/18)",
+   "hint": "Sch. 3 para. 18: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/34/schedule/3/paragraph/18",
+   "context": "stale",
+   "from": "s. 30(6)(c)",
+   "from_uri": "ukpga/1995/34/section/30/6/c",
+   "phrase": "paragraphs 1, 18, 19 and 20 of Schedule 3",
+   "snippet": "paragraphs 1, 18, 19 and 20 of Schedule 3,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p18"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

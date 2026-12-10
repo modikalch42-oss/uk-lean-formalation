@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/78",
+ "title": "An Act to enable the Corporation of the Governor, Bailiffs and Commonalty of the Company of Conservators of the Great Level of the Fens, called Bedford Level, to complete and maintain the principal Banks and Works necessary to the well draining and preserving the North Level, Part of the said Great Level, and for laying Taxes upon the Lands within the said North Level, and on divers Lands adjoining thereto, in the Manor of Crowland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

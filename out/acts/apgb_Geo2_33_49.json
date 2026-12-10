@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/49",
+ "title": "An Act to amend an Act passed in the seventh Year of the Reign of His late Majesty King George the First, for making the River Weaver navigable, from Frodsham Bridge to Winsford Bridge, in the County of Chester; and for the more effectual preserving and improving the Navigation of the said River.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

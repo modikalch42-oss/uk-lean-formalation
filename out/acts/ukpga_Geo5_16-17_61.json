@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/16-17/61",
+ "title": "Judicial Proceedings (Regulation of Reports) Act 1926",
+ "valid": "2005-12-05",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 15,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

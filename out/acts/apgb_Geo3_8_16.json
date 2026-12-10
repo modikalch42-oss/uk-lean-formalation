@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/16",
+ "title": "An Act for making and widening a Passage or Street from The Salt Market Street, in the City of Glasgow to Saint Andrew's Church, in the said City; and for enlarging and compleating the Church-yard of the said Church; and for making and building a convenient Exchange or Square in the said City; and also for explaining and amending an Act passed in the Thirty Second Year of His late Majesty, for improving the Navigation of the River Clyde, to the City of Glasgow; and for building a Bridge cross the said River, from the said City to the Village of Gorbells.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

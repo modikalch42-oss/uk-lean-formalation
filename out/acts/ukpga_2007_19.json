@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/19",
+ "title": "Corporate Manslaughter and Corporate Homicide Act 2007",
+ "valid": "2024-10-30",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 399,
+  "refs": 131,
+  "skipped_provisions": 29,
+  "relative_refs": 55,
+  "adjusted_levels": 0,
+  "live_provisions": 398
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

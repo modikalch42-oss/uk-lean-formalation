@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2020/18",
+ "title": "Extradition (Provisional Arrest) Act 2020",
+ "valid": "2021-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 82,
+  "refs": 0,
+  "skipped_provisions": 69,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 82
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2020/18/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2020_18.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2020/18/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2020_18.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

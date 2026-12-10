@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1965/9",
+ "title": "Armed Forces (Housing Loans) Act 1965",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1965/9/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1965_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1965/9/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1965_9.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

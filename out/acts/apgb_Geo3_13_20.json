@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/20",
+ "title": "An Act to amend and render more effectual an Act made in the Thirty-third Year of the Reign of His late Majesty King George the Second, intituled, An Act for draining and preserving certain Fen Lands and Low Grounds in the Isle of Ely, and Counties of Suffolk and Norfolk, between Mildenhall River, South, Plant Load and Brandon River, North, bounded on the West by the River Ouse, and on the East by Winter Load, Erswel Brook, and the Hard Lands of Middenhall; and for impowering the Governor, Bailiffs and Commonalty of the Company of Conservators of the Great Level of the Fens, commonly called Bedford Level, to sell certain Fen Lands lying within the Limits aforesaid, commonly called Invested Lands; so far as the same relates to the several Fen Lands and Low Grounds lying in the First District described in the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

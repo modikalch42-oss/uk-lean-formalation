@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/13",
+ "title": "Parliamentary Commissioner Act 1967",
+ "valid": "2026-09-30",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 360,
+  "refs": 87,
+  "skipped_provisions": 11,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 354
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

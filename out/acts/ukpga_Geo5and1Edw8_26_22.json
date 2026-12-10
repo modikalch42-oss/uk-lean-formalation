@@ -1,0 +1,50 @@
+{
+ "act": "ukpga/Geo5and1Edw8/26/22",
+ "title": "Hours of Employment (Conventions) Act 1936 (repealed 1.4.1996)",
+ "valid": "1996-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

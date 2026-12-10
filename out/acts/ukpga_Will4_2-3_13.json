@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Will4/2-3/13",
+ "title": "An Act to repeal so much of an Act, passed in the Parliament of Ireland in the Twenty-sixth Year of the Reign of His Majesty King George the Third, as provides for the applotting and levying of Presentments off the Baronies of Saint Sepulchres and Donore in a Manner different from that provided for the other Baronies of the County of Dublin.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

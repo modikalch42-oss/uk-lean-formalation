@@ -1,0 +1,134 @@
+{
+ "act": "ukpga/1973/26",
+ "title": "Land Compensation Act 1973",
+ "valid": "2026-10-31",
+ "unapplied_effects": 43,
+ "stats": {
+  "provisions": 1185,
+  "refs": 409,
+  "skipped_provisions": 62,
+  "relative_refs": 200,
+  "adjusted_levels": 0,
+  "live_provisions": 1099
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_26.s14` has been deprecated: s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/26/section/14)",
+   "hint": "s. 14: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/26/section/14",
+   "context": "stale",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1973/26/section/3/2",
+   "phrase": "sections 12 and 14",
+   "snippet": "Subject to the provisions of this section and of sections 12 and 14 below, no claim shall be made before the expiration of twelve months ",
+   "title": "",
+   "from_status": "live",
+   "target": "s14"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s23`",
+   "confidence": "high",
+   "from": "s. 4(3)(b)",
+   "from_uri": "ukpga/1973/26/section/4/3/b",
+   "phrase": "section 23 or 27",
+   "snippet": "which have been carried out under section 23 or 27 below;",
+   "title": "",
+   "from_status": "live",
+   "target": "s23"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_26.s14` has been deprecated: s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/26/section/14)",
+   "hint": "s. 14: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/26/section/14",
+   "context": "stale",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1973/26/section/19/2",
+   "phrase": "sections 2(1), 11(1) and 14(2)",
+   "snippet": "For the purposes of sections 2(1), 11(1) and 14(2) above an interest acquired or disposed of, or a tenancy granted, purs",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 26(1) exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 26(5)",
+   "from_uri": "ukpga/1973/26/section/26/5",
+   "phrase": "subsections (1) (2) and (2A)",
+   "snippet": ", apart from this section, have power to acquire land as mentioned in subsections (1) (2) and (2A) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 26(1) exists but has no (2A)",
+   "lean": "Invalid field `sp(2A)`: The environment does not contain `UKLaw.Provision.«sp(2A)»`, so it is not possible to project the field `sp(2A)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 26(5)",
+   "from_uri": "ukpga/1973/26/section/26/5",
+   "phrase": "subsections (1) (2) and (2A)",
+   "snippet": ", apart from this section, have power to acquire land as mentioned in subsections (1) (2) and (2A) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).sp(2A)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 39 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  s39.«ss(3)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 43(4)",
+   "from_uri": "ukpga/1973/26/section/43/4",
+   "phrase": "Subsections (3) (6) and (6A) of section 39",
+   "snippet": "Subsections (3) (6) and (6A) of section 39 above shall have effect in relation to subsection (1) above and to an",
+   "title": "",
+   "from_status": "live",
+   "target": "s39.ss(3).sp(6)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 39 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(6A)`: The environment does not contain `UKLaw.Provision.«sp(6A)»`, so it is not possible to project the field `sp(6A)` from an expression\n  s39.«ss(3)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 43(4)",
+   "from_uri": "ukpga/1973/26/section/43/4",
+   "phrase": "Subsections (3) (6) and (6A) of section 39",
+   "snippet": "Subsections (3) (6) and (6A) of section 39 above shall have effect in relation to subsection (1) above and to an",
+   "title": "",
+   "from_status": "live",
+   "target": "s39.ss(3).sp(6A)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 27(3) exists but has no (f)",
+   "lean": "Invalid field `p(f)`: The environment does not contain `UKLaw.Provision.«p(f)»`, so it is not possible to project the field `p(f)` from an expression\n  s27.«ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 48(3)",
+   "from_uri": "ukpga/1973/26/section/48/3",
+   "phrase": "section 27(3)(f)",
+   "snippet": " would not be or would not have been effective if the said Case B and section 27(3)(f) were construed in accordance with subsection (2)(a)(i) and (ii) above",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(3).p(f)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 48",
+   "uri": "ukpga/1973/26/section/48",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Compensation in respect of agricultural holdings."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

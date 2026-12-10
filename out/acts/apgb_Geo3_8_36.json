@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/36",
+ "title": "An Act for making and maintaining a navigable Canal from the City of Coventry, to communicate upon Fradley Heath, in the County of Stafford, with a Canal now making between the Rivers Trent and Mersey.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

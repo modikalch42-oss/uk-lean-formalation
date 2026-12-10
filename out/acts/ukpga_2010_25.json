@@ -1,0 +1,121 @@
+{
+ "act": "ukpga/2010/25",
+ "title": "Constitutional Reform and Governance Act 2010",
+ "valid": "2026-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1261,
+  "refs": 196,
+  "skipped_provisions": 518,
+  "relative_refs": 89,
+  "adjusted_levels": 0,
+  "live_provisions": 1247
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(a)",
+   "from_uri": "ukpga/2010/25/section/15/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(b)",
+   "from_uri": "ukpga/2010/25/section/15/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(c)",
+   "from_uri": "ukpga/2010/25/section/15/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(a)",
+   "from_uri": "ukpga/2010/25/section/15/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(b)",
+   "from_uri": "ukpga/2010/25/section/15/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(c)",
+   "from_uri": "ukpga/2010/25/section/15/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.s15.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 44(a)",
+   "from_uri": "ukpga/2010/25/schedule/6/paragraph/44/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.sch6.p44.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 44(b)",
+   "from_uri": "ukpga/2010/25/schedule/6/paragraph/44/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_25.sch6.p44.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "Sch. 6 para. 19(4)(a) is in the text, but legislation.gov.uk tags it as Sch. 6 para. 19(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «sp(4)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 6 para. 19(7)",
+   "from_uri": "ukpga/2010/25/schedule/6/paragraph/19/7",
+   "phrase": "sub-paragraph (4)(a)",
+   "snippet": "In sub-paragraph (4)(a) “service” means—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(4).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

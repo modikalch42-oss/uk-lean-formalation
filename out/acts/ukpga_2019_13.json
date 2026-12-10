@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/13",
+ "title": "Northern Ireland (Regional Rates and Energy) Act 2019",
+ "valid": "2019-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 51,
+  "refs": 7,
+  "skipped_provisions": 16,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1969/51",
+ "title": "Development of Tourism Act 1969",
+ "valid": "2012-10-01",
+ "unapplied_effects": 30,
+ "stats": {
+  "provisions": 189,
+  "refs": 42,
+  "skipped_provisions": 10,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 160
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

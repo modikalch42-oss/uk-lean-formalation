@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/7/40",
+ "title": "Notification of Births Act 1907",
+ "valid": "2009-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/13",
+ "title": "Electoral Fraud (Northern Ireland) Act 2002",
+ "valid": "2023-01-16",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 53,
+  "refs": 3,
+  "skipped_provisions": 41,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 49
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

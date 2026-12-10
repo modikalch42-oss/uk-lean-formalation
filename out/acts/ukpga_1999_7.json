@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1999/7",
+ "title": "Northern Ireland (Location of Victims’ Remains) Act 1999",
+ "valid": "1999-05-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 55,
+  "refs": 8,
+  "skipped_provisions": 2,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

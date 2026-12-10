@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/20",
+ "title": "Sunbeds (Regulation) Act 2010",
+ "valid": "2015-03-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 145,
+  "refs": 38,
+  "skipped_provisions": 1,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

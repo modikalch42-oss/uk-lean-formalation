@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/3-4/92",
+ "title": "Non-Parochial Registers Act 1840",
+ "valid": "2008-04-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

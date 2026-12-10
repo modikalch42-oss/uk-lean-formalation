@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/14-15/18",
+ "title": "Livestock Rearing Act 1951",
+ "valid": "2025-06-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 40,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

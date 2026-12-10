@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/8/48",
+ "title": "Post Office Act 1908",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 360,
+  "refs": 0,
+  "skipped_provisions": 56,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 360
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

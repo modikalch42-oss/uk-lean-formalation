@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/55-56/39",
+ "title": "National Debt (Stockholders Relief) Act 1892",
+ "valid": "2004-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 43,
+  "refs": 5,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,94 @@
+{
+ "act": "ukpga/2003/41",
+ "title": "Extradition Act 2003",
+ "valid": "2026-09-29",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 3846,
+  "refs": 1401,
+  "skipped_provisions": 250,
+  "relative_refs": 614,
+  "adjusted_levels": 0,
+  "live_provisions": 3800
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(a)",
+   "from_uri": "ukpga/2003/41/section/59/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2003_41.s59.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 59(b)",
+   "from_uri": "ukpga/2003/41/section/59/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2003_41.s59.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 59(10) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  s59.«ss(10)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 132(10)",
+   "from_uri": "ukpga/2003/41/section/132/10",
+   "phrase": "paragraphs (a) to (d) of section 59(10)",
+   "snippet": "bsection (9) no account is to be taken of any day mentioned in any of paragraphs (a) to (d) of section 59(10).",
+   "title": "",
+   "from_status": "live",
+   "target": "s59.ss(10).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 59(10) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  s59.«ss(10)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 132(10)",
+   "from_uri": "ukpga/2003/41/section/132/10",
+   "phrase": "paragraphs (a) to (d) of section 59(10)",
+   "snippet": "bsection (9) no account is to be taken of any day mentioned in any of paragraphs (a) to (d) of section 59(10).",
+   "title": "",
+   "from_status": "live",
+   "target": "s59.ss(10).p(d)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 59(10) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  s59.«ss(10)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 153B(8)",
+   "from_uri": "ukpga/2003/41/section/153B/8",
+   "phrase": "paragraphs (a) to (d) of section 59(10)",
+   "snippet": "bsection (7) no account is to be taken of any day mentioned in any of paragraphs (a) to (d) of section 59(10).",
+   "title": "",
+   "from_status": "live",
+   "target": "s59.ss(10).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 59(10) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  s59.«ss(10)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 153B(8)",
+   "from_uri": "ukpga/2003/41/section/153B/8",
+   "phrase": "paragraphs (a) to (d) of section 59(10)",
+   "snippet": "bsection (7) no account is to be taken of any day mentioned in any of paragraphs (a) to (d) of section 59(10).",
+   "title": "",
+   "from_status": "live",
+   "target": "s59.ss(10).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

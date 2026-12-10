@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/56",
+ "title": "National Health Service (Private Finance) Act 1997",
+ "valid": "2007-03-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 2,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

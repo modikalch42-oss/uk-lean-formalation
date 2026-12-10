@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo5/14-15/27",
+ "title": "Conveyancing (Scotland) Act 1924",
+ "valid": "2022-09-05",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 188,
+  "refs": 7,
+  "skipped_provisions": 38,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 126
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(2)(a)",
+   "from_uri": "ukpga/Geo5/14-15/27/section/5/2/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_14_15_27.s5.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(2)(b)",
+   "from_uri": "ukpga/Geo5/14-15/27/section/5/2/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_14_15_27.s5.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

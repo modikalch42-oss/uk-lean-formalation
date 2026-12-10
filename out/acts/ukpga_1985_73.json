@@ -1,0 +1,56 @@
+{
+ "act": "ukpga/1985/73",
+ "title": "Law Reform (Miscellaneous Provisions) (Scotland) Act 1985",
+ "valid": "2022-03-30",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 566,
+  "refs": 49,
+  "skipped_provisions": 332,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 521
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(5)(a)",
+   "from_uri": "ukpga/1985/73/crossheading/provisions-relating-to-civil-jurisdiction-and-procedure/section/15/5/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_73.s15.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 15(5)(b)",
+   "from_uri": "ukpga/1985/73/crossheading/provisions-relating-to-civil-jurisdiction-and-procedure/section/15/5/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_73.s15.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_73.s22` has been deprecated: s. 22 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/73/section/22)",
+   "hint": "s. 22: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/73/section/22",
+   "context": "stale",
+   "from": "s. 58(a)",
+   "from_uri": "ukpga/1985/73/section/58/a",
+   "phrase": "section 22(5)",
+   "snippet": "any expenses incurred by the Secretary of State under section 22(5) of this Act or section 5(9) of the Private Legislation Procedure (Sco",
+   "title": "",
+   "from_status": "live",
+   "target": "s22.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

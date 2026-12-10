@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2019/5",
+ "title": "Crime (Overseas Production Orders) Act 2019",
+ "valid": "2022-12-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 320,
+  "refs": 96,
+  "skipped_provisions": 46,
+  "relative_refs": 49,
+  "adjusted_levels": 0,
+  "live_provisions": 320
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch5A`",
+   "confidence": "low",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/2019/5/section/2/3",
+   "phrase": "Schedule 5A",
+   "snippet": "A counter-terrorism financial investigator other than a Schedule 5A counter-terrorism financial investigator may exercise a function conf",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch5A`",
+   "confidence": "low",
+   "from": "s. 2(4)",
+   "from_uri": "ukpga/2019/5/section/2/4",
+   "phrase": "Schedule 5A",
+   "snippet": "A Schedule 5A counter-terrorism financial investigator may exercise a function conf",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5A"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (4)(b)”, but the provision with that number is s. 10(4)(b)",
+   "lean": "Unknown identifier `«p(4)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/2019/5/section/10/4",
+   "phrase": "paragraph (4)(b)",
+   "snippet": "ncipal categories of admissibility: business and other documents), in paragraph (4)(b)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(4).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

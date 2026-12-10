@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/55",
+ "title": "An Act for more effectually preventing the Sale of Exciseable Liquors in Scotland by Persons not duly licensed; and for altering the Times of granting Licences to sell such Exciseable Liquors by Retail.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

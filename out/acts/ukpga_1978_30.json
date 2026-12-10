@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/30",
+ "title": "Interpretation Act 1978",
+ "valid": "2026-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 239,
+  "refs": 62,
+  "skipped_provisions": 49,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 237
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/10",
+ "title": "Automated Vehicles Act 2024",
+ "valid": "2026-05-15",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 1667,
+  "refs": 484,
+  "skipped_provisions": 116,
+  "relative_refs": 199,
+  "adjusted_levels": 0,
+  "live_provisions": 1667
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

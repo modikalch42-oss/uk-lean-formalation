@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/25-26/26",
+ "title": "Oxford University Act 1862",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

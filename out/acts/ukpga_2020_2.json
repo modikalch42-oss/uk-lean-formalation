@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/2",
+ "title": "Direct Payments to Farmers (Legislative Continuity) Act 2020",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 251,
+  "refs": 39,
+  "skipped_provisions": 67,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 245
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

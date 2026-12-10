@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1963/12",
+ "title": "Local Government (Financial Provisions) (Scotland) Act 1963",
+ "valid": "2023-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 125,
+  "refs": 10,
+  "skipped_provisions": 19,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

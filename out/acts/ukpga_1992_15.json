@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1992/15",
+ "title": "Offshore Safety Act 1992",
+ "valid": "2009-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 91,
+  "refs": 10,
+  "skipped_provisions": 40,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_15.s2.«ss(3)».«p(b)»` has been deprecated: s. 2(3)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/15/section/2/3/b)",
+   "hint": "s. 2(3)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/15/section/2/3/b",
+   "context": "stale",
+   "from": "s. 2(3)(c)",
+   "from_uri": "ukpga/1992/15/section/2/3/c",
+   "phrase": "paragraph (b)",
+   "snippet": "ny regulations made or having effect under any enactment mentioned in paragraph (b) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

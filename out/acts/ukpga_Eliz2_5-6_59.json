@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Eliz2/5-6/59",
+ "title": "Coal-Mining (Subsidence) Act 1957 (repealed 30.11.1991)",
+ "valid": "1991-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 265,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

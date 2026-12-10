@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2019/12",
+ "title": "Civil Partnerships, Marriages and Deaths (Registration etc) Act 2019",
+ "valid": "2019-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 103,
+  "refs": 19,
+  "skipped_provisions": 13,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 103
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 1(2)(a)",
+   "from_uri": "ukpga/2019/12/section/1/2/a",
+   "phrase": "Part 3",
+   "snippet": "provide that a Part 3 marriage may be solemnized on the authority of a single document (a “",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

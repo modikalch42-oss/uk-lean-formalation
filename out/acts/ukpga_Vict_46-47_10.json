@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/46-47/10",
+ "title": "Customs and Inland Revenue Act 1883",
+ "valid": "2011-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

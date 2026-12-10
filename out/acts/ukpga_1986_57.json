@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1986/57",
+ "title": "Public Trustee and Administration of Funds Act 1986",
+ "valid": "2009-10-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 26,
+  "refs": 2,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "low",
+   "from": "s. 3(6)(b)",
+   "from_uri": "ukpga/1986/57/section/3/6/b",
+   "phrase": "section 9",
+   "snippet": "section 9 (fees); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s10`",
+   "confidence": "low",
+   "from": "s. 3(6)(c)",
+   "from_uri": "ukpga/1986/57/section/3/6/c",
+   "phrase": "section 10",
+   "snippet": "section 10 (appeal to court);",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

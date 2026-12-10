@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1976/36",
+ "title": "Adoption Act 1976",
+ "valid": "2026-11-06",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 233,
+  "refs": 14,
+  "skipped_provisions": 8,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_36.s59` has been deprecated: s. 59 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/36/section/59)",
+   "hint": "s. 59: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/36/section/59",
+   "context": "stale",
+   "from": "s. 39(3B)(a)",
+   "from_uri": "ukpga/1976/36/section/39/3B/a",
+   "phrase": "section 59",
+   "snippet": "section 59 (provisions relating to the Attorney General); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s59"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_36.s60` has been deprecated: s. 60 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/36/section/60)",
+   "hint": "s. 60: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/36/section/60",
+   "context": "stale",
+   "from": "s. 39(3B)(b)",
+   "from_uri": "ukpga/1976/36/section/39/3B/b",
+   "phrase": "section 60",
+   "snippet": "section 60 (supplementary provision as to declarations),",
+   "title": "",
+   "from_status": "live",
+   "target": "s60"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

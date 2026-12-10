@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Geo6/14/37",
+ "title": "Maintenance Orders Act 1950",
+ "valid": "2020-12-31",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 244,
+  "refs": 23,
+  "skipped_provisions": 3,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 202
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 12",
+   "uri": "ukpga/Geo6/14/37/section/12",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Contributions under enactments relating to children, national assistance and welfare services."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 16(2)(a)(vi)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

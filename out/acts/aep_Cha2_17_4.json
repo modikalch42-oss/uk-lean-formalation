@@ -1,0 +1,31 @@
+{
+ "act": "aep/Cha2/17/4",
+ "title": "Licensing of the Press Act 1665",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. III",
+   "from_uri": "aep/Cha2/17/4/section/IIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha2_17_4.sIII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

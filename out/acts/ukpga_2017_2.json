@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2017/2",
+ "title": "Savings (Government Contributions) Act 2017",
+ "valid": "2021-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 546,
+  "refs": 159,
+  "skipped_provisions": 85,
+  "relative_refs": 74,
+  "adjusted_levels": 0,
+  "live_provisions": 546
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p46.«sp(3)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 22(5)",
+   "from_uri": "ukpga/2017/2/schedule/2/paragraph/22/5",
+   "phrase": "paragraph 46(3)",
+   "snippet": "der paragraph 39 or 40 of that Schedule, except that the reference in paragraph 46(3) to an information notice has effect as a reference to a notice under ",
+   "title": "",
+   "from_status": "live",
+   "target": "p46.sp(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

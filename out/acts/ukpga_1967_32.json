@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/32",
+ "title": "Development of Inventions Act 1967",
+ "valid": "1992-01-06",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 45,
+  "refs": 1,
+  "skipped_provisions": 6,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

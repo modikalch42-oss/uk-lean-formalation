@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/2014/4",
+ "title": "Transparency of Lobbying, Non-Party Campaigning and Trade Union Administration Act 2014",
+ "valid": "2026-02-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 687,
+  "refs": 129,
+  "skipped_provisions": 240,
+  "relative_refs": 46,
+  "adjusted_levels": 0,
+  "live_provisions": 685
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "low",
+   "from": "s. 39(2)",
+   "from_uri": "ukpga/2014/4/section/39/2",
+   "phrase": "Part 6",
+   "snippet": "amentary general election to be held after the beginning of the first Part 6 regulated period in relation to which one or more of the amendments m",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_4.s33.«ss(13)»` has been deprecated: s. 33(13) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2014/4/section/33/13)",
+   "hint": "s. 33(13): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2014/4/section/33/13",
+   "context": "stale",
+   "from": "s. 48(2)(a)",
+   "from_uri": "ukpga/2014/4/section/48/2/a",
+   "phrase": "section 33(10) to (13)",
+   "snippet": "section 33(10) to (13) extends to the United Kingdom, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s33.ss(13)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

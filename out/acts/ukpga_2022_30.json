@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/30",
+ "title": "Building Safety Act 2022",
+ "valid": "2026-07-01",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 3777,
+  "refs": 781,
+  "skipped_provisions": 971,
+  "relative_refs": 303,
+  "adjusted_levels": 0,
+  "live_provisions": 3769
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

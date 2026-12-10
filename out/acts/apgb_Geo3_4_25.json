@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/25",
+ "title": "An Act for establishing an Agreement with the Governor and Company of the Bank of England, for raising certain Sums of Money towards the Supply for the Service of the Year one thousand seven hundred and sixty four; and for more effectually preventing the forging Powers to transfer such Stock, or receive such Dividends or Annuities as are therein mentioned, and the fraudulent personating the Owners thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

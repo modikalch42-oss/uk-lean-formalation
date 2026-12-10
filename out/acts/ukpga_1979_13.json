@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/13",
+ "title": "Agricultural Statistics Act 1979",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 62,
+  "refs": 14,
+  "skipped_provisions": 6,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 56
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

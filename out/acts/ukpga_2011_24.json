@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2011/24",
+ "title": "Public Bodies Act 2011",
+ "valid": "2022-04-28",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 510,
+  "refs": 159,
+  "skipped_provisions": 58,
+  "relative_refs": 70,
+  "adjusted_levels": 0,
+  "live_provisions": 499
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_24.sch2` has been deprecated: Sch. 2 — repealed (https://www.legislation.gov.uk/ukpga/2011/24/schedule/2)",
+   "hint": "Sch. 2: repealed",
+   "target_uri": "ukpga/2011/24/schedule/2",
+   "context": "stale",
+   "from": "s. 2(1)",
+   "from_uri": "ukpga/2011/24/section/2/1",
+   "phrase": "Schedule 2",
+   "snippet": "nister may by order merge any group of bodies or offices specified in Schedule 2.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_24.sch3` has been deprecated: Sch. 3 — repealed (https://www.legislation.gov.uk/ukpga/2011/24/schedule/3)",
+   "hint": "Sch. 3: repealed",
+   "target_uri": "ukpga/2011/24/schedule/3",
+   "context": "stale",
+   "from": "s. 3(1)",
+   "from_uri": "ukpga/2011/24/section/3/1",
+   "phrase": "Schedule 3",
+   "snippet": "dify the constitutional arrangements of a body or office specified in Schedule 3.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_24.sch4` has been deprecated: Sch. 4 — repealed (https://www.legislation.gov.uk/ukpga/2011/24/schedule/4)",
+   "hint": "Sch. 4: repealed",
+   "target_uri": "ukpga/2011/24/schedule/4",
+   "context": "stale",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/2011/24/section/4/1",
+   "phrase": "Schedule 4",
+   "snippet": "rder modify the funding arrangements of a body or office specified in Schedule 4.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

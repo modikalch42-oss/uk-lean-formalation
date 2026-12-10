@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1969/58",
+ "title": "Administration of Justice Act 1969",
+ "valid": "2015-04-13",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 113,
+  "refs": 30,
+  "skipped_provisions": 17,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 88
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_58.s22` has been deprecated: s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/58/section/22)",
+   "hint": "s. 22: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/58/section/22",
+   "context": "stale",
+   "from": "s. 34(3)",
+   "from_uri": "ukpga/1969/58/section/34/3",
+   "phrase": "section 22",
+   "snippet": "inst the Crown in accordance with the Crown Proceedings Act 1947, and section 22 of this Act shall bind the Crown so far as (but no further than) by v",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_58.s27.«ss(2)»` has been deprecated: s. 27(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/58/section/27/2)",
+   "hint": "s. 27(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/58/section/27/2",
+   "context": "stale",
+   "from": "s. 36(2)",
+   "from_uri": "ukpga/1969/58/section/36/2",
+   "phrase": "subsections (1) and (2) of section 27",
+   "snippet": "This Act (except section 24, subsections (1) and (2) of section 27, sections 30,, 34, 35 and this section and Schedules 1 and 2) shall n",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_58.sch2` has been deprecated: Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/58/schedule/2)",
+   "hint": "Sch. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/58/schedule/2",
+   "context": "stale",
+   "from": "s. 36(2)",
+   "from_uri": "ukpga/1969/58/section/36/2",
+   "phrase": "Schedules 1 and 2",
+   "snippet": " (1) and (2) of section 27, sections 30,, 34, 35 and this section and Schedules 1 and 2) shall not extend to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_58.sch2` has been deprecated: Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/58/schedule/2)",
+   "hint": "Sch. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/58/schedule/2",
+   "context": "stale",
+   "from": "s. 36(3)",
+   "from_uri": "ukpga/1969/58/section/36/3",
+   "phrase": "Schedules 1 and 2",
+   "snippet": "Part II and sections 20, 21, 24, 27, 30,,  to 35 and this section and Schedules 1 and 2) shall not extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

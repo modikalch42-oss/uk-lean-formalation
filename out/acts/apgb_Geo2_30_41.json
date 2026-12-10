@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/41",
+ "title": "An Act for amending, widening and keeping in Repair, the Road from the Turnpike Road at the Bottom of Shaw Hill, in the Parish of Melksham, through Googes Lane, Corsham, Biddestone and West Yatton, to the Turnpike Road at Upper Combe, in the Parish of Castlecombe, in the County of Wilts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

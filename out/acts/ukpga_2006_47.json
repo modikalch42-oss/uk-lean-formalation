@@ -1,0 +1,172 @@
+{
+ "act": "ukpga/2006/47",
+ "title": "Safeguarding Vulnerable Groups Act 2006",
+ "valid": "2026-09-01",
+ "unapplied_effects": 84,
+ "stats": {
+  "provisions": 1511,
+  "refs": 390,
+  "skipped_provisions": 210,
+  "relative_refs": 166,
+  "adjusted_levels": 0,
+  "live_provisions": 1251
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s24A` has been deprecated: s. 24A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/47/section/24A)",
+   "hint": "s. 24A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/47/section/24A",
+   "context": "stale",
+   "from": "s. 30(2A)",
+   "from_uri": "ukpga/2006/47/section/30/2A",
+   "phrase": "section 24A",
+   "snippet": "ovide A with the information if B has failed to pay a fee required by section 24A.",
+   "title": "",
+   "from_status": "live",
+   "target": "s24A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s24` has been deprecated: s. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/47/section/24)",
+   "hint": "s. 24: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/47/section/24",
+   "context": "stale",
+   "from": "s. 31(4)(a)",
+   "from_uri": "ukpga/2006/47/section/31/4/a",
+   "phrase": "section 24(4)",
+   "snippet": "the Secretary of State is required to notify B as mentioned in section 24(4) in connection with B's monitoring application but has not yet done so",
+   "title": "",
+   "from_status": "live",
+   "target": "s24.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s24` has been deprecated: s. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/47/section/24)",
+   "hint": "s. 24: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/47/section/24",
+   "context": "stale",
+   "from": "s. 31(5)",
+   "from_uri": "ukpga/2006/47/section/31/5",
+   "phrase": "section 24",
+   "snippet": "application made simultaneously with B's monitoring application under section 24.",
+   "title": "",
+   "from_status": "live",
+   "target": "s24"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s48.«ss(1)».«p(c)»` has been deprecated: s. 48(1)(c) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/47/section/48/1/c)",
+   "hint": "s. 48(1)(c): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/47/section/48/1/c",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/2006/47/section/48/2",
+   "phrase": "paragraph (a), (b) or (c) of subsection (1)",
+   "snippet": "ery interested supervisory authority of the circumstance mentioned in paragraph (a), (b) or (c) of subsection (1).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s1` has been deprecated: s. 1 — repealed (https://www.legislation.gov.uk/ukpga/2006/47/section/1)",
+   "hint": "s. 1: repealed",
+   "target_uri": "ukpga/2006/47/section/1",
+   "context": "stale",
+   "from": "s. 66(2)",
+   "from_uri": "ukpga/2006/47/section/66/2",
+   "phrase": "Sections 1, 28, 29 and 55",
+   "snippet": "Sections 1, 28, 29 and 55 and Schedule 1 and, so far as relating to those provisions, sections ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.sch1` has been deprecated: Sch. 1 — repealed (https://www.legislation.gov.uk/ukpga/2006/47/schedule/1)",
+   "hint": "Sch. 1: repealed",
+   "target_uri": "ukpga/2006/47/schedule/1",
+   "context": "stale",
+   "from": "s. 66(2)",
+   "from_uri": "ukpga/2006/47/section/66/2",
+   "phrase": "Schedule 1",
+   "snippet": "Sections 1, 28, 29 and 55 and Schedule 1 and, so far as relating to those provisions, sections 59 to 61 and 65",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_47.s59` has been deprecated: s. 59 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/47/section/59)",
+   "hint": "s. 59: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/47/section/59",
+   "context": "stale",
+   "from": "s. 66(2)",
+   "from_uri": "ukpga/2006/47/section/66/2",
+   "phrase": "sections 59 to 61 and 65",
+   "snippet": "29 and 55 and Schedule 1 and, so far as relating to those provisions, sections 59 to 61 and 65 also extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s59"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)”, but the provision with that number is Sch. 4 para. 3(3)",
+   "lean": "Unknown identifier `«p(3)»`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 3(4)",
+   "from_uri": "ukpga/2006/47/schedule/4/paragraph/3/4",
+   "phrase": "paragraph (3)",
+   "snippet": "For the purposes of paragraph (3) “parent” includes any person who has parental responsibility for a ch",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 30A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s30A`",
+   "confidence": "high",
+   "from": "Sch. 7 para. 1",
+   "from_uri": "ukpga/2006/47/schedule/7/paragraph/1",
+   "phrase": "sections 30A and 30B",
+   "snippet": "This is the table referred to in sections 30A and 30B—",
+   "title": "Barring Information",
+   "from_status": "live",
+   "target": "s30A"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 30B is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s30B`",
+   "confidence": "high",
+   "from": "Sch. 7 para. 1",
+   "from_uri": "ukpga/2006/47/schedule/7/paragraph/1",
+   "phrase": "sections 30A and 30B",
+   "snippet": "This is the table referred to in sections 30A and 30B—",
+   "title": "Barring Information",
+   "from_status": "live",
+   "target": "s30B"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 4 para. 1",
+   "uri": "ukpga/2006/47/schedule/4/paragraph/1",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Regulated activity relating to children"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 4 para. 1",
+   "uri": "ukpga/2006/47/schedule/4/paragraph/1",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Regulated activity relating to children"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

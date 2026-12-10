@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1984/26",
+ "title": "Inshore Fishing (Scotland) Act 1984",
+ "valid": "2018-01-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 151,
+  "refs": 40,
+  "skipped_provisions": 8,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 149
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "“subsection (2)(b) (c) or (ddd)” runs two same-level labels together ((b)(c)); s. 1(2)(c) exists — probably a missing comma",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)».«p(b)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 1(3)",
+   "from_uri": "ukpga/1984/26/section/1/3",
+   "phrase": "subsection (2)(b) (c) or (ddd)",
+   "snippet": "Where an order under subsection (2)(b) (c) or (ddd) above applies within a specified  area for the time being, and, as an",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "“subsection (2)(b) (c) or (ddd)” runs two same-level labels together ((b)dd)); s. 1(2)(ddd) exists — probably a missing comma",
+   "lean": "Invalid field `p(ddd)`: The environment does not contain `UKLaw.Provision.«p(ddd)»`, so it is not possible to project the field `p(ddd)` from an expression\n  «ss(2)».«p(b)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 1(3)",
+   "from_uri": "ukpga/1984/26/section/1/3",
+   "phrase": "subsection (2)(b) (c) or (ddd)",
+   "snippet": "Where an order under subsection (2)(b) (c) or (ddd) above applies within a specified  area for the time being, and, as an",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b).p(ddd)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

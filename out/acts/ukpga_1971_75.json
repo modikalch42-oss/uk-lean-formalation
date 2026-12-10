@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1971/75",
+ "title": "Civil Aviation Act 1971",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1073,
+  "refs": 168,
+  "skipped_provisions": 261,
+  "relative_refs": 66,
+  "adjusted_levels": 0,
+  "live_provisions": 1073
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

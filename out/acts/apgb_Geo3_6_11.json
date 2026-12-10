@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/11",
+ "title": "An Act to repeal an Act made in the last Session of Parliament, intituled, An Act for granting and applying certain Stamp Duties, and other Duties, in the British Colonies and Plantations in America, towards further defraying the Expences of defending, protecting and securing the same; and for amending such Parts of the several Acts of Parliament relating to the Trade and Revenues of the said Colonies and Plantations, as direct the Manner of determining and recovering the Penalties and Forfeitures therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

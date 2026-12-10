@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/23",
+ "title": "Children and Young Persons (Protection from Tobacco) Act 1991",
+ "valid": "2026-10-29",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 54,
+  "refs": 4,
+  "skipped_provisions": 11,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

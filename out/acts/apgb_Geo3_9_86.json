@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/86",
+ "title": "An Act for repairing the Roads leading from the Turnpike Road in Tring, in the County of Hertford, through Dunstable, Hitchin, Baldock and Royston, to the Turnpike Road at or near Bourn Bridge; and from the West End of Wellbury Lane to the Turnpike Road at the South End of Barton, in the Counties of Hertford, Bucks, Bedford and Cambridge.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

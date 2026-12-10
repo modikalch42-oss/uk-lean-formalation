@@ -1,0 +1,87 @@
+{
+ "act": "ukpga/1965/74",
+ "title": "Superannuation Act 1965",
+ "valid": "2010-11-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 133,
+  "refs": 24,
+  "skipped_provisions": 7,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 108
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1965_74.sch10.p11` has been deprecated: Sch. 10 para. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1965/74/schedule/10/paragraph/11)",
+   "hint": "Sch. 10 para. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1965/74/schedule/10/paragraph/11",
+   "context": "historic",
+   "from": "s. 39(3)",
+   "from_uri": "ukpga/1965/74/section/39/3",
+   "phrase": "paragraphs 10 and 11 of Schedule 10",
+   "snippet": "s section shall have effect subject to the transitional provisions in paragraphs 10 and 11 of Schedule 10 to this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch10.p11"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s12`",
+   "confidence": "high",
+   "from": "s. 98(6)",
+   "from_uri": "ukpga/1965/74/section/98/6",
+   "phrase": "section 12",
+   "snippet": "The references in section 12 of this Act to a public department, the references in section 33 of t",
+   "title": "",
+   "from_status": "live",
+   "target": "s12"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s33`",
+   "confidence": "high",
+   "from": "s. 98(6)",
+   "from_uri": "ukpga/1965/74/section/98/6",
+   "phrase": "section 33",
+   "snippet": "s in section 12 of this Act to a public department, the references in section 33 of this Act to a government service, and the references in section 93",
+   "title": "",
+   "from_status": "live",
+   "target": "s33"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1965_74.s93` has been deprecated: s. 93 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1965/74/section/9394.)",
+   "hint": "s. 93: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1965/74/section/9394.",
+   "context": "stale",
+   "from": "s. 98(6)",
+   "from_uri": "ukpga/1965/74/section/98/6",
+   "phrase": "section 93",
+   "snippet": "section 33 of this Act to a government service, and the references in section 93 of this Act to a government department, shall include references to a",
+   "title": "",
+   "from_status": "live",
+   "target": "s93"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s46.«ss(1)».«p(b)»`",
+   "confidence": "high",
+   "from": "s. 98(7)",
+   "from_uri": "ukpga/1965/74/section/98/7",
+   "phrase": "Section 46(1)(b)",
+   "snippet": "Section 46(1)(b) of this Act shall, notwithstanding subsection (3)(d) of that section,",
+   "title": "",
+   "from_status": "live",
+   "target": "s46.ss(1).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

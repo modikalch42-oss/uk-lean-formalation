@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/51",
+ "title": "An Act for repairing and widening the Road from the Bars at Boughton, within the Liberties of the City of Chester, to Whitchurch; and from thence to Newport, in the County of Salop, to Ivetsey Bank, in the County of Stafford; and from thence to Castle Bromwich, and Stone Bridge, in the Parish of Hampton on Arden, in the County of Warwick; and from Castle Bromwich, to Birmingham in the same County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

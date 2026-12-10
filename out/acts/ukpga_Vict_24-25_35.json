@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/24-25/35",
+ "title": "An Act to increase the Facilities for the Transfer of Stocks and Annuities transferable at the Bank of Ireland, and to make further Provisions respecting the mutual Transfer of Capital in certain Public Stocks or Funds transferable at the Banks of England and Ireland respectively, and for other Purposes.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

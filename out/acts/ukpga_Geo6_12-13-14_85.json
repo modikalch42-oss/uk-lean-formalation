@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo6/12-13-14/85",
+ "title": "Distribution of German Enemy Property Act 1949",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 80,
+  "refs": 6,
+  "skipped_provisions": 1,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(1)(a)",
+   "from_uri": "ukpga/Geo6/12-13-14/85/section/8/1/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_85.s8.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(1)(b)",
+   "from_uri": "ukpga/Geo6/12-13-14/85/section/8/1/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_85.s8.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

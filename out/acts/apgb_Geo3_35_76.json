@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/76",
+ "title": "An Act for better paving, lighting, cleansing and otherwise improving the Streets, Lanes and other Public Passages of the City of Aberdeen, and the Roads and Avenues within the Royalty thereof; for the better supplying the Inhabitants with fresh Water, and for the removing and preventing all Obstructions and Annoyances within the said City and Royalty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

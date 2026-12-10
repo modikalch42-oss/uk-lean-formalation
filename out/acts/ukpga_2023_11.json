@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2023/11",
+ "title": "Mobile Homes (Pitch Fees) Act 2023",
+ "valid": "2023-07-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 4,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch2`",
+   "confidence": "low",
+   "from": "s. 2(3)(d)(i)",
+   "from_uri": "ukpga/2023/11/section/2/3/d/i",
+   "phrase": "Chapter 2",
+   "snippet": "in the case of a fee review under Chapter 2, the written notice served in accordance with paragraph 17 of that Ch",
+   "title": "",
+   "from_status": "live",
+   "target": "ch2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4`",
+   "confidence": "low",
+   "from": "s. 2(3)(d)(ii)",
+   "from_uri": "ukpga/2023/11/section/2/3/d/ii",
+   "phrase": "Chapter 4",
+   "snippet": "in the case of a fee review under Chapter 4, the written notice served in accordance with paragraph 15 of that Ch",
+   "title": "",
+   "from_status": "live",
+   "target": "ch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

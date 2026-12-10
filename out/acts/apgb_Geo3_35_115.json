@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/115",
+ "title": "An Act for allowing, for a limited time, the Importation of Goods from India and China, and other Parts within the Limits of the exclusive Trade of the East India Company, in Ships not of British-built, nor registered as such, and for the Exportation of Goods from Great Britain by the same Ships, under certain Restrictions.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

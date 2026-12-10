@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1963/29",
+ "title": "Local Authorities (Land) Act 1963",
+ "valid": "1991-02-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 76,
+  "refs": 8,
+  "skipped_provisions": 6,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 69
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1977/33",
+ "title": "Price Commission Act 1977",
+ "valid": "2015-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 16(1)",
+   "from_uri": "ukpga/1977/33/section/16/1n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1977_33.s16.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

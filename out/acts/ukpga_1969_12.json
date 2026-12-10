@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1969/12",
+ "title": "Genocide Act 1969 (repealed)",
+ "valid": "2001-12-17",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

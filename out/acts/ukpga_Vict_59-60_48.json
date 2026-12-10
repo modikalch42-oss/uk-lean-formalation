@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Vict/59-60/48",
+ "title": "Light Railways Act 1896",
+ "valid": "2017-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 125,
+  "refs": 1,
+  "skipped_provisions": 22,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 106
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 15(1)",
+   "from_uri": "ukpga/Vict/59-60/48/section/15/1",
+   "phrase": "Part 1",
+   "snippet": "the Board of Trade hold a local inquiry for the purposes of this Act, Part 1. of the Board of Trade Arbitrations, &c. Act 1874, shall apply to any",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1997/54",
+ "title": "Road Traffic Reduction Act 1997",
+ "valid": "2026-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 85,
+  "refs": 23,
+  "skipped_provisions": 0,
+  "relative_refs": 23,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/1997/54/section/1",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Interpretation."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

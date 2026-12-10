@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2018/34",
+ "title": "Homes (Fitness for Human Habitation) Act 2018",
+ "valid": "2019-03-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 16,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

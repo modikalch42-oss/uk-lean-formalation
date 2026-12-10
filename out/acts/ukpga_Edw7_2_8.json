@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Edw7/2/8",
+ "title": "Cremation Act 1902",
+ "valid": "2023-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 2,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 8",
+   "uri": "ukpga/Edw7/2/8/section/8",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Penalties for breach of regulations, &c."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

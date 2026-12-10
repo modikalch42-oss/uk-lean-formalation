@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/15",
+ "title": "Media Act 2024",
+ "valid": "2026-01-01",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 1137,
+  "refs": 38,
+  "skipped_provisions": 1013,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 1137
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

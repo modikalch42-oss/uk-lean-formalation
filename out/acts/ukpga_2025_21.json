@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/21",
+ "title": "Football Governance Act 2025",
+ "valid": "2026-11-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2578,
+  "refs": 850,
+  "skipped_provisions": 94,
+  "relative_refs": 361,
+  "adjusted_levels": 0,
+  "live_provisions": 2578
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

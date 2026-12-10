@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/17",
+ "title": "Vaccine Damage Payments Act 1979",
+ "valid": "2021-05-25",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 139,
+  "refs": 62,
+  "skipped_provisions": 3,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 135
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

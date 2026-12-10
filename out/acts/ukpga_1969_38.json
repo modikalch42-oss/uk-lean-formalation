@@ -1,0 +1,44 @@
+{
+ "act": "ukpga/1969/38",
+ "title": "Sharing of Church Buildings Act 1969",
+ "valid": "2024-05-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 133,
+  "refs": 14,
+  "skipped_provisions": 19,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 128
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/1969/38/section/11/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1969_38.s11.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i)”, but the provision with that number is s. 1(3)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 1(3)(ii)",
+   "from_uri": "ukpga/1969/38/section/1/3/ii",
+   "phrase": "paragraph (i)",
+   "snippet": "ct of which a special cure of souls has been assigned as mentioned in paragraph (i) above",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

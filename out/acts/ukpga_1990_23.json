@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1990/23",
+ "title": "Access to Health Records Act 1990",
+ "valid": "2024-09-09",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 104,
+  "refs": 24,
+  "skipped_provisions": 3,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 90
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 2 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(3)`: The environment does not contain `UKLaw.Provision.«ss(3)»`, so it is not possible to project the field `ss(3)` from an expression\n  s2\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 10(3)",
+   "from_uri": "ukpga/1990/23/section/10/3",
+   "phrase": "section 2(3)",
+   "snippet": "ry instrument containing regulations under this Act or an order under section 2(3) above shall be subject to annulment in pursuance of a resolution of e",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

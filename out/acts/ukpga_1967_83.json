@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1967/83",
+ "title": "Sea Fisheries (Shellfish) Act 1967",
+ "valid": "2018-01-25",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 449,
+  "refs": 178,
+  "skipped_provisions": 15,
+  "relative_refs": 86,
+  "adjusted_levels": 0,
+  "live_provisions": 435
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 7(4)(a)(iii)",
+   "from_uri": "ukpga/1967/83/section/7/4/a/iiin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1967_83.s7.«ss(4)».«p(a)».«sp(iii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 13(5)",
+   "from_uri": "ukpga/1967/83/section/13/5n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1967_83.s13.«ss(5)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_83.s19.«ss(3)»` has been deprecated: s. 19(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/83/section/19/3)",
+   "hint": "s. 19(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/83/section/19/3",
+   "context": "stale",
+   "from": "s. 19(4)",
+   "from_uri": "ukpga/1967/83/section/19/4",
+   "phrase": "subsections (2) and (3)",
+   "snippet": "The provisions of this Act referred to in subsections (2) and (3) of this section are sections 3(3) and 7(4) and paragraph 4(5) of Sche",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_83.sch1.p4.«sp(5)»` has been deprecated: Sch. 1 para. 4(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/83/schedule/1/paragraph/4/5)",
+   "hint": "Sch. 1 para. 4(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/83/schedule/1/paragraph/4/5",
+   "context": "stale",
+   "from": "s. 19(4)",
+   "from_uri": "ukpga/1967/83/section/19/4",
+   "phrase": "paragraph 4(5) of Schedule 1",
+   "snippet": "ubsections (2) and (3) of this section are sections 3(3) and 7(4) and paragraph 4(5) of Schedule 1.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p4.sp(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_83.sch1.p4` has been deprecated: Sch. 1 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/83/schedule/1/paragraph/4)",
+   "hint": "Sch. 1 para. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/83/schedule/1/paragraph/4",
+   "context": "historic",
+   "from": "Sch. 1 para. 6(1)",
+   "from_uri": "ukpga/1967/83/schedule/1/paragraph/6/2",
+   "phrase": "paragraph 4",
+   "snippet": "aph 3 above or, in a case where an inspector has been appointed under paragraph 4 above, after the receipt by the appropriate Minister of any report of",
+   "title": "",
+   "from_status": "live",
+   "target": "p4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_83.sch1.p4.«sp(7)»` has been deprecated: Sch. 1 para. 4(7) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/83/schedule/1/paragraph/4/7)",
+   "hint": "Sch. 1 para. 4(7): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/83/schedule/1/paragraph/4/7",
+   "context": "historic",
+   "from": "Sch. 1 para. 6(1)",
+   "from_uri": "ukpga/1967/83/schedule/1/paragraph/6/2",
+   "phrase": "paragraph 4(7)",
+   "snippet": "eipt by the appropriate Minister of any report of the inspector under paragraph 4(7) above, that Minister shall, after considering the objections or repre",
+   "title": "",
+   "from_status": "live",
+   "target": "p4.sp(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

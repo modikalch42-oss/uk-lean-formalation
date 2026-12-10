@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/25-26/24",
+ "title": "Finance Act 1935",
+ "valid": "1991-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 36,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

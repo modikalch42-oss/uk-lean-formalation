@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/32",
+ "title": "Crossbows Act 1987",
+ "valid": "2020-12-31",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 44,
+  "refs": 17,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

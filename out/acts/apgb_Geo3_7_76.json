@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/76",
+ "title": "An Act for continuing the Term of several Acts for repairing the Road between Wymondham and Attleborough, in the County of Norfolk; and for amending the Road from the End of the Town Close, in the County of the City of Norwich, to the Chalk Pitts near Thetford, in the said County of Norfolk.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

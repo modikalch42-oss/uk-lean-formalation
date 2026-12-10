@@ -1,0 +1,120 @@
+{
+ "act": "ukpga/1993/9",
+ "title": "Prisoners and Criminal Proceedings (Scotland) Act 1993",
+ "valid": "2026-08-01",
+ "unapplied_effects": 45,
+ "stats": {
+  "provisions": 1493,
+  "refs": 440,
+  "skipped_provisions": 252,
+  "relative_refs": 236,
+  "adjusted_levels": 0,
+  "live_provisions": 1337
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s205ZA`",
+   "confidence": "low",
+   "from": "s. 3A(3)",
+   "from_uri": "ukpga/1993/9/section/3A/3",
+   "phrase": "section 205ZA",
+   "snippet": "entence which is not treated as a single term with the sentence under section 205ZA or section 205ZC or the extended sentence, the Secretary of State sha",
+   "title": "",
+   "from_status": "live",
+   "target": "s205ZA"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s205ZC`",
+   "confidence": "low",
+   "from": "s. 3A(3)",
+   "from_uri": "ukpga/1993/9/section/3A/3",
+   "phrase": "section 205ZC",
+   "snippet": "not treated as a single term with the sentence under section 205ZA or section 205ZC or the extended sentence, the Secretary of State shall not be require",
+   "title": "",
+   "from_status": "live",
+   "target": "s205ZC"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s205ZC.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 7(3)",
+   "from_uri": "ukpga/1993/9/section/7/3",
+   "phrase": "section 205ZC(5)",
+   "snippet": "ement of the sentence) or before the date on which the sentence under section 205ZC(5) as originally imposed by the court expires, a child commits an offenc",
+   "title": "",
+   "from_status": "live",
+   "target": "s205ZC.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s205ZC.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 7(3)(a)(ii)",
+   "from_uri": "ukpga/1993/9/section/7/3/a/ii",
+   "phrase": "section 205ZC(5)",
+   "snippet": "the date on which that entire period so elapses or the sentence under section 205ZC(5) expires; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s205ZC.ss(5)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 3B is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s3B`",
+   "confidence": "high",
+   "from": "s. 7(5)(aa)",
+   "from_uri": "ukpga/1993/9/section/7/5/aa",
+   "phrase": "sections 3A and 3B",
+   "snippet": "sections 3A and 3B of this Act apply to children on whom detention has been imposed unde",
+   "title": "",
+   "from_status": "live",
+   "target": "s3B"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 1A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s1A\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 26A(11)",
+   "from_uri": "ukpga/1993/9/section/26A/11",
+   "phrase": "section 1A(c)",
+   "snippet": "In section 1A(c) and section 16(1)(a) of this Act, the reference to the date on which ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1A.p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_9.s6.«ss(3)»` has been deprecated: s. 6(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/9/section/6/3)",
+   "hint": "s. 6(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/9/section/6/3",
+   "context": "historic",
+   "from": "s. 45(3)",
+   "from_uri": "ukpga/1993/9/section/45/3",
+   "phrase": "section 3AA(6), 6(3), 7(1A)  or 27(2)",
+   "snippet": "An order shall not be made under section 3AA(6), 6(3), 7(1A)  or 27(2) of this Act unless a draft of the order has been laid before Parliame",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 10",
+   "uri": "ukpga/1993/9/section/10",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Life prisoners transferred to Scotland."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

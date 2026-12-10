@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/12-13/9",
+ "title": "Minehead Harbour Act 1700",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VIII",
+   "uri": "aep/Will3/12-13/9/section/VIII/enacted",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Monies arising from Duties and Penalties (Exception)"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,74 @@
+{
+ "act": "ukpga/1993/11",
+ "title": "Clean Air Act 1993",
+ "valid": "2026-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1054,
+  "refs": 302,
+  "skipped_provisions": 112,
+  "relative_refs": 127,
+  "adjusted_levels": 0,
+  "live_provisions": 969
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 29 [list item 2](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_11.s29.li2.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 36(2A)",
+   "from_uri": "ukpga/1993/11/part/V/section/36/2An2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_11.s36.«ss(2A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 exists but has no para. 11",
+   "lean": "Invalid field `p11`: The environment does not contain `UKLaw.Provision.p11`, so it is not possible to project the field `p11` from an expression\n  sch2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 41A(2)(c)",
+   "from_uri": "ukpga/1993/11/section/41A/2/c",
+   "phrase": "paragraph 11 of Schedule 2",
+   "snippet": "ste operation, the date of the entry on the register maintained under paragraph 11 of Schedule 2 (exempt facilities: general) to the Environmental Permitting Regulati",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p11"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s305`",
+   "confidence": "low",
+   "from": "s. 62(1)",
+   "from_uri": "ukpga/1993/11/section/62/1",
+   "phrase": "section 305",
+   "snippet": " expenses);section 294 (limitation of liability of certain owners);  .section 305 (protection of members and officers of local authorities from persona",
+   "title": "",
+   "from_status": "live",
+   "target": "s305"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 56(2)",
+   "detail": "repealed/E+W+S+E.W. and live/E.W."
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

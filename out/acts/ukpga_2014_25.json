@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/25",
+ "title": "Supply and Appropriation (Main Estimates) Act 2014",
+ "valid": "2017-03-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 62,
+  "refs": 14,
+  "skipped_provisions": 0,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

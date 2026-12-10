@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/2001/7",
+ "title": "Elections Act 2001",
+ "valid": "2024-04-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 146,
+  "refs": 1,
+  "skipped_provisions": 90,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2001/7/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2001_7.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2001/7/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2001_7.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2001/7/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2001_7.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2001/7/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2001_7.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

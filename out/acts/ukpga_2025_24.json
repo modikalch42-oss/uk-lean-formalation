@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2025/24",
+ "title": "Bus Services Act 2025",
+ "valid": "2026-10-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 354,
+  "refs": 22,
+  "skipped_provisions": 252,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 354
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s123H.«ss(2)».«p(d)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2025/24/section/4/3",
+   "phrase": "section 123H(2)(d) or (3)(c)",
+   "snippet": "ursuance of the consultation document, specify a minimum period under section 123H(2)(d) or (3)(c) which is less than six months.",
+   "title": "",
+   "from_status": "live",
+   "target": "s123H.ss(2).p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s123H.«ss(3)».«p(c)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2025/24/section/4/3",
+   "phrase": "section 123H(2)(d) or (3)(c)",
+   "snippet": "ursuance of the consultation document, specify a minimum period under section 123H(2)(d) or (3)(c) which is less than six months.",
+   "title": "",
+   "from_status": "live",
+   "target": "s123H.ss(3).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

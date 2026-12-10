@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/41",
+ "title": "An Act for repairing and widening the Road from the Cross at Broken Cross in Macclesfield, in the County of Chester, through Macclesfield Forest, to the present Turnpike Road at the South End of the Township of Baxton, in the County of Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/69",
+ "title": "An Act for repairing, amending and widening the Roads from the South West End of Nether Bridge, in the County of Westmorland, by Sizerghfellside, to Levens Bridge, and from thence through the Town of Millthrop, to Dixes; and from the Town of Millthrop aforesaid, to Hangbridge, and from thence to join the Heron Syke Turnpike Road, at the Guide Post near Clawthrop Hall, in the County aforesaid.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

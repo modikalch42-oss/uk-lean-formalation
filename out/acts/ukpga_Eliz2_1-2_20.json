@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/1-2/20",
+ "title": "Births and Deaths Registration Act 1953",
+ "valid": "2026-11-09",
+ "unapplied_effects": 37,
+ "stats": {
+  "provisions": 530,
+  "refs": 90,
+  "skipped_provisions": 36,
+  "relative_refs": 51,
+  "adjusted_levels": 0,
+  "live_provisions": 506
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

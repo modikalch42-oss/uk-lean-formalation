@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1991/17",
+ "title": "Maintenance Enforcement Act 1991",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 114,
+  "refs": 3,
+  "skipped_provisions": 81,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_17.sch1.p3` has been deprecated: Sch. 1 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/3)",
+   "hint": "Sch. 1 para. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/17/schedule/1/paragraph/3",
+   "context": "stale",
+   "from": "s. 12(4)",
+   "from_uri": "ukpga/1991/17/section/12/4",
+   "phrase": "paragraphs 3 to 6 of Schedule 1",
+   "snippet": "Except for paragraphs 3 to 6 of Schedule 1, section 10 (in so far as it relates to those paragraphs) and this se",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

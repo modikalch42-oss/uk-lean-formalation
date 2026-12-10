@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/7/73",
+ "title": "An Act to consolidate the Laws in force in Ireland for the Disappropriation of Benefices annexed to Dignities, and for the Appropriation of others in their stead, and for uniting Benefices with Dignities, and to make further Provisions for the like Purposes.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

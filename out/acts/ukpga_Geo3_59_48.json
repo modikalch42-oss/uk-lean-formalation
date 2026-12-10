@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/59/48",
+ "title": "An Act to amend an Act passed in the Fifty-fifth Year of His present Majesty, for granting to His Majesty the Sum of Twenty thousand Pounds towards repairing Roads between London and Holyhead by Chester, and between London and Bangor by Shrewsbury; and for giving additional Powers to the Commissioners therein named, to build a Bridge over the Menai Straits, and to make a new Road from Bangor Ferry to Holyhead, in the County of Anglesea.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

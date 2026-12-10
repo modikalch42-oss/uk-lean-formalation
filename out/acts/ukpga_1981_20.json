@@ -1,0 +1,101 @@
+{
+ "act": "ukpga/1981/20",
+ "title": "Judicial Pensions Act 1981",
+ "valid": "2026-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 830,
+  "refs": 204,
+  "skipped_provisions": 68,
+  "relative_refs": 69,
+  "adjusted_levels": 0,
+  "live_provisions": 798
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_20.s18.«ss(3)»` has been deprecated: s. 18(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/20/section/18/3)",
+   "hint": "s. 18(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/20/section/18/3",
+   "context": "stale",
+   "from": "s. 20(2)",
+   "from_uri": "ukpga/1981/20/section/20/2",
+   "phrase": "subsection (3) of section 18",
+   "snippet": "n enure are any such children as are referred to in subsection (1) or subsection (3) of section 18 above who are for the time being in their period of childhood and ful",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 21(2)",
+   "from_uri": "ukpga/1981/20/section/21/2",
+   "phrase": "paragraph (b)",
+   "snippet": "r the purposes of this section to satisfy the conditions specified in paragraph (b) or the conditions specified in paragraph (c) of subsection (1) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_20.s24` has been deprecated: s. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/20/section/24)",
+   "hint": "s. 24: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/20/section/24",
+   "context": "stale",
+   "from": "Sch. 1 para. 16(3)",
+   "from_uri": "ukpga/1981/20/schedule/1/paragraph/16/3",
+   "phrase": "section 23 or 24",
+   "snippet": "Any reduction which, under section 23 or 24 of this Act, or paragraph 23 of Schedule 2 to this Act, is, or is to ",
+   "title": "",
+   "from_status": "live",
+   "target": "s24"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_20.s24` has been deprecated: s. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/20/section/24)",
+   "hint": "s. 24: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/20/section/24",
+   "context": "stale",
+   "from": "Sch. 2 para. 13(3)",
+   "from_uri": "ukpga/1981/20/schedule/2/paragraph/13/3",
+   "phrase": "section 23 or 24",
+   "snippet": " that service shall not be reduced under paragraph 23 below, or under section 23 or 24 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s24"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 Pt. 2 exists but has no para. 15",
+   "lean": "Invalid field `p15`: The environment does not contain `UKLaw.Provision.p15`, so it is not possible to project the field `p15` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 28(1)",
+   "from_uri": "ukpga/1981/20/schedule/2/paragraph/28/1",
+   "phrase": "paragraph 15 or 16 of Part II",
+   "snippet": "to a member who, apart from this paragraph, would be a person to whom paragraph 15 or 16 of Part II of this Schedule applies.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2.p15"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 Pt. 2 exists but has no para. 16",
+   "lean": "Invalid field `p16`: The environment does not contain `UKLaw.Provision.p16`, so it is not possible to project the field `p16` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 28(1)",
+   "from_uri": "ukpga/1981/20/schedule/2/paragraph/28/1",
+   "phrase": "paragraph 15 or 16 of Part II",
+   "snippet": "to a member who, apart from this paragraph, would be a person to whom paragraph 15 or 16 of Part II of this Schedule applies.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2.p16"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,289 @@
+{
+ "act": "ukpga/1987/18",
+ "title": "Debtors (Scotland) Act 1987",
+ "valid": "2025-04-06",
+ "unapplied_effects": 49,
+ "stats": {
+  "provisions": 2437,
+  "refs": 711,
+  "skipped_provisions": 102,
+  "relative_refs": 409,
+  "adjusted_levels": 0,
+  "live_provisions": 1636
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](c)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](c)(i)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(c)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](c)(ii)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(c)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](d)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 73 [list item 8](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_18.s73.li8.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1987_18.s17.«ss(1)»` has been deprecated: s. 17(1) — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1987/18/section/17/1)",
+   "hint": "s. 17(1): not current at the revised-version date",
+   "target_uri": "ukpga/1987/18/section/17/1",
+   "context": "stale",
+   "from": "s. 70(5)",
+   "from_uri": "ukpga/1987/18/section/70/5",
+   "phrase": "Section 17(1)",
+   "snippet": "Section 17(1) of this Act shall apply to the service of an earnings arrestment sche",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_18.s73F.«ss(4)»` has been deprecated: s. 73F(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/18/section/73F/4)",
+   "hint": "s. 73F(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/18/section/73F/4",
+   "context": "stale",
+   "from": "s. 73H(1)(b)",
+   "from_uri": "ukpga/1987/18/section/73H/1/b",
+   "phrase": "section 73F(4)",
+   "snippet": "the sum mentioned in section 73F(4) of this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "s73F.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 81(3)",
+   "from_uri": "ukpga/1987/18/section/81/3",
+   "phrase": "subsection (5)(a) or (7)(a)",
+   "snippet": "under subsection (4) or (6) of that section specified respectively in subsection (5)(a) or (7)(a) thereof or of an order under subsection (4A) or (6A) of that section ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 81(3)",
+   "from_uri": "ukpga/1987/18/section/81/3",
+   "phrase": "subsection (5)(a) or (7)(a)",
+   "snippet": "under subsection (4) or (6) of that section specified respectively in subsection (5)(a) or (7)(a) thereof or of an order under subsection (4A) or (6A) of that section ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 81(3)",
+   "from_uri": "ukpga/1987/18/section/81/3",
+   "phrase": "subsection (5)(a) or (7)(a)",
+   "snippet": "der subsection (4A) or (6A) of that section specified respectively in subsection (5)(a) or (7)(a) thereof—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 81(3)",
+   "from_uri": "ukpga/1987/18/section/81/3",
+   "phrase": "subsection (5)(a) or (7)(a)",
+   "snippet": "der subsection (4A) or (6A) of that section specified respectively in subsection (5)(a) or (7)(a) thereof—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7).p(a)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1987_18.sch5.p25` has been deprecated: Sch. 5 para. 25 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1987/18/schedule/5/paragraph/25)",
+   "hint": "Sch. 5 para. 25: not current at the revised-version date",
+   "target_uri": "ukpga/1987/18/schedule/5/paragraph/25",
+   "context": "stale",
+   "from": "s. 92(3)(a)",
+   "from_uri": "ukpga/1987/18/section/92/3/a",
+   "phrase": "paragraphs 25 to 34 of Schedule 5",
+   "snippet": "ing and sale for which provision is made in Schedule 1 to this Act or paragraphs 25 to 34 of Schedule 5 to this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p25"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1987_18.sch5.p34` has been deprecated: Sch. 5 para. 34 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1987/18/schedule/5/paragraph/34)",
+   "hint": "Sch. 5 para. 34: not current at the revised-version date",
+   "target_uri": "ukpga/1987/18/schedule/5/paragraph/34",
+   "context": "stale",
+   "from": "s. 92(3)(a)",
+   "from_uri": "ukpga/1987/18/section/92/3/a",
+   "phrase": "paragraphs 25 to 34 of Schedule 5",
+   "snippet": "ing and sale for which provision is made in Schedule 1 to this Act or paragraphs 25 to 34 of Schedule 5 to this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p34"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_18.s93.«ss(3)»` has been deprecated: s. 93(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/18/section/93/3)",
+   "hint": "s. 93(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/18/section/93/3",
+   "context": "stale",
+   "from": "s. 93(1)",
+   "from_uri": "ukpga/1987/18/section/93/1",
+   "phrase": "subsections (3) and (5)",
+   "snippet": "Subject to subsections (3) and (5) below, any expenses chargeable against the debtor which are incurred ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 exists but has no para. 7",
+   "lean": "Invalid field `p7`: The environment does not contain `UKLaw.Provision.p7`, so it is not possible to project the field `p7` from an expression\n  sch2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 106 [list item 15](a)",
+   "from_uri": "",
+   "phrase": "paragraph 7 of Schedule 2",
+   "snippet": "paragraph 7 of Schedule 2 to the Abolition of Domestic Rates Etc. (Scotland) Act 1987;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s78.«ss(4)»`",
+   "confidence": "high",
+   "from": "s. 107(2)(a)",
+   "from_uri": "ukpga/1987/18/section/107/2/a",
+   "phrase": "section 78(4) or 79(4)",
+   "snippet": "any fees or outlays payable under section 78(4) or 79(4) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s78.ss(4)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 9",
+   "uri": "ukpga/1987/18/section/9",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Effect of time to pay order on diligence."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 66",
+   "uri": "ukpga/1987/18/section/66",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Recall and variation of conjoined arrestment order."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 106",
+   "uri": "ukpga/1987/18/section/106",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 35(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 35(b)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

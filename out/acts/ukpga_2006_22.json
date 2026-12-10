@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/22",
+ "title": "Electoral Administration Act 2006",
+ "valid": "2025-07-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1250,
+  "refs": 72,
+  "skipped_provisions": 667,
+  "relative_refs": 53,
+  "adjusted_levels": 0,
+  "live_provisions": 1215
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

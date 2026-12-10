@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/93",
+ "title": "An Act to continue and render more effectual Two Acts for amending several Roads leading from the City of Exeter, and for repairing and widening several other Roads therein mentioned; and for rebuilding or repairing Exe Bridge, and making the Avenues leading thereto more commodious; and for building a Bridge over the River Exe, at or near Countess Weir, in the County of Devon.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

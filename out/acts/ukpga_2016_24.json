@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2016/24",
+ "title": "Finance Act 2016",
+ "valid": "2026-06-25",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 5518,
+  "refs": 779,
+  "skipped_provisions": 2706,
+  "relative_refs": 388,
+  "adjusted_levels": 0,
+  "live_provisions": 5468
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 30",
+   "uri": "ukpga/2016/24/section/30",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "EIS and VCTs: election"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 170",
+   "uri": "ukpga/2016/24/section/170",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Rate of interest applicable to judgment debts etc: Scotland"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 1 para. 73",
+   "uri": "ukpga/2016/24/schedule/1/paragraph/73",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Abolition of dividend tax credits etc"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 18 para. 16A",
+   "uri": "ukpga/2016/24/schedule/18/paragraph/16A",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Entry into the regime and basic concepts"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 20 para. 14",
+   "uri": "ukpga/2016/24/schedule/20/paragraph/14",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Liability for penalty"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 22 para. 19",
+   "uri": "ukpga/2016/24/schedule/22/paragraph/19",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "General"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

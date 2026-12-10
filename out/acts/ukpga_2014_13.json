@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2014/13",
+ "title": "Northern Ireland (Miscellaneous Provisions) Act 2014",
+ "valid": "2024-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 250,
+  "refs": 42,
+  "skipped_provisions": 161,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 249
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)(c)”, but the provision with that number is s. 15(3)(c)",
+   "lean": "Unknown identifier `«p(3)».«p(c)»`",
+   "confidence": "low",
+   "from": "s. 15(3)(b)",
+   "from_uri": "ukpga/2014/13/section/15/3/b",
+   "phrase": "paragraph (3)(c)",
+   "snippet": "after paragraph (3)(c) insert;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

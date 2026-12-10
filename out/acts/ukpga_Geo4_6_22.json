@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/6/22",
+ "title": "Jurors (Scotland) Act 1825",
+ "valid": "1996-03-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

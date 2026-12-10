@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/14-15/35",
+ "title": "Pet Animals Act 1951",
+ "valid": "2021-09-10",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 49,
+  "refs": 8,
+  "skipped_provisions": 1,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 46
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2007/21",
+ "title": "Offender Management Act 2007",
+ "valid": "2026-06-29",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 745,
+  "refs": 145,
+  "skipped_provisions": 200,
+  "relative_refs": 84,
+  "adjusted_levels": 0,
+  "live_provisions": 734
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 14",
+   "uri": "ukpga/2007/21/section/14",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Disclosure for offender management purposes"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

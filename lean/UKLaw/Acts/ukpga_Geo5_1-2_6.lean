@@ -1,0 +1,92 @@
+import UKLaw.Core
+/-!
+# Perjury Act 1911
+Generated from https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/data.xml (revised text as at 2022-06-28; 2 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_Geo5_1_2_6
+
+def «s1» : Provision := live "ukpga/Geo5/1-2/6/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/1/1"
+def «s1».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/1/2"
+def «s1».«ss(3)» : Provision := live "ukpga/Geo5/1-2/6/section/1/3"
+def «s1».«ss(4)» : Provision := live "ukpga/Geo5/1-2/6/section/1/4"
+def «s1».«ss(4)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/1/4/a"
+def «s1».«ss(4)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/1/4/b"
+def «s1».«ss(4)».«p(c)» : Provision := live "ukpga/Geo5/1-2/6/section/1/4/c"
+def «s1».«ss(5)» : Provision := live "ukpga/Geo5/1-2/6/section/1/5"
+def «s1».«ss(5)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/1/5/a"
+def «s1».«ss(5)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/1/5/b"
+def «s1».«ss(6)» : Provision := live "ukpga/Geo5/1-2/6/section/1/6"
+def «s1A» : Provision := live "ukpga/Geo5/1-2/6/section/1A"
+def «s1A».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/1A/a"
+def «s1A».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/1A/b"
+def «s2» : Provision := live "ukpga/Geo5/1-2/6/section/2"
+def «s2».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/2/1"
+def «s2».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/2/2"
+def «s3» : Provision := live "ukpga/Geo5/1-2/6/section/3"
+def «s3».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1"
+def «s3».«ss(1)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/a"
+def «s3».«ss(1)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/b"
+def «s3».«ss(1)».«p(c)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/c"
+def «s3».«ss(1)».«p(d)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/d"
+def «s3».«ss(1)».«p(d)».«sp(i)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/d/i"
+def «s3».«ss(1)».«p(d)».«sp(ii)» : Provision := live "ukpga/Geo5/1-2/6/section/3/1/d/ii"
+def «s3».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/3/2"
+def «s3».«ss(3)» : Provision := live "ukpga/Geo5/1-2/6/section/3/3"
+def «s4» : Provision := live "ukpga/Geo5/1-2/6/section/4"
+def «s4».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1"
+def «s4».«ss(1)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/a"
+def «s4».«ss(1)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/b"
+def «s4».«ss(1)».«p(c)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/c"
+def «s4».«ss(1)».«p(d)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/d"
+def «s4».«ss(1)».«sp(i)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/i"
+def «s4».«ss(1)».«sp(ii)» : Provision := live "ukpga/Geo5/1-2/6/section/4/1/ii"
+def «s4».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/4/2"
+def «s5» : Provision := live "ukpga/Geo5/1-2/6/section/5"
+def «s5».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/5/a"
+def «s5».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/5/b"
+def «s5».«p(c)» : Provision := live "ukpga/Geo5/1-2/6/section/5/c"
+def «s6» : Provision := live "ukpga/Geo5/1-2/6/section/6"
+def «s6».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/6/a"
+def «s6».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/6/b"
+def «s7» : Provision := live "ukpga/Geo5/1-2/6/section/7"
+def «s7».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/7/1"
+def «s7».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/7/2"
+def «s8» : Provision := live "ukpga/Geo5/1-2/6/section/8"
+@[deprecated "s. 9 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/9)" (since := "revised text 2022-06-28")]
+def «s9» : Provision := repealed "ukpga/Geo5/1-2/6/section/9"
+@[deprecated "s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/10)" (since := "revised text 2022-06-28")]
+def «s10» : Provision := repealed "ukpga/Geo5/1-2/6/section/10"
+@[deprecated "s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/11)" (since := "revised text 2022-06-28")]
+def «s11» : Provision := repealed "ukpga/Geo5/1-2/6/section/11"
+def «s12» : Provision := live "ukpga/Geo5/1-2/6/section/12"
+def «s12».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/12/1"
+def «s12».«ss(1)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/12/1/a"
+def «s12».«ss(1)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/12/1/b"
+def «s12».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/12/2"
+def «s12».«ss(2)».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/12/2/a"
+def «s12».«ss(2)».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/12/2/b"
+def «s13» : Provision := live "ukpga/Geo5/1-2/6/section/13"
+def «s14» : Provision := live "ukpga/Geo5/1-2/6/section/14"
+def «s14».«p(a)» : Provision := live "ukpga/Geo5/1-2/6/section/14/a"
+def «s14».«p(b)» : Provision := live "ukpga/Geo5/1-2/6/section/14/b"
+def «s15» : Provision := live "ukpga/Geo5/1-2/6/section/15"
+def «s15».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/15/1"
+def «s15».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/15/2"
+def «s15».«ss(2)».«li1» : Provision := live ""
+def «s15».«ss(2)».«li2» : Provision := live ""
+def «s16» : Provision := live "ukpga/Geo5/1-2/6/section/16"
+def «s16».«ss(1)» : Provision := live "ukpga/Geo5/1-2/6/section/16/1"
+def «s16».«ss(2)» : Provision := live "ukpga/Geo5/1-2/6/section/16/2"
+def «s16».«ss(3)» : Provision := live "ukpga/Geo5/1-2/6/section/16/3"
+@[deprecated "s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/17)" (since := "revised text 2022-06-28")]
+def «s17» : Provision := repealed "ukpga/Geo5/1-2/6/section/17"
+def «s18» : Provision := live "ukpga/Geo5/1-2/6/section/18"
+def «s19» : Provision := live "ukpga/Geo5/1-2/6/section/19"
+@[deprecated "Sch. — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/schedule)" (since := "revised text 2022-06-28")]
+def «sch» : Provision := repealed "ukpga/Geo5/1-2/6/schedule"
+end UKLaw.ukpga_Geo5_1_2_6
+

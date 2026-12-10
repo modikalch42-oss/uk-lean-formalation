@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/138",
+ "title": "An Act to amend an Act, made in the twenty-second Year of the Reign of His present Majesty, intituled, An Act for better securing the Freedom of Elections of Members to serve in Parliament, by disabling certain Officers, employed in the Collection or Management of His Majesty's Revenues, from giving their Votes at such Elections, by extending the Provisions thereof to Persons voting in any Meeting of Freeholders for Preses or Clerk, or on any Question relative to the Adjustment of the Roll of Freeholders, in that Part of Great Britain, called Scotland; and for empowering Freeholders to administer the Oath of Trust and Possession to Persons offering to vote for Preses and Clerk.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

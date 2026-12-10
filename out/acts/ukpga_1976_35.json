@@ -1,0 +1,115 @@
+{
+ "act": "ukpga/1976/35",
+ "title": "Police Pensions Act 1976",
+ "valid": "2023-08-17",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 287,
+  "refs": 56,
+  "skipped_provisions": 95,
+  "relative_refs": 40,
+  "adjusted_levels": 0,
+  "live_provisions": 258
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(1)».«p(bh)»` has been deprecated: s. 11(1)(bh) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/1/bh)",
+   "hint": "s. 11(1)(bh): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/1/bh",
+   "context": "stale",
+   "from": "s. 11(2A)(b)",
+   "from_uri": "ukpga/1976/35/section/11/2/b",
+   "phrase": "subsection (1) (aa), (ab), (b), (bfa)(vii), (bh), (c) or (d)",
+   "snippet": "in relation to any service such as is mentioned in subsection (1) (aa), (ab), (b), (bfa)(vii), (bh), (c) or (d) above, “ police pension authority ” or “pension supervising authority",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bh)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(2A)».«p(e)»` has been deprecated: s. 11(2A)(e) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/2/e)",
+   "hint": "s. 11(2A)(e): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/2/e",
+   "context": "stale",
+   "from": "s. 11(2A)(b)",
+   "from_uri": "ukpga/1976/35/section/11/2/b",
+   "phrase": "paragraphs (ba) to (e)",
+   "snippet": "sion authority ” or “pension supervising authority” means, subject to paragraphs (ba) to (e) below, the Secretary of State.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(e)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(1)».«p(bh)»` has been deprecated: s. 11(1)(bh) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/1/bh)",
+   "hint": "s. 11(1)(bh): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/1/bh",
+   "context": "stale",
+   "from": "s. 11(2A)(h)",
+   "from_uri": "ukpga/1976/35/section/11/g",
+   "phrase": "subsection (1)(bg), (bh), (bi), (bj) or (bk)",
+   "snippet": "in relation to any service such as is mentioned in subsection (1)(bg), (bh), (bi), (bj) or (bk) above, “police pension authority” or “pension supervising authority” ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bh)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(1)».«p(bi)»` has been deprecated: s. 11(1)(bi) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/1/bi)",
+   "hint": "s. 11(1)(bi): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/1/bi",
+   "context": "stale",
+   "from": "s. 11(2A)(h)",
+   "from_uri": "ukpga/1976/35/section/11/g",
+   "phrase": "subsection (1)(bg), (bh), (bi), (bj) or (bk)",
+   "snippet": "in relation to any service such as is mentioned in subsection (1)(bg), (bh), (bi), (bj) or (bk) above, “police pension authority” or “pension supervising authority” ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bi)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(1)».«p(bj)»` has been deprecated: s. 11(1)(bj) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/1/bj)",
+   "hint": "s. 11(1)(bj): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/1/bj",
+   "context": "stale",
+   "from": "s. 11(2A)(h)",
+   "from_uri": "ukpga/1976/35/section/11/g",
+   "phrase": "subsection (1)(bg), (bh), (bi), (bj) or (bk)",
+   "snippet": "in relation to any service such as is mentioned in subsection (1)(bg), (bh), (bi), (bj) or (bk) above, “police pension authority” or “pension supervising authority” ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bj)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_35.s11.«ss(1)».«p(bk)»` has been deprecated: s. 11(1)(bk) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/35/section/11/1/bk)",
+   "hint": "s. 11(1)(bk): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/35/section/11/1/bk",
+   "context": "stale",
+   "from": "s. 11(2A)(h)",
+   "from_uri": "ukpga/1976/35/section/11/g",
+   "phrase": "subsection (1)(bg), (bh), (bi), (bj) or (bk)",
+   "snippet": "in relation to any service such as is mentioned in subsection (1)(bg), (bh), (bi), (bj) or (bk) above, “police pension authority” or “pension supervising authority” ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bk)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 7(2)(ch)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 11(1)(bh)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

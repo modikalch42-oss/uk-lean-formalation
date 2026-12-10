@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1993/40",
+ "title": "Noise and Statutory Nuisance Act 1993",
+ "valid": "2016-06-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 199,
+  "refs": 15,
+  "skipped_provisions": 41,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 168
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 2(4)",
+   "from_uri": "ukpga/1993/40/section/2/4",
+   "phrase": "subsection (7)",
+   "snippet": "In subsection (7) (interpretation)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 5(3)(b)",
+   "from_uri": "ukpga/1993/40/section/5/3/b",
+   "phrase": "paragraph (c)",
+   "snippet": "after paragraph (c) there shall be added—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

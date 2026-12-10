@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1996/30",
+ "title": "Community Care (Direct Payments) Act 1996",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 4,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_30.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/30/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/30/section/4",
+   "context": "stale",
+   "from": "s. 7(5)",
+   "from_uri": "ukpga/1996/30/section/7/5",
+   "phrase": "Sections 4 and 5",
+   "snippet": "Sections 4 and 5 above extend to Scotland only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

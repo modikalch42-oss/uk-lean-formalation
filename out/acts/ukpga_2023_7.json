@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/7",
+ "title": "Social Security (Additional Payments) Act 2023",
+ "valid": "2023-03-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 29,
+  "skipped_provisions": 17,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 123
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

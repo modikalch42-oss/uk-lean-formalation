@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/76",
+ "title": "Marriage Act 1949",
+ "valid": "2025-05-27",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1340,
+  "refs": 451,
+  "skipped_provisions": 105,
+  "relative_refs": 152,
+  "adjusted_levels": 0,
+  "live_provisions": 1260
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

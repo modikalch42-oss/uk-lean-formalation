@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/38",
+ "title": "Defence Contracts Act 1958",
+ "valid": "2005-11-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 56,
+  "refs": 6,
+  "skipped_provisions": 13,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

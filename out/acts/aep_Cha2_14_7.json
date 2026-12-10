@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/14/7",
+ "title": "Exportation of Leather Act 1662",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IV",
+   "uri": "aep/Cha2/14/7/section/IV/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Unduly exporting Leather, &c.; (Exception.)"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

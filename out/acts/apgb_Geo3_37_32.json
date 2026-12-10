@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/32",
+ "title": "An Act to suspend, for a limited time, the Operation of two Acts of the fifteenth and seventeenth Years of the Reign of His present Majesty, for restraining the Negociation of Promissory Notes and Inland Bills of Exchange, under a limited Sum, within that Part of Great Britain called England.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

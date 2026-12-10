@@ -1,0 +1,93 @@
+{
+ "act": "ukpga/2024/3",
+ "title": "Finance Act 2024",
+ "valid": "2026-06-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3458,
+  "refs": 14,
+  "skipped_provisions": 2544,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 3456
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4`",
+   "confidence": "low",
+   "from": "s. 14(2)(d)",
+   "from_uri": "ukpga/2024/3/section/14/2/d",
+   "phrase": "Part 4",
+   "snippet": "Part 4 contains amendments of provisions that confer transitional protection",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "low",
+   "from": "s. 14(2)(f)",
+   "from_uri": "ukpga/2024/3/section/14/2/f",
+   "phrase": "Part 6",
+   "snippet": "Part 6 contains provision about commencement and transitional matters, and p",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s50`",
+   "confidence": "low",
+   "from": "s. 32(3)",
+   "from_uri": "ukpga/2024/3/section/32/3",
+   "phrase": "section 50",
+   "snippet": "In section 50—",
+   "title": "",
+   "from_status": "live",
+   "target": "s50"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s68`",
+   "confidence": "low",
+   "from": "s. 32(4)",
+   "from_uri": "ukpga/2024/3/section/32/4",
+   "phrase": "section 68",
+   "snippet": "In section 68—",
+   "title": "",
+   "from_status": "live",
+   "target": "s68"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s170`",
+   "confidence": "low",
+   "from": "s. 32(5)",
+   "from_uri": "ukpga/2024/3/section/32/5",
+   "phrase": "section 170",
+   "snippet": "In section 170—",
+   "title": "",
+   "from_status": "live",
+   "target": "s170"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 22",
+   "uri": "ukpga/2024/3/section/22",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Ensuring consistency of Parts 3 and 4 of F(No.2)A 2023 with OECD rules etc"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

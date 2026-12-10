@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/13",
+ "title": "Finance (No. 2) Act 1945",
+ "valid": "1991-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 246,
+  "refs": 15,
+  "skipped_provisions": 68,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 210
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

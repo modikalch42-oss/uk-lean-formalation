@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/46",
+ "title": "Product Security and Telecommunications Infrastructure Act 2022",
+ "valid": "2026-04-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1054,
+  "refs": 218,
+  "skipped_provisions": 149,
+  "relative_refs": 128,
+  "adjusted_levels": 0,
+  "live_provisions": 1054
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

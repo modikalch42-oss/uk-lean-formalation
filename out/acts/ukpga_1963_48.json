@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1963/48",
+ "title": "Peerage Act 1963",
+ "valid": "2026-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

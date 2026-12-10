@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/2001/18",
+ "title": "Children’s Commissioner for Wales Act 2001",
+ "valid": "2001-08-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 40,
+  "refs": 1,
+  "skipped_provisions": 31,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

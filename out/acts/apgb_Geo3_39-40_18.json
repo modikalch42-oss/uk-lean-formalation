@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39-40/18",
+ "title": "An Act to prohibit, until the Expiration of six Weeks after the Commencement of the next Session of Parliament, any Person or Persons from selling any Bread which shall not have been baked a certain time.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

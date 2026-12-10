@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2020/14",
+ "title": "Finance Act 2020",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3119,
+  "refs": 446,
+  "skipped_provisions": 1277,
+  "relative_refs": 142,
+  "adjusted_levels": 0,
+  "live_provisions": 3108
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 18",
+   "uri": "ukpga/2020/14/section/18",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Relief from interest on tax payable by a person subject to the loan charge"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 20",
+   "uri": "ukpga/2020/14/section/20",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Repaying sums paid to HMRC under agreements relating to certain loans etc"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 8 para. 18",
+   "uri": "ukpga/2020/14/schedule/8/paragraph/18",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "HMRC determinations"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 13 para. 6",
+   "uri": "ukpga/2020/14/schedule/13/paragraph/6",
+   "detail": "3 opening bracket(s) “(” never closed",
+   "title": "Joint and several liability of company directors etc"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

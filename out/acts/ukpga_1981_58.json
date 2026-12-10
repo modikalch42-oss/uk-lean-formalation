@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/1981/58",
+ "title": "Education (Scotland) Act 1981",
+ "valid": "2012-04-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 415,
+  "refs": 17,
+  "skipped_provisions": 234,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 390
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s28D.«ss(1)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1981/58/schedule/1/paragraph/1",
+   "phrase": "section 28D(1)",
+   "snippet": "An appeal committee set up under section 28D(1) of this Act shall be constituted in accordance with this Schedule.",
+   "title": "(to be Inserted in the Principal Act as Schedule A1)",
+   "from_status": "live",
+   "target": "s28D.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s75A`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 4(1)(b)",
+   "from_uri": "ukpga/1981/58/schedule/4/paragraph/4/1/b",
+   "phrase": "section 75A or 75B",
+   "snippet": " to the school by virtue of a determination or regulations made under section 75A or 75B of this Act has been contravened, or that any obligation applying to ",
+   "title": "",
+   "from_status": "live",
+   "target": "s75A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s75B`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 4(1)(b)",
+   "from_uri": "ukpga/1981/58/schedule/4/paragraph/4/1/b",
+   "phrase": "section 75A or 75B",
+   "snippet": " to the school by virtue of a determination or regulations made under section 75A or 75B of this Act has been contravened, or that any obligation applying to ",
+   "title": "",
+   "from_status": "live",
+   "target": "s75B"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s75A`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 6(c)",
+   "from_uri": "ukpga/1981/58/schedule/4/paragraph/6/c",
+   "phrase": "section 75A or 75B",
+   "snippet": "any regulations made under section 75A or 75B of this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "s75A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s75B`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 6(c)",
+   "from_uri": "ukpga/1981/58/schedule/4/paragraph/6/c",
+   "phrase": "section 75A or 75B",
+   "snippet": "any regulations made under section 75A or 75B of this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "s75B"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

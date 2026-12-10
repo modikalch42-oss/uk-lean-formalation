@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1976/64",
+ "title": "Valuation and Rating (Exempted Classes) (Scotland) Act 1976",
+ "valid": "1997-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 3,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

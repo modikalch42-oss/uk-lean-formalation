@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1972/62",
+ "title": "Agriculture (Miscellaneous Provisions) Act 1972",
+ "valid": "2025-06-16",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 119,
+  "refs": 15,
+  "skipped_provisions": 30,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 67
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_62.s10` has been deprecated: s. 10 — repealed (https://www.legislation.gov.uk/ukpga/1972/62/section/10)",
+   "hint": "s. 10: repealed",
+   "target_uri": "ukpga/1972/62/section/10",
+   "context": "stale",
+   "from": "s. 27(5)(a)",
+   "from_uri": "ukpga/1972/62/section/27/5/a",
+   "phrase": "sections 9, 10, 11, 16, 17(1), 26(1) and (2)",
+   "snippet": "sections 9, 10, 11, 16, 17(1), 26(1) and (2) and this section and Schedule 4; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_62.s11` has been deprecated: s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/62/section/11)",
+   "hint": "s. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/62/section/11",
+   "context": "stale",
+   "from": "s. 27(5)(a)",
+   "from_uri": "ukpga/1972/62/section/27/5/a",
+   "phrase": "sections 9, 10, 11, 16, 17(1), 26(1) and (2)",
+   "snippet": "sections 9, 10, 11, 16, 17(1), 26(1) and (2) and this section and Schedule 4; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_62.s16` has been deprecated: s. 16 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/62/section/16)",
+   "hint": "s. 16: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/62/section/16",
+   "context": "stale",
+   "from": "s. 27(5)(a)",
+   "from_uri": "ukpga/1972/62/section/27/5/a",
+   "phrase": "sections 9, 10, 11, 16, 17(1), 26(1) and (2)",
+   "snippet": "sections 9, 10, 11, 16, 17(1), 26(1) and (2) and this section and Schedule 4; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s16"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_62.s17.«ss(1)»` has been deprecated: s. 17(1) — repealed (https://www.legislation.gov.uk/ukpga/1972/62/section/17/1)",
+   "hint": "s. 17(1): repealed",
+   "target_uri": "ukpga/1972/62/section/17/1",
+   "context": "stale",
+   "from": "s. 27(5)(a)",
+   "from_uri": "ukpga/1972/62/section/27/5/a",
+   "phrase": "sections 9, 10, 11, 16, 17(1), 26(1) and (2)",
+   "snippet": "sections 9, 10, 11, 16, 17(1), 26(1) and (2) and this section and Schedule 4; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

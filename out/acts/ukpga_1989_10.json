@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/10",
+ "title": "Disabled Persons (Northern Ireland) Act 1989",
+ "valid": "2022-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 176,
+  "refs": 70,
+  "skipped_provisions": 32,
+  "relative_refs": 65,
+  "adjusted_levels": 0,
+  "live_provisions": 173
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

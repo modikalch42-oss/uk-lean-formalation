@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/52/151",
+ "title": "An Act to extend the Provisions of an Act of the last Session of Parliament, relating to the Half Pay and Allowance of Officers retiring from Service; and to authorize the allowing to Foreign Officers wounded, the like Pensions and Allowances as are given to British Officers under the like circumstances.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

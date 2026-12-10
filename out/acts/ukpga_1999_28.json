@@ -1,0 +1,87 @@
+{
+ "act": "ukpga/1999/28",
+ "title": "Food Standards Act 1999",
+ "valid": "2022-06-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 980,
+  "refs": 161,
+  "skipped_provisions": 260,
+  "relative_refs": 81,
+  "adjusted_levels": 0,
+  "live_provisions": 929
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1999_28.sch5.p1` has been deprecated: Sch. 5 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1999/28/schedule/5/paragraph/1)",
+   "hint": "Sch. 5 para. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1999/28/schedule/5/paragraph/1",
+   "context": "stale",
+   "from": "s. 29(2)(b)",
+   "from_uri": "ukpga/1999/28/section/29/2/b",
+   "phrase": "paragraph 1 of Schedule 5",
+   "snippet": "specified feed additives as defined in paragraph 1 of Schedule 5 to those Regulations.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1999_28.s30.«ss(7)»` has been deprecated: s. 30(7) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1999/28/section/30/7)",
+   "hint": "s. 30(7): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1999/28/section/30/7",
+   "context": "stale",
+   "from": "s. 31(2)",
+   "from_uri": "ukpga/1999/28/section/31/2",
+   "phrase": "Subsections (6) and (7) of section 30",
+   "snippet": "Subsections (6) and (7) of section 30 apply in relation to an order under this section as they apply to an ",
+   "title": "",
+   "from_status": "live",
+   "target": "s30.ss(7)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 6 exists but has no (4)",
+   "lean": "Invalid field `ss(4)`: The environment does not contain `UKLaw.Provision.«ss(4)»`, so it is not possible to project the field `ss(4)` from an expression\n  s6\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 2(b)",
+   "from_uri": "ukpga/1999/28/schedule/3/paragraph/2/b",
+   "phrase": "section 6(4)",
+   "snippet": "as an enforcement authority for regulations or orders in pursuance of section 6(4); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(4)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 6 exists but has no (5)",
+   "lean": "Invalid field `ss(5)`: The environment does not contain `UKLaw.Provision.«ss(5)»`, so it is not possible to project the field `ss(5)` from an expression\n  s6\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 2(c)",
+   "from_uri": "ukpga/1999/28/schedule/3/paragraph/2/c",
+   "phrase": "section 6(5)",
+   "snippet": "may take over the conduct of proceedings mentioned in section 6(5) either with the consent of the person who instituted them or when dir",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(5)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 40(2) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  s40.«ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 4(1)(a)",
+   "from_uri": "ukpga/1999/28/schedule/3/paragraph/4/1/a",
+   "phrase": "section 40(2)(b)",
+   "snippet": "give directions to food authorities under section 40(2)(b) as to steps to be taken in order to comply with codes of practice und",
+   "title": "",
+   "from_status": "live",
+   "target": "s40.ss(2).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

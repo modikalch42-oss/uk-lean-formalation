@@ -1,0 +1,223 @@
+{
+ "act": "ukpga/1998/32",
+ "title": "Police (Northern Ireland) Act 1998",
+ "valid": "2026-03-18",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1205,
+  "refs": 238,
+  "skipped_provisions": 97,
+  "relative_refs": 137,
+  "adjusted_levels": 0,
+  "live_provisions": 896
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 46(a)",
+   "from_uri": "ukpga/1998/32/section/46/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s46.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 46(b)",
+   "from_uri": "ukpga/1998/32/section/46/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s46.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(a)",
+   "from_uri": "ukpga/1998/32/section/50/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b)",
+   "from_uri": "ukpga/1998/32/section/50/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(a)",
+   "from_uri": "ukpga/1998/32/section/50/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b)",
+   "from_uri": "ukpga/1998/32/section/50/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(a)",
+   "from_uri": "ukpga/1998/32/section/50/1/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b)",
+   "from_uri": "ukpga/1998/32/section/50/1/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b) [list item 2]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)».li2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(a)",
+   "from_uri": "ukpga/1998/32/section/50/1/an4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b)",
+   "from_uri": "ukpga/1998/32/section/50/1/bn4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 50(1)(b) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_32.s50.«ss(1)».«p(b)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1998_32.s8` has been deprecated: s. 8 — version ended 2001-11-04 (https://www.legislation.gov.uk/ukpga/1998/32/section/8)",
+   "hint": "s. 8: version ended 2001-11-04",
+   "target_uri": "ukpga/1998/32/section/8",
+   "context": "stale",
+   "from": "s. 27(1)(d)",
+   "from_uri": "ukpga/1998/32/section/27/1/d",
+   "phrase": "section 8",
+   "snippet": " of Northern Ireland is engaged in accordance with arrangements under section 8 of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)”, but the provision with that number is s. 52(1)",
+   "lean": "Unknown identifier `«p(1)»`",
+   "confidence": "high",
+   "from": "s. 52(6)",
+   "from_uri": "ukpga/1998/32/section/52/6",
+   "phrase": "paragraph (1)",
+   "snippet": "e Ombudsman determines that a complaint made or referred to him under paragraph (1) is not a complaint to which subsection (4) applies, he shall refer th",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1998_32.s2.«ss(4)».«p(a)»` has been deprecated: s. 2(4)(a) — version ended 2001-11-04 (https://www.legislation.gov.uk/ukpga/1998/32/section/2/4/a)",
+   "hint": "s. 2(4)(a): version ended 2001-11-04",
+   "target_uri": "ukpga/1998/32/section/2/4/a",
+   "context": "stale",
+   "from": "s. 61(7)",
+   "from_uri": "ukpga/1998/32/section/61/7",
+   "phrase": "section 2(4)(a)",
+   "snippet": " to the attention of the Board in connection with its functions under section 2(4)(a).",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(4).p(a)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 72",
+   "uri": "ukpga/1998/32/section/72",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Orders and regulations."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

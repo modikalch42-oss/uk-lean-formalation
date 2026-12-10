@@ -1,0 +1,105 @@
+{
+ "act": "ukpga/1980/34",
+ "title": "Transport Act 1980",
+ "valid": "2005-06-08",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 434,
+  "refs": 153,
+  "skipped_provisions": 84,
+  "relative_refs": 84,
+  "adjusted_levels": 0,
+  "live_provisions": 401
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 60(1)(a)",
+   "from_uri": "ukpga/1980/34/part/III/section/60/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_34.s60.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 60(1)(b)",
+   "from_uri": "ukpga/1980/34/part/III/section/60/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_34.s60.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 1",
+   "from_uri": "ukpga/1980/34/schedule/5/part/II/crossheading/local-government-miscellaneous-provisions-act-1976-c-57/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_34.sch5.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 2",
+   "from_uri": "ukpga/1980/34/schedule/5/part/II/crossheading/local-government-miscellaneous-provisions-act-1976-c-57/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_34.sch5.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_34.s45.«ss(4)»` has been deprecated: s. 45(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/34/section/45/4)",
+   "hint": "s. 45(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/34/section/45/4",
+   "context": "commencement",
+   "from": "s. 45(1)",
+   "from_uri": "ukpga/1980/34/section/45/1",
+   "phrase": "subsection (4)",
+   "snippet": "ion (in this Part referred to as “the Corporation”) shall, subject to subsection (4), be transferred by virtue of this section and without further assuran",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "high",
+   "from": "s. 70(5)",
+   "from_uri": "ukpga/1980/34/section/70/5",
+   "phrase": "subsections (3) and (4)",
+   "snippet": "Subject to subsections (3) and (4), this Act shall come into force on such day as the Minister may by or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_34.s61` has been deprecated: s. 61 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/34/section/61)",
+   "hint": "s. 61: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/34/section/61",
+   "context": "stale",
+   "from": "s. 70(7)(b)",
+   "from_uri": "ukpga/1980/34/section/70/7/b",
+   "phrase": "section 61 to 65",
+   "snippet": "section 61 to 65 ...; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s61"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

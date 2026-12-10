@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/11",
+ "title": "An Act for allowing the Importation of Wheat and Wheat Flour, free of Duty, from any Part of Europe, for a further Time than is allowed by any Act made in this Session of Parliament; and for permitting the free Importation of Barley, Barley-meal and Pulse, into this Kingdom, for a limited Time.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

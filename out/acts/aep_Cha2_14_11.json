@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/14/11",
+ "title": "Customs Act 1662",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 34
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XXII",
+   "uri": "aep/Cha2/14/11/section/XXII/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Packets importing or exporting Goods."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

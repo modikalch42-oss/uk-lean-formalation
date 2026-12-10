@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/46",
+ "title": "An Act for paying and keeping in Repair the Streets, Lanes and Passages in the Parish of Saint Luke, in the County of Middlesex; for removing Obstructions and Annoyances therein; and for widening the Passages at the West End of Chiswell Street, and at the South End of Brick Lane, in the said Parish; and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

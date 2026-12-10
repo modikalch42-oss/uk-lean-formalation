@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/60",
+ "title": "Chequers Estate Act 1958",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 39,
+  "refs": 0,
+  "skipped_provisions": 26,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

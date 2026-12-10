@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/32",
+ "title": "Energy Act 2008",
+ "valid": "2026-10-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2287,
+  "refs": 496,
+  "skipped_provisions": 628,
+  "relative_refs": 258,
+  "adjusted_levels": 0,
+  "live_provisions": 2265
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

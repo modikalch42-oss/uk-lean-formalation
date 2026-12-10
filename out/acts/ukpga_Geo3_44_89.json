@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/89",
+ "title": "An Act for confirming the Provisions of an Act, made in Ireland in the Thirty second Year of His present Majesty, so far as the same prohibits the Import of Malt into Ireland; and for repealing the Power given to the Lord Lieutenant and Council of Ireland, by an Act of this present Session of Parliament, prohibiting the Use of Oats and Oatmeal in the Distillation of Spirits in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

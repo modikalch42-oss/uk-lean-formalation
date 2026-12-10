@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/42",
+ "title": "An Act for altering and amending an Act, passed in the eighteenth Year of the Reign of His present Majesty, intituled, An Act for paving, cleansing, lighting and watching the Town of Northampton; and for removing and preventing Encroachments, Obstructions and Annoyances therein; and for continuing the Term of certain Tolls by the said Act granted.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

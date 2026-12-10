@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/32",
+ "title": "Armed Forces (Pensions and Compensation) Act 2004",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 99,
+  "refs": 9,
+  "skipped_provisions": 32,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 96
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

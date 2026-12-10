@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2012/6",
+ "title": "Consumer Insurance (Disclosure and Representations) Act 2012",
+ "valid": "2016-08-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 158,
+  "refs": 35,
+  "skipped_provisions": 19,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 155
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

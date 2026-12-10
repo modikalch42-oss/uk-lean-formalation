@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1999/17",
+ "title": "Disability Rights Commission Act 1999(repealed)",
+ "valid": "2007-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 430,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

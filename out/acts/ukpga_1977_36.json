@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/36",
+ "title": "Finance Act 1977",
+ "valid": "2011-04-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 103,
+  "refs": 2,
+  "skipped_provisions": 22,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

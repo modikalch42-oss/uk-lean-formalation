@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1976/13",
+ "title": "Damages (Scotland) Act 1976 (repealed)",
+ "valid": "2011-07-07",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

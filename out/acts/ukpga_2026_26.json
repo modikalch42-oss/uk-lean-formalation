@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/26",
+ "title": "Taxation (Energy and Vehicles) Act 2026",
+ "valid": "2026-07-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 4,
+  "skipped_provisions": 18,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 42
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

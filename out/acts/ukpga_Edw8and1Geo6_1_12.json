@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/12",
+ "title": "Firearms Act 1937",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 293,
+  "refs": 9,
+  "skipped_provisions": 50,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 293
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

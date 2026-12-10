@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/2001/17",
+ "title": "International Criminal Court Act 2001",
+ "valid": "2024-01-04",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1465,
+  "refs": 211,
+  "skipped_provisions": 125,
+  "relative_refs": 67,
+  "adjusted_levels": 0,
+  "live_provisions": 1456
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_17.s71` has been deprecated: s. 71 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/17/section/71)",
+   "hint": "s. 71: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/17/section/71",
+   "context": "stale",
+   "from": "s. 79(1)(c) [list item 4]",
+   "from_uri": "",
+   "phrase": "sections 71 to 73",
+   "snippet": "sections 71 to 73 (extradition);",
+   "title": "",
+   "from_status": "live",
+   "target": "s71"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_17.s73` has been deprecated: s. 73 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/17/section/73)",
+   "hint": "s. 73: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/17/section/73",
+   "context": "stale",
+   "from": "s. 79(1)(c) [list item 4]",
+   "from_uri": "",
+   "phrase": "sections 71 to 73",
+   "snippet": "sections 71 to 73 (extradition);",
+   "title": "",
+   "from_status": "live",
+   "target": "s73"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt9`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 2",
+   "from_uri": "ukpga/2001/17/schedule/3/paragraph/2",
+   "phrase": "Part 9",
+   "snippet": "osecutor, or by national authorities pursuant to a request made under Part 9, that person shall also have the following rights of which he or she ",
+   "title": "Rights of persons during an investigation",
+   "from_status": "live",
+   "target": "pt9"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

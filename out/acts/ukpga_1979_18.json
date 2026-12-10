@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1979/18",
+ "title": "Social Security Act 1979",
+ "valid": "1994-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 2,
+  "skipped_provisions": 28,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 50
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_18.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/18/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/18/section/3",
+   "context": "commencement",
+   "from": "s. 21(2)",
+   "from_uri": "ukpga/1979/18/section/21/2",
+   "phrase": "Section 3(3)",
+   "snippet": "Section 3(3) of this Act shall not come into force in relation to women who on the",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

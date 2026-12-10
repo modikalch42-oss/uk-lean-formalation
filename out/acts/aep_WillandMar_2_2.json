@@ -1,0 +1,34 @@
+{
+ "act": "aep/WillandMar/2/2",
+ "title": "Poll Tax Act 1689",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IV",
+   "uri": "aep/WillandMar/2/2/section/IV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Judges, Serjeants at Law, Barristers, Advocates, and Persons practising Physick, to pay 3s. in the Pound."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. V",
+   "uri": "aep/WillandMar/2/2/section/V/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Rates of Payments by Peers, &c."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

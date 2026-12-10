@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/1981/45",
+ "title": "Forgery and Counterfeiting Act 1981",
+ "valid": "2020-01-13",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 241,
+  "refs": 62,
+  "skipped_provisions": 15,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 229
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1981/45/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1981_45.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1981/45/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1981_45.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1981/45/schedule/part/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1981_45.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

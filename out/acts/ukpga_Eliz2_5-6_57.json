@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/5-6/57",
+ "title": "Agriculture Act 1957",
+ "valid": "2025-06-16",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 114,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

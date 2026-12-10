@@ -1,0 +1,152 @@
+{
+ "act": "ukpga/1984/28",
+ "title": "County Courts Act 1984",
+ "valid": "2026-10-01",
+ "unapplied_effects": 42,
+ "stats": {
+  "provisions": 1010,
+  "refs": 138,
+  "skipped_provisions": 90,
+  "relative_refs": 94,
+  "adjusted_levels": 0,
+  "live_provisions": 857
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(a)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(b)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(c)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(a)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(b)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(c)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/cn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 140(d)",
+   "from_uri": "ukpga/1984/28/part/IX/crossheading/forfeiture-for-nonpayment-of-rent/section/140/dn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_28.s140.«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 3 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(7)`: The environment does not contain `UKLaw.Provision.«ss(7)»`, so it is not possible to project the field `ss(7)` from an expression\n  s3\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 24(2)(c)",
+   "from_uri": "ukpga/1984/28/section/24/2/c",
+   "phrase": "sections 3(7)",
+   "snippet": "sections 3(7), . . .49(4), 66(4), 89(7), 90(3), 91(8), 92(2), 136(3), . . .181(2), ",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_28.s116` has been deprecated: s. 116 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/28/section/116)",
+   "hint": "s. 116: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/28/section/116",
+   "context": "stale",
+   "from": "s. 114(1)",
+   "from_uri": "ukpga/1984/28/section/114/1",
+   "phrase": "sections 115 and 116",
+   "snippet": "Subject to sections 115 and 116, when an administration order is made, no creditor shall have any rem",
+   "title": "",
+   "from_status": "live",
+   "target": "s116"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_28.s89` has been deprecated: s. 89 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/28/section/89)",
+   "hint": "s. 89: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/28/section/89",
+   "context": "stale",
+   "from": "s. 115(2)",
+   "from_uri": "ukpga/1984/28/section/115/2",
+   "phrase": "Section 89",
+   "snippet": "Section 89 applies on an execution under this section as it applies on an execut",
+   "title": "",
+   "from_status": "live",
+   "target": "s89"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_28.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/28/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/28/section/20",
+   "context": "stale",
+   "from": "s. 145(1)(b)",
+   "from_uri": "ukpga/1984/28/section/145/1/b",
+   "phrase": "section 20",
+   "snippet": "that the higher limit or the lower limit referred to in section 20 of this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

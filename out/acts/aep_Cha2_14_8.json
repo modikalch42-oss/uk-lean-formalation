@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/14/8",
+ "title": "Distribution To Loyal Indigent Officers Act 1662",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XIV",
+   "uri": "aep/Cha2/14/8/section/XIV/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Officers rated to monthly Assessments, and assessed by 13 C.II. st. 2. c. 3."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

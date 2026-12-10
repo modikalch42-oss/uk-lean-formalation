@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1996/48",
+ "title": "Damages Act 1996",
+ "valid": "2024-07-01",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 658,
+  "refs": 227,
+  "skipped_provisions": 45,
+  "relative_refs": 81,
+  "adjusted_levels": 0,
+  "live_provisions": 656
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1`",
+   "confidence": "low",
+   "from": "s. 2(4)(a)",
+   "from_uri": "ukpga/1996/48/section/2/4/a/england+wales+ni",
+   "phrase": "Schedule 1",
+   "snippet": "it is protected by a guarantee given under section 6 of or Schedule 1 to this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1`",
+   "confidence": "low",
+   "from": "s. 2(7)(b)",
+   "from_uri": "ukpga/1996/48/section/2/7/b/england+wales+ni",
+   "phrase": "Schedule 1",
+   "snippet": "he new method is protected by a guarantee given under section 6 of or Schedule 1 to this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1`",
+   "confidence": "low",
+   "from": "s. 6(9)",
+   "from_uri": "ukpga/1996/48/section/6/9",
+   "phrase": "Schedule 1",
+   "snippet": "Schedule 1 to this Act has effect for conferring corresponding powers on Norther",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

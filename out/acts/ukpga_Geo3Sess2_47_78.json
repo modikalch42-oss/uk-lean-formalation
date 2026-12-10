@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3Sess2/47/78",
+ "title": "An Act for vesting the capital Messuage, with the Appurtenances, situate in William Street, in the City of Dublin, now or lately inhabited by the Right Honourable Lord Powerscourt, in His Majesty, His Heirs and Successors, and for applying the Purchase Money in Manner therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

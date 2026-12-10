@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/9-10/59",
+ "title": "Land Settlement (Facilities) Act 1919",
+ "valid": "2018-03-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 87,
+  "refs": 1,
+  "skipped_provisions": 25,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 58
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

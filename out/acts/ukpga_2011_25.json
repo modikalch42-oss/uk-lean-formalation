@@ -1,0 +1,189 @@
+{
+ "act": "ukpga/2011/25",
+ "title": "Charities Act 2011",
+ "valid": "2026-10-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 4708,
+  "refs": 1650,
+  "skipped_provisions": 658,
+  "relative_refs": 694,
+  "adjusted_levels": 0,
+  "live_provisions": 4637
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 348(1)(ba)",
+   "from_uri": "ukpga/2011/25/section/348/1/ban1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_25.s348.«ss(1)».«p(ba)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 14 exists but has no para. 2",
+   "lean": "Invalid field `p2`: The environment does not contain `UKLaw.Provision.p2`, so it is not possible to project the field `p2` from an expression\n  s14\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 17(1)",
+   "from_uri": "ukpga/2011/25/section/17/1",
+   "phrase": "paragraph 2 of section 14",
+   "snippet": "must issue guidance in pursuance of its public benefit objective (see paragraph 2 of section 14).",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.p2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 104AA(2) exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  s104AA.«ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 104B(2)(a)",
+   "from_uri": "ukpga/2011/25/section/104B/2/a",
+   "phrase": "section 104A(2) or 104AA(2)(2)",
+   "snippet": "t must be taken by charity trustees before passing a resolution under section 104A(2) or 104AA(2)(2),",
+   "title": "",
+   "from_status": "live",
+   "target": "s104AA.ss(2).sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_25.s106.«ss(1)»` has been deprecated: s. 106(1) — repealed (https://www.legislation.gov.uk/ukpga/2011/25/section/106/1)",
+   "hint": "s. 106(1): repealed",
+   "target_uri": "ukpga/2011/25/section/106/1",
+   "context": "stale",
+   "from": "s. 106(1A)",
+   "from_uri": "ukpga/2011/25/section/106/1A",
+   "phrase": "subsection (1)",
+   "snippet": "ished by (or whose purposes or functions are set out in) legislation, subsection (1) is not disapplied only because the legislation concerned prohibits ap",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_25.s106.«ss(1)»` has been deprecated: s. 106(1) — repealed (https://www.legislation.gov.uk/ukpga/2011/25/section/106/1)",
+   "hint": "s. 106(1): repealed",
+   "target_uri": "ukpga/2011/25/section/106/1",
+   "context": "stale",
+   "from": "s. 106(3)",
+   "from_uri": "ukpga/2011/25/section/106/3",
+   "phrase": "subsection (1)",
+   "snippet": "The power conferred on the Commission by subsection (1) is exercisable by the Commission by order and under the supervision o",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_25.s106.«ss(1)»` has been deprecated: s. 106(1) — repealed (https://www.legislation.gov.uk/ukpga/2011/25/section/106/1)",
+   "hint": "s. 106(1): repealed",
+   "target_uri": "ukpga/2011/25/section/106/1",
+   "context": "stale",
+   "from": "s. 106(4)(a)",
+   "from_uri": "ukpga/2011/25/section/106/4/a",
+   "phrase": "subsection (1)",
+   "snippet": "to refrain from exercising the power conferred by subsection (1), or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_25.s106.«ss(1)»` has been deprecated: s. 106(1) — repealed (https://www.legislation.gov.uk/ukpga/2011/25/section/106/1)",
+   "hint": "s. 106(1): repealed",
+   "target_uri": "ukpga/2011/25/section/106/1",
+   "context": "stale",
+   "from": "s. 106(5)(a)",
+   "from_uri": "ukpga/2011/25/section/106/5/a",
+   "phrase": "subsection (1)",
+   "snippet": "n is made to the Commission for it to exercise the power conferred by subsection (1) in a case where it is not precluded from doing so by any such directi",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s1157`",
+   "confidence": "low",
+   "from": "s. 191(6)(c)",
+   "from_uri": "ukpga/2011/25/section/191/6/c",
+   "phrase": "section 1157",
+   "snippet": "section 192 (which extends section 1157 to auditors etc. of charities which are not companies).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1157"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 348(1) exists but has no (bb)",
+   "lean": "Invalid field `p(bb)`: The environment does not contain `UKLaw.Provision.«p(bb)»`, so it is not possible to project the field `p(bb)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 348(2)",
+   "from_uri": "ukpga/2011/25/section/348/2",
+   "phrase": "subsection (1)(a), (ba), (bb), (c), (d) or (e)",
+   "snippet": "No regulations within subsection (1)(a), (ba), (bb), (c), (d) or (e) may be made unless a draft of the regulations has been laid before an",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(bb)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 348(1)(d) is in the text, but legislation.gov.uk tags it as s. 348(d) (nested at the wrong level)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 348(2)",
+   "from_uri": "ukpga/2011/25/section/348/2",
+   "phrase": "subsection (1)(a), (ba), (bb), (c), (d) or (e)",
+   "snippet": "No regulations within subsection (1)(a), (ba), (bb), (c), (d) or (e) may be made unless a draft of the regulations has been laid before an",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(d)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 348(1)(e) is in the text, but legislation.gov.uk tags it as s. 348(e) (nested at the wrong level)",
+   "lean": "Invalid field `p(e)`: The environment does not contain `UKLaw.Provision.«p(e)»`, so it is not possible to project the field `p(e)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 348(2)",
+   "from_uri": "ukpga/2011/25/section/348/2",
+   "phrase": "subsection (1)(a), (ba), (bb), (c), (d) or (e)",
+   "snippet": "No regulations within subsection (1)(a), (ba), (bb), (c), (d) or (e) may be made unless a draft of the regulations has been laid before an",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(e)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 162A",
+   "uri": "ukpga/2011/25/section/162A",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Annual reports: fund-raising standards information"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 106(1)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

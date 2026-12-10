@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1981/33",
+ "title": "Social Security Act 1981",
+ "valid": "1994-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 10,
+  "skipped_provisions": 3,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_33.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/33/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/33/section/1",
+   "context": "commencement",
+   "from": "s. 8(3)",
+   "from_uri": "ukpga/1981/33/section/8/3",
+   "phrase": "Section 1",
+   "snippet": "Section 1 of this Act and subsections (1) to (3) and (6) of this section come i",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_33.sch2` has been deprecated: Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/33/schedule/2)",
+   "hint": "Sch. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/33/schedule/2",
+   "context": "stale",
+   "from": "s. 8(4)",
+   "from_uri": "ukpga/1981/33/section/8/4",
+   "phrase": "Schedule 2",
+   "snippet": "The enactments mentioned in Schedule 2 to this Act shall have effect subject to the minor and consequential ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_33.s8.«ss(2)»` has been deprecated: s. 8(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/33/section/8/2)",
+   "hint": "s. 8(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/33/section/8/2",
+   "context": "stale",
+   "from": "s. 8(6)",
+   "from_uri": "ukpga/1981/33/section/8/6",
+   "phrase": "subsection (2)",
+   "snippet": "This Act, except subsection (2) above and section 7 and paragraph 1 of Schedule 2, does not extend to",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_33.sch2.p1` has been deprecated: Sch. 2 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/33/schedule/2/paragraph/1)",
+   "hint": "Sch. 2 para. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/33/schedule/2/paragraph/1",
+   "context": "stale",
+   "from": "s. 8(6)",
+   "from_uri": "ukpga/1981/33/section/8/6",
+   "phrase": "paragraph 1 of Schedule 2",
+   "snippet": "This Act, except subsection (2) above and section 7 and paragraph 1 of Schedule 2, does not extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

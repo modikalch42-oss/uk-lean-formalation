@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1993/10",
+ "title": "Charities Act 1993 (repealed)",
+ "valid": "2012-03-14",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 307,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

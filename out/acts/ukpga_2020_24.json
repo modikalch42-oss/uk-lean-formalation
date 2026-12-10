@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/24",
+ "title": "Private International Law (Implementation of Agreements) Act 2020",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 143,
+  "refs": 20,
+  "skipped_provisions": 82,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 142
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

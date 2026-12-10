@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/9-10/53",
+ "title": "War Pensions (Administrative Provisions) Act 1919",
+ "valid": "2008-11-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

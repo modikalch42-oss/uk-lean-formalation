@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1997/35",
+ "title": "Scottish Legal Services Ombudsman and Commissioner for Local Administration in Scotland Act 1997",
+ "valid": "2002-10-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 62,
+  "refs": 7,
+  "skipped_provisions": 17,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1997_35.s8.«ss(3)»` has been deprecated: s. 8(3) — version ended 2002-10-23 (https://www.legislation.gov.uk/ukpga/1997/35/section/8/3)",
+   "hint": "s. 8(3): version ended 2002-10-23",
+   "target_uri": "ukpga/1997/35/section/8/3",
+   "context": "stale",
+   "from": "s. 11(3)(b)",
+   "from_uri": "ukpga/1997/35/section/11/3/b",
+   "phrase": "section 8(3)",
+   "snippet": "section 8(3); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s8.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

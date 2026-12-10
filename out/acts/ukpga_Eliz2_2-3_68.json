@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/2-3/68",
+ "title": "Pests Act 1954",
+ "valid": "2019-03-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 2,
+  "skipped_provisions": 31,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 75
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

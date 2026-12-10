@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/49",
+ "title": "An Act for opening and establishing certain Ports in the Islands of Jamaica and Dominica, for the more free Importation and Exportation of certain Goods and Merchandises; for granting certain Duties to defray the Expences of opening, maintaining, securing and improving such Ports; for ascertaining the Duties to be paid upon the Importation of Goods from the said Island of Dominica into this Kingdom; and for securing the Duties upon Goods imported from the said Island into any other British Colony.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

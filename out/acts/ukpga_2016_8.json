@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/8",
+ "title": "Riot Compensation Act 2016",
+ "valid": "2017-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 184,
+  "refs": 52,
+  "skipped_provisions": 13,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 184
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

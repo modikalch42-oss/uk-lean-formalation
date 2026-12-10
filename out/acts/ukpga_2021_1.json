@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2021/1",
+ "title": "Pension Schemes Act 2021",
+ "valid": "2026-07-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2952,
+  "refs": 688,
+  "skipped_provisions": 660,
+  "relative_refs": 363,
+  "adjusted_levels": 0,
+  "live_provisions": 2950
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 29",
+   "uri": "ukpga/2021/1/section/29",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Risk notices"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

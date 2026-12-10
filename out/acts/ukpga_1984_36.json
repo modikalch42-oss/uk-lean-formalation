@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1984/36",
+ "title": "Mental Health (Scotland) Act 1984",
+ "valid": "2005-10-05",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 293,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

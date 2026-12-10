@@ -1,0 +1,81 @@
+{
+ "act": "ukpga/2000/27",
+ "title": "Utilities Act 2000",
+ "valid": "2026-04-06",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1387,
+  "refs": 94,
+  "skipped_provisions": 774,
+  "relative_refs": 76,
+  "adjusted_levels": 0,
+  "live_provisions": 1302
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 33(1)(k)",
+   "from_uri": "ukpga/2000/27/section/33/kn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_27.s33.«ss(1)».«p(k)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 105(6)(x)",
+   "from_uri": "ukpga/2000/27/section/105/6/x",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_27.s105.«ss(6)».«p(x)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 105(6)(y)",
+   "from_uri": "ukpga/2000/27/section/105/y",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_27.s105.«ss(6)».«p(y)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_27.s3.«ss(6)»` has been deprecated: s. 3(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/27/section/3/6)",
+   "hint": "s. 3(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/27/section/3/6",
+   "context": "stale",
+   "from": "s. 3(7)",
+   "from_uri": "ukpga/2000/27/section/3/7",
+   "phrase": "Subsection (6)",
+   "snippet": "Subsection (6) has effect in relation to property, rights or liabilities to which it",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_27.s26` has been deprecated: s. 26 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/27/section/26)",
+   "hint": "s. 26: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/27/section/26",
+   "context": "stale",
+   "from": "s. 105(8)(b)",
+   "from_uri": "ukpga/2000/27/section/105/8/b",
+   "phrase": "section 26",
+   "snippet": "made public by the Authority as part of a notice under section 26; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s26"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

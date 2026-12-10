@@ -1,0 +1,19 @@
+{
+ "act": "aep/Hen8/25/19",
+ "title": "Submission of the Clergy Act 1533",
+ "valid": "2014-03-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 7,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 2
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

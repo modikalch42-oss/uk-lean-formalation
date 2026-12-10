@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/14-15/30",
+ "title": "Sea Fish Industry Act 1951",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 36,
+  "refs": 0,
+  "skipped_provisions": 20,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/7/62",
+ "title": "An Act to make Provision for the uniform Valuation of Lands and Tenements in the several Baronies, Parishes and other Divisions of Counties in Ireland, for the Purpose of the more equally levying of the Rates and Charges upon such Baronies, Parishes and Divisions respectively.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/5",
+ "title": "NHS Funding Act 2020",
+ "valid": "2022-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

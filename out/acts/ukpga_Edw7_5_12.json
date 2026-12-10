@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/5/12",
+ "title": "Churches (Scotland) Act 1905",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

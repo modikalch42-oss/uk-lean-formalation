@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/34-35/48",
+ "title": "Promissory Oaths Act 1871",
+ "valid": "2016-10-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 7,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/2-3/32",
+ "title": "Atomic Energy Authority Act 1954",
+ "valid": "2023-12-20",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 108,
+  "refs": 2,
+  "skipped_provisions": 9,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 98
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2012/3",
+ "title": "Public Services (Social Value) Act 2012",
+ "valid": "2025-02-24",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 63,
+  "refs": 27,
+  "skipped_provisions": 1,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

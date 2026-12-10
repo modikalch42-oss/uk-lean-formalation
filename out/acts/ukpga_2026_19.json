@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2026/19",
+ "title": "Victims and Courts Act 2026",
+ "valid": "2026-08-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 385,
+  "refs": 7,
+  "skipped_provisions": 365,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 385
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 Pt. 3 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(1)",
+   "from_uri": "ukpga/2026/19/schedule/2/paragraph/2/1",
+   "phrase": "Chapter 2 of Part 3",
+   "snippet": "Chapter 2 of Part 3 (representations and information) becomes Chapter 1 of a new Part 3A.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3.ch2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3A`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(2)",
+   "from_uri": "ukpga/2026/19/schedule/2/paragraph/2/2",
+   "phrase": "Part 3A",
+   "snippet": "New Part 3A (created by sub-paragraph (1)) is to have the heading “Victims’ right",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3A"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 Pt. 3 exists but has no Ch. 3",
+   "lean": "Invalid field `ch3`: The environment does not contain `UKLaw.Provision.ch3`, so it is not possible to project the field `ch3` from an expression\n  pt3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(3)",
+   "from_uri": "ukpga/2026/19/schedule/2/paragraph/2/3",
+   "phrase": "Chapter 3 of Part 3",
+   "snippet": "Chapter 3 of Part 3 (other matters relating to victims etc) becomes a new Part 3B with th",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3.ch3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

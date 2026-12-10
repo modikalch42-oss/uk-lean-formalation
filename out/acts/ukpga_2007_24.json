@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/24",
+ "title": "Greater London Authority Act 2007",
+ "valid": "2018-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 358,
+  "refs": 10,
+  "skipped_provisions": 267,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 347
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

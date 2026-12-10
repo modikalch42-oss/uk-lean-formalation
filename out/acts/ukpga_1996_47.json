@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/47",
+ "title": "Trusts of Land and Appointment of Trustees Act 1996",
+ "valid": "2024-03-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 516,
+  "refs": 81,
+  "skipped_provisions": 265,
+  "relative_refs": 45,
+  "adjusted_levels": 0,
+  "live_provisions": 509
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

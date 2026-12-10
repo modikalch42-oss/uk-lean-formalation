@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/12",
+ "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2013",
+ "valid": "2014-03-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 70,
+  "refs": 13,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

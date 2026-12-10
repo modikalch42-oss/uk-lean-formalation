@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/6/103",
+ "title": "An Act to enable the principal Officers and Commissioners of His Majesty's Navy to acquire certain Portions of the Docks and Shore Ground at Leith for a Naval Yard, and to enable the Commissioners of the Treasury to advance a certain Sum of Money on the Security of the Docks and of the Harbour of Leith.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1987/9",
+ "title": "Animals (Scotland) Act 1987",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 77,
+  "refs": 19,
+  "skipped_provisions": 6,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 2",
+   "uri": "ukpga/1987/9/section/2",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Exceptions from liability under section 1."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

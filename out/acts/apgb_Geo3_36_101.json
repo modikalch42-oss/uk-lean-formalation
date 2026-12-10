@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/101",
+ "title": "An Act for dividing, allotting, inclosing, draining, embanking and improving the Open and Common Fields, Ings, Meadows, Pastures and other Commonable Lands and Waste Grounds, within the several Townships of Morton, Walkerith, East Stockwith, Bliton, Wharton, Pilham and Gilby, in the several Parishes of Gainsburgh, Bliton and Pilhum in the County of Lincoln.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

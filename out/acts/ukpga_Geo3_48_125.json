@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/125",
+ "title": "An Act to permit the Importation of Rice, Grain, and Flour, from any Foreign Colonies on the Continent of America into certain Ports in the West Indies, and to allow certain Articles to be imported from the United States of America into the British Provinces in North America, for the Purpose of Exportation to the British Islands in the West Indies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

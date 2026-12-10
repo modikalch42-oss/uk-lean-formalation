@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/18",
+ "title": "Reinsurance (Acts of Terrorism) Act 1993",
+ "valid": "2023-08-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 12,
+  "skipped_provisions": 0,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 54
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

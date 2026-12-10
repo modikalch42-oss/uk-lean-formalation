@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/23-24/112",
+ "title": "Defence Act 1860",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 58,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

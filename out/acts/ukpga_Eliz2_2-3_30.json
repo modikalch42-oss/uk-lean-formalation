@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/2-3/30",
+ "title": "Protection of Birds Act 1954",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 167,
+  "refs": 9,
+  "skipped_provisions": 14,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 167
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/5",
+ "title": "Water (Special Measures) Act 2025",
+ "valid": "2025-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 133,
+  "refs": 7,
+  "skipped_provisions": 107,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

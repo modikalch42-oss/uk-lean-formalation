@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/6",
+ "title": "Official Secrets Act 1989",
+ "valid": "2023-12-20",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 198,
+  "refs": 88,
+  "skipped_provisions": 19,
+  "relative_refs": 47,
+  "adjusted_levels": 0,
+  "live_provisions": 192
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

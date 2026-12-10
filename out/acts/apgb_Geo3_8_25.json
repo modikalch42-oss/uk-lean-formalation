@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/25",
+ "title": "An Act for reducing the Duties on Foul Salt to be used for Manure; for altering the Stamp Duties on certain Policies of Assurance; for amending so much of an Act made in the Thirty third Year of the Reign of His late Majesty King George the Second, as relates to the Allowance of the Duties of Customs, and exempting from the Duties of Excise such Rum or Spirits of the Growth, Produce or Manufacture, of the British Sugar Plantations in America, as shall be exported from this Kingdom; for better securing the Excise Duties upon foreign Liquors imported; for repealing a Clause in an Act made in the last Session of Parliament, prohibiting the Sale of condemned Tea for Home Consumption; for amending such Parts of Two Acts made in the Sixth and Seventh Years of the Reign of His present Majesty, as relate to the depositing, in the Warehouses belonging to the Custom House at London, Foreign Wrought Silks and Velvets, and Cambricks, and French Lawns, upon the Seizure thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/33",
+ "title": "An Act to amend two Acts made in the Twenty-sixth Year of King George the Second, and the twenty eighth Year of the Reign of His present Majesty, respecting the Performance of Quarantine; for punishing Persons acting contrary to any Order in Council, which may be made for laying any Embargo on Ships or Vessels, or for prohibiting or regulating the Exportation of any Goods, Wares or Merchandize; to prevent the fraudulent Importation of Glass into this Kingdom; for permitting the Removal of Coffee and Cocoa Coastwife, for the greater Convenience of Exportation; to authorize the Commissioners of the Customs to return the Duties paid on Goods imported, which shall be lost or destroyed before the landing thereof; to prevent Vessels licensed by the Admiralty, from being engaged in any Trade or Employment not permitted by their Licences; for permitting Wines put on board any of His Majesty's Ships, to be removed from One Ship to another, without being first landed and warehoused; and for extending the Provisions of an Act made in the thirty third Year of the Reign of His Present Majesty, to Wines delivered into the Charge of the Collector and Comptroller of His Majesty's Customs at the Port of Falmouth.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

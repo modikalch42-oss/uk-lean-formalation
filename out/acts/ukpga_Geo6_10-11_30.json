@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/30",
+ "title": "Indian Independence Act 1947",
+ "valid": "1998-11-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

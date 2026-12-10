@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2010/22",
+ "title": "Debt Relief (Developing Countries) Act 2010",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 124,
+  "refs": 28,
+  "skipped_provisions": 20,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 122
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 6",
+   "uri": "ukpga/2010/22/section/6",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Exception where debtor fails to make offer to pay recoverable amount"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

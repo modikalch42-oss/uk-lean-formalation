@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/62",
+ "title": "An Act for continuing the Terms of, and amending the Acts for repairing several Roads leading from Ledbury, in the County of Hereford; and for widening and amending the Road through the Parish of Bromesberrow, in the County of Gloucester, and through Corse Lawn, till it meets the Road from Gloucester to Worcester.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

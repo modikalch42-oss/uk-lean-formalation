@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/10",
+ "title": "Age-Related Payments Act 2004",
+ "valid": "2018-04-02",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 107,
+  "refs": 35,
+  "skipped_provisions": 3,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 107
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

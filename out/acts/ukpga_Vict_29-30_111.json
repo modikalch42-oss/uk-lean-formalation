@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/29-30/111",
+ "title": "Ecclesiastical Commissioners Act 1866",
+ "valid": "2018-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

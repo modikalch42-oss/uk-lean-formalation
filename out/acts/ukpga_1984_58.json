@@ -1,0 +1,96 @@
+{
+ "act": "ukpga/1984/58",
+ "title": "Rent (Scotland) Act 1984",
+ "valid": "2026-05-01",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 1286,
+  "refs": 498,
+  "skipped_provisions": 68,
+  "relative_refs": 203,
+  "adjusted_levels": 0,
+  "live_provisions": 1240
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (e)(ii) of subsection (1)”, but the provision with that number is s. 9(1)(e)(ii)",
+   "lean": "Invalid field `sp(e)`: The environment does not contain `UKLaw.Provision.«sp(e)»`, so it is not possible to project the field `sp(e)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/1984/58/section/9/2",
+   "phrase": "sub-paragraph (e)(ii) of subsection (1)",
+   "snippet": "Where a short tenancy has been created in a case to which sub-paragraph (e)(ii) of subsection (1) above applies, the application referred to in that sub-paragraph may ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).sp(e).p(ii)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_58.s30` has been deprecated: s. 30 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/58/section/30)",
+   "hint": "s. 30: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/58/section/30",
+   "context": "historic",
+   "from": "s. 29(4)",
+   "from_uri": "ukpga/1984/58/section/29/4",
+   "phrase": "sections 30 and 31",
+   "snippet": "elling-house is registered under Part V of this Act the provisions of sections 30 and 31 below shall have effect with respect to the rent recoverable for any ",
+   "title": "",
+   "from_status": "live",
+   "target": "s30"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_58.s30` has been deprecated: s. 30 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/58/section/30)",
+   "hint": "s. 30: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/58/section/30",
+   "context": "stale",
+   "from": "s. 42(1) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 29(2) or 30(2)",
+   "snippet": "“notice of increase” means a notice of increase under section 29(2) or 30(2) above, as the case may require;",
+   "title": "",
+   "from_status": "live",
+   "target": "s30.ss(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (2)”, but the provision with that number is Sch. 5 para. 13(2)",
+   "lean": "Unknown identifier `«p(2)»`",
+   "confidence": "low",
+   "from": "Sch. 5 para. 13(2)",
+   "from_uri": "ukpga/1984/58/schedule/5/paragraph/13/2",
+   "phrase": "paragraph (2)",
+   "snippet": "ent officer and the applicant whether it is satisfied as mentioned in paragraph (2) above and—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 15",
+   "uri": "ukpga/1984/58/section/15",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Terms and conditions of statutory tenancies."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 73",
+   "uri": "ukpga/1984/58/section/73",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Notices to quit served by owner-occupiers."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 1 para. 8",
+   "uri": "ukpga/1984/58/schedule/1/paragraph/8",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Statutory Tenants by Succession"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/2023/46",
+ "title": "Workers (Predictable Terms and Conditions) Act 2023 (repealed)",
+ "valid": "2026-01-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 22,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

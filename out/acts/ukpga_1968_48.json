@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/48",
+ "title": "International Organisations Act 1968",
+ "valid": "2024-12-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 201,
+  "refs": 72,
+  "skipped_provisions": 16,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 197
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

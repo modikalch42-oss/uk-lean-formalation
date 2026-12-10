@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/9-10/117",
+ "title": "An Act to authorize the Inclosure of certain Lands pursuant to a special Report of the Inclosure Commissioners for England and Wales. [Wathamstow - Essex. Kentisbury Down - Devon. Wolston - Lancaster. Tregeare Down and Redd Down - Cornwall. Alkham - Kent. Shinfield - Berks and Wilts. Obley - Salop. Wetheringsett Green - Suffolk. Brockford Green - Suffolk. Rockbeare - Devon. Heswall Hills - Chester. South Down - Devon. Norwood Green - Suffolk. Taunton Deane - Somerset. Ellenborough - Cumberland.]",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

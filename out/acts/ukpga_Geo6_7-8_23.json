@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/7-8/23",
+ "title": "Finance Act 1944",
+ "valid": "2011-07-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 86,
+  "refs": 16,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 56
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

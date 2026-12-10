@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2025/36",
+ "title": "Employment Rights Act 2025",
+ "valid": "2026-10-30",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 3159,
+  "refs": 329,
+  "skipped_provisions": 1678,
+  "relative_refs": 122,
+  "adjusted_levels": 0,
+  "live_provisions": 3157
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 158(1)(b)(i)",
+   "from_uri": "ukpga/2025/36/section/158/1/b/i",
+   "phrase": "Chapter 1",
+   "snippet": "Chapter 1 extends to England and Wales;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 158(1)(b)(ii)",
+   "from_uri": "ukpga/2025/36/section/158/1/b/ii",
+   "phrase": "Chapter 2",
+   "snippet": "Chapter 2 extends to England and Wales and Scotland;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 3",
+   "lean": "Invalid field `ch3`: The environment does not contain `UKLaw.Provision.ch3`, so it is not possible to project the field `ch3` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 158(1)(b)(iii)",
+   "from_uri": "ukpga/2025/36/section/158/1/b/iii",
+   "phrase": "Chapter 3",
+   "snippet": "Chapter 3 extends to England and Wales, Scotland and Northern Ireland;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

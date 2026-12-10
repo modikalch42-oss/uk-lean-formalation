@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/8",
+ "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2022",
+ "valid": "2022-03-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 60,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/10-11/25",
+ "title": "An Act to authorize the Inclosure of certain Lands, in pursuance of the Second Report of the Inclosure Commissioners for England and Wales. [Welland - Worcester. Harden Moor - York. Newbold-on-Stour - Worcester. Wilburton Open Fields - Cambridge. Elmton - Derby. East Coanwood - Northumberland. Dippenhall - Southampton. Evenjobb - Radnor. Wentnor - Salop. Buckland St. Mary - Somerset. Brough and Shatton Common - Derby. Whitrigg Marsh - Cumberland. Norbury Hill - Salop. Wishaw, Upper and Lower Greens - Warwick. Bordley Intack - York. Netteswell - Essex. East Cotham Common - York. Whitnash - Warwick. Washington Commons - Sussex. Goldington - Bedford. Tadley - Southampton.]",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

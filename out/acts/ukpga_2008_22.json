@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/22",
+ "title": "Human Fertilisation and Embryology Act 2008",
+ "valid": "2022-01-27",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1002,
+  "refs": 208,
+  "skipped_provisions": 532,
+  "relative_refs": 81,
+  "adjusted_levels": 0,
+  "live_provisions": 999
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

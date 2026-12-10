@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/76",
+ "title": "An Act for the better Protection of the Trade of this Kingdom; and for granting new and additional Duties of Customs on Goods imported and exported, and on the Tonnage of certain Ships entering Outwards or Inwards to or from foreign Parts, until the signing the Preliminary Articles of Peace.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

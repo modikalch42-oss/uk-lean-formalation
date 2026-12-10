@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5Sess2/13/2",
+ "title": "Irish Free State (Consequential Provisions) Act 1922",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

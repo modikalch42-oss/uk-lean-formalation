@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/13",
+ "title": "Road Traffic (New Drivers) Act 1995",
+ "valid": "2022-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 243,
+  "refs": 41,
+  "skipped_provisions": 106,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 225
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

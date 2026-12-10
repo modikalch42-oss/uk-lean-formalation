@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/31",
+ "title": "An Act for raising a certain Sum of Money, by way of Annuities, and a Lottery attended with Annuities, to be charged on the Sinking Fund; and for carrying certain Duties on Wines, and on Cyder and Perry, granted by Two Acts of the Third and Sixth Years of the Reign of His present Majesty, to the said Fund.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

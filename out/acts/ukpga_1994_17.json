@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1994/17",
+ "title": "Chiropractors Act 1994",
+ "valid": "2025-01-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 916,
+  "refs": 220,
+  "skipped_provisions": 102,
+  "relative_refs": 111,
+  "adjusted_levels": 0,
+  "live_provisions": 874
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 14 exists but has no (A)",
+   "lean": "Invalid field `ssp(A)`: The environment does not contain `UKLaw.Provision.«ssp(A)»`, so it is not possible to project the field `ssp(A)` from an expression\n  s14\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 3(2)(d)(ii)",
+   "from_uri": "ukpga/1994/17/section/3/2/d/ii",
+   "phrase": "section 14(A)",
+   "snippet": "and has met the requirement specified in relation to the person under section 14(A).",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.ssp(A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 4(11)",
+   "from_uri": "ukpga/1994/17/section/4/11",
+   "phrase": "paragraph (b)",
+   "snippet": "Rules made by virtue of paragraph (b) in the definition of “required undertaking” in subsection (10) may, i",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

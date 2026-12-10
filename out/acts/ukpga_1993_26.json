@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/26",
+ "title": "Bail (Amendment) Act 1993",
+ "valid": "2012-12-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 15,
+  "skipped_provisions": 0,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

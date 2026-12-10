@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/25",
+ "title": "Northern Ireland (Monitoring Commission etc.) Act 2003",
+ "valid": "2011-03-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 68,
+  "refs": 0,
+  "skipped_provisions": 30,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

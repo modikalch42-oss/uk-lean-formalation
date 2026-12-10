@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/64",
+ "title": "Finance Act 1946",
+ "valid": "2013-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 182,
+  "refs": 17,
+  "skipped_provisions": 18,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 129
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

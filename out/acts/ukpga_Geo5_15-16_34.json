@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/34",
+ "title": "Northern Ireland Land Act 1925",
+ "valid": "2016-05-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 77,
+  "refs": 2,
+  "skipped_provisions": 10,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

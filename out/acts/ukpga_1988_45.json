@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1988/45",
+ "title": "Firearms (Amendment) Act 1988",
+ "valid": "2026-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 350,
+  "refs": 74,
+  "skipped_provisions": 51,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 333
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s249`",
+   "confidence": "low",
+   "from": "s. 1(4B)(b)",
+   "from_uri": "ukpga/1988/45/section/1/4B/b",
+   "phrase": "section 249",
+   "snippet": "provide for section 249 not to apply,",
+   "title": "",
+   "from_status": "live",
+   "target": "s249"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1988_45.s15A` has been deprecated: s. 15A — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1988/45/section/15A)",
+   "hint": "s. 15A: not current at the revised-version date",
+   "target_uri": "ukpga/1988/45/section/15A",
+   "context": "stale",
+   "from": "s. 15(10)",
+   "from_uri": "ukpga/1988/45/section/15/10",
+   "phrase": "section 15A",
+   "snippet": "In this section and section 15A below—",
+   "title": "",
+   "from_status": "live",
+   "target": "s15A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_45.s15.«ss(6)»` has been deprecated: s. 15(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/45/section/15/6)",
+   "hint": "s. 15(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/45/section/15/6",
+   "context": "stale",
+   "from": "s. 26(2)(e)",
+   "from_uri": "ukpga/1988/45/section/26/2/e",
+   "phrase": "section 15(5) and (6)",
+   "snippet": "section 15(5) and (6);",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

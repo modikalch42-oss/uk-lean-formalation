@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/52",
+ "title": "Dockyard Services Act 1986",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 47,
+  "refs": 15,
+  "skipped_provisions": 3,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

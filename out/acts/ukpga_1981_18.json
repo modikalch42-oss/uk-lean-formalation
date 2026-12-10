@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1981/18",
+ "title": "Disused Burial Grounds (Amendment) Act 1981",
+ "valid": "2015-04-12",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 78,
+  "refs": 13,
+  "skipped_provisions": 5,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2015/2",
+ "title": "Criminal Justice and Courts Act 2015",
+ "valid": "2026-09-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1711,
+  "refs": 177,
+  "skipped_provisions": 880,
+  "relative_refs": 69,
+  "adjusted_levels": 0,
+  "live_provisions": 1646
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2015_2.s54.«ss(1)»` has been deprecated: s. 54(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2015/2/section/54/1)",
+   "hint": "s. 54(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2015/2/section/54/1",
+   "context": "commencement",
+   "from": "s. 55(2)",
+   "from_uri": "ukpga/2015/2/section/55/2",
+   "phrase": "section 54(1)",
+   "snippet": "tial period” is the period of 3 years beginning with the day on which section 54(1) comes into force.",
+   "title": "",
+   "from_status": "live",
+   "target": "s54.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

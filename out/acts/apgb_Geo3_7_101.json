@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/101",
+ "title": "An Act to continue and render more effectual several Acts of Parliament, for repairing the Roads in the Parishes of Kensington, Chelsea and Fulham, and other Parishes therein mentioned, in the County of Middlesex; and for Lighting and Watering the said Roads; and for Paving the Street and Highway and Footways in Kensington; and for Lighting and Watching the same, and the Courts and Alleys adjoining thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

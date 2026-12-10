@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1995/11",
+ "title": "Proceeds of Crime Act 1995",
+ "valid": "2003-03-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 4,
+  "skipped_provisions": 6,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_11.s16.«ss(6)»` has been deprecated: s. 16(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/11/section/16/6)",
+   "hint": "s. 16(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/11/section/16/6",
+   "context": "commencement",
+   "from": "s. 16(3)",
+   "from_uri": "ukpga/1995/11/section/16/3",
+   "phrase": "subsections (4) to (6)",
+   "snippet": "Subject to subsections (4) to (6) below, this Act shall come into force on such day as the Secretary of",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

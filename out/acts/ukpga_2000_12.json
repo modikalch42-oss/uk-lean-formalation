@@ -1,0 +1,50 @@
+{
+ "act": "ukpga/2000/12",
+ "title": "Limited Liability Partnerships Act 2000",
+ "valid": "2025-11-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 248,
+  "refs": 24,
+  "skipped_provisions": 38,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 232
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2000/12/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2000_12.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s1033`",
+   "confidence": "low",
+   "from": "Sch. para. 4(2)(c)",
+   "from_uri": "ukpga/2000/12/schedule/paragraph/4/2/c",
+   "phrase": "section 1033",
+   "snippet": "under section 1033 as so applied (name on restoration to the register).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1033"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

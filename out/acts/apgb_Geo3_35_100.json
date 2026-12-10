@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/100",
+ "title": "An Act for permitting the Importation of Organized Thrown Silk, Flax, and Flax Seed, into this Kingdom, in Ships or Vessels belonging to any Kingdom or State in Amity with His Majesty, for a limited time.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

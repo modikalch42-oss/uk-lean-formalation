@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/43",
+ "title": "Health and Social Care Levy (Repeal) Act 2022",
+ "valid": "2022-10-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 142,
+  "refs": 0,
+  "skipped_provisions": 86,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 142
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

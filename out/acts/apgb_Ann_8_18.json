@@ -1,0 +1,19 @@
+{
+ "act": "apgb/Ann/8/18",
+ "title": "Landlord and Tenant Act 1709",
+ "valid": "2014-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

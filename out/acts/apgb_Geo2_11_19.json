@@ -1,0 +1,19 @@
+{
+ "act": "apgb/Geo2/11/19",
+ "title": "Distress for Rent Act 1737",
+ "valid": "2022-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/6",
+ "title": "Child Trust Funds Act 2004",
+ "valid": "2015-05-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 359,
+  "refs": 119,
+  "skipped_provisions": 23,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 351
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1964/9",
+ "title": "Public Works Loans Act 1964",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 17,
+  "refs": 7,
+  "skipped_provisions": 2,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

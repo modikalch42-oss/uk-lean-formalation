@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/6-7/63",
+ "title": "Defence of the Realm (Aquisition of Land) Act 1916",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 55,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

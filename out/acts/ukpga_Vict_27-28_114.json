@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/27-28/114",
+ "title": "Improvement Of Land Act 1864",
+ "valid": "2014-04-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 97,
+  "refs": 0,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 89
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

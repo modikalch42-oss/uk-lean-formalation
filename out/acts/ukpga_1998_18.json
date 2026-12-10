@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1998/18",
+ "title": "Audit Commission Act 1998 (repealed)",
+ "valid": "2023-12-14",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 171,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/12",
+ "title": "Non-Domestic Rating (Multipliers and Private Schools) Act 2025",
+ "valid": "2025-04-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 44,
+  "refs": 3,
+  "skipped_provisions": 40,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

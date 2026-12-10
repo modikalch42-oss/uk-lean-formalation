@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1968/25",
+ "title": "Local Authorities’ Mutual Investment Trust Act 1968",
+ "valid": "2001-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch2`",
+   "confidence": "low",
+   "from": "s. 2 [list item 7]",
+   "from_uri": "",
+   "phrase": "Schedule 2",
+   "snippet": "referred to in the scheme as the wider-range trust deed as set out in Schedule 2 to the scheme.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

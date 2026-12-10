@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1984/56",
+ "title": "Foster Children (Scotland) Act 1984",
+ "valid": "2025-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 40,
+  "skipped_provisions": 22,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 192
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_56.sch2.p8` has been deprecated: Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/56/schedule/2/paragraph/8)",
+   "hint": "Sch. 2 para. 8: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/56/schedule/2/paragraph/8",
+   "context": "stale",
+   "from": "s. 23(3)",
+   "from_uri": "ukpga/1984/56/section/23/3",
+   "phrase": "paragraph 8 of Schedule 2",
+   "snippet": "This Act (except paragraph 8 of Schedule 2) extends to Scotland only.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

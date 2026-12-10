@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/1-2/6",
+ "title": "Perjury Act 1911",
+ "valid": "2022-06-28",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 75,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

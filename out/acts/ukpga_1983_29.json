@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1983/29",
+ "title": "Miscellaneous Financial Provisions Act 1983",
+ "valid": "2013-03-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 100,
+  "refs": 20,
+  "skipped_provisions": 8,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_29.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/29/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/29/section/1",
+   "context": "commencement",
+   "from": "s. 9(1)",
+   "from_uri": "ukpga/1983/29/section/9/1",
+   "phrase": "Sections 1 and 8",
+   "snippet": "Sections 1 and 8 above (and Schedules 1 and 3) shall come into force on such day as th",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_29.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/29/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/29/section/1",
+   "context": "stale",
+   "from": "s. 10(1)",
+   "from_uri": "ukpga/1983/29/section/10/1",
+   "phrase": "Sections 1 and 2",
+   "snippet": "Sections 1 and 2 above, and Schedule 1 to this Act (except paragraph 12), shall not ex",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/12-13/2",
+ "title": "Act of Settlement (1700)",
+ "valid": "2015-03-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 4,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 4
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. III",
+   "uri": "aep/Will3/12-13/2/section/III",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Further Provisions for securing the Religion, Laws, and Liberties of these Realms."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

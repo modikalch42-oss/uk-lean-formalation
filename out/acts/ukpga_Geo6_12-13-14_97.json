@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/97",
+ "title": "National Parks and Access to the Countryside Act 1949",
+ "valid": "2023-12-26",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 1017,
+  "refs": 169,
+  "skipped_provisions": 194,
+  "relative_refs": 73,
+  "adjusted_levels": 0,
+  "live_provisions": 955
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

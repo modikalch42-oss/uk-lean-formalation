@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/27",
+ "title": "Bank of England Act 1946",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 69,
+  "refs": 4,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/12",
+ "title": "An Act to continue, until the Twenty fifth Day of March One thousand eight hundred and five, so much of an Act, made in the Forty first Year of His present Majesty's Reign, as relates to the prohibiting the Exportation from Ireland of Corn or Potatoes or other Provisions; and to the permitting the Importation into Ireland of Corn, Fish and Provisions, without Payment of Duty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

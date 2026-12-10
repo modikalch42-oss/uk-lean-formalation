@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1974/51",
+ "title": "Rent Act 1974",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 175,
+  "refs": 10,
+  "skipped_provisions": 125,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 160
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_51.s11` has been deprecated: s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/51/section/1112.)",
+   "hint": "s. 11: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/51/section/1112.",
+   "context": "stale",
+   "from": "s. 17(6)",
+   "from_uri": "ukpga/1974/51/section/17/6",
+   "phrase": "section 11",
+   "snippet": "section 11 of this Act does not extend to Scotland and sections 3(2), 4(3) and (",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s12`",
+   "confidence": "high",
+   "from": "s. 17(6)",
+   "from_uri": "ukpga/1974/51/section/17/6",
+   "phrase": "sections 3(2), 4(3) and (4), 9, 10, 12 and 14(3)",
+   "snippet": "section 11 of this Act does not extend to Scotland and sections 3(2), 4(3) and (4), 9, 10, 12 and 14(3) of this Act and Part III of Schedules 1 and 2 to this Act extend to S",
+   "title": "",
+   "from_status": "live",
+   "target": "s12"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

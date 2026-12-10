@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/61",
+ "title": "An Act for altering, widening and amending the Road from the North Gate of the City of Winchester, over Worthy Cow Down, through Whitchurch, and other Places, to Newtown River, and also the Road from Worthy Cow Down aforesaid, through Wherwell, to the present Turnpike Road at Andover in the County of Southampton.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

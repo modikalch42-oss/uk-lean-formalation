@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/45",
+ "title": "Scottish Land Court Act 1993",
+ "valid": "2022-05-10",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 89,
+  "refs": 12,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

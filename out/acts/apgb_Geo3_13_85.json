@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/85",
+ "title": "An Act for dividing and inclosing the Open Arable Fields, Meadows, Pastures and Commons or Waste Grounds in the Township of Gowdall, in the Parish of Snaith, in the County of York, and for draining and preserving the same.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

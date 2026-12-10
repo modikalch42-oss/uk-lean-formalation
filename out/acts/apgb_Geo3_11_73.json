@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/73",
+ "title": "An Act for amending, widening, turning and altering the Road from the Bottom of Galley Hill, near the Town of Witney, to the Cross on Clanfield, in the County of Oxford.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

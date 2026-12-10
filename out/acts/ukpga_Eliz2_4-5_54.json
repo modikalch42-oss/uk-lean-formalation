@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/54",
+ "title": "Finance Act 1956",
+ "valid": "1991-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 48,
+  "refs": 4,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 18
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

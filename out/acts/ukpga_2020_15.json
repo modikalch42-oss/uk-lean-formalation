@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/15",
+ "title": "Stamp Duty Land Tax (Temporary Relief) Act 2020",
+ "valid": "2025-03-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

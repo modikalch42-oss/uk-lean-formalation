@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Will4/5-6/53",
+ "title": "An Act to repeal an Act of the Ninth Year of His late Majesty, for regulating the Carriage of Passengers in Merchant Vessels from the United Kingdom to the British Possessions on the Continent and Islands of North America; and to make further Provision for regulating the Carriage of Passengers from the United Kingdom.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

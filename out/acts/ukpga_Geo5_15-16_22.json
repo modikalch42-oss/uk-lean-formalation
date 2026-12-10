@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/Geo5/15-16/22",
+ "title": "Land Charges Act 1925",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 163,
+  "refs": 2,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 163
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Pt. 1",
+   "from_uri": "ukpga/Geo5/15-16/22/part/I/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_22.pt1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

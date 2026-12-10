@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1973/27",
+ "title": "Bahamas Independence Act 1973",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 68,
+  "refs": 10,
+  "skipped_provisions": 20,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 54
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

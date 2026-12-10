@@ -1,0 +1,414 @@
+{
+ "act": "ukpga/1985/6",
+ "title": "Companies Act 1985",
+ "valid": "2026-04-07",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 6693,
+  "refs": 289,
+  "skipped_provisions": 29,
+  "relative_refs": 96,
+  "adjusted_levels": 0,
+  "live_provisions": 970
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/58",
+   "context": "stale",
+   "from": "s. 64(2)",
+   "from_uri": "ukpga/1985/6/section/64/2",
+   "phrase": "section 58",
+   "snippet": "Where the prospectus is such a document as is referred to in section 58, the signatures required by subsection (1) above include those of eve",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s82` has been deprecated: s. 82 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/82)",
+   "hint": "s. 82: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/82",
+   "context": "stale",
+   "from": "s. 75(2)",
+   "from_uri": "ukpga/1985/6/section/75/2",
+   "phrase": "sections 82, 86 and 87",
+   "snippet": "oncerned bound by all the provisions (other than penal provisions) of sections 82, 86 and 87 (restrictions on allotment), so far as applicable.",
+   "title": "",
+   "from_status": "live",
+   "target": "s82"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s86` has been deprecated: s. 86 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/86)",
+   "hint": "s. 86: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/86",
+   "context": "stale",
+   "from": "s. 75(2)",
+   "from_uri": "ukpga/1985/6/section/75/2",
+   "phrase": "sections 82, 86 and 87",
+   "snippet": "oncerned bound by all the provisions (other than penal provisions) of sections 82, 86 and 87 (restrictions on allotment), so far as applicable.",
+   "title": "",
+   "from_status": "live",
+   "target": "s86"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s87` has been deprecated: s. 87 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/87)",
+   "hint": "s. 87: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/87",
+   "context": "stale",
+   "from": "s. 75(2)",
+   "from_uri": "ukpga/1985/6/section/75/2",
+   "phrase": "sections 82, 86 and 87",
+   "snippet": "oncerned bound by all the provisions (other than penal provisions) of sections 82, 86 and 87 (restrictions on allotment), so far as applicable.",
+   "title": "",
+   "from_status": "live",
+   "target": "s87"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s58` has been deprecated: s. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/58)",
+   "hint": "s. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/58",
+   "context": "stale",
+   "from": "s. 79(1)",
+   "from_uri": "ukpga/1985/6/section/79/1",
+   "phrase": "section 58",
+   "snippet": " a company incorporated under this Act, have been deemed by virtue of section 58 to be a prospectus issued by the company, that document is deemed, fo",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.s446` has been deprecated: s. 446 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/section/446)",
+   "hint": "s. 446: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/section/446",
+   "context": "stale",
+   "from": "s. 452(1A)",
+   "from_uri": "ukpga/1985/6/section/452/1A",
+   "phrase": "section 434, 443 or 446",
+   "snippet": "Nothing in section 434, 443 or 446 requires a person (except as mentioned in subsection (1B) below) to d",
+   "title": "",
+   "from_status": "live",
+   "target": "s446"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s859A`",
+   "confidence": "low",
+   "from": "s. 466(4F)(a)",
+   "from_uri": "ukpga/1985/6/section/466/4F/a",
+   "phrase": "section 859A or 859B",
+   "snippet": "references to the documents required or delivered under section 859A or 859B were to the documents referred to in subsection (4B);",
+   "title": "",
+   "from_status": "live",
+   "target": "s859A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s859B`",
+   "confidence": "low",
+   "from": "s. 466(4F)(a)",
+   "from_uri": "ukpga/1985/6/section/466/4F/a",
+   "phrase": "section 859A or 859B",
+   "snippet": "references to the documents required or delivered under section 859A or 859B were to the documents referred to in subsection (4B);",
+   "title": "",
+   "from_status": "live",
+   "target": "s859B"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s859D`",
+   "confidence": "low",
+   "from": "s. 466(4F)(e)",
+   "from_uri": "ukpga/1985/6/section/466/4F/e",
+   "phrase": "section 859D",
+   "snippet": "references to a section 859D statement of particulars were to the statement of particulars referre",
+   "title": "",
+   "from_status": "live",
+   "target": "s859D"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s859A`",
+   "confidence": "low",
+   "from": "s. 466(4F)(f)",
+   "from_uri": "ukpga/1985/6/section/466/4F/f",
+   "phrase": "section 859A or 859B",
+   "snippet": "references to registration under section 859A or 859B were to registration under this section;",
+   "title": "",
+   "from_status": "live",
+   "target": "s859A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s859B`",
+   "confidence": "low",
+   "from": "s. 466(4F)(f)",
+   "from_uri": "ukpga/1985/6/section/466/4F/f",
+   "phrase": "section 859A or 859B",
+   "snippet": "references to registration under section 859A or 859B were to registration under this section;",
+   "title": "",
+   "from_status": "live",
+   "target": "s859B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_6.pt7` has been deprecated: Pt. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/6/part/VII)",
+   "hint": "Pt. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/6/part/VII",
+   "context": "stale",
+   "from": "Sch. 3 para. 18(4)",
+   "from_uri": "ukpga/1985/6/schedule/3/paragraph/18/4",
+   "phrase": "Part VII",
+   "snippet": " “shares”, in relation to an undertaking, have the same meaning as in Part VII.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. 2 Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. 2 Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 para. 34(3)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 Pt. SECTION",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 Pt. SECTION",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. A",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(I)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(I)(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(I)(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(II)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(II)(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(II)(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(II)(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(III)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(III)(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(III)(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C(IV)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. D",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. A",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. C",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. D",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 Pt. 2 Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 Pt. 2 Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. A",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C(I)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C(II)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C(III)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C(IV)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. D",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. A",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. C",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8A para. D",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 9 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 9 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 9 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 9A Pt. 2 Ch. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(1)(d)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(1)(e)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(2)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(2)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(4)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 15B para. 6(5)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

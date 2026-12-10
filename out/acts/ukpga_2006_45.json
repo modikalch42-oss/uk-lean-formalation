@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/2006/45",
+ "title": "Animal Welfare Act 2006",
+ "valid": "2026-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1054,
+  "refs": 497,
+  "skipped_provisions": 86,
+  "relative_refs": 220,
+  "adjusted_levels": 0,
+  "live_provisions": 1052
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 8(5)(c)",
+   "from_uri": "ukpga/2006/45/section/8/5/c",
+   "phrase": "paragraph (d)",
+   "snippet": "in the case of paragraph (d), by virtue of intention to supply for inclusion in a programme servic",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 2 exists but has no (2)",
+   "lean": "Invalid field `ss(2)`: The environment does not contain `UKLaw.Provision.«ss(2)»`, so it is not possible to project the field `ss(2)` from an expression\n  s2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 67(4)(c)",
+   "from_uri": "ukpga/2006/45/section/67/4/c",
+   "phrase": "section 2(2)",
+   "snippet": "in the Protection of Animals (Anaesthetics) Act 1954 (c. 46), section 2(2) and Part 1 of Schedule 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 exists but has no Pt. 1",
+   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 67(4)(c)",
+   "from_uri": "ukpga/2006/45/section/67/4/c",
+   "phrase": "Part 1 of Schedule 2",
+   "snippet": "otection of Animals (Anaesthetics) Act 1954 (c. 46), section 2(2) and Part 1 of Schedule 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.pt1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 2 exists but has no (1)(a)",
+   "lean": "Invalid field `ss(1)`: The environment does not contain `UKLaw.Provision.«ss(1)»`, so it is not possible to project the field `ss(1)` from an expression\n  s2\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 67(4)(f)",
+   "from_uri": "ukpga/2006/45/section/67/4/f",
+   "phrase": "section 2(1)(a)",
+   "snippet": "in the Protection of Animals (Anaesthetics) Act 1964 (c. 39), section 2(1)(a);",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(1).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

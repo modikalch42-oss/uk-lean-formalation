@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/86",
+ "title": "An Act for repairing and widening the Road from the present Turnpike Road in the Parish of Hursley, in the County of Southampton, through the Borough of Andover, to the Town of Newbury, in the County of Berks; and from Newbury to Chilton Pond and Newtown River.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

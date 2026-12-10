@@ -1,0 +1,102 @@
+{
+ "act": "ukpga/Eliz2/10-11/58",
+ "title": "Pipe-Lines Act 1962",
+ "valid": "2025-05-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 717,
+  "refs": 125,
+  "skipped_provisions": 75,
+  "relative_refs": 79,
+  "adjusted_levels": 0,
+  "live_provisions": 663
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch4`",
+   "confidence": "low",
+   "from": "s. 12A(3)(d)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/12A/3/d",
+   "phrase": "Schedule 4",
+   "snippet": "elation to the pipe-line (or length), such of the rights mentioned in Schedule 4 as may be specified in the order.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch2.pt1`",
+   "confidence": "low",
+   "from": "s. 12A(6)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/12A/6",
+   "phrase": "Part 1 of Schedule 2",
+   "snippet": "Part 1 of Schedule 2, as modified by Part 2 of that Schedule, has effect in relation to ap",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_10_11_58.s27` has been deprecated: s. 27 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/58/section/27)",
+   "hint": "s. 27: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/10-11/58/section/27",
+   "context": "stale",
+   "from": "s. 58A(1)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/58A/1",
+   "phrase": "sections 27(1) and 31(1)",
+   "snippet": "t to subsection (2) of this section, the references to a pipe-line in sections 27(1) and 31(1) of this Act (protection of pipe-lines imperilled by buildings, struct",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_10_11_58.s31` has been deprecated: s. 31 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/58/section/31)",
+   "hint": "s. 31: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/10-11/58/section/31",
+   "context": "stale",
+   "from": "s. 58A(1)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/58A/1",
+   "phrase": "sections 27(1) and 31(1)",
+   "snippet": "t to subsection (2) of this section, the references to a pipe-line in sections 27(1) and 31(1) of this Act (protection of pipe-lines imperilled by buildings, struct",
+   "title": "",
+   "from_status": "live",
+   "target": "s31.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_10_11_58.s27` has been deprecated: s. 27 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/58/section/27)",
+   "hint": "s. 27: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/10-11/58/section/27",
+   "context": "stale",
+   "from": "s. 58A(2)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/58A/2",
+   "phrase": "sections 27(1) and 31(1)",
+   "snippet": "The application by virtue of subsection (1) of this section of sections 27(1) and 31(1) of this Act to a particular part of any pipe-line shall be dependent ",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_10_11_58.s31` has been deprecated: s. 31 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/58/section/31)",
+   "hint": "s. 31: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/10-11/58/section/31",
+   "context": "stale",
+   "from": "s. 58A(2)",
+   "from_uri": "ukpga/Eliz2/10-11/58/section/58A/2",
+   "phrase": "sections 27(1) and 31(1)",
+   "snippet": "The application by virtue of subsection (1) of this section of sections 27(1) and 31(1) of this Act to a particular part of any pipe-line shall be dependent ",
+   "title": "",
+   "from_status": "live",
+   "target": "s31.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

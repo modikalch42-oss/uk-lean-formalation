@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/25",
+ "title": "Finance Act 1965",
+ "valid": "2002-08-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 97,
+  "refs": 8,
+  "skipped_provisions": 8,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 48
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

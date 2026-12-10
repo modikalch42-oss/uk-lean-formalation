@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2017/22",
+ "title": "Criminal Finances Act 2017",
+ "valid": "2026-06-29",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 961,
+  "refs": 134,
+  "skipped_provisions": 705,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 959
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2017_22.s32.«ss(2)»` has been deprecated: s. 32(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2017/22/section/32/2)",
+   "hint": "s. 32(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2017/22/section/32/2",
+   "context": "stale",
+   "from": "s. 57(2)(d)",
+   "from_uri": "ukpga/2017/22/section/57/2/d",
+   "phrase": "section 32(2) and (3)",
+   "snippet": "section 32(2) and (3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2017_22.s32.«ss(3)»` has been deprecated: s. 32(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2017/22/section/32/3)",
+   "hint": "s. 32(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2017/22/section/32/3",
+   "context": "stale",
+   "from": "s. 57(2)(d)",
+   "from_uri": "ukpga/2017/22/section/57/2/d",
+   "phrase": "section 32(2) and (3)",
+   "snippet": "section 32(2) and (3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

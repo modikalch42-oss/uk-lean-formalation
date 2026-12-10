@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/84",
+ "title": "An Act for repairing the Roads from Tunbridge Wells, in the County of Kent, to Swift's Den, in the Parish of Etchingham; and from Brent to Possingsworth Great Wood, adjoining to the Turnpike Road there, leading to Blackloys, in the County of Sussex.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

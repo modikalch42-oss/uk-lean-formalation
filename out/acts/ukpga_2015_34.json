@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/34",
+ "title": "Northern Ireland (Welfare Reform) Act 2015",
+ "valid": "2015-11-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 7,
+  "skipped_provisions": 1,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

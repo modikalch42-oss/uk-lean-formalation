@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/18",
+ "title": "Aliens’ Employment Act 1955",
+ "valid": "2020-12-31",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 56,
+  "refs": 10,
+  "skipped_provisions": 0,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

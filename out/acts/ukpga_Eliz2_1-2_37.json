@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/1-2/37",
+ "title": "Registration Service Act 1953",
+ "valid": "2026-11-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 223,
+  "refs": 17,
+  "skipped_provisions": 23,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 196
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

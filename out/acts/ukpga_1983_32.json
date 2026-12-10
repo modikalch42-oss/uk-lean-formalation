@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1983/32",
+ "title": "Marriage Act 1983",
+ "valid": "2021-05-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 129,
+  "refs": 7,
+  "skipped_provisions": 70,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 119
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_32.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/32/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/32/section/3",
+   "context": "stale",
+   "from": "s. 12(7)",
+   "from_uri": "ukpga/1983/32/section/12/7",
+   "phrase": "sections 3 to 11",
+   "snippet": "his Act, except paragraph 9, shall not extend to Northern Ireland and sections 3 to 11 above and Schedule 2 to this Act, except paragraph 11, shall not exte",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_32.s11` has been deprecated: s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/32/section/11)",
+   "hint": "s. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/32/section/11",
+   "context": "stale",
+   "from": "s. 12(7)",
+   "from_uri": "ukpga/1983/32/section/12/7",
+   "phrase": "sections 3 to 11",
+   "snippet": "his Act, except paragraph 9, shall not extend to Northern Ireland and sections 3 to 11 above and Schedule 2 to this Act, except paragraph 11, shall not exte",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

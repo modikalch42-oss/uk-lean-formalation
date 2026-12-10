@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/1991/13",
+ "title": "War Crimes Act 1991",
+ "valid": "2012-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 103,
+  "refs": 15,
+  "skipped_provisions": 9,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 103
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

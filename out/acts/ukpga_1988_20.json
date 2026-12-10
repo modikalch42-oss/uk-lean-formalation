@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/1988/20",
+ "title": "Dartford-Thurrock Crossing Act 1988",
+ "valid": "2026-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 878,
+  "refs": 254,
+  "skipped_provisions": 90,
+  "relative_refs": 97,
+  "adjusted_levels": 0,
+  "live_provisions": 877
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no para. 2",
+   "lean": "Invalid field `p2`: The environment does not contain `UKLaw.Provision.p2`, so it is not possible to project the field `p2` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 46A(3)(e)(i)",
+   "from_uri": "ukpga/1988/20/section/46A/3/e/i",
+   "phrase": "paragraph 2 of Part 1",
+   "snippet": "paragraph 2 of Part 1, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.p2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 3 exists but has no para. 2",
+   "lean": "Invalid field `p2`: The environment does not contain `UKLaw.Provision.p2`, so it is not possible to project the field `p2` from an expression\n  pt3\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 46A(3)(e)(ii)",
+   "from_uri": "ukpga/1988/20/section/46A/3/e/ii",
+   "phrase": "paragraph 2 of Part 3",
+   "snippet": "paragraph 2 of Part 3.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3.p2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s251`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(3)(b)",
+   "from_uri": "ukpga/1988/20/schedule/2/paragraph/2/3/b",
+   "phrase": "section 251",
+   "snippet": "section 251 (rights acquired to be binding on successive owners of the land); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s251"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s252`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(3)(c)",
+   "from_uri": "ukpga/1988/20/schedule/2/paragraph/2/3/c",
+   "phrase": "sections 252 and 261(2)",
+   "snippet": "sections 252 and 261(2) (power of land owners affected by rights acquisition to compel acquis",
+   "title": "",
+   "from_status": "live",
+   "target": "s252"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s261.«ss(2)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 2(3)(c)",
+   "from_uri": "ukpga/1988/20/schedule/2/paragraph/2/3/c",
+   "phrase": "sections 252 and 261(2)",
+   "snippet": "sections 252 and 261(2) (power of land owners affected by rights acquisition to compel acquis",
+   "title": "",
+   "from_status": "live",
+   "target": "s261.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

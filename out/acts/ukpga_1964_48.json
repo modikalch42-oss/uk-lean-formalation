@@ -1,0 +1,68 @@
+{
+ "act": "ukpga/1964/48",
+ "title": "Police Act 1964",
+ "valid": "2017-04-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 723,
+  "refs": 5,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1964_48.pt3` has been deprecated: Pt. 3 — version ended 1996-08-22 (https://www.legislation.gov.uk/ukpga/1964/48/part/III)",
+   "hint": "Pt. 3: version ended 1996-08-22",
+   "target_uri": "ukpga/1964/48/part/III",
+   "context": "stale",
+   "from": "s. 65(5)",
+   "from_uri": "ukpga/1964/48/section/65/5",
+   "phrase": "Part III",
+   "snippet": "The following provisions of this Act extend to Scotland, namely, Part III;  ; section 63 and Schedule 9, so far as they relate to enactments ex",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1964_48.s63` has been deprecated: s. 63 — version ended 1996-08-22 (https://www.legislation.gov.uk/ukpga/1964/48/section/63)",
+   "hint": "s. 63: version ended 1996-08-22",
+   "target_uri": "ukpga/1964/48/section/63",
+   "context": "stale",
+   "from": "s. 65(5)",
+   "from_uri": "ukpga/1964/48/section/65/5",
+   "phrase": "section 63",
+   "snippet": "owing provisions of this Act extend to Scotland, namely, Part III;  ; section 63 and Schedule 9, so far as they relate to enactments extending to Scot",
+   "title": "",
+   "from_status": "live",
+   "target": "s63"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1964_48.sch10` has been deprecated: Sch. 10 — version ended 1996-08-22 (https://www.legislation.gov.uk/ukpga/1964/48/schedule/10)",
+   "hint": "Sch. 10: version ended 1996-08-22",
+   "target_uri": "ukpga/1964/48/schedule/10",
+   "context": "stale",
+   "from": "s. 65(5)",
+   "from_uri": "ukpga/1964/48/section/65/5",
+   "phrase": "Part II of Schedule 10",
+   "snippet": "ar as they relate to enactments extending to Scotland; section 64 and Part II of Schedule 10; and this section.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch10.pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. S",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1979/12",
+ "title": "Wages Councils Act 1979",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 371,
+  "refs": 97,
+  "skipped_provisions": 61,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 371
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(l)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 1(6)",
+   "from_uri": "ukpga/1979/12/schedule/2/paragraph/1/6/enacted",
+   "phrase": "sub-paragraph (l)(a)",
+   "snippet": "Of the independent persons appointed under sub-paragraph (l)(a) above, one shall be appointed by the Secretary of State to act as cha",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(l).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 para. 1 has no (a) directly; the provision is now Sch. 2 para. 1(1)(a) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  p1\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 9",
+   "from_uri": "ukpga/1979/12/schedule/2/paragraph/9/enacted",
+   "phrase": "paragraph 1(a)",
+   "snippet": "of a wages council or central co-ordinating committee appointed under paragraph 1(a) above such remuneration, and to any member of any such council or com",
+   "title": "Constitution, Officers and Proceedings of Wages Councils and Co-ordinating Committees",
+   "from_status": "live",
+   "target": "p1.p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

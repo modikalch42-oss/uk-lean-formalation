@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/2004/7",
+ "title": "Gender Recognition Act 2004",
+ "valid": "2026-11-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1006,
+  "refs": 303,
+  "skipped_provisions": 122,
+  "relative_refs": 115,
+  "adjusted_levels": 0,
+  "live_provisions": 964
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_7.sch6.pt1` has been deprecated: Sch. 6 Pt. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/7/schedule/6/part/1)",
+   "hint": "Sch. 6 Pt. 1: marked as repealed",
+   "target_uri": "ukpga/2004/7/schedule/6/part/1",
+   "context": "stale",
+   "from": "s. 28(3)(b)",
+   "from_uri": "ukpga/2004/7/section/28/3/b",
+   "phrase": "Part 1 of Schedule 6",
+   "snippet": "Part 1 of Schedule 6.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s10A`",
+   "confidence": "high",
+   "from": "Sch. 3 para. 7(2)",
+   "from_uri": "ukpga/2004/7/schedule/3/paragraph/7/2",
+   "phrase": "section 10A",
+   "snippet": "In its application by virtue of sub-paragraph (1) section 10A has effect—",
+   "title": "",
+   "from_status": "live",
+   "target": "s10A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

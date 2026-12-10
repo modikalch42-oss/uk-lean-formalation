@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/25",
+ "title": "Football (Disorder) Act 2000",
+ "valid": "2007-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 104,
+  "refs": 4,
+  "skipped_provisions": 53,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

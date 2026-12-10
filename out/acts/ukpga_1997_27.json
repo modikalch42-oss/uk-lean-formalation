@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/27",
+ "title": "Social Security (Recovery of Benefits) Act 1997",
+ "valid": "2020-12-31",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 434,
+  "refs": 132,
+  "skipped_provisions": 27,
+  "relative_refs": 41,
+  "adjusted_levels": 0,
+  "live_provisions": 423
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1994/20",
+ "title": "Sunday Trading Act 1994",
+ "valid": "2015-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 47,
+  "skipped_provisions": 42,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 174
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

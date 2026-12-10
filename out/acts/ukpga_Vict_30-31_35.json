@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/30-31/35",
+ "title": "Criminal Law Amendment Act 1867",
+ "valid": "1996-07-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 4
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

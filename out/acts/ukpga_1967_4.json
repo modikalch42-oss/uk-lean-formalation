@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1967/4",
+ "title": "West Indies Act 1967",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 9,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_4.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/4/section/15.)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/4/section/15.",
+   "context": "commencement",
+   "from": "s. 6(1)",
+   "from_uri": "ukpga/1967/4/section/6/1",
+   "phrase": "section 1",
+   "snippet": "r, shall be courts constituted in common for the territories to which section 1 of this Act applies, and may by that Order provide that any such cour",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_4.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/4/section/15.)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/4/section/15.",
+   "context": "stale",
+   "from": "s. 6(3)(a)",
+   "from_uri": "ukpga/1967/4/section/6/3/a",
+   "phrase": "section 1",
+   "snippet": "for the establishment in common for the territories to which section 1 of this Act applies of a commission having such duties and powers in ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_4.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/4/section/15.)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/4/section/15.",
+   "context": "commencement",
+   "from": "s. 19(1)",
+   "from_uri": "ukpga/1967/4/section/19/1",
+   "phrase": "section 1",
+   "snippet": "section 6, “the appointed day”, in relation to any territory to which section 1 of this Act applies, means such day as Her Majesty may by Order in Co",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

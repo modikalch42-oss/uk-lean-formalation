@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Eliz2/3-4/28",
+ "title": "Children And Young Persons (Harmful Publications) Act 1955",
+ "valid": "2003-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 24,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i)”, but the provision with that number is s. 3(1)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 3(1)(ii)",
+   "from_uri": "ukpga/Eliz2/3-4/28/section/3/1/ii",
+   "phrase": "paragraph (i)",
+   "snippet": "or the purpose of printing copies of any such work as is mentioned in paragraph (i) of this subsection and any photographic film which he has reasonable ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

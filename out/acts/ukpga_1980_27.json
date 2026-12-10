@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/27",
+ "title": "Import of Live Fish (England and Wales) Act 1980",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 10,
+  "skipped_provisions": 0,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

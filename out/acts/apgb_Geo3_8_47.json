@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/47",
+ "title": "An Act for diverting, altering, widening, repairing and amending the Road from Huddersfield, in the West Riding of the County of York, to Woodhead, in the County Palatine of Chester; and from thence to a Bridge over the River Mersey, called Enterclough Bridge, on the Confines of the County of Derby.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

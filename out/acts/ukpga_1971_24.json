@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1971/24",
+ "title": "Coinage Act 1971",
+ "valid": "2023-05-03",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 93,
+  "refs": 14,
+  "skipped_provisions": 12,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_24.sch1` has been deprecated: Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/24/schedule/1)",
+   "hint": "Sch. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/24/schedule/1",
+   "context": "stale",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1971/24/section/1/2",
+   "phrase": "Schedule 1",
+   "snippet": " of the Queen’s Maundy money shall, if of a denomination mentioned in Schedule 1 to this Act, be of the weight and fineness specified there, but in th",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_24.sch1` has been deprecated: Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/24/schedule/1)",
+   "hint": "Sch. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/24/schedule/1",
+   "context": "stale",
+   "from": "s. 2(1)",
+   "from_uri": "ukpga/1971/24/section/2/1",
+   "phrase": "Schedule 1",
+   "snippet": "e legal tender if their weight has become less than that specified in Schedule 1 to this Act, or in the proclamation under which they are made, as the",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_24.sch1` has been deprecated: Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/24/schedule/1)",
+   "hint": "Sch. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/24/schedule/1",
+   "context": "stale",
+   "from": "s. 3(1)(c)",
+   "from_uri": "ukpga/1971/24/section/3/1/c",
+   "phrase": "Schedule 1",
+   "snippet": "Queen’s Maundy money, other than those of a denomination mentioned in Schedule 1 to this Act, the remedy to be allowed in making them and (for gold co",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

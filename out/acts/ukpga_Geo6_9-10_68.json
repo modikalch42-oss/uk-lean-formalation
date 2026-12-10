@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/68",
+ "title": "New Towns Act 1946",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 261,
+  "refs": 12,
+  "skipped_provisions": 64,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 261
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

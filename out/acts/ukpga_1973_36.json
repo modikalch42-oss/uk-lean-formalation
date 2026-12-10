@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1973/36",
+ "title": "Northern Ireland Constitution Act 1973",
+ "valid": "2016-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 194,
+  "refs": 10,
+  "skipped_provisions": 9,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_36.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/36/section/2)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/36/section/2",
+   "context": "commencement",
+   "from": "s. 43(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 2",
+   "snippet": "“the appointed day” means the day appointed under section 2 above for the commencement of Part II of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_36.pt2` has been deprecated: Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/36/part/II)",
+   "hint": "Pt. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/36/part/II",
+   "context": "commencement",
+   "from": "s. 43(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "Part II",
+   "snippet": "means the day appointed under section 2 above for the commencement of Part II of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_36.s7` has been deprecated: s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/36/section/7)",
+   "hint": "s. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/36/section/7",
+   "context": "stale",
+   "from": "s. 43(2) [list item 8]",
+   "from_uri": "",
+   "phrase": "section 7(6)",
+   "snippet": "“Northern Ireland executive authorities” has the meaning given in section 7(6) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

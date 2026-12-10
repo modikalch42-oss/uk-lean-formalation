@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1975/35",
+ "title": "Farriers (Registration) Act 1975",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 300,
+  "refs": 54,
+  "skipped_provisions": 13,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 280
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 7(1)(d)",
+   "from_uri": "ukpga/1975/35/section/7/1/d",
+   "phrase": "Part II",
+   "snippet": "that he is or has been registered in Part II or in Part IV of the register and has passed a prescribed examination",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 10(1)(a)",
+   "from_uri": "ukpga/1975/35/section/10/1/a",
+   "phrase": "Part I",
+   "snippet": "to a person registered in Part I or Part II of the register a certificate of registration in the presc",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 10(1)(b)",
+   "from_uri": "ukpga/1975/35/section/10/1/b",
+   "phrase": "Part III",
+   "snippet": "to a person registered in Part III or Part 4 of the register an acknowledgement of such registration in ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

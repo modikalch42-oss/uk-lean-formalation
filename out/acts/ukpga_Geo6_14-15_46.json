@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/Geo6/14-15/46",
+ "title": "Courts–Martial (Appeals) Act 1951",
+ "valid": "2022-10-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 46,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 31(a)",
+   "from_uri": "ukpga/Geo6/14-15/46/section/31/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_46.s31.«ss(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 31(b)",
+   "from_uri": "ukpga/Geo6/14-15/46/section/31/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_46.s31.«ss(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 31(c)",
+   "from_uri": "ukpga/Geo6/14-15/46/section/31/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_46.s31.«ss(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 31(d)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

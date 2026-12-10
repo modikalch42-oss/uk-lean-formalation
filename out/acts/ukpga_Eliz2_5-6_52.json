@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/5-6/52",
+ "title": "Geneva Conventions Act 1957",
+ "valid": "2013-05-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 625,
+  "refs": 83,
+  "skipped_provisions": 18,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 615
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1996/53",
+ "title": "Housing Grants, Construction and Regeneration Act 1996",
+ "valid": "2026-10-05",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1129,
+  "refs": 165,
+  "skipped_provisions": 69,
+  "relative_refs": 94,
+  "adjusted_levels": 0,
+  "live_provisions": 707
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_53.s145` has been deprecated: s. 145 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/53/section/145)",
+   "hint": "s. 145: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/53/section/145",
+   "context": "stale",
+   "from": "s. 148(2)(i)",
+   "from_uri": "ukpga/1996/53/section/148/2/i",
+   "phrase": "sections 141, 144 and 145",
+   "snippet": "sections 141, 144 and 145 (which amend provisions which do not extend to Scotland), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s145"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_53.s145` has been deprecated: s. 145 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/53/section/145)",
+   "hint": "s. 145: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/53/section/145",
+   "context": "stale",
+   "from": "s. 148(3)(i)",
+   "from_uri": "ukpga/1996/53/section/148/3/i",
+   "phrase": "sections 142 to 145",
+   "snippet": "sections 142 to 145 (home energy efficiency schemes and residuary bodies), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s145"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_53.s145` has been deprecated: s. 145 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/53/section/145)",
+   "hint": "s. 145: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/53/section/145",
+   "context": "stale",
+   "from": "s. 150(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "sections 143 to 145",
+   "snippet": "sections 143 to 145 (residuary bodies),",
+   "title": "",
+   "from_status": "live",
+   "target": "s145"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

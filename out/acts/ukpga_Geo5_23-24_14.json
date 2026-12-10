@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Geo5/23-24/14",
+ "title": "London Passenger Transport Act 1933",
+ "valid": "2008-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 330,
+  "refs": 2,
+  "skipped_provisions": 154,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 241
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. THIRD para. 1",
+   "uri": "ukpga/Geo5/23-24/14/schedule/THIRD/paragraph/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Constitution of the Central London (New) Guaranteed Assented Stock"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

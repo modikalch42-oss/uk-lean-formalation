@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/6/32",
+ "title": "Dogs Act 1906",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

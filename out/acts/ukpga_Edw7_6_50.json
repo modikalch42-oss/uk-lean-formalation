@@ -1,0 +1,108 @@
+{
+ "act": "ukpga/Edw7/6/50",
+ "title": "National Galleries of Scotland Act 1906",
+ "valid": "2000-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 110,
+  "refs": 12,
+  "skipped_provisions": 9,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 105
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/6",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/7",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Edw7/6/50/schedule/part/8",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Edw7_6_50.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

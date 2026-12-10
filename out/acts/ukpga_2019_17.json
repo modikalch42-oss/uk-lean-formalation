@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/2019/17",
+ "title": "Offensive Weapons Act 2019",
+ "valid": "2023-03-27",
+ "unapplied_effects": 45,
+ "stats": {
+  "provisions": 1172,
+  "refs": 467,
+  "skipped_provisions": 198,
+  "relative_refs": 174,
+  "adjusted_levels": 0,
+  "live_provisions": 1167
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_17.s13.«ss(1)»` has been deprecated: s. 13(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2019/17/section/13/1)",
+   "hint": "s. 13(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2019/17/section/13/1",
+   "context": "stale",
+   "from": "s. 69(4)(b)",
+   "from_uri": "ukpga/2019/17/section/69/4/b",
+   "phrase": "section 13(1), (2), (4), (6) and (7)",
+   "snippet": "section 13(1), (2), (4), (6) and (7);",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_17.s13.«ss(4)»` has been deprecated: s. 13(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2019/17/section/13/4)",
+   "hint": "s. 13(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2019/17/section/13/4",
+   "context": "stale",
+   "from": "s. 69(4)(b)",
+   "from_uri": "ukpga/2019/17/section/69/4/b",
+   "phrase": "section 13(1), (2), (4), (6) and (7)",
+   "snippet": "section 13(1), (2), (4), (6) and (7);",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_17.s13.«ss(6)»` has been deprecated: s. 13(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2019/17/section/13/6)",
+   "hint": "s. 13(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2019/17/section/13/6",
+   "context": "stale",
+   "from": "s. 69(4)(b)",
+   "from_uri": "ukpga/2019/17/section/69/4/b",
+   "phrase": "section 13(1), (2), (4), (6) and (7)",
+   "snippet": "section 13(1), (2), (4), (6) and (7);",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_17.s13.«ss(7)»` has been deprecated: s. 13(7) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2019/17/section/13/7)",
+   "hint": "s. 13(7): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2019/17/section/13/7",
+   "context": "stale",
+   "from": "s. 69(4)(b)",
+   "from_uri": "ukpga/2019/17/section/69/4/b",
+   "phrase": "section 13(1), (2), (4), (6) and (7)",
+   "snippet": "section 13(1), (2), (4), (6) and (7);",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

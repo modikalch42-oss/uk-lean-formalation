@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1983/18",
+ "title": "Nuclear Material (Offences) Act 1983",
+ "valid": "2010-04-12",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 156,
+  "refs": 60,
+  "skipped_provisions": 7,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 152
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1983/18/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1983_18.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

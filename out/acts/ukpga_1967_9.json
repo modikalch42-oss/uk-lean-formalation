@@ -1,0 +1,178 @@
+{
+ "act": "ukpga/1967/9",
+ "title": "General Rate Act 1967",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1533,
+  "refs": 558,
+  "skipped_provisions": 223,
+  "relative_refs": 222,
+  "adjusted_levels": 0,
+  "live_provisions": 1533
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 8(2)(a)",
+   "from_uri": "ukpga/1967/9/section/8/2/a/enacted",
+   "phrase": "paragraph (c)",
+   "snippet": "the proposal referred to in paragraph (c) thereof is served on the valuation officer by the occupier of the her",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 40(2)",
+   "from_uri": "ukpga/1967/9/section/40/2/enacted",
+   "phrase": "paragraph (a)",
+   "snippet": "ubsection shall be given in the case of a hereditament falling within paragraph (a) thereof for any period during which the hereditament is occupied by a",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s16W`",
+   "confidence": "high",
+   "from": "s. 63",
+   "from_uri": "ukpga/1967/9/section/63/enacted",
+   "phrase": "section 16W",
+   "snippet": "Any lessee, licensee, or grantee of a mine rateable by virtue of section 16W) of this Act whose lease, licence or grant was granted or made before",
+   "title": "Deduction from rent etc. of rates by certain tenants of mines.",
+   "from_status": "live",
+   "target": "s16W"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 7 para. 14 exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  sch7.p14\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 69(6)(a)",
+   "from_uri": "ukpga/1967/9/section/69/6/a/enacted",
+   "phrase": "paragraph 14(6) of Schedule 7",
+   "snippet": "nt included in the list by virtue of paragraph 10(6) of Schedule 6 or paragraph 14(6) of Schedule 7 to this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p14.sp(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 7 para. 14 exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  sch7.p14\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 79(1)",
+   "from_uri": "ukpga/1967/9/section/79/1/enacted",
+   "phrase": "paragraphs 14(6) and 15 of Schedule 7",
+   "snippet": "ragraph 8(4) of Schedule 5, paragraphs 10(6) and 13 of Schedule 6 and paragraphs 14(6) and 15 of Schedule 7, where an alteration is made in a valuation list by virtue of section",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p14.sp(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 7 para. 14 exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  sch7.p14\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 80(4)",
+   "from_uri": "ukpga/1967/9/section/80/4/enacted",
+   "phrase": "paragraph 14(6) of Schedule 7",
+   "snippet": "9(4) or 11(9) to (11) of Schedule 4, paragraph 10(6) of Schedule 6 or paragraph 14(6) of Schedule 7 to this Act or by any order under section 35 of this Act or under par",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p14.sp(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 11(2)",
+   "from_uri": "ukpga/1967/9/schedule/1/paragraph/11/2/enacted",
+   "phrase": "paragraph (b)",
+   "snippet": "h which subsequently becomes a dwelling-house such as is mentioned in paragraph (b) thereof shall be treated as served in respect of the dwelling-house a",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 33(3) exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  s33.«ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 5(1)",
+   "from_uri": "ukpga/1967/9/schedule/6/paragraph/5/1/enacted",
+   "phrase": "section 33(3)(6)",
+   "snippet": " produced by such an application of such a process as is mentioned in section 33(3)(6) of this Act, either by the Board or, in the Board's area, by the Gas ",
+   "title": "",
+   "from_status": "live",
+   "target": "s33.ss(3).sp(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 para. 16(b) exists but has no (1)",
+   "lean": "Invalid field `sp(1)`: The environment does not contain `UKLaw.Provision.«sp(1)»`, so it is not possible to project the field `sp(1)` from an expression\n  p16.«p(b)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 23(a)",
+   "from_uri": "ukpga/1967/9/schedule/9/paragraph/23/a/enacted",
+   "phrase": "paragraph 16(b)(1)",
+   "snippet": "in a case falling within paragraph 16(b)(1) of this Schedule, that an amount equal to the relevant rates has not ",
+   "title": "",
+   "from_status": "live",
+   "target": "p16.p(b).sp(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a) or (b)”, but the provision with that number is Sch. 11 para. 1(1)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 11 para. 1(1)",
+   "from_uri": "ukpga/1967/9/schedule/11/paragraph/1/1/enacted",
+   "phrase": "sub-paragraph (a) or (b)",
+   "snippet": "entage of that value as may be prescribed by the Minister's order for sub-paragraph (a) or (b) of this paragraph, as the case may be; and in so prescribing a percen",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a) or (b)”, but the provision with that number is Sch. 11 para. 1(1)(b)",
+   "lean": "Unknown identifier `«sp(b)»`",
+   "confidence": "high",
+   "from": "Sch. 11 para. 1(1)",
+   "from_uri": "ukpga/1967/9/schedule/11/paragraph/1/1/enacted",
+   "phrase": "sub-paragraph (a) or (b)",
+   "snippet": "entage of that value as may be prescribed by the Minister's order for sub-paragraph (a) or (b) of this paragraph, as the case may be; and in so prescribing a percen",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(b)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 37",
+   "uri": "ukpga/1967/9/section/37/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Hereditaments occupied by or on behalf of Crown."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 63",
+   "uri": "ukpga/1967/9/section/63/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Deduction from rent etc. of rates by certain tenants of mines."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

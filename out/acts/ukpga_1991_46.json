@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/46",
+ "title": "Atomic Weapons Establishment Act 1991",
+ "valid": "2017-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 74,
+  "refs": 7,
+  "skipped_provisions": 32,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

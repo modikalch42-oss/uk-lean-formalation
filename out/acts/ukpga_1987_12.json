@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/12",
+ "title": "Petroleum Act 1987",
+ "valid": "2009-11-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 445,
+  "refs": 34,
+  "skipped_provisions": 12,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 80
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

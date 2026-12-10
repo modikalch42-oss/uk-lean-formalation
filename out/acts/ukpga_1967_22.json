@@ -1,0 +1,101 @@
+{
+ "act": "ukpga/1967/22",
+ "title": "Agriculture Act 1967",
+ "valid": "2025-09-10",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 630,
+  "refs": 6,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_22.s46` has been deprecated: s. 46 — repealed (https://www.legislation.gov.uk/ukpga/1967/22/section/46)",
+   "hint": "s. 46: repealed",
+   "target_uri": "ukpga/1967/22/section/46",
+   "context": "stale",
+   "from": "s. 48(1)",
+   "from_uri": "ukpga/1967/22/section/48/1/england+wales",
+   "phrase": "section 46",
+   "snippet": "Without prejudice to the generality of section 46 of this Act, a Rural Development Board shall have power to acquire by",
+   "title": "",
+   "from_status": "live",
+   "target": "s46"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_22.sch3` has been deprecated: Sch. 3 — repealed (https://www.legislation.gov.uk/ukpga/1967/22/schedule/3)",
+   "hint": "Sch. 3: repealed",
+   "target_uri": "ukpga/1967/22/schedule/3",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/1967/22/section/48/2/england+wales",
+   "phrase": "Schedule 3",
+   "snippet": "pment Board conveys land, or an estate or interest in land, may apply Schedule 3 to this Act to any of that land, and to any other land, but only if a",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_22.sch3` has been deprecated: Sch. 3 — repealed (https://www.legislation.gov.uk/ukpga/1967/22/schedule/3)",
+   "hint": "Sch. 3: repealed",
+   "target_uri": "ukpga/1967/22/schedule/3",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/1967/22/section/48/2/england+wales",
+   "phrase": "Schedule 3",
+   "snippet": " the persons who will have an estate or interest in the land to which Schedule 3 is so applied have executed the deed; and in that Schedule as so appl",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_22.s27.«ss(1)».«p(b)»` has been deprecated: s. 27(1)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/22/section/27/1/b)",
+   "hint": "s. 27(1)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/22/section/27/1/b",
+   "context": "stale",
+   "from": "s. 48(3)",
+   "from_uri": "ukpga/1967/22/section/48/3/england+wales",
+   "phrase": "section 27(1)(b) or (c)",
+   "snippet": "Where under section 27(1)(b) or (c) of this Act a scheme under that section authorises the making of gran",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_22.s27.«ss(1)».«p(c)»` has been deprecated: s. 27(1)(c) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/22/section/27/1/c)",
+   "hint": "s. 27(1)(c): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/22/section/27/1/c",
+   "context": "stale",
+   "from": "s. 48(3)",
+   "from_uri": "ukpga/1967/22/section/48/3/england+wales",
+   "phrase": "section 27(1)(b) or (c)",
+   "snippet": "Where under section 27(1)(b) or (c) of this Act a scheme under that section authorises the making of gran",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(1).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 64(8)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 64(8)(b)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

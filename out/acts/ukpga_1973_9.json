@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1973/9",
+ "title": "Counter-Inflation Act 1973",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 109,
+  "refs": 5,
+  "skipped_provisions": 7,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p3`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 4(1)",
+   "from_uri": "ukpga/1973/9/schedule/4/paragraph/4/1",
+   "phrase": "paragraph 3",
+   "snippet": " Act, or obtained in the course of exercising the powers conferred by paragraph 3 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "p3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

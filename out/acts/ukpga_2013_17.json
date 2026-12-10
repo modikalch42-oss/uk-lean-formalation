@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/17",
+ "title": "Jobseekers (Back to Work Schemes) Act 2013",
+ "valid": "2020-10-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 95,
+  "refs": 34,
+  "skipped_provisions": 8,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

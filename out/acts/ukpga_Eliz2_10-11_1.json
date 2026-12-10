@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/10-11/1",
+ "title": "Tanganyika Independence Act 1961",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 2,
+  "skipped_provisions": 11,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

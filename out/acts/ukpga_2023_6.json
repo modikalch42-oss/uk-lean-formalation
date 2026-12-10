@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/6",
+ "title": "Genetic Technology (Precision Breeding) Act 2023",
+ "valid": "2025-11-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 667,
+  "refs": 214,
+  "skipped_provisions": 43,
+  "relative_refs": 84,
+  "adjusted_levels": 0,
+  "live_provisions": 667
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/59",
+ "title": "An Act for restraining and prohibiting the Governor, Council and House of Representatives, of the Province of New York, until Provision shall have been made for furnishing the King's Troops with all the Necessaries required by Law, from passing or assenting to any Act of Assembly, Vote or Resolution, for any other Purpose.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1967/58",
+ "title": "Criminal Law Act 1967",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 159,
+  "refs": 11,
+  "skipped_provisions": 59,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 137
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_58.s11.«ss(4)»` has been deprecated: s. 11(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/58/section/11/4)",
+   "hint": "s. 11(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/58/section/11/4",
+   "context": "stale",
+   "from": "s. 11(1)",
+   "from_uri": "ukpga/1967/58/section/11/1",
+   "phrase": "subsections (2) to (4)",
+   "snippet": "Subject to subsections (2) to (4) below, this Part of this Act shall not extend to Scotland or to North",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,199 @@
+{
+ "act": "ukpga/1991/22",
+ "title": "New Roads and Street Works Act 1991",
+ "valid": "2026-10-31",
+ "unapplied_effects": 466,
+ "stats": {
+  "provisions": 2905,
+  "refs": 548,
+  "skipped_provisions": 496,
+  "relative_refs": 257,
+  "adjusted_levels": 0,
+  "live_provisions": 2861
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 8 para. 48(2)",
+   "from_uri": "ukpga/1991/22/schedule/8/part/II/crossheading/traffic-signs/paragraph/48/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_22.sch8.p48.«sp(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 8 para. 101(3)",
+   "from_uri": "ukpga/1991/22/schedule/8/part/IV/crossheading/pipelines-act-1962-c58/paragraph/101/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_22.sch8.p101.«sp(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 13(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s13.«ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 16(2)",
+   "from_uri": "ukpga/1991/22/section/16/2",
+   "phrase": "section 13(2)(a), (b) or (c)",
+   "snippet": "ed to avoid delaying the passage of such vehicles as are mentioned in section 13(2)(a), (b) or (c) (police vehicles, ambulances and fire engines).",
+   "title": "",
+   "from_status": "live",
+   "target": "s13.ss(2).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 36(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s36.«ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 39(2)",
+   "from_uri": "ukpga/1991/22/section/39/2",
+   "phrase": "section 36(2)(a), (b) or (c)",
+   "snippet": "ed to avoid delaying the passage of such vehicles as are mentioned in section 36(2)(a), (b) or (c) (police vehicles, ambulances and fire engines).",
+   "title": "",
+   "from_status": "live",
+   "target": "s36.ss(2).p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_22.s80.«ss(2)».«p(a)»` has been deprecated: s. 80(2)(a) — repealed (https://www.legislation.gov.uk/ukpga/1991/22/section/80/2/a)",
+   "hint": "s. 80(2)(a): repealed",
+   "target_uri": "ukpga/1991/22/section/80/2/a",
+   "context": "stale",
+   "from": "s. 79(1)(c)",
+   "from_uri": "ukpga/1991/22/section/79/1/cn1",
+   "phrase": "section 80(2)(a)",
+   "snippet": "being informed of its location under section 80(2)(a),",
+   "title": "",
+   "from_status": "live",
+   "target": "s80.ss(2).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_22.s80.«ss(2)».«p(a)»` has been deprecated: s. 80(2)(a) — repealed (https://www.legislation.gov.uk/ukpga/1991/22/section/80/2/a)",
+   "hint": "s. 80(2)(a): repealed",
+   "target_uri": "ukpga/1991/22/section/80/2/a",
+   "context": "stale",
+   "from": "s. 79(1B)(d)",
+   "from_uri": "ukpga/1991/22/section/79/1B/d",
+   "phrase": "section 80(2)(a)",
+   "snippet": "receiving any such information in relation to the item under section 80(2)(a).",
+   "title": "",
+   "from_status": "live",
+   "target": "s80.ss(2).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_22.s80.«ss(2)»` has been deprecated: s. 80(2) — repealed (https://www.legislation.gov.uk/ukpga/1991/22/section/80/2)",
+   "hint": "s. 80(2): repealed",
+   "target_uri": "ukpga/1991/22/section/80/2",
+   "context": "stale",
+   "from": "s. 80(1)",
+   "from_uri": "ukpga/1991/22/section/80/1n1",
+   "phrase": "Subsection (2)",
+   "snippet": "Subsection (2) applies where a relevant person executing works of any description in",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_22.s80.«ss(2)»` has been deprecated: s. 80(2) — repealed (https://www.legislation.gov.uk/ukpga/1991/22/section/80/2)",
+   "hint": "s. 80(2): repealed",
+   "target_uri": "ukpga/1991/22/section/80/2",
+   "context": "stale",
+   "from": "s. 80(3)",
+   "from_uri": "ukpga/1991/22/section/80/3n1",
+   "phrase": "subsection (2)",
+   "snippet": "A person who fails to comply with subsection (2) commits an offence.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_22.s80.«ss(3)»` has been deprecated: s. 80(3) — repealed (https://www.legislation.gov.uk/ukpga/1991/22/section/80/3)",
+   "hint": "s. 80(3): repealed",
+   "target_uri": "ukpga/1991/22/section/80/3",
+   "context": "stale",
+   "from": "s. 80(4)",
+   "from_uri": "ukpga/1991/22/section/80/4n1",
+   "phrase": "subsection (3)",
+   "snippet": "A person who commits an offence under subsection (3) is liable on summary conviction to a fine not exceeding level 4 on th",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 75(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 75(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 75(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 75(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 75(5)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 79(1)(c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 80(4)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Vict/27-28/25",
+ "title": "Naval Prize Act 1864",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 59,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 47",
+   "uri": "ukpga/Vict/27-28/25/section/47",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Prize ships and goods liable to duties and forfeiture."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

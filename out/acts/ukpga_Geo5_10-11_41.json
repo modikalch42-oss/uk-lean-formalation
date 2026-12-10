@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/10-11/41",
+ "title": "Census Act 1920",
+ "valid": "2021-05-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 99,
+  "refs": 17,
+  "skipped_provisions": 3,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 96
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

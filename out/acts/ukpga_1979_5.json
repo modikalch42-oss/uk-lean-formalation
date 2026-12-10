@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1979/5",
+ "title": "Hydrocarbon Oil Duties Act 1979",
+ "valid": "2024-02-22",
+ "unapplied_effects": 21,
+ "stats": {
+  "provisions": 1196,
+  "refs": 383,
+  "skipped_provisions": 24,
+  "relative_refs": 187,
+  "adjusted_levels": 0,
+  "live_provisions": 1079
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 20(4)",
+   "from_uri": "ukpga/1979/5/section/20/4",
+   "phrase": "subsection (2)",
+   "snippet": "The power to make a payment to a person under subsection (2) above in relation to oils that have become accidentally mixed does no",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_5.s11.«ss(1)».«p(ba)»` has been deprecated: s. 11(1)(ba) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/5/section/11/1/ba)",
+   "hint": "s. 11(1)(ba): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/5/section/11/1/ba",
+   "context": "stale",
+   "from": "s. 27(1) [list item 7]",
+   "from_uri": "",
+   "phrase": "section 11(1)(b), (ba) or (c) or 13AA",
+   "snippet": "s hydrocarbon oil in respect of which a rebate has been allowed under section 11(1)(b), (ba) or (c) or 13AA or biodiesel or bioblend in respect of which a rebate has been allowe",
+   "title": "",
+   "from_status": "live",
+   "target": "s11.ss(1).p(ba)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

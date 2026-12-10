@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/17",
+ "title": "An Act for raising a certain Sum of Money by Loans or Exchequer Bills for the Service of the Year one thousand seven hundred and sixty three; and for further appropriating the Supplies granted in this Session of Parliament; and for allowing His Majesty's Subjects to import their Goods and Effects, being the Produce of certain Places ceded to France and Spain by the late Treaty of Peace, upon the Payment of the same Duties as they would have been liable to, if such Places had remained in His Majesty's Possession.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/23",
+ "title": "Arbitration Act 1996",
+ "valid": "2025-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1001,
+  "refs": 141,
+  "skipped_provisions": 171,
+  "relative_refs": 39,
+  "adjusted_levels": 0,
+  "live_provisions": 980
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

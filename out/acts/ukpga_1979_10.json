@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1979/10",
+ "title": "Public Lending Right Act 1979",
+ "valid": "2021-06-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 77,
+  "refs": 7,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1979/10/section/5",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Citation, etc."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

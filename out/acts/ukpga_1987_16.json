@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1987/16",
+ "title": "Finance Act 1987",
+ "valid": "2024-02-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 671,
+  "refs": 79,
+  "skipped_provisions": 251,
+  "relative_refs": 38,
+  "adjusted_levels": 0,
+  "live_provisions": 564
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_16.sch10.p1.«sp(2)»` has been deprecated: Sch. 10 para. 1(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/16/schedule/10/paragraph/1/2)",
+   "hint": "Sch. 10 para. 1(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/16/schedule/10/paragraph/1/2",
+   "context": "historic",
+   "from": "Sch. 10 para. 1(3)",
+   "from_uri": "ukpga/1987/16/schedule/10/paragraph/1/3",
+   "phrase": "sub-paragraph (2)",
+   "snippet": "in excess of the amount required shall be treated for the purposes of sub-paragraph (2) above as delivered pursuant to the notice.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 65",
+   "uri": "ukpga/1987/16/section/65",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Cross-field allowance of certain expenditure incurred on new fields."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

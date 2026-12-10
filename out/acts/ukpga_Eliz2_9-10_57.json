@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Eliz2/9-10/57",
+ "title": "Trusts (Scotland) Act 1961",
+ "valid": "2006-01-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 47,
+  "refs": 12,
+  "skipped_provisions": 2,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/Eliz2/9-10/57/section/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Jurisdiction of court in relation to variation of trust purposes."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

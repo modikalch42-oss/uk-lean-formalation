@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Eliz2/9-10/39",
+ "title": "Criminal Justice Act 1961",
+ "valid": "2023-12-12",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 208,
+  "refs": 12,
+  "skipped_provisions": 3,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 122
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 38 exists but has no (6)",
+   "lean": "Invalid field `ss(6)`: The environment does not contain `UKLaw.Provision.«ss(6)»`, so it is not possible to project the field `ss(6)` from an expression\n  s38\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 39(1B)",
+   "from_uri": "ukpga/Eliz2/9-10/39/section/39/1B",
+   "phrase": "section 38(6)",
+   "snippet": "to be construed as a reference to its having been so designated under section 38(6) of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s38.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

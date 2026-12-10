@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/45",
+ "title": "An Act to explain, amend and render more effectual an Act made and passed in the thirty first Year of the Reign of His present Majesty, intituled, An Act for paving, lighting, watching, cleansing, watering, repairing and keeping in repair Finsbury Square in the Parish of Saint Luke in the County of Middlesex, and part of the Manor of Finsbury, and certain other Streets and Places communicating with or near to the said Square; and for preventing and removing Nuisances and Annoyances within the same.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

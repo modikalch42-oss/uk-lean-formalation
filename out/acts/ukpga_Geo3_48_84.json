@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/84",
+ "title": "An Act for amending and rendering more effectual an Act passed in the last Session of Parliament, to make more effectual Provision for the Prevention of Smuggling, and for regulating the Periods for cancelling and delivering up certain Bonds relating to the Revenue of Customs.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

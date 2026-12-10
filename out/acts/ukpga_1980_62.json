@@ -1,0 +1,159 @@
+{
+ "act": "ukpga/1980/62",
+ "title": "Criminal Justice (Scotland) Act 1980",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 481,
+  "refs": 15,
+  "skipped_provisions": 54,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 105
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_62.s22` has been deprecated: s. 22 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/62/section/22)",
+   "hint": "s. 22: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/62/section/22",
+   "context": "stale",
+   "from": "s. 84(5) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 22",
+   "snippet": "section 22;",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1980_62.s66` has been deprecated: s. 66 — version ended 1996-04-01 (https://www.legislation.gov.uk/ukpga/1980/62/section/66)",
+   "hint": "s. 66: version ended 1996-04-01",
+   "target_uri": "ukpga/1980/62/section/66",
+   "context": "stale",
+   "from": "s. 84(5) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 66",
+   "snippet": "section 66 for the purposes of the construction mentioned in subsection (1) of t",
+   "title": "",
+   "from_status": "live",
+   "target": "s66"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no s. 22",
+   "lean": "Invalid field `s22`: The environment does not contain `UKLaw.Provision.s22`, so it is not possible to project the field `s22` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 84(5) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 22, and 8 to 10 of Schedule 6",
+   "snippet": "paragraphs 2, so far as relating to section 22, and 8 to 10 of Schedule 6;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.s22"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no s. 8",
+   "lean": "Invalid field `s8`: The environment does not contain `UKLaw.Provision.s8`, so it is not possible to project the field `s8` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 84(5) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 22, and 8 to 10 of Schedule 6",
+   "snippet": "paragraphs 2, so far as relating to section 22, and 8 to 10 of Schedule 6;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.s8"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no s. 10",
+   "lean": "Invalid field `s10`: The environment does not contain `UKLaw.Provision.s10`, so it is not possible to project the field `s10` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 84(5) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 22, and 8 to 10 of Schedule 6",
+   "snippet": "paragraphs 2, so far as relating to section 22, and 8 to 10 of Schedule 6;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.s10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_62.sch7.p6` has been deprecated: Sch. 7 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/62/schedule/7/paragraph/6)",
+   "hint": "Sch. 7 para. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/62/schedule/7/paragraph/6",
+   "context": "stale",
+   "from": "s. 84(5) [list item 5]",
+   "from_uri": "",
+   "phrase": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7",
+   "snippet": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p6.p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_62.sch7.p7` has been deprecated: Sch. 7 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/62/schedule/7/paragraph/7)",
+   "hint": "Sch. 7 para. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/62/schedule/7/paragraph/7",
+   "context": "stale",
+   "from": "s. 84(5) [list item 5]",
+   "from_uri": "",
+   "phrase": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7",
+   "snippet": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_62.sch7.p12` has been deprecated: Sch. 7 para. 12 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/62/schedule/7/paragraph/12)",
+   "hint": "Sch. 7 para. 12: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/62/schedule/7/paragraph/12",
+   "context": "stale",
+   "from": "s. 84(5) [list item 5]",
+   "from_uri": "",
+   "phrase": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7",
+   "snippet": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p12"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_62.sch7.p58` has been deprecated: Sch. 7 para. 58 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/62/schedule/7/paragraph/58)",
+   "hint": "Sch. 7 para. 58: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/62/schedule/7/paragraph/58",
+   "context": "stale",
+   "from": "s. 84(5) [list item 5]",
+   "from_uri": "",
+   "phrase": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7",
+   "snippet": "paragraphs 6(a), 7 to 12, 24, 58 and 79 of Schedule 7; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p58"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 76",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 77(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 77(b)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

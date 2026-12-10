@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/38-39/89",
+ "title": "Public Works Loans Act 1875",
+ "valid": "2026-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

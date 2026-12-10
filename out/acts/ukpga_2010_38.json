@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2010/38",
+ "title": "Terrorist Asset-Freezing etc. Act 2010",
+ "valid": "2020-12-31",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 165,
+  "refs": 16,
+  "skipped_provisions": 66,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 108
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_38.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/38/part/1)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/38/part/1",
+   "context": "commencement",
+   "from": "s. 55(1)",
+   "from_uri": "ukpga/2010/38/section/55/1",
+   "phrase": "Parts 1 and 2",
+   "snippet": "Subject to subsection (2), Parts 1 and 2 (including Schedules 1 and 2) come into force on the day following th",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

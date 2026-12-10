@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/19",
+ "title": "National Insurance Contributions Act 2002",
+ "valid": "2010-11-01",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 167,
+  "refs": 0,
+  "skipped_provisions": 153,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 167
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

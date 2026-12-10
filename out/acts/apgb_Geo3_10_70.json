@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/10/70",
+ "title": "An Act to enlarge the Term contained in Two several Acts of Parliament, and to grant a further Term and Powers for the more effectual repairing, widening and amending the Road from a Place called Earl's Kill in Warrington, to the Toll Bars in Wallgate in Wigan, both in the County of Lancaster.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

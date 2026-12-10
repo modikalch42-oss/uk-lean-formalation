@@ -1,0 +1,67 @@
+{
+ "act": "ukpga/2001/12",
+ "title": "Private Security Industry Act 2001",
+ "valid": "2017-12-15",
+ "unapplied_effects": 92,
+ "stats": {
+  "provisions": 722,
+  "refs": 118,
+  "skipped_provisions": 36,
+  "relative_refs": 71,
+  "adjusted_levels": 0,
+  "live_provisions": 707
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 4(3A)(a)",
+   "from_uri": "ukpga/2001/12/section/4/3A/a",
+   "phrase": "subsection (2)(c)",
+   "snippet": "the reference in subsection (2)(c) to the Secretary of State must be construed as a reference to the Dep",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4(2) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 4(3A)(b)",
+   "from_uri": "ukpga/2001/12/section/4/3A/b",
+   "phrase": "subsection (2)(c)",
+   "snippet": "before making any order under subsection (2)(c) the Department of Justice in Northern Ireland must consult the Secret",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2B)»`",
+   "confidence": "high",
+   "from": "s. 9(2D)",
+   "from_uri": "ukpga/2001/12/section/9/2D",
+   "phrase": "subsection (2B)",
+   "snippet": "nt of Justice in Northern Ireland before approving a nomination under subsection (2B) affecting persons carrying out activities in Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2B)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 para. 8",
+   "uri": "ukpga/2001/12/schedule/2/paragraph/8",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Door supervisors etc for public houses, clubs and comparable venues"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

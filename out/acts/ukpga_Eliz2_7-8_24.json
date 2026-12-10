@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/24",
+ "title": "Building (Scotland) Act 1959 (repealed)",
+ "valid": "2006-05-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 79,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

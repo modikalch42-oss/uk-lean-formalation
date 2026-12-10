@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/53",
+ "title": "An Act for carrying into execution His Majesty's Order in Council of the third Day of May One thousand seven hundred and ninety seven, for an Increase of Pay and Provisions to the Seamen and Marines serving in His Majesty's Navy; and to amend so much of an Act, made in the thirty fifty Year of the Reign of His present Majesty, as enables Petty Officers and Seamen, Non-commissioned Officers of Marines and Marines, to allot part of their Pay for the Maintenance of their Wives, Children or Mothers.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

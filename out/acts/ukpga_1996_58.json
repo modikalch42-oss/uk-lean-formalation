@@ -1,0 +1,121 @@
+{
+ "act": "ukpga/1996/58",
+ "title": "Deer (Scotland) Act 1996",
+ "valid": "2026-10-26",
+ "unapplied_effects": 68,
+ "stats": {
+  "provisions": 735,
+  "refs": 283,
+  "skipped_provisions": 64,
+  "relative_refs": 144,
+  "adjusted_levels": 0,
+  "live_provisions": 702
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 1",
+   "from_uri": "ukpga/1996/58/schedule/6/crossheading/table-of-derivations/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1996_58.sch6.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 6 para. 2",
+   "from_uri": "ukpga/1996/58/schedule/6/crossheading/table-of-derivations/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1996_58.sch6.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s26ZA.«ss(3)»`",
+   "confidence": "high",
+   "from": "s. 17A(1)(c)",
+   "from_uri": "ukpga/1996/58/section/17A/1/c",
+   "phrase": "sections 26(4)(d) and 26ZA(3)",
+   "snippet": "ufficient to meet the requirements as to fitness and competence under sections 26(4)(d) and 26ZA(3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s26ZA.ss(3)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 17ZA is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s17ZA`",
+   "confidence": "high",
+   "from": "s. 17A(8)",
+   "from_uri": "ukpga/1996/58/section/17A/8",
+   "phrase": "sections 5, 17ZA, 18 or 19",
+   "snippet": "vity is a reference to an activity which requires authorisation under sections 5, 17ZA, 18 or 19.",
+   "title": "",
+   "from_status": "live",
+   "target": "s17ZA"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 26",
+   "from_uri": "ukpga/1996/58/section/26",
+   "phrase": "paragraph (d)",
+   "snippet": "d as is mentioned in that subsection) and approved as is mentioned in paragraph (d) above.",
+   "title": "Right of occupier in respect of deer causing ... damage to crops etc. on certain ground.",
+   "from_status": "live",
+   "target": "p(d)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 18 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(5)`: The environment does not contain `UKLaw.Provision.«ss(5)»`, so it is not possible to project the field `ss(5)` from an expression\n  s18\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 37(1)",
+   "from_uri": "ukpga/1996/58/section/37/1",
+   "phrase": "sections 5(6) or (7), 18(2) or (5) or 19(2)",
+   "snippet": "  SNH shall not grant an authorisation under any of sections 5(6) or (7), 18(2) or (5) or 19(2) of this Act (in subsections (2) to (5) below referred to as an “autho",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(5)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 18 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(5)`: The environment does not contain `UKLaw.Provision.«ss(5)»`, so it is not possible to project the field `ss(5)` from an expression\n  s18\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 37(3)",
+   "from_uri": "ukpga/1996/58/section/37/3",
+   "phrase": "section 18(2) or (5) or 19(2)",
+   "snippet": "No authorisation shall be granted under section 18(2) or (5) or 19(2) of this Act unless a relevant code of practice has been published und",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_58.s17.«ss(4)»` has been deprecated: s. 17(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/58/section/17/4)",
+   "hint": "s. 17(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/58/section/17/4",
+   "context": "stale",
+   "from": "s. 43(2)(a)",
+   "from_uri": "ukpga/1996/58/section/43/2/a",
+   "phrase": "subsections (3) and (4) of section 17",
+   "snippet": "subsections (3) and (4) of section 17;",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

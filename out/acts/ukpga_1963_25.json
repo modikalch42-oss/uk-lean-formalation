@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1963/25",
+ "title": "Finance Act 1963",
+ "valid": "2008-07-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 129,
+  "refs": 6,
+  "skipped_provisions": 19,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

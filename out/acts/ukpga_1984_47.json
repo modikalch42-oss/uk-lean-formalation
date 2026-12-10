@@ -1,0 +1,127 @@
+{
+ "act": "ukpga/1984/47",
+ "title": "Repatriation of Prisoners Act 1984",
+ "valid": "2026-07-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 549,
+  "refs": 269,
+  "skipped_provisions": 45,
+  "relative_refs": 153,
+  "adjusted_levels": 0,
+  "live_provisions": 525
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1984/47/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1984_47.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_47.sch.p2.«sp(2)»` has been deprecated: Sch. para. 2(2) — repealed (https://www.legislation.gov.uk/ukpga/1984/47/schedule/paragraph/2/2)",
+   "hint": "Sch. para. 2(2): repealed",
+   "target_uri": "ukpga/1984/47/schedule/paragraph/2/2",
+   "context": "historic",
+   "from": "Sch. para. 2(1)",
+   "from_uri": "ukpga/1984/47/schedule/paragraph/2/1n1",
+   "phrase": "sub-paragraph (2)",
+   "snippet": "ar proportion or part of the sentence, the sentence shall, subject to sub-paragraph (2) below, be deemed to begin with the day on which the relevant provisio",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_47.sch.p2.«sp(1)»` has been deprecated: Sch. para. 2(1) — repealed (https://www.legislation.gov.uk/ukpga/1984/47/schedule/paragraph/2/1)",
+   "hint": "Sch. para. 2(1): repealed",
+   "target_uri": "ukpga/1984/47/schedule/paragraph/2/1",
+   "context": "stale",
+   "from": "Sch. para. 2(3)",
+   "from_uri": "ukpga/1984/47/schedule/paragraph/2/3n1",
+   "phrase": "sub-paragraph (1)",
+   "snippet": "ng-term prisoner for the purposes of any of the sections mentioned in sub-paragraph (1) above shall be determined by reference to the length of the sentence ",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_47.sch.p2.«sp(3A)»` has been deprecated: Sch. para. 2(3A) — repealed (https://www.legislation.gov.uk/ukpga/1984/47/schedule/paragraph/2/3A)",
+   "hint": "Sch. para. 2(3A): repealed",
+   "target_uri": "ukpga/1984/47/schedule/paragraph/2/3A",
+   "context": "commencement",
+   "from": "Sch. para. 2(3D)",
+   "from_uri": "ukpga/1984/47/schedule/paragraph/2/3D",
+   "phrase": "sub-paragraph (3A)",
+   "snippet": "cottish Ministers may amend a warrant (whether issued before or after sub-paragraph (3A) comes into force and whether or not the transfer it authorises has ta",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(3A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_47.sch.p2.«sp(3)»` has been deprecated: Sch. para. 2(3) — repealed (https://www.legislation.gov.uk/ukpga/1984/47/schedule/paragraph/2/3)",
+   "hint": "Sch. para. 2(3): repealed",
+   "target_uri": "ukpga/1984/47/schedule/paragraph/2/3",
+   "context": "stale",
+   "from": "Sch. para. 2(5)",
+   "from_uri": "ukpga/1984/47/schedule/paragraph/2/5",
+   "phrase": "sub-paragraph (3)",
+   "snippet": "In this paragraph, “sentence”, except in sub-paragraph (3) above, means the provision included in the warrant which is equivalen",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_47.sch.p2.«sp(3)»` has been deprecated: Sch. para. 2(3) — repealed (https://www.legislation.gov.uk/ukpga/1984/47/schedule/paragraph/2/3)",
+   "hint": "Sch. para. 2(3): repealed",
+   "target_uri": "ukpga/1984/47/schedule/paragraph/2/3",
+   "context": "stale",
+   "from": "Sch. para. 12(2)",
+   "from_uri": "ukpga/1984/47/schedule/paragraph/12/2",
+   "phrase": "paragraph 2(3)",
+   "snippet": ") does not apply to the words “a short-term or long-term prisoner” in paragraph 2(3) (as it applies in Scotland to repatriated prisoners any of whose sent",
+   "title": "",
+   "from_status": "live",
+   "target": "p2.sp(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2(3A)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 2(4)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

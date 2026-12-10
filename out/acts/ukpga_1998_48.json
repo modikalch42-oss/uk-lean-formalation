@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1998/48",
+ "title": "Registration of Political Parties Act 1998",
+ "valid": "2001-02-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 189,
+  "refs": 2,
+  "skipped_provisions": 14,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1998/48/section/15/3",
+   "phrase": "subsection (4)",
+   "snippet": "After subsection (4) add—.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

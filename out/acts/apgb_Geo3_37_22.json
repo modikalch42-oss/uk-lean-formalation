@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/22",
+ "title": "An Act to explain and amend an Act made in this present Session of Parliament, intituled, An Act for providing an Augmentation to the Militia, to be trained and exercised in the manner therein directed, and for enabling His Majesty to cause the same to be embodied, in case of Necessity, for the Defence of these Kingdoms.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

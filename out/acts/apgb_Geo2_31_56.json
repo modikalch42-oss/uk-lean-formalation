@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/56",
+ "title": "An Act for enlarging the Powers granted by an Act passed in the eighteenth Year of the Reign of His present Majesty, intituled, An Act for rendering more effectual the several Acts passed for the erecting of Hospitals and Workhouses within the City of Bristol, for the better employing and maintaining of the Poor thereof; and for making the said Act more effectual.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

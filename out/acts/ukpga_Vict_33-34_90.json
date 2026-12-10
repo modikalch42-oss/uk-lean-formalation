@@ -1,0 +1,75 @@
+{
+ "act": "ukpga/Vict/33-34/90",
+ "title": "Foreign Enlistment Act 1870",
+ "valid": "2008-07-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 67,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 7(1)",
+   "from_uri": "ukpga/Vict/33-34/90/section/7/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_33_34_90.s7.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/Vict/33-34/90/section/7/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_33_34_90.s7.«ss(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 7(3)",
+   "from_uri": "ukpga/Vict/33-34/90/section/7/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_33_34_90.s7.«ss(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(1)",
+   "from_uri": "ukpga/Vict/33-34/90/section/8/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_33_34_90.s8.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/Vict/33-34/90/section/8/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_33_34_90.s8.«ss(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

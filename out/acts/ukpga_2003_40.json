@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/40",
+ "title": "Ragwort Control Act 2003",
+ "valid": "2004-02-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

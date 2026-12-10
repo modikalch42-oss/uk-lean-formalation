@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/10",
+ "title": "Leasehold Reform (Amendment) Act 2014",
+ "valid": "2014-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

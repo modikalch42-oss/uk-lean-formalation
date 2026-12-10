@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Edw7/3/37",
+ "title": "Irish Land Act 1903",
+ "valid": "",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 390,
+  "refs": 0,
+  "skipped_provisions": 42,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 390
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 15",
+   "uri": "ukpga/Edw7/3/37/section/15/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Sub-tenancies and subdivided holdings"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 98",
+   "uri": "ukpga/Edw7/3/37/section/98/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Definitions"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

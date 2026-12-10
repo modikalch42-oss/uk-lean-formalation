@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1996/14",
+ "title": "Reserve Forces Act 1996",
+ "valid": "2023-04-01",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 1738,
+  "refs": 638,
+  "skipped_provisions": 193,
+  "relative_refs": 260,
+  "adjusted_levels": 0,
+  "live_provisions": 1649
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/1996/14/section/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Power to maintain the reserve forces."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 26(1)(a)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

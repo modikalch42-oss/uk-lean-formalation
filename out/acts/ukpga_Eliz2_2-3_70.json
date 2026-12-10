@@ -1,0 +1,60 @@
+{
+ "act": "ukpga/Eliz2/2-3/70",
+ "title": "Mines and Quarries Act 1954",
+ "valid": "2015-05-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 430,
+  "refs": 10,
+  "skipped_provisions": 31,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 228
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) or (ii)”, but the provision with that number is s. 22(2)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "s. 22(2)",
+   "from_uri": "ukpga/Eliz2/2-3/70/section/22/2",
+   "phrase": "paragraph (i) or (ii)",
+   "snippet": "om the operation of the foregoing subsection—Provided that nothing in paragraph (i) or (ii) of this subsection shall authorise the employment of any person at an",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) or (ii)”, but the provision with that number is s. 22(2)(ii)",
+   "lean": "Unknown identifier `«p(ii)»`",
+   "confidence": "low",
+   "from": "s. 22(2)",
+   "from_uri": "ukpga/Eliz2/2-3/70/section/22/2",
+   "phrase": "paragraph (i) or (ii)",
+   "snippet": "om the operation of the foregoing subsection—Provided that nothing in paragraph (i) or (ii) of this subsection shall authorise the employment of any person at an",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ii)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_2_3_70.s152.«ss(2)»` has been deprecated: s. 152(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/2-3/70/section/152/2)",
+   "hint": "s. 152(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/2-3/70/section/152/2",
+   "context": "stale",
+   "from": "s. 157(d)",
+   "from_uri": "ukpga/Eliz2/2-3/70/section/157/d",
+   "phrase": "subsection (1)(d) or (2)(d) of section 152",
+   "snippet": "ed by or under such health and safety regulations as are mentioned in subsection (1)(d) or (2)(d) of section 152 of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s152.ss(2).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/2020/28",
+ "title": "Trade (Disclosure of Information) Act 2020",
+ "valid": "2021-06-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_28.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/28/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/28/section/1",
+   "context": "stale",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/2020/28/section/4/1",
+   "phrase": "sections 1 to 3",
+   "snippet": "he Secretary of State, have the same effect as, or similar effect to, sections 1 to 3 (the “corresponding provisions”).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_28.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/28/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/28/section/3",
+   "context": "stale",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/2020/28/section/4/1",
+   "phrase": "sections 1 to 3",
+   "snippet": "he Secretary of State, have the same effect as, or similar effect to, sections 1 to 3 (the “corresponding provisions”).",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_28.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/28/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/28/section/1",
+   "context": "commencement",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/2020/28/section/4/2",
+   "phrase": "sections 1 to 3",
+   "snippet": "of State must by regulations made by statutory instrument provide for sections 1 to 3 to expire at the time that the corresponding provisions come into for",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_28.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/28/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/28/section/3",
+   "context": "commencement",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/2020/28/section/4/2",
+   "phrase": "sections 1 to 3",
+   "snippet": "of State must by regulations made by statutory instrument provide for sections 1 to 3 to expire at the time that the corresponding provisions come into for",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/35",
+ "title": "Criminal Appeal Act 1995",
+ "valid": "2022-12-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 530,
+  "refs": 130,
+  "skipped_provisions": 100,
+  "relative_refs": 52,
+  "adjusted_levels": 0,
+  "live_provisions": 521
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

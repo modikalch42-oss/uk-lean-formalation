@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1992/31",
+ "title": "Firearms (Amendment) Act 1992",
+ "valid": "1997-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_31.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/31/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/31/section/1",
+   "context": "stale",
+   "from": "s. 2(1)",
+   "from_uri": "ukpga/1992/31/section/2/1",
+   "phrase": "Section 1",
+   "snippet": "Section 1 above does not extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

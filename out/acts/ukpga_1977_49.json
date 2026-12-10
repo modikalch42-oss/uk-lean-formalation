@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/49",
+ "title": "National Health Service Act 1977",
+ "valid": "2013-05-09",
+ "unapplied_effects": 46,
+ "stats": {
+  "provisions": 718,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

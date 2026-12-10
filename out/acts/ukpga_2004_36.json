@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/36",
+ "title": "Civil Contingencies Act 2004",
+ "valid": "2024-10-01",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 807,
+  "refs": 413,
+  "skipped_provisions": 75,
+  "relative_refs": 153,
+  "adjusted_levels": 0,
+  "live_provisions": 796
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

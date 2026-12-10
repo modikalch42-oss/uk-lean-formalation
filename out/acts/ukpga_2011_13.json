@@ -1,0 +1,140 @@
+{
+ "act": "ukpga/2011/13",
+ "title": "Police Reform and Social Responsibility Act 2011",
+ "valid": "2026-09-21",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 5129,
+  "refs": 743,
+  "skipped_provisions": 2373,
+  "relative_refs": 308,
+  "adjusted_levels": 0,
+  "live_provisions": 5054
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4A`",
+   "confidence": "high",
+   "from": "s. 5(5A)(a)",
+   "from_uri": "ukpga/2011/13/section/5/5A/a",
+   "phrase": "section 4A",
+   "snippet": " to the area of a fire and rescue authority created by an order under section 4A, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s4A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s55A`",
+   "confidence": "high",
+   "from": "s. 129(6)(a)",
+   "from_uri": "ukpga/2011/13/section/129/6/a",
+   "phrase": "section 55A",
+   "snippet": "section 55A (suspension of premises licence for failure to pay annual fee);",
+   "title": "",
+   "from_status": "live",
+   "target": "s55A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s92A`",
+   "confidence": "high",
+   "from": "s. 129(6)(b)",
+   "from_uri": "ukpga/2011/13/section/129/6/b",
+   "phrase": "section 92A",
+   "snippet": "section 92A (suspension of club premises certificate for failure to pay annual fe",
+   "title": "",
+   "from_status": "live",
+   "target": "s92A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_13.sch4.p4.«sp(3)»` has been deprecated: Sch. 4 para. 4(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/13/schedule/4/paragraph/4/3)",
+   "hint": "Sch. 4 para. 4(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/13/schedule/4/paragraph/4/3",
+   "context": "stale",
+   "from": "Sch. 4 para. 4(4)",
+   "from_uri": "ukpga/2011/13/schedule/4/paragraph/4/4",
+   "phrase": "Sub-paragraph (3)",
+   "snippet": "Sub-paragraph (3) does not require the Commissioner of Police of the Metropolis to obta",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 10A para. 5 exists but has no (1)",
+   "lean": "Invalid field `sp(1)`: The environment does not contain `UKLaw.Provision.«sp(1)»`, so it is not possible to project the field `sp(1)` from an expression\n  p5\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 10A para. 61(f)",
+   "from_uri": "ukpga/2011/13/schedule/10A/paragraph/61/f",
+   "phrase": "paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7",
+   "snippet": "Schedule 1, paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7 (police and crime commissioners);",
+   "title": "",
+   "from_status": "live",
+   "target": "p5.sp(1)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 10A para. 6 exists but has no (1)",
+   "lean": "Invalid field `sp(1)`: The environment does not contain `UKLaw.Provision.«sp(1)»`, so it is not possible to project the field `sp(1)` from an expression\n  p6\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 10A para. 61(f)",
+   "from_uri": "ukpga/2011/13/schedule/10A/paragraph/61/f",
+   "phrase": "paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7",
+   "snippet": "Schedule 1, paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7 (police and crime commissioners);",
+   "title": "",
+   "from_status": "live",
+   "target": "p6.sp(1)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 10A para. 6 exists but has no (2)",
+   "lean": "Invalid field `sp(2)`: The environment does not contain `UKLaw.Provision.«sp(2)»`, so it is not possible to project the field `sp(2)` from an expression\n  p6\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 10A para. 61(f)",
+   "from_uri": "ukpga/2011/13/schedule/10A/paragraph/61/f",
+   "phrase": "paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7",
+   "snippet": "Schedule 1, paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7 (police and crime commissioners);",
+   "title": "",
+   "from_status": "live",
+   "target": "p6.sp(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 10A para. 6 exists but has no (4)",
+   "lean": "Invalid field `sp(4)`: The environment does not contain `UKLaw.Provision.«sp(4)»`, so it is not possible to project the field `sp(4)` from an expression\n  p6\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 10A para. 61(f)",
+   "from_uri": "ukpga/2011/13/schedule/10A/paragraph/61/f",
+   "phrase": "paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7",
+   "snippet": "Schedule 1, paragraphs 2, 3, 5(1), 6(1), (2), and (4), and 7 (police and crime commissioners);",
+   "title": "",
+   "from_status": "live",
+   "target": "p6.sp(4)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 42",
+   "uri": "ukpga/2011/13/section/42",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Appointment of Commissioner of Police of the Metropolis"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 43",
+   "uri": "ukpga/2011/13/section/43",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Deputy Commissioner of Police of the Metropolis"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

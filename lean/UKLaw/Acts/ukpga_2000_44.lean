@@ -1,0 +1,135 @@
+import UKLaw.Core
+/-!
+# Sexual Offences (Amendment) Act 2000
+Generated from https://www.legislation.gov.uk/ukpga/2000/44/data.xml (revised text as at 2010-12-01; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_2000_44
+
+def «s1» : Provision := live "ukpga/2000/44/section/1"
+@[deprecated "s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/1/1)" (since := "revised text 2010-12-01")]
+def «s1».«ss(1)» : Provision := repealed "ukpga/2000/44/section/1/1"
+@[deprecated "s. 1(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/1/2)" (since := "revised text 2010-12-01")]
+def «s1».«ss(2)» : Provision := repealed "ukpga/2000/44/section/1/2"
+def «s1».«ss(3)» : Provision := live "ukpga/2000/44/section/1/3"
+def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/2000/44/section/1/3/a"
+def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/2000/44/section/1/3/b"
+@[deprecated "s. 1(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/1/4)" (since := "revised text 2010-12-01")]
+def «s1».«ss(4)» : Provision := repealed "ukpga/2000/44/section/1/4"
+def «s1».«ss(5)» : Provision := live "ukpga/2000/44/section/1/5"
+def «s2» : Provision := live "ukpga/2000/44/section/2"
+@[deprecated "s. 2(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/2/1)" (since := "revised text 2010-12-01")]
+def «s2».«ss(1)» : Provision := repealed "ukpga/2000/44/section/2/1"
+@[deprecated "s. 2(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/2/2)" (since := "revised text 2010-12-01")]
+def «s2».«ss(2)» : Provision := repealed "ukpga/2000/44/section/2/2"
+@[deprecated "s. 2(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/2/3)" (since := "revised text 2010-12-01")]
+def «s2».«ss(3)» : Provision := repealed "ukpga/2000/44/section/2/3"
+def «s2».«ss(4)» : Provision := live "ukpga/2000/44/section/2/4"
+@[deprecated "s. 2(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/2/5)" (since := "revised text 2010-12-01")]
+def «s2».«ss(5)» : Provision := repealed "ukpga/2000/44/section/2/5"
+def «s3» : Provision := live "ukpga/2000/44/section/3"
+def «s3».«ss(1)» : Provision := live "ukpga/2000/44/section/3/1"
+@[deprecated "s. 3(1)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/1/a)" (since := "revised text 2010-12-01")]
+def «s3».«ss(1)».«p(a)» : Provision := repealed "ukpga/2000/44/section/3/1/a"
+@[deprecated "s. 3(1)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/1/b)" (since := "revised text 2010-12-01")]
+def «s3».«ss(1)».«p(b)» : Provision := repealed "ukpga/2000/44/section/3/1/b"
+def «s3».«ss(2)» : Provision := live "ukpga/2000/44/section/3/2"
+@[deprecated "s. 3(2)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/2/a)" (since := "revised text 2010-12-01")]
+def «s3».«ss(2)».«p(a)» : Provision := repealed "ukpga/2000/44/section/3/2/a"
+@[deprecated "s. 3(2)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/2/b)" (since := "revised text 2010-12-01")]
+def «s3».«ss(2)».«p(b)» : Provision := repealed "ukpga/2000/44/section/3/2/b"
+@[deprecated "s. 3(2)(c) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/2/c)" (since := "revised text 2010-12-01")]
+def «s3».«ss(2)».«p(c)» : Provision := repealed "ukpga/2000/44/section/3/2/c"
+def «s3».«ss(3)» : Provision := live "ukpga/2000/44/section/3/3"
+@[deprecated "s. 3(3)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/3/a)" (since := "revised text 2010-12-01")]
+def «s3».«ss(3)».«p(a)» : Provision := repealed "ukpga/2000/44/section/3/3/a"
+@[deprecated "s. 3(3)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/3/b)" (since := "revised text 2010-12-01")]
+def «s3».«ss(3)».«p(b)» : Provision := repealed "ukpga/2000/44/section/3/3/b"
+def «s3».«ss(4)» : Provision := live "ukpga/2000/44/section/3/4"
+@[deprecated "s. 3(4)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/4/a)" (since := "revised text 2010-12-01")]
+def «s3».«ss(4)».«p(a)» : Provision := repealed "ukpga/2000/44/section/3/4/a"
+@[deprecated "s. 3(4)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/4/b)" (since := "revised text 2010-12-01")]
+def «s3».«ss(4)».«p(b)» : Provision := repealed "ukpga/2000/44/section/3/4/b"
+def «s3».«ss(5)» : Provision := live "ukpga/2000/44/section/3/5"
+@[deprecated "s. 3(5)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/5/a)" (since := "revised text 2010-12-01")]
+def «s3».«ss(5)».«p(a)» : Provision := repealed "ukpga/2000/44/section/3/5/a"
+@[deprecated "s. 3(5)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/3/5/b)" (since := "revised text 2010-12-01")]
+def «s3».«ss(5)».«p(b)» : Provision := repealed "ukpga/2000/44/section/3/5/b"
+def «s4» : Provision := live "ukpga/2000/44/section/4"
+@[deprecated "s. 4(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/1)" (since := "revised text 2010-12-01")]
+def «s4».«ss(1)» : Provision := repealed "ukpga/2000/44/section/4/1"
+@[deprecated "s. 4(2) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/2)" (since := "revised text 2010-12-01")]
+def «s4».«ss(2)» : Provision := repealed "ukpga/2000/44/section/4/2"
+def «s4».«ss(3)» : Provision := live "ukpga/2000/44/section/4/3"
+@[deprecated "s. 4(3)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/3/a)" (since := "revised text 2010-12-01")]
+def «s4».«ss(3)».«p(a)» : Provision := repealed "ukpga/2000/44/section/4/3/a"
+@[deprecated "s. 4(3)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/3/b)" (since := "revised text 2010-12-01")]
+def «s4».«ss(3)».«p(b)» : Provision := repealed "ukpga/2000/44/section/4/3/b"
+@[deprecated "s. 4(3)(c) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/3/c)" (since := "revised text 2010-12-01")]
+def «s4».«ss(3)».«p(c)» : Provision := repealed "ukpga/2000/44/section/4/3/c"
+def «s4».«ss(4)» : Provision := live "ukpga/2000/44/section/4/4"
+@[deprecated "s. 4(4)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/4/a)" (since := "revised text 2010-12-01")]
+def «s4».«ss(4)».«p(a)» : Provision := repealed "ukpga/2000/44/section/4/4/a"
+@[deprecated "s. 4(4)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/4/b)" (since := "revised text 2010-12-01")]
+def «s4».«ss(4)».«p(b)» : Provision := repealed "ukpga/2000/44/section/4/4/b"
+@[deprecated "s. 4(4)(bb) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/4/bb)" (since := "revised text 2010-12-01")]
+def «s4».«ss(4)».«p(bb)» : Provision := repealed "ukpga/2000/44/section/4/4/bb"
+@[deprecated "s. 4(4)(c) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/4/c)" (since := "revised text 2010-12-01")]
+def «s4».«ss(4)».«p(c)» : Provision := repealed "ukpga/2000/44/section/4/4/c"
+@[deprecated "s. 4(4)(d) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/4/d)" (since := "revised text 2010-12-01")]
+def «s4».«ss(4)».«p(d)» : Provision := repealed "ukpga/2000/44/section/4/4/d"
+@[deprecated "s. 4(5) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/5)" (since := "revised text 2010-12-01")]
+def «s4».«ss(5)» : Provision := repealed "ukpga/2000/44/section/4/5"
+@[deprecated "s. 4(6) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/6)" (since := "revised text 2010-12-01")]
+def «s4».«ss(6)» : Provision := repealed "ukpga/2000/44/section/4/6"
+@[deprecated "s. 4(7) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/7)" (since := "revised text 2010-12-01")]
+def «s4».«ss(7)» : Provision := repealed "ukpga/2000/44/section/4/7"
+def «s4».«ss(8)» : Provision := live "ukpga/2000/44/section/4/8"
+@[deprecated "s. 4(8)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/8/a)" (since := "revised text 2010-12-01")]
+def «s4».«ss(8)».«p(a)» : Provision := repealed "ukpga/2000/44/section/4/8/a"
+@[deprecated "s. 4(8)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/44/section/4/8/b)" (since := "revised text 2010-12-01")]
+def «s4».«ss(8)».«p(b)» : Provision := repealed "ukpga/2000/44/section/4/8/b"
+def «s4».«ss(9)» : Provision := live "ukpga/2000/44/section/4/9"
+def «s4».«ss(9)».«li1» : Provision := live ""
+def «s4».«ss(9)».«li1».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li1».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li2» : Provision := live ""
+def «s4».«ss(9)».«li3» : Provision := live ""
+def «s4».«ss(9)».«li3».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li3».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li4» : Provision := live ""
+def «s4».«ss(9)».«li5» : Provision := live ""
+def «s4».«ss(9)».«li5».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li5».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li5».«p(c)» : Provision := live ""
+def «s4».«ss(9)».«li6» : Provision := live ""
+def «s4».«ss(9)».«li7» : Provision := live ""
+def «s4».«ss(9)».«li7».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li7».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li7».«p(c)» : Provision := live ""
+def «s4».«ss(9)».«li8» : Provision := live ""
+def «s4».«ss(9)».«li8».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li8».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li9» : Provision := live ""
+def «s4».«ss(9)».«li9».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li9».«p(b)» : Provision := live ""
+def «s4».«ss(9)».«li9».«p(c)» : Provision := live ""
+def «s4».«ss(9)».«li10» : Provision := live ""
+def «s4».«ss(9)».«li11» : Provision := live ""
+def «s4».«ss(9)».«li11».«p(a)» : Provision := live ""
+def «s4».«ss(9)».«li11».«p(b)» : Provision := live ""
+@[deprecated "s. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/5)" (since := "revised text 2010-12-01")]
+def «s5» : Provision := repealed "ukpga/2000/44/section/5"
+def «s6» : Provision := live "ukpga/2000/44/section/6"
+@[deprecated "s. 6(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/44/section/6/1)" (since := "revised text 2010-12-01")]
+def «s6».«ss(1)» : Provision := repealed "ukpga/2000/44/section/6/1"
+def «s6».«ss(2)» : Provision := live "ukpga/2000/44/section/6/2"
+def «s7» : Provision := live "ukpga/2000/44/section/7"
+def «s7».«ss(1)» : Provision := live "ukpga/2000/44/section/7/1"
+def «s7».«ss(2)» : Provision := live "ukpga/2000/44/section/7/2"
+def «s7».«ss(3)» : Provision := live "ukpga/2000/44/section/7/3"
+def «s7».«ss(4)» : Provision := live "ukpga/2000/44/section/7/4"
+end UKLaw.ukpga_2000_44
+

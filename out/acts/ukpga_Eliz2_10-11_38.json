@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/Eliz2/10-11/38",
+ "title": "Town and Country Planning Act 1962",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2464,
+  "refs": 357,
+  "skipped_provisions": 450,
+  "relative_refs": 150,
+  "adjusted_levels": 0,
+  "live_provisions": 2464
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 17",
+   "uri": "ukpga/Eliz2/10-11/38/section/17/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Determination by local planning authorities of applications for planning permission"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 19",
+   "uri": "ukpga/Eliz2/10-11/38/section/19/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Supplementary provisions as to applications for planning permission"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 191",
+   "uri": "ukpga/Eliz2/10-11/38/section/191/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Recovery from acquiring authorities of sums paid in respect of war-damaged land"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 192",
+   "uri": "ukpga/Eliz2/10-11/38/section/192/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Sums recoverable from acquiring authorities reckonable for purposes of grant"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. FIFTH para. 1",
+   "uri": "ukpga/Eliz2/10-11/38/schedule/FIFTH/paragraph/1/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": ""
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. SEVENTH para. 7",
+   "uri": "ukpga/Eliz2/10-11/38/schedule/SEVENTH/paragraph/7/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Apportionment of Unexpended Balance of Established Development Value"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

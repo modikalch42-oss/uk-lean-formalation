@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/8-9/18",
+ "title": "Land Clauses Consolidation Act 1845",
+ "valid": "2023-12-26",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 137,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

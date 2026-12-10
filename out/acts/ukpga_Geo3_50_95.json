@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/95",
+ "title": "An Act to enable the Corporation for preserving and improving the Port of Dublin, to erect, repair and maintain Light Houses round the Coasts of Ireland, and to raise a Fund for defraying the Charge thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

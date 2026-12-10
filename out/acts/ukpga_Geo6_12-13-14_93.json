@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/93",
+ "title": "National Health Service (Amendment) Act 1949",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 124,
+  "refs": 4,
+  "skipped_provisions": 54,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 98
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

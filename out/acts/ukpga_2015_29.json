@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/29",
+ "title": "Health Service Commissioner for England (Complaint Handling) Act 2015",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

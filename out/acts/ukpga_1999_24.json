@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1999/24",
+ "title": "Pollution Prevention and Control Act 1999",
+ "valid": "2025-11-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 301,
+  "refs": 17,
+  "skipped_provisions": 88,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 295
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 2(1)",
+   "from_uri": "ukpga/1999/24/section/2/1",
+   "phrase": "Part I",
+   "snippet": "Schedule 1; and Part II of that Schedule has effect for supplementing Part I.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

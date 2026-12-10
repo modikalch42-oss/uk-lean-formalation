@@ -1,0 +1,75 @@
+{
+ "act": "ukpga/2007/6",
+ "title": "Justice and Security (Northern Ireland) Act 2007",
+ "valid": "2023-06-16",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 942,
+  "refs": 201,
+  "skipped_provisions": 108,
+  "relative_refs": 74,
+  "adjusted_levels": 0,
+  "live_provisions": 755
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s70`",
+   "confidence": "low",
+   "from": "s. 35(2)(a)",
+   "from_uri": "ukpga/2007/6/section/35/2/a",
+   "phrase": "section 70",
+   "snippet": "he Army Act 1955 (c. 18) or the Air Force Act 1955 (c. 19) other than section 70 (civil offences), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s70"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_6.sch6` has been deprecated: Sch. 6 — repealed (https://www.legislation.gov.uk/ukpga/2007/6/schedule/6)",
+   "hint": "Sch. 6: repealed",
+   "target_uri": "ukpga/2007/6/schedule/6",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/2007/6/section/48/2",
+   "phrase": "Schedule 6",
+   "snippet": "Schedule 6 (which regulates the private security industry in Northern Ireland un",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_6.sch6` has been deprecated: Sch. 6 — repealed (https://www.legislation.gov.uk/ukpga/2007/6/schedule/6)",
+   "hint": "Sch. 6: repealed",
+   "target_uri": "ukpga/2007/6/schedule/6",
+   "context": "stale",
+   "from": "s. 52(1)(d)",
+   "from_uri": "ukpga/2007/6/section/52/1/d",
+   "phrase": "Schedule 6",
+   "snippet": "sections 48 and 49 (and Schedule 6).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_6.sch6` has been deprecated: Sch. 6 — repealed (https://www.legislation.gov.uk/ukpga/2007/6/schedule/6)",
+   "hint": "Sch. 6: repealed",
+   "target_uri": "ukpga/2007/6/schedule/6",
+   "context": "commencement",
+   "from": "s. 53(2)",
+   "from_uri": "ukpga/2007/6/section/53/2",
+   "phrase": "Schedule 6",
+   "snippet": "Sections 48 and 49 (and Schedule 6) come into force in accordance with section 48(6).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,66 @@
+{
+ "act": "ukpga/2013/21",
+ "title": "Partnerships (Prosecution) (Scotland) Act 2013",
+ "valid": "2013-04-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 53,
+  "refs": 18,
+  "skipped_provisions": 12,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(a)",
+   "from_uri": "ukpga/2013/21/section/4/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2013_21.s4.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(b)",
+   "from_uri": "ukpga/2013/21/section/4/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2013_21.s4.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(c)",
+   "from_uri": "ukpga/2013/21/section/4/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2013_21.s4.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4(1) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s4.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 8(4)(a)",
+   "from_uri": "ukpga/2013/21/section/8/4/a",
+   "phrase": "section 1(1)(b) or 4(1)(c)",
+   "snippet": "applies irrespective of when the offence mentioned in section 1(1)(b) or 4(1)(c) is alleged to have been committed,",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1968/46",
+ "title": "Health Services and Public Health Act 1968",
+ "valid": "2022-07-01",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 185,
+  "refs": 10,
+  "skipped_provisions": 25,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 130
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 64(3)(a)(xviii)",
+   "from_uri": "ukpga/1968/46/part/IV/crossheading/provisions-applicable-to-england-and-wales-and-scotland/section/64/3/a/xviiin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_46.s64.«ss(3)».«p(a)».«sp(xviii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 65(3)(b)(xix)",
+   "from_uri": "ukpga/1968/46/part/IV/crossheading/provisions-applicable-to-england-and-wales-and-scotland/section/65/3/b/xixn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_46.s65.«ss(3)».«p(b)».«sp(xix)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

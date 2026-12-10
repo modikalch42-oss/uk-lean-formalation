@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/5",
+ "title": "An Act for explaining and amending an Act made in the Forty third Year of His present Majesty, for consolidating certain of the Provisions contained in any Act or Acts relating to the Duties under the Management of the Commissioners for the Affairs of Taxes, and for amending the same, so far as relates to the Power of acting as Commissioners in certain Districts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

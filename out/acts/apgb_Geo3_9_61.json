@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/61",
+ "title": "An Act for raising Money to discharge Debts contracted for rebuilding the Parish Church and Tower of Saint Nicholas, in the City of Bristol; and to rebuild the Spire, and compleat the said Church; and for other Purposes.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

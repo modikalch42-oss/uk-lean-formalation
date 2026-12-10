@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/7",
+ "title": "Pedicabs (London) Act 2024",
+ "valid": "2024-06-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 111,
+  "refs": 8,
+  "skipped_provisions": 13,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 111
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2004/20",
+ "title": "Energy Act 2004",
+ "valid": "2025-09-18",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 5921,
+  "refs": 1017,
+  "skipped_provisions": 1160,
+  "relative_refs": 547,
+  "adjusted_levels": 0,
+  "live_provisions": 5850
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (5)”, but the provision with that number is Sch. 9 para. 3(5)",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "high",
+   "from": "Sch. 9 para. 3(5)",
+   "from_uri": "ukpga/2004/20/schedule/9/paragraph/3/5",
+   "phrase": "subsection (5)",
+   "snippet": "icensee” has the same meaning as in subsection (4) of section 27 (see subsection (5)).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 30",
+   "from_uri": "ukpga/2004/20/schedule/9/paragraph/30",
+   "phrase": "subsection (5)",
+   "snippet": "icensee” has the same meaning as in subsection (4) of section 27 (see subsection (5)).",
+   "title": "Transfers relating to relevant site licensees",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

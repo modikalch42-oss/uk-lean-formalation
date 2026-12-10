@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2017/32",
+ "title": "Finance (No. 2) Act 2017",
+ "valid": "2026-04-01",
+ "unapplied_effects": 51,
+ "stats": {
+  "provisions": 5186,
+  "refs": 1015,
+  "skipped_provisions": 2317,
+  "relative_refs": 371,
+  "adjusted_levels": 0,
+  "live_provisions": 5145
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 17 para. 38",
+   "uri": "ukpga/2017/32/schedule/17/paragraph/38",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Duties to disclose avoidance schemes etc"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 18 para. 32",
+   "uri": "ukpga/2017/32/schedule/18/paragraph/32",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Supplementary"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1964/28",
+ "title": "Agriculture and Horticulture Act 1964",
+ "valid": "2015-05-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 206,
+  "refs": 29,
+  "skipped_provisions": 5,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 109
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

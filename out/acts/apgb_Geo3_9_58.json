@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/58",
+ "title": "An Act for repairing the Road from the Town of Cirencester, in the County of Gloucester, to the Tenth Mile Stone from Cirencester at or near the East End of the Town of Tetbury, and from the West End of the Church Yard in the said Town of Tetbury to a Gate in the said County near The Monument upon Lansdown.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

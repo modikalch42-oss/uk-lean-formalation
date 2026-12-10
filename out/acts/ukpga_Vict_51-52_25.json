@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/51-52/25",
+ "title": "Railway and Canal Traffic Act 1888",
+ "valid": "2016-05-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2006/18",
+ "title": "Work and Families Act 2006",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 229,
+  "refs": 14,
+  "skipped_provisions": 138,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 208
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_18.sch1.p45` has been deprecated: Sch. 1 para. 45 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/18/schedule/1/paragraph/45)",
+   "hint": "Sch. 1 para. 45: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/18/schedule/1/paragraph/45",
+   "context": "stale",
+   "from": "s. 20(3)(b)",
+   "from_uri": "ukpga/2006/18/section/20/3/b",
+   "phrase": "paragraphs 2, 45, 49, and 55 to 61 of Schedule 1",
+   "snippet": "paragraphs 2, 45, 49, and 55 to 61 of Schedule 1, and section 11 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p45"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_18.sch1.p49` has been deprecated: Sch. 1 para. 49 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/18/schedule/1/paragraph/49)",
+   "hint": "Sch. 1 para. 49: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/18/schedule/1/paragraph/49",
+   "context": "stale",
+   "from": "s. 20(3)(b)",
+   "from_uri": "ukpga/2006/18/section/20/3/b",
+   "phrase": "paragraphs 2, 45, 49, and 55 to 61 of Schedule 1",
+   "snippet": "paragraphs 2, 45, 49, and 55 to 61 of Schedule 1, and section 11 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p49"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

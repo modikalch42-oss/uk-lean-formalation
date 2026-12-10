@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/40",
+ "title": "Lifelong Learning (Higher Education Fee Limits) Act 2023",
+ "valid": "2026-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 45,
+  "refs": 4,
+  "skipped_provisions": 37,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

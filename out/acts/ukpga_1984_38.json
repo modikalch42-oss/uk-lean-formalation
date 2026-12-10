@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1984/38",
+ "title": "Cycle Tracks Act 1984",
+ "valid": "2017-11-30",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 62,
+  "refs": 13,
+  "skipped_provisions": 5,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

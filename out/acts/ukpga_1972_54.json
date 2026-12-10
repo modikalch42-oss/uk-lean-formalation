@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1972/54",
+ "title": "British Library Act 1972",
+ "valid": "2021-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 83,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 79
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

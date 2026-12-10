@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39/95",
+ "title": "An Act to permit Goods, the Produce of any Foreign Colony in America, imported directly from thence in any Ship or Vessel belonging to the Subjects of any Country or Place in Amity with His Majesty, to be entered and landed without Payment of the Duty granted by an Act of the last Session of Parliament for the better Protection of the Trade of this Kingdom.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

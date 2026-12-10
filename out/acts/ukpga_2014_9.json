@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/9",
+ "title": "International Development (Gender Equality) Act 2014",
+ "valid": "2014-05-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

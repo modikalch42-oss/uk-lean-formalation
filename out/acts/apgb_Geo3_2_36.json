@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/36",
+ "title": "An Act for better securing the Payment of the Sums of Money directed by an Act made in the thirty second Year of the Reign of His late Majesty King George the Second, to be applied in Augmentation of the Salaries of the Puisne Judges in the Court of King's Bench, the Judges in the Court of Common Pleas, the Barons of the Coif in the Court of Exchequer at Westminster, and the Justices of Chester, and the Great Sessions for the Counties in Wales for the Time being.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

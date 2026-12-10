@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/7/13",
+ "title": "An Act to alter and amend an Act passed in the Fifty fourth Year of the Reign of His late Majesty King George the Third, for vesting in His Majesty, His Heirs and Successors, for ever, Part of the Ground and Buildings now belonging to the Society of King's Inns, Dublin, for erecting thereon a Repository for Public Records in Ireland.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

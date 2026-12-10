@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/26",
+ "title": "Defamation Act 2013",
+ "valid": "2022-08-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 151,
+  "refs": 17,
+  "skipped_provisions": 28,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

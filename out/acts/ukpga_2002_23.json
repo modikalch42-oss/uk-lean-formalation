@@ -1,0 +1,156 @@
+{
+ "act": "ukpga/2002/23",
+ "title": "Finance Act 2002",
+ "valid": "2026-03-18",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 1978,
+  "refs": 127,
+  "skipped_provisions": 650,
+  "relative_refs": 51,
+  "adjusted_levels": 0,
+  "live_provisions": 1210
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch4.p10.«sp(14)»` has been deprecated: Sch. 4 para. 10(14) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/23/schedule/4/paragraph/10/14)",
+   "hint": "Sch. 4 para. 10(14): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/23/schedule/4/paragraph/10/14",
+   "context": "commencement",
+   "from": "s. 12(6)",
+   "from_uri": "ukpga/2002/23/section/12/6",
+   "phrase": "paragraphs 5, 6(a) and (c), 7 to 9, 10(1), (2), (5) to (11), (13) and (14), 11, 12(1) and (3), 13 and 14 of Schedule 4",
+   "snippet": "Subsection (1), so far as relating to paragraphs 5, 6(a) and (c), 7 to 9, 10(1), (2), (5) to (11), (13) and (14), 11, 12(1) and (3), 13 and 14 of Schedule 4 to this Act, shall be deemed to have come into force on 24th April 20",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p10.sp(14)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch7AC`",
+   "confidence": "high",
+   "from": "s. 44(4)",
+   "from_uri": "ukpga/2002/23/section/44/4",
+   "phrase": "Schedule 7AC",
+   "snippet": "Paragraph 38 of the Schedule 7AC inserted by that Schedule (degrouping: time when deemed sale and reac",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7AC"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch16` has been deprecated: Sch. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/23/schedule/16)",
+   "hint": "Sch. 16: marked as repealed",
+   "target_uri": "ukpga/2002/23/schedule/16",
+   "context": "commencement",
+   "from": "s. 57(3)",
+   "from_uri": "ukpga/2002/23/section/57/3",
+   "phrase": "Schedules 16 and 17",
+   "snippet": "Schedules 16 and 17 shall come into force on such day as the Treasury may by order appoin",
+   "title": "",
+   "from_status": "live",
+   "target": "sch16"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch16` has been deprecated: Sch. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/23/schedule/16)",
+   "hint": "Sch. 16: marked as repealed",
+   "target_uri": "ukpga/2002/23/schedule/16",
+   "context": "stale",
+   "from": "s. 57(4)(a)",
+   "from_uri": "ukpga/2002/23/section/57/4/a",
+   "phrase": "Schedule 16",
+   "snippet": "Schedule 16 shall have effect in relation to—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch16"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch17.p2` has been deprecated: Sch. 17 para. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/23/schedule/17/paragraph/2)",
+   "hint": "Sch. 17 para. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/23/schedule/17/paragraph/2",
+   "context": "historic",
+   "from": "s. 57(4)(b)",
+   "from_uri": "ukpga/2002/23/section/57/4/b",
+   "phrase": "paragraphs 2 to 4 of Schedule 17",
+   "snippet": "paragraphs 2 to 4 of Schedule 17 shall have effect for years of assessment ending on or after the day ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch17.p2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch17.p4` has been deprecated: Sch. 17 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/23/schedule/17/paragraph/4)",
+   "hint": "Sch. 17 para. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/23/schedule/17/paragraph/4",
+   "context": "historic",
+   "from": "s. 57(4)(b)",
+   "from_uri": "ukpga/2002/23/section/57/4/b",
+   "phrase": "paragraphs 2 to 4 of Schedule 17",
+   "snippet": "paragraphs 2 to 4 of Schedule 17 shall have effect for years of assessment ending on or after the day ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch17.p4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.s64` has been deprecated: s. 64 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/23/section/64)",
+   "hint": "s. 64: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/23/section/64",
+   "context": "stale",
+   "from": "s. 65(4)(c)",
+   "from_uri": "ukpga/2002/23/section/65/4/c",
+   "phrase": "section 64",
+   "snippet": "made was so that a subsequent period of account would be one to which section 64 above applies (computation of profits: adjustment on change of basis)",
+   "title": "",
+   "from_status": "live",
+   "target": "s64"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.sch26` has been deprecated: Sch. 26 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/23/schedule/26)",
+   "hint": "Sch. 26: marked as repealed",
+   "target_uri": "ukpga/2002/23/schedule/26",
+   "context": "historic",
+   "from": "s. 83(1)(c)",
+   "from_uri": "ukpga/2002/23/section/83/1/c",
+   "phrase": "Schedules 26 and 27",
+   "snippet": "ions etc in connection with the coming into force of this section and Schedules 26 and 27).",
+   "title": "",
+   "from_status": "live",
+   "target": "sch26"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_23.s103.«ss(1)»` has been deprecated: s. 103(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/23/section/103/1)",
+   "hint": "s. 103(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/23/section/103/1",
+   "context": "stale",
+   "from": "s. 103(6)",
+   "from_uri": "ukpga/2002/23/section/103/6",
+   "phrase": "subsections (1) to (3)",
+   "snippet": "The amendments made by subsections (1) to (3) above have effect for the purposes of provisions of this Act using th",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 26 para. 43",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 26 para. 45H",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

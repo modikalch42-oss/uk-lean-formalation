@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/2024/6",
+ "title": "Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024",
+ "valid": "2024-03-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 212,
+  "refs": 6,
+  "skipped_provisions": 139,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 212
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2024/6/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2024_6.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2024/6/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2024_6.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2024/6/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2024_6.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

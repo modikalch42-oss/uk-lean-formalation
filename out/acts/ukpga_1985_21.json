@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1985/21",
+ "title": "Films Act 1985",
+ "valid": "2024-02-22",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 297,
+  "refs": 67,
+  "skipped_provisions": 29,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 281
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_21.s3.«ss(1)»` has been deprecated: s. 3(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/21/section/3/1)",
+   "hint": "s. 3(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/21/section/3/1",
+   "context": "historic",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1985/21/section/3/2",
+   "phrase": "subsection (1)",
+   "snippet": "nce of an order under the said paragraph 8 (whether made by virtue of subsection (1) or not)—the Secretary of State shall deal with that property, right o",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_21.s7.«ss(5)»` has been deprecated: s. 7(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/21/section/7/5)",
+   "hint": "s. 7(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/21/section/7/5",
+   "context": "stale",
+   "from": "s. 8(2)(c)",
+   "from_uri": "ukpga/1985/21/section/8/2/c",
+   "phrase": "section 7(5) and (6)",
+   "snippet": "section 7(5) and (6).",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(5)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 7 exists but has no (6)",
+   "lean": "Invalid field `ss(6)`: The environment does not contain `UKLaw.Provision.«ss(6)»`, so it is not possible to project the field `ss(6)` from an expression\n  s7\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 8(2)(c)",
+   "from_uri": "ukpga/1985/21/section/8/2/c",
+   "phrase": "section 7(5) and (6)",
+   "snippet": "section 7(5) and (6).",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

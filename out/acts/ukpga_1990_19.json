@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1990/19",
+ "title": "National Health Service and Community Care Act 1990",
+ "valid": "2022-07-01",
+ "unapplied_effects": 22,
+ "stats": {
+  "provisions": 819,
+  "refs": 47,
+  "skipped_provisions": 362,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 517
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_19.s14` has been deprecated: s. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/19/section/14)",
+   "hint": "s. 14: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/19/section/14",
+   "context": "stale",
+   "from": "s. 18(2)",
+   "from_uri": "ukpga/1990/19/section/18/2",
+   "phrase": "section 14",
+   "snippet": "ce which is or forms part of a fund-holding practice recognised under section 14 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s14"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_19.s47.«ss(7)»` has been deprecated: s. 47(7) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/19/section/47/7)",
+   "hint": "s. 47(7): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/19/section/47/7",
+   "context": "stale",
+   "from": "s. 47(4)",
+   "from_uri": "ukpga/1990/19/section/47/4",
+   "phrase": "subsection (7)",
+   "snippet": " or the form it is to take but, subject to any such directions and to subsection (7) below, it shall be carried out in such manner and take such form as t",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_19.s46` has been deprecated: s. 46 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/19/section/46)",
+   "hint": "s. 46: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/19/section/46",
+   "context": "stale",
+   "from": "s. 49(4)(a)",
+   "from_uri": "ukpga/1990/19/section/49/4/a",
+   "phrase": "section 46",
+   "snippet": " authority” and “community care services” have the same meaning as in section 46 above; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s46"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_19.sch3.p5` has been deprecated: Sch. 3 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/19/schedule/3/paragraph/5)",
+   "hint": "Sch. 3 para. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/19/schedule/3/paragraph/5",
+   "context": "stale",
+   "from": "s. 64(1)(c)",
+   "from_uri": "ukpga/1990/19/section/64/1/c",
+   "phrase": "paragraph 5 of Schedule 3",
+   "snippet": "any amount paid as public dividend capital under paragraph 5 of Schedule 3 to this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_19.s62` has been deprecated: s. 62 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/19/section/62)",
+   "hint": "s. 62: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/19/section/62",
+   "context": "stale",
+   "from": "s. 67(5)",
+   "from_uri": "ukpga/1990/19/section/67/5",
+   "phrase": "sections 59,61 and 62",
+   "snippet": "This Act, other than sections 59,61 and 62, does not extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s62"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

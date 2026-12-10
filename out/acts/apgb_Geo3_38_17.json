@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/17",
+ "title": "An Act for allowing, during the Continuance of the present War, a certain Proportion of the Men, raised in pursuance of two Acts of the last Session of Parliament for augmenting the Militia, to enlist into His Majesty's other Forces, and to serve until six Months after the Conclusion of a general Peace.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

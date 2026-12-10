@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/14/32",
+ "title": "Woollen Cloth Act 1662",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. III",
+   "uri": "aep/Cha2/14/32/section/III/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Justices, &c. may make a Common Seal, and ordaiu By-laws, &c."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

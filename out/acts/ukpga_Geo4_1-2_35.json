@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1-2/35",
+ "title": "An Act for applying a certain Sum of Money out of the Consolidated Fund of the United Kingdom of Great Britain and Ireland, for the Purpose of building a Bridge over the River Conway, in the County of Carnarvon, and for imposing additional Rates of Postage on Letters and Packets conveyed over the said Bridge.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

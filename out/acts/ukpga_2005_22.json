@@ -1,0 +1,112 @@
+{
+ "act": "ukpga/2005/22",
+ "title": "Finance (No. 2) Act 2005",
+ "valid": "2025-03-20",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 939,
+  "refs": 84,
+  "skipped_provisions": 460,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 821
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 22(3)",
+   "from_uri": "ukpga/2005/22/section/22/3",
+   "phrase": "Paragraph (b)",
+   "snippet": "Paragraph (b) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s349B.«ss(3)».«p(g)»`",
+   "confidence": "low",
+   "from": "s. 46(2)(a)",
+   "from_uri": "ukpga/2005/22/section/46/2/a",
+   "phrase": "section 349B(3)(g)",
+   "snippet": "section 349B(3)(g) (no deduction of tax from certain payments to UKAEA);",
+   "title": "",
+   "from_status": "live",
+   "target": "s349B.ss(3).p(g)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s349B.«ss(3)».«p(h)»`",
+   "confidence": "low",
+   "from": "s. 46(2)(b)",
+   "from_uri": "ukpga/2005/22/section/46/2/b",
+   "phrase": "section 349B(3)(h)",
+   "snippet": "section 349B(3)(h) (no deduction of tax from certain payments to NRPB);",
+   "title": "",
+   "from_status": "live",
+   "target": "s349B.ss(3).p(h)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s512.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 46(2)(c)",
+   "from_uri": "ukpga/2005/22/section/46/2/c",
+   "phrase": "section 512(1) and (3)",
+   "snippet": "section 512(1) and (3) (certain exemptions from income tax and corporation tax for UKAEA and",
+   "title": "",
+   "from_status": "live",
+   "target": "s512.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s512.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 46(2)(c)",
+   "from_uri": "ukpga/2005/22/section/46/2/c",
+   "phrase": "section 512(1) and (3)",
+   "snippet": "section 512(1) and (3) (certain exemptions from income tax and corporation tax for UKAEA and",
+   "title": "",
+   "from_status": "live",
+   "target": "s512.ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s512.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 46(2)(d)",
+   "from_uri": "ukpga/2005/22/section/46/2/d",
+   "phrase": "section 512(2)",
+   "snippet": "section 512(2) (treatment of certain income of pension schemes run by UKAEA).",
+   "title": "",
+   "from_status": "live",
+   "target": "s512.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2005_22.s54.«ss(1)»` has been deprecated: s. 54(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2005/22/section/54/1)",
+   "hint": "s. 54(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2005/22/section/54/1",
+   "context": "stale",
+   "from": "s. 54(2)",
+   "from_uri": "ukpga/2005/22/section/54/2",
+   "phrase": "Subsection (1)",
+   "snippet": "Subsection (1) shall have effect in relation to the formation of an SE which occurs ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

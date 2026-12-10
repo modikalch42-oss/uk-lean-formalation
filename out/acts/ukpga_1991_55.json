@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1991/55",
+ "title": "Agricultural Holdings (Scotland) Act 1991",
+ "valid": "2021-02-28",
+ "unapplied_effects": 68,
+ "stats": {
+  "provisions": 1711,
+  "refs": 607,
+  "skipped_provisions": 156,
+  "relative_refs": 242,
+  "adjusted_levels": 0,
+  "live_provisions": 1636
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 9 Pt. 4",
+   "from_uri": "ukpga/1991/55/schedule/9/part/IV",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_55.sch9.pt4` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 10 Pt. 4",
+   "from_uri": "ukpga/1991/55/schedule/10/part/IV",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_55.sch10.pt4` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_55.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/55/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/55/section/2",
+   "context": "stale",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1991/55/section/1/2",
+   "phrase": "section 2",
+   "snippet": "In this section and in section 2 of this Act, “agricultural land” means land used for agriculture for ",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_55.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/55/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/55/section/15/3",
+   "context": "commencement",
+   "from": "s. 15(1)",
+   "from_uri": "ukpga/1991/55/section/15/1",
+   "phrase": "subsections (2) and (3)",
+   "snippet": "ch compensation is provided for under Part IV of this Act)—subject to subsections (2) and (3) below, the rent of the holding shall, if the landlord by notice in wr",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_55.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/55/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/55/section/2",
+   "context": "stale",
+   "from": "s. 21(7)(b)",
+   "from_uri": "ukpga/1991/55/section/21/7/b",
+   "phrase": "section 2",
+   "snippet": "for any period less than a year, not being a lease which by virtue of section 2 of this Act takes effect as a lease from year to year.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_55.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/55/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/55/section/2",
+   "context": "historic",
+   "from": "s. 57(1)",
+   "from_uri": "ukpga/1991/55/section/57/1",
+   "phrase": "section 2(1)",
+   "snippet": " so entitled, any lease relating to the land of a kind referred to in section 2(1) of this Act which has not taken effect as a lease of the land from ye",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

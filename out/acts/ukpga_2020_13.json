@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/13",
+ "title": "Supply and Appropriation (Main Estimates) Act 2020",
+ "valid": "2022-03-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 67,
+  "refs": 15,
+  "skipped_provisions": 0,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 67
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

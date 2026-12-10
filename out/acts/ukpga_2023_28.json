@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2023/28",
+ "title": "Retained EU Law (Revocation and Reform) Act 2023",
+ "valid": "2026-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 736,
+  "refs": 162,
+  "skipped_provisions": 337,
+  "relative_refs": 90,
+  "adjusted_levels": 0,
+  "live_provisions": 735
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(2)(a)",
+   "from_uri": "ukpga/2023/28/section/1/2/a",
+   "phrase": "Part 1",
+   "snippet": "Part 1 lists subordinate legislation;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1(2)(b)",
+   "from_uri": "ukpga/2023/28/section/1/2/b",
+   "phrase": "Part 2",
+   "snippet": "Part 2 lists retained direct EU legislation.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

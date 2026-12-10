@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/63",
+ "title": "An Act to authorize the fending and receiving of Letters and Packets, Votes, Proceedings in Parliament, and printed Newspapers by the Post, free from the Duty of Postage, by the Members of the Two Houses of Parliament of the United Kingdom, and by certain publick Officers therein named; and for reducing the Postage on such Votes, proceedings, and Newspapers when sent by any other Persons.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

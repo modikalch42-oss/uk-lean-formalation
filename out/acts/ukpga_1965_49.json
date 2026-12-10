@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1965/49",
+ "title": "Registration of Births, Deaths and Marriages (Scotland) Act 1965",
+ "valid": "2023-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 644,
+  "refs": 162,
+  "skipped_provisions": 28,
+  "relative_refs": 100,
+  "adjusted_levels": 1,
+  "live_provisions": 603
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "high",
+   "from": "s. 20(1B)",
+   "from_uri": "ukpga/1965/49/section/20/1B",
+   "phrase": "paragraph (c) or (d)",
+   "snippet": "A birth may not be re-registered in pursuance of paragraph (c) or (d) of this subsection, in a case where the paternity or parentage of the",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "high",
+   "from": "s. 20(1B)",
+   "from_uri": "ukpga/1965/49/section/20/1B",
+   "phrase": "paragraph (c) or (d)",
+   "snippet": "A birth may not be re-registered in pursuance of paragraph (c) or (d) of this subsection, in a case where the paternity or parentage of the",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

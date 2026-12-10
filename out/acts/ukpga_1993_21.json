@@ -1,0 +1,66 @@
+{
+ "act": "ukpga/1993/21",
+ "title": "Osteopaths Act 1993",
+ "valid": "2025-01-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 893,
+  "refs": 216,
+  "skipped_provisions": 71,
+  "relative_refs": 112,
+  "adjusted_levels": 0,
+  "live_provisions": 834
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1993/21/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1993_21.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1993/21/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1993_21.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1993/21/schedule/part/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1993_21.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 4(11)",
+   "from_uri": "ukpga/1993/21/section/4/11",
+   "phrase": "paragraph (b)",
+   "snippet": "Rules made by virtue of paragraph (b) in the definition of “required undertaking” in subsection (10) may, i",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

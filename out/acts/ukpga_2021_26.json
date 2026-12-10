@@ -1,0 +1,106 @@
+{
+ "act": "ukpga/2021/26",
+ "title": "Finance Act 2021",
+ "valid": "2026-04-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 4931,
+  "refs": 753,
+  "skipped_provisions": 1871,
+  "relative_refs": 330,
+  "adjusted_levels": 0,
+  "live_provisions": 4799
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s236.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/2021/26/section/11/3",
+   "phrase": "section 236(2)",
+   "snippet": "hat ends on or after 1 April 2023 to a super-deduction as a result of section 236(2) in respect of an additional VAT liability that is regarded (as a resu",
+   "title": "",
+   "from_status": "live",
+   "target": "s236.ss(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(a)”, but the provision with that number is Sch. 24 para. 8(1)(a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 24 para. 8(6)",
+   "from_uri": "ukpga/2021/26/schedule/24/paragraph/8/6",
+   "phrase": "paragraph (1)(a)",
+   "snippet": "ach of a person's penalty points for a group of returns expires under paragraph (1)(a), HMRC must notify the person.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 24 para. 25(2)",
+   "from_uri": "ukpga/2021/26/schedule/24/paragraph/25/2",
+   "phrase": "paragraph (a)",
+   "snippet": "The deemed single person referred to in paragraph (a) is to be treated as continuing in existence even if there is a change",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 24 para. 25(3)",
+   "from_uri": "ukpga/2021/26/schedule/24/paragraph/25/3",
+   "phrase": "paragraph (a)",
+   "snippet": "Where the deemed single person referred to in paragraph (a) is assessed to a penalty, every relevant partner is jointly and sever",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 24 para. 26(2)",
+   "from_uri": "ukpga/2021/26/schedule/24/paragraph/26/2",
+   "phrase": "paragraph (a)",
+   "snippet": "The deemed single person referred to in paragraph (a) is to be treated as continuing in existence even if there is a change",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 24 para. 26(3)",
+   "from_uri": "ukpga/2021/26/schedule/24/paragraph/26/3",
+   "phrase": "paragraph (a)",
+   "snippet": "Where the deemed single person referred to in paragraph (a) is assessed to a penalty, every relevant trustee is jointly and sever",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 31 para. 46",
+   "uri": "ukpga/2021/26/schedule/31/paragraph/46",
+   "detail": "4 opening bracket(s) “(” never closed",
+   "title": "Commencement"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

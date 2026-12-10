@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/16",
+ "title": "National Insurance Contributions Act 2008",
+ "valid": "2009-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 105,
+  "refs": 11,
+  "skipped_provisions": 81,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 105
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

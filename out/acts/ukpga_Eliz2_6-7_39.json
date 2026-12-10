@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/Eliz2/6-7/39",
+ "title": "Maintenance Orders Act 1958",
+ "valid": "2014-04-22",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 137,
+  "refs": 11,
+  "skipped_provisions": 10,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 89
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_39.s2.«ss(6ZA)».«p(b)»` has been deprecated: s. 2(6ZA)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/6-7/39/section/2/6ZA/b/england+wales)",
+   "hint": "s. 2(6ZA)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/6-7/39/section/2/6ZA/b/england+wales",
+   "context": "stale",
+   "from": "s. 2(6ZC)",
+   "from_uri": "ukpga/Eliz2/6-7/39/section/2/6ZC/england+wales",
+   "phrase": "subsection (6ZA)(b)",
+   "snippet": "if he makes payments in accordance with the order and any order under subsection (6ZA)(b) of this section of which he has received such notice.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6ZA).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_39.s5.«ss(3)»` has been deprecated: s. 5(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/6-7/39/section/5/3)",
+   "hint": "s. 5(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/6-7/39/section/5/3",
+   "context": "stale",
+   "from": "s. 5(4A)",
+   "from_uri": "ukpga/Eliz2/6-7/39/section/5/4A",
+   "phrase": "subsection (2) or (3)",
+   "snippet": "For the purposes of a notice under subsection (2) or (3) above—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

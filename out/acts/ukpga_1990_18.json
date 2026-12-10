@@ -1,0 +1,66 @@
+{
+ "act": "ukpga/1990/18",
+ "title": "Computer Misuse Act 1990",
+ "valid": "2023-02-07",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 270,
+  "refs": 90,
+  "skipped_provisions": 12,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 245
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5(2)(b)",
+   "from_uri": "ukpga/1990/18/crossheading/jurisdiction/section/5/2/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_18.s5.«ss(2)».«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 10 [list item 1](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_18.s10.li1.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 10 [list item 1](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_18.s10.li1.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 3(3)",
+   "from_uri": "ukpga/1990/18/section/3/3",
+   "phrase": "paragraphs (a)",
+   "snippet": "reckless as to whether the act will do any of the things mentioned in paragraphs (a) to (d)to (c) of subsection (2) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

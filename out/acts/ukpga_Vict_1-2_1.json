@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/1-2/1",
+ "title": "An Act to continue for Six Calendar Months all such Commissions of the Peace as were in force at the Time of the Decease of His late Majesty King William the Fourth, and as have not been superseded, determined, or made void during the Reign of Her present Majesty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/74",
+ "title": "An Act for keeping in repair the Footways in the High Street of the Town of Kensington in the County of Middlesex, and for lighting and watching the said Street, and also certain Courts and Alleys communicating therewith, and for removing and preventing Encroachments, Nuifances, and Annoyances therein.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

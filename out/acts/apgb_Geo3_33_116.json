@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/116",
+ "title": "An Act for embanking and draining certain Salt Marshes and Low Lands within the several Parishes of Spalding, Moulton, Whaplode, Holbech and Gedney, in the County of Lincoln; and for preventing the same Marshes and Lands from being overflowed with the Sea, and for altering an Act passed in the thirty first Year of the Reign of His present Majesty, intituled, An Act for dividing and inclosing the Commons, Marshes, Droves, Waste Lands and Grounds in the Parish of Gedney and Hamlet thereof, called Gedney Fen, in the County of Lincoln.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

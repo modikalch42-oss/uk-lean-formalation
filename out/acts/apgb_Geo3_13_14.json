@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/14",
+ "title": "An Act to encourage the Subjects of Foreign States to lend Money upon the Security of Freehold or Leasehold Estates, in any of His Majesty's Colonies in the West Indies; and to render the Securities granted to such Aliens effectual for recovering Payment of the Money so to be lent, by Sale of such Freehold or Leasehold Estates.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

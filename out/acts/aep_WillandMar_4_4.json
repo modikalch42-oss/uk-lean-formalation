@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/4/4",
+ "title": "Special Bail Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IV",
+   "uri": "aep/WillandMar/4/4/section/IV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons being Bail in an other Man's Name."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

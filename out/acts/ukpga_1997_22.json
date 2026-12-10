@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1997/22",
+ "title": "Architects Act 1997",
+ "valid": "2023-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 489,
+  "refs": 96,
+  "skipped_provisions": 58,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 434
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s5.«ss(1)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 18(2)(b)",
+   "from_uri": "ukpga/1997/22/schedule/1/paragraph/18/2/b",
+   "phrase": "section 4(1A) or (2), 5(1), 6(3), 9(1) or 13(1), (2) or (3)",
+   "snippet": "acting under section 4(1A) or (2), 5(1), 6(3), 9(1) or 13(1), (2) or (3).",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

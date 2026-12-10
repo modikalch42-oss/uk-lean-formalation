@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1977/32",
+ "title": "Torts (Interference with Goods) Act 1977",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 171,
+  "refs": 54,
+  "skipped_provisions": 14,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 171
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 4(6)",
+   "from_uri": "ukpga/1977/32/section/4/6n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1977_32.s4.«ss(6)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/1972/61",
+ "title": "Land Charges Act 1972",
+ "valid": "2016-05-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 208,
+  "refs": 34,
+  "skipped_provisions": 15,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 197
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(4)(i)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/4/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(4)».«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(4)(ii)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/4/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(4)».«p(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(4)(iii)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/4/iiin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(4)».«p(iii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(4)(iv)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/4/ivn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(4)».«p(iv)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(i)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/5/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(5)».«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(ii)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/5/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(5)».«p(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(5)(iii)",
+   "from_uri": "ukpga/1972/61/crossheading/registration-in-register-of-land-charges/section/2/5/iiin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_61.s2.«ss(5)».«p(iii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_61.s7` has been deprecated: s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/61/section/7)",
+   "hint": "s. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/61/section/7",
+   "context": "stale",
+   "from": "s. 8",
+   "from_uri": "ukpga/1972/61/section/8",
+   "phrase": "section 7",
+   "snippet": "A registration under section 5, section 6 or section 7 of this Act shall cease to have effect at the end of the period of fi",
+   "title": "Expiry and renewal of registrations.",
+   "from_status": "live",
+   "target": "s7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

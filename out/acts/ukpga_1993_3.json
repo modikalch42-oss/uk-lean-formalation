@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/3",
+ "title": "Social Security Act 1993",
+ "valid": "2026-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 6,
+  "skipped_provisions": 4,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

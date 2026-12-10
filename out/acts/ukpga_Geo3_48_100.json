@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/100",
+ "title": "An Act for extending the Provisions of an Act made in the Forty-seventh Year of His present Majesty, so far as respects the Payment of Prize Money arising from Captures made by Foreign in Conjunction with British Ships, to Captures made by the Land Forces of Foreign States in Conjunction with British.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

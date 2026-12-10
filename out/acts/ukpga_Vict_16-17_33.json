@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/16-17/33",
+ "title": "London Hackney Carriage Act 1853",
+ "valid": "2008-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

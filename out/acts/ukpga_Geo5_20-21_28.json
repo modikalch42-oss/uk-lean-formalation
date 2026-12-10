@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/20-21/28",
+ "title": "Finance Act 1930",
+ "valid": "2016-09-15",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 94,
+  "refs": 14,
+  "skipped_provisions": 8,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

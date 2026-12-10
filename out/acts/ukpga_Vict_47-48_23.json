@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/47-48/23",
+ "title": "National Debt (Conversion Of Stock) Act 1884",
+ "valid": "2015-03-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 18,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

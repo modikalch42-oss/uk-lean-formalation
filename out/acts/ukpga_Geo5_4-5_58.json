@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/4-5/58",
+ "title": "Criminal Justice Administration Act 1914",
+ "valid": "1996-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 65,
+  "refs": 0,
+  "skipped_provisions": 11,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

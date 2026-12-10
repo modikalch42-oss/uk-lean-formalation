@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/3/31",
+ "title": "Board of Agriculture and Fisheries Act 1903",
+ "valid": "2002-03-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

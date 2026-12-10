@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/54",
+ "title": "Electricity Act 1947",
+ "valid": "2001-11-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

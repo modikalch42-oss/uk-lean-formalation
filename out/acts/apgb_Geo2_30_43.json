@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/43",
+ "title": "An Act for amending, widening and keeping in Repair, the Road from the Town of Hitchin, in the County of Hertford, through the Town of Shefford and Carrington Cotton End, to a Lane opposite a Farm House called Saint Leonard's, leading into the Turnpike Road from Saint Alban's, to the Town of Bedford; and also the Road from the Turning-out of the aforesaid Road into Henlow Field, to Gerford Bridge; and also the Road from the Town of Henlow, over Henlow Bridge, to Arlesey in the County of Bedford.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

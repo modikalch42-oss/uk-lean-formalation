@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/19-20/29",
+ "title": "Government Annuities Act 1929",
+ "valid": "2016-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 213,
+  "refs": 1,
+  "skipped_provisions": 85,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 179
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

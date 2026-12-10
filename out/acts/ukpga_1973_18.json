@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1973/18",
+ "title": "Matrimonial Causes Act 1973",
+ "valid": "2024-08-02",
+ "unapplied_effects": 86,
+ "stats": {
+  "provisions": 910,
+  "refs": 413,
+  "skipped_provisions": 124,
+  "relative_refs": 179,
+  "adjusted_levels": 0,
+  "live_provisions": 865
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_18.s36.«ss(3)»` has been deprecated: s. 36(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/18/section/36/3)",
+   "hint": "s. 36(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/18/section/36/3",
+   "context": "stale",
+   "from": "s. 36(1)",
+   "from_uri": "ukpga/1973/18/section/36/1",
+   "phrase": "subsections (2) and (3)",
+   "snippet": "or the personal representatives of the deceased party may, subject to subsections (2) and (3) below, apply to the  court for an order under section 35 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 31",
+   "uri": "ukpga/1973/18/section/31",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Variation, discharge, etc., of certain orders for financial relief."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/63-64/14",
+ "title": "Colonial Solicitors Act 1900",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 0,
+  "skipped_provisions": 13,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

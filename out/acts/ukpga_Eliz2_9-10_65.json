@@ -1,0 +1,54 @@
+{
+ "act": "ukpga/Eliz2/9-10/65",
+ "title": "Housing Act 1961",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 465,
+  "refs": 31,
+  "skipped_provisions": 263,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 465
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 30(1) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 30(4)",
+   "from_uri": "ukpga/Eliz2/9-10/65/section/30/4/enacted",
+   "phrase": "paragraph (d) of subsection (1)",
+   "snippet": "In the said section four, in paragraph (d) of subsection (1), the words \" in or contiguous to the dwelling \", and subsection (5), ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 30(4)",
+   "from_uri": "ukpga/Eliz2/9-10/65/section/30/4/enacted",
+   "phrase": "subsection (5)",
+   "snippet": "f subsection (1), the words \" in or contiguous to the dwelling \", and subsection (5), shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. FIRST para. 6",
+   "uri": "ukpga/Eliz2/9-10/65/schedule/FIRST/paragraph/6/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Ascertainment of Relevant Year and Gross Value"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

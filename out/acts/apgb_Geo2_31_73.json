@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/73",
+ "title": "An Act for repairing and widening the Roads from Chawton Pond, in the Parish of Chawton in the County of Southampton, through Rumsdean Bottom, Westmean, Warnford, Exton, Bishop's Waltham, and over Sherrill Heath, and through Wickham and Fareham, to the Town of Gosport; and from Exton aforesaid, through Droxford, to the East End of Sherrill Heath in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

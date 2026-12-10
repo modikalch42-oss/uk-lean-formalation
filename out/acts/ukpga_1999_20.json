@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1999/20",
+ "title": "Commonwealth Development Corporation Act 1999",
+ "valid": "2023-07-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 366,
+  "refs": 78,
+  "skipped_provisions": 145,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 361
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 exists but has no Pt. 3",
+   "lean": "Invalid field `pt3`: The environment does not contain `UKLaw.Provision.pt3`, so it is not possible to project the field `pt3` from an expression\n  sch1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 23(2)",
+   "from_uri": "ukpga/1999/20/section/23/2",
+   "phrase": "Part III of Schedule 1",
+   "snippet": "In Part III of Schedule 1 to each of those Acts (other disqualifying offices) there shall be ad",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.pt3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s66`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 3(3)(b)",
+   "from_uri": "ukpga/1999/20/schedule/3/paragraph/3/3/b",
+   "phrase": "section 66",
+   "snippet": "s Acts as resident in the United Kingdom (otherwise than by virtue of section 66).",
+   "title": "",
+   "from_status": "live",
+   "target": "s66"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

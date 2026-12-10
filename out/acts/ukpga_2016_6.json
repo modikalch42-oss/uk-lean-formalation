@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/6",
+ "title": "Education and Adoption Act 2016",
+ "valid": "2026-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 73,
+  "refs": 3,
+  "skipped_provisions": 65,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 71
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

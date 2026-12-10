@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1990/11",
+ "title": "Planning (Consequential Provisions) Act 1990",
+ "valid": "2014-06-30",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 540,
+  "refs": 2,
+  "skipped_provisions": 467,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 497
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/50",
+ "title": "Rivers (Prevention of Pollution) Act 1961",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/43",
+ "title": "Local Government (Scotland) Act 1947",
+ "valid": "2021-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 299,
+  "refs": 16,
+  "skipped_provisions": 37,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 218
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1970/34",
+ "title": "Marriage (Registrar General’s Licence) Act 1970",
+ "valid": "2023-02-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 73,
+  "refs": 8,
+  "skipped_provisions": 9,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)».«p(d)»`",
+   "confidence": "low",
+   "from": "s. 3(d)",
+   "from_uri": "ukpga/1970/34/section/3/d",
+   "phrase": "subsection (1)(d)",
+   "snippet": "titioner shall be sufficient evidence of any or all of the matters in subsection (1)(d) of this section referred to.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(d)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 3 exists but has no (1)(d)",
+   "lean": "Invalid field `ss(1)`: The environment does not contain `UKLaw.Provision.«ss(1)»`, so it is not possible to project the field `ss(1)` from an expression\n  s3\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 16(1)(e)",
+   "from_uri": "ukpga/1970/34/section/16/1/e",
+   "phrase": "section 3(1)(d)",
+   "snippet": "to give a false certificate as provided for in section 3(1)(d) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(1).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

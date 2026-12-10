@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/53-54/59",
+ "title": "Public Health Acts Amendment Act 1890",
+ "valid": "2009-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 86,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 63
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2010/33",
+ "title": "Finance (No. 3) Act 2010",
+ "valid": "2026-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 777,
+  "refs": 46,
+  "skipped_provisions": 524,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 729
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p5.«sp(4)»`",
+   "confidence": "low",
+   "from": "Sch. 8 para. 4(1)(c)",
+   "from_uri": "ukpga/2010/33/schedule/8/paragraph/4/1/c",
+   "phrase": "paragraph 5(4)",
+   "snippet": "-paragraph (2), the thing done or to be done is not or would not be a paragraph 5(4) supply, and",
+   "title": "",
+   "from_status": "live",
+   "target": "p5.sp(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/123",
+ "title": "An Act for imposing a Duty of Excise on the Excess of Spirits made from Corn in England above the Proportion of Nineteen Gallons of Spirits for every One hundred Gallons of Wash; and for further securing the Duties on Wort or Wash made for distilling Spirits in England; and for authorizing the Shipment of Rum for Stores in Casks containing Sixty Gallons.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

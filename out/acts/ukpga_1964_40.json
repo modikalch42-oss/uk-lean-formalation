@@ -1,0 +1,118 @@
+{
+ "act": "ukpga/1964/40",
+ "title": "Harbours Act 1964",
+ "valid": "2026-11-05",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1427,
+  "refs": 368,
+  "skipped_provisions": 167,
+  "relative_refs": 183,
+  "adjusted_levels": 0,
+  "live_provisions": 1375
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 44(7)",
+   "from_uri": "ukpga/1964/40/section/44/7n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1964_40.s44.«ss(7)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 44(8)",
+   "from_uri": "ukpga/1964/40/section/44/8",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1964_40.s44.«ss(8)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 10A(4)(a)",
+   "from_uri": "ukpga/1964/40/schedule/3/paragraph/10A/4/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1964_40.sch3.p10A.«sp(4)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 3 para. 20C(4)",
+   "from_uri": "ukpga/1964/40/schedule/3/paragraph/20C/4n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1964_40.sch3.p20C.«sp(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1964_40.s30.«ss(2)»` has been deprecated: s. 30(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1964/40/section/30/2)",
+   "hint": "s. 30(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1964/40/section/30/2",
+   "context": "stale",
+   "from": "s. 30(4)",
+   "from_uri": "ukpga/1964/40/section/30/4",
+   "phrase": "subsection (2)",
+   "snippet": "ur which is not a fishery harbour or marine work  or, in pursuance of subsection (2) of this section, is for the time being kept by a local lighthouse aut",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) to (iii)”, but the provision with that number is Sch. 3 para. 16(7)(bb)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 16(7)(bb)(iv)",
+   "from_uri": "ukpga/1964/40/schedule/3/paragraph/16/7/bb/iv",
+   "phrase": "paragraphs (i) to (iii)",
+   "snippet": "how the information mentioned in paragraphs (i) to (iii) above and any opinion given under sub-paragraph (5)(b) have been take",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) to (iii)”, but the provision with that number is Sch. 3 para. 16(7)(bb)(iii)",
+   "lean": "Unknown identifier `«p(iii)»`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 16(7)(bb)(iv)",
+   "from_uri": "ukpga/1964/40/schedule/3/paragraph/16/7/bb/iv",
+   "phrase": "paragraphs (i) to (iii)",
+   "snippet": "how the information mentioned in paragraphs (i) to (iii) above and any opinion given under sub-paragraph (5)(b) have been take",
+   "title": "",
+   "from_status": "live",
+   "target": "p(iii)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 31",
+   "uri": "ukpga/1964/40/section/31",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Right of objection to ship, passenger and goods dues."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 44(6)",
+   "detail": "live/S and live/E+W"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

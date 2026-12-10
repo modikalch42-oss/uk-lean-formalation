@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/35",
+ "title": "Protection of Military Remains Act 1986",
+ "valid": "2024-11-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 115,
+  "refs": 22,
+  "skipped_provisions": 2,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

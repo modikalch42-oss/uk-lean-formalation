@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/17-18/22",
+ "title": "An Act to enable the Collector General of Dublin to levy Money to repay a certain Outlay by the Corporation for preserving and improving the Port of Dublin in and about repairing the Quay Wall of the River Liffey, and for future Repairs thereof, and for repairing and rebuilding Bridges over the said River.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

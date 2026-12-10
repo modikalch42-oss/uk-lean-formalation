@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1991/49",
+ "title": "School Teachers’ Pay and Conditions Act 1991",
+ "valid": "2002-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 101,
+  "refs": 15,
+  "skipped_provisions": 33,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 72
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_49.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/49/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/49/section/1",
+   "context": "stale",
+   "from": "s. 5(1) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 1(1)",
+   "snippet": "“the review body” has the meaning given by section 1(1) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_49.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/49/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/49/section/1",
+   "context": "stale",
+   "from": "s. 5(1) [list item 6]",
+   "from_uri": "",
+   "phrase": "section 1(2)",
+   "snippet": "mployment” has (subject to subsection (3) below) the meaning given by section 1(2) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

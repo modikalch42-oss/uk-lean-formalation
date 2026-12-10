@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1979/58",
+ "title": "Isle of Man Act 1979",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 156,
+  "refs": 23,
+  "skipped_provisions": 51,
+  "relative_refs": 23,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "(1) Pt. ",
+   "from_uri": "ukpga/1979/58/schedule/n1/part/chapter",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1979_58.schn1.pt` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

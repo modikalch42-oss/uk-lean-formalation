@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1986/10",
+ "title": "Local Government Act 1986",
+ "valid": "2026-10-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 165,
+  "refs": 20,
+  "skipped_provisions": 20,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 157
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_10.s8` has been deprecated: s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/10/section/8)",
+   "hint": "s. 8: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/10/section/8",
+   "context": "commencement",
+   "from": "s. 12(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 8",
+   "snippet": "Part III, except section 8, comes into force on the day this Act is passed;",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_10.s8` has been deprecated: s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/10/section/8)",
+   "hint": "s. 8: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/10/section/8",
+   "context": "commencement",
+   "from": "s. 12(2) [list item 5]",
+   "from_uri": "",
+   "phrase": "section 8",
+   "snippet": "section 8 comes into force on 1st April 1986;",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/1/41",
+ "title": "An Act for amending and widening the Roads from the Turnpike upon Gatherley Moor, in the County of York, to Staindrop, in the County of Durham; and from the said Turnpike Road, near Smallways, across the River Tees, to Winston, in the said County of Durham; and for building a Bridge over the said River, at or near Winston Ford.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

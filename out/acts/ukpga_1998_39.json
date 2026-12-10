@@ -1,0 +1,105 @@
+{
+ "act": "ukpga/1998/39",
+ "title": "National Minimum Wage Act 1998",
+ "valid": "2026-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 715,
+  "refs": 150,
+  "skipped_provisions": 107,
+  "relative_refs": 75,
+  "adjusted_levels": 0,
+  "live_provisions": 636
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_39.s21` has been deprecated: s. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/39/section/21)",
+   "hint": "s. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/39/section/21",
+   "context": "stale",
+   "from": "s. 38(1)",
+   "from_uri": "ukpga/1998/39/section/38/1",
+   "phrase": "section 21",
+   "snippet": "Apart from section 21 above, the provisions of this Act have effect in relation to employme",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_39.s21` has been deprecated: s. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/39/section/21)",
+   "hint": "s. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/39/section/21",
+   "context": "stale",
+   "from": "s. 39(1)",
+   "from_uri": "ukpga/1998/39/section/39/1",
+   "phrase": "section 21",
+   "snippet": "Apart from section 21 above, the provisions of this Act have effect in relation to employme",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_39.s26.«ss(6)»` has been deprecated: s. 26(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/39/section/26/6)",
+   "hint": "s. 26(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/39/section/26/6",
+   "context": "stale",
+   "from": "s. 51(8)(a)",
+   "from_uri": "ukpga/1998/39/section/51/8/a",
+   "phrase": "section 26(6)",
+   "snippet": "of the Department of Economic Development to make an order under section 26(6) above, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_39.s19` has been deprecated: s. 19 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/39/section/19)",
+   "hint": "s. 19: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/39/section/19",
+   "context": "stale",
+   "from": "s. 55(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 19",
+   "snippet": "“enforcement notice” shall be construed in accordance with section 19 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s19"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_39.s21` has been deprecated: s. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/39/section/21)",
+   "hint": "s. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/39/section/21",
+   "context": "stale",
+   "from": "s. 55(1) [list item 7]",
+   "from_uri": "",
+   "phrase": "section 21",
+   "snippet": "“penalty notice” shall be construed in accordance with section 21 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 45",
+   "uri": "ukpga/1998/39/section/45",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Prisoners."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 51",
+   "uri": "ukpga/1998/39/section/51",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Regulations and orders."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

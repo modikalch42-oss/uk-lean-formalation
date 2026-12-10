@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2008/28",
+ "title": "Counter-Terrorism Act 2008",
+ "valid": "2026-06-29",
+ "unapplied_effects": 36,
+ "stats": {
+  "provisions": 2398,
+  "refs": 425,
+  "skipped_provisions": 347,
+  "relative_refs": 145,
+  "adjusted_levels": 0,
+  "live_provisions": 2340
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_28.sch2` has been deprecated: Sch. 2 — repealed (https://www.legislation.gov.uk/ukpga/2008/28/schedule/2)",
+   "hint": "Sch. 2: repealed",
+   "target_uri": "ukpga/2008/28/schedule/2",
+   "context": "stale",
+   "from": "s. 31(4B)(b)",
+   "from_uri": "ukpga/2008/28/section/31/4B/b",
+   "phrase": "Schedule 2",
+   "snippet": "is specified in Schedule 2.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_28.sch7.p28.«sp(6)»` has been deprecated: Sch. 7 para. 28(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/28/schedule/7/paragraph/28/6)",
+   "hint": "Sch. 7 para. 28(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/28/schedule/7/paragraph/28/6",
+   "context": "stale",
+   "from": "s. 63(8)",
+   "from_uri": "ukpga/2008/28/section/63/8",
+   "phrase": "paragraph 8 or 28(6) of Schedule 7",
+   "snippet": "does not apply to any decision of the Treasury to make an order under paragraph 8 or 28(6) of Schedule 7 to this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.p28.sp(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

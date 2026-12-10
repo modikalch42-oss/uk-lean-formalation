@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/101",
+ "title": "An Act to repeal so much of an Act, passed in the Ninth Year of the Reign of His late Majesty King George the Second, intituled An Act to restrain the Disposition of Lands, whereby the same become unalienable, as restrains Colleges within the Two Universities of Oxford and Cambridge from purchasing or holding Advowsons, except as therein is provided.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

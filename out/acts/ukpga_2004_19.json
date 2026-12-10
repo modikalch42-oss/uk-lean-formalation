@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/2004/19",
+ "title": "Asylum and Immigration (Treatment of Claimants, etc. ) Act 2004",
+ "valid": "2024-04-25",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 881,
+  "refs": 67,
+  "skipped_provisions": 251,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 782
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 14(r)",
+   "from_uri": "ukpga/2004/19/section/14/rn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_19.s14.«p(r)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 14(r)",
+   "from_uri": "ukpga/2004/19/section/14/rn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2004_19.s14.«p(r)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_19.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/19/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/19/section/4",
+   "context": "commencement",
+   "from": "s. 10(7)",
+   "from_uri": "ukpga/2004/19/section/10/7",
+   "phrase": "section 4",
+   "snippet": "by subsection (1) above) may apply to persons receiving support under section 4 when the regulations come into force.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_19.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/19/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/19/section/32",
+   "context": "commencement",
+   "from": "s. 48(1)",
+   "from_uri": "ukpga/2004/19/section/48/1",
+   "phrase": "Sections 2, 32(2) and 35",
+   "snippet": "Sections 2, 32(2) and 35 shall come into force at the end of the period of two months beginnin",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_19.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/19/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/19/section/32",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/2004/19/section/48/2",
+   "phrase": "Section 32(1)",
+   "snippet": "Section 32(1) shall have effect in relation to determinations of the Special Immigr",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_19.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/19/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/19/section/4",
+   "context": "stale",
+   "from": "s. 48(3)(b)",
+   "from_uri": "ukpga/2004/19/section/48/3/b",
+   "phrase": "sections 4 and 5",
+   "snippet": "in the case of sections 4 and 5 in so far as they extend to Scotland, by order of the Scottish Minist",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

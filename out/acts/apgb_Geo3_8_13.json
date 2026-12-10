@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/13",
+ "title": "An Act to explain and amend so much of an Act made in the Tenth Year of the Reign of King William the Third, intituled, An Act for granting an Aid to His Majesty for disbanding the Army, and other necessary Occasions, as relates to the Number of Troops to be kept upon the Irish Establishment.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

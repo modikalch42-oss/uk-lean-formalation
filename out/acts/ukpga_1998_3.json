@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/3",
+ "title": "Greater London Authority (Referendum) Act 1998",
+ "valid": "2014-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 20,
+  "skipped_provisions": 1,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 88
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/52",
+ "title": "Southern Rhodesia Act 1979",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 7,
+  "skipped_provisions": 3,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

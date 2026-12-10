@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/67",
+ "title": "Visiting Forces Act 1952",
+ "valid": "2024-01-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 301,
+  "refs": 21,
+  "skipped_provisions": 45,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 291
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

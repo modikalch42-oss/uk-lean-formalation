@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1995/17",
+ "title": "Health Authorities Act 1995",
+ "valid": "2013-04-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 943,
+  "refs": 18,
+  "skipped_provisions": 579,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 862
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_17.s3.«ss(8)»` has been deprecated: s. 3(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/17/section/3/8)",
+   "hint": "s. 3(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/17/section/3/8",
+   "context": "stale",
+   "from": "s. 3(10)",
+   "from_uri": "ukpga/1995/17/section/3/10",
+   "phrase": "subsection (8)",
+   "snippet": "This section (apart from subsection (8)) shall cease to have effect on 1st April 1996.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_17.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/17/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/17/section/1",
+   "context": "commencement",
+   "from": "s. 8(1)",
+   "from_uri": "ukpga/1995/17/section/8/1",
+   "phrase": "Section 1(1)",
+   "snippet": "Section 1(1), section 2(1) (and Schedule 1) and section 4(1) (and Schedule 2) shal",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_17.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/17/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/17/section/1",
+   "context": "stale",
+   "from": "s. 9(1)",
+   "from_uri": "ukpga/1995/17/section/9/1",
+   "phrase": "Sections 1 and 3",
+   "snippet": "Sections 1 and 3, and paragraphs 1 to 15 of Schedule 2, extend to England and Wales on",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

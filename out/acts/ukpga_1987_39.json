@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/39",
+ "title": "Parliamentary and Health Service Commissioners Act 1987",
+ "valid": "1994-02-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 52,
+  "refs": 0,
+  "skipped_provisions": 20,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 43
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1998/22",
+ "title": "National Lottery Act 1998",
+ "valid": "2013-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 177,
+  "refs": 21,
+  "skipped_provisions": 60,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 128
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_22.s25` has been deprecated: s. 25 — marked as repealed (https://www.legislation.gov.uk/ukpga/1998/22/section/25)",
+   "hint": "s. 25: marked as repealed",
+   "target_uri": "ukpga/1998/22/section/25",
+   "context": "stale",
+   "from": "s. 27(4)(b)",
+   "from_uri": "ukpga/1998/22/section/27/4/b",
+   "phrase": "sections 6 to 12 and 15 to 25",
+   "snippet": "sections 6 to 12 and 15 to 25,",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_22.sch2` has been deprecated: Sch. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1998/22/schedule/2)",
+   "hint": "Sch. 2: marked as repealed",
+   "target_uri": "ukpga/1998/22/schedule/2",
+   "context": "stale",
+   "from": "s. 27(4)(c)",
+   "from_uri": "ukpga/1998/22/section/27/4/c",
+   "phrase": "Schedules 2 to 4",
+   "snippet": "Schedules 2 to 4, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_22.sch4` has been deprecated: Sch. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/1998/22/schedule/4)",
+   "hint": "Sch. 4: marked as repealed",
+   "target_uri": "ukpga/1998/22/schedule/4",
+   "context": "stale",
+   "from": "s. 27(4)(c)",
+   "from_uri": "ukpga/1998/22/section/27/4/c",
+   "phrase": "Schedules 2 to 4",
+   "snippet": "Schedules 2 to 4, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

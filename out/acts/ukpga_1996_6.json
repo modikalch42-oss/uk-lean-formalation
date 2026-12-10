@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/6",
+ "title": "Chemical Weapons Act 1996",
+ "valid": "2014-03-27",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 474,
+  "refs": 159,
+  "skipped_provisions": 9,
+  "relative_refs": 79,
+  "adjusted_levels": 0,
+  "live_provisions": 473
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

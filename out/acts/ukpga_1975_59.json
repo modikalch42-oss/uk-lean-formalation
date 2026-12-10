@@ -1,0 +1,145 @@
+{
+ "act": "ukpga/1975/59",
+ "title": "Criminal Jurisdiction Act 1975",
+ "valid": "2022-10-17",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 234,
+  "refs": 68,
+  "skipped_provisions": 45,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 223
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 3 para. 2(2)",
+   "from_uri": "ukpga/1975/59/schedule/3/paragraph/2/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_59.sch3.p2.«sp(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 3",
+   "lean": "Invalid field `pt3`: The environment does not contain `UKLaw.Provision.pt3`, so it is not possible to project the field `pt3` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(2)(b)",
+   "from_uri": "ukpga/1975/59/section/14/2/b",
+   "phrase": "Parts III and IV of Schedule 6",
+   "snippet": "this section, except so far as subsection (5) below relates to Parts III and IV of Schedule 6, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt3"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 4",
+   "lean": "Invalid field `pt4`: The environment does not contain `UKLaw.Provision.pt4`, so it is not possible to project the field `pt4` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(2)(b)",
+   "from_uri": "ukpga/1975/59/section/14/2/b",
+   "phrase": "Parts III and IV of Schedule 6",
+   "snippet": "this section, except so far as subsection (5) below relates to Parts III and IV of Schedule 6, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt4"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 1",
+   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(2)(c)",
+   "from_uri": "ukpga/1975/59/section/14/2/c",
+   "phrase": "Parts I and II of Schedule 6",
+   "snippet": "Schedule 5 and Parts I and II of Schedule 6,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 2",
+   "lean": "Invalid field `pt2`: The environment does not contain `UKLaw.Provision.pt2`, so it is not possible to project the field `pt2` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(2)(c)",
+   "from_uri": "ukpga/1975/59/section/14/2/c",
+   "phrase": "Parts I and II of Schedule 6",
+   "snippet": "Schedule 5 and Parts I and II of Schedule 6,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_59.s4.«ss(3)»` has been deprecated: s. 4(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/59/section/4/3)",
+   "hint": "s. 4(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/59/section/4/3",
+   "context": "stale",
+   "from": "s. 14(6)(a)",
+   "from_uri": "ukpga/1975/59/section/14/6/a",
+   "phrase": "section 4(1) to (3)",
+   "snippet": "sections 1 to 3, section 4(1) to (3), sections 5 and 6 and sections 8 to 11, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_59.s8` has been deprecated: s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/59/section/8)",
+   "hint": "s. 8: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/59/section/8",
+   "context": "stale",
+   "from": "s. 14(6)(a)",
+   "from_uri": "ukpga/1975/59/section/14/6/a",
+   "phrase": "sections 8 to 11",
+   "snippet": "sections 1 to 3, section 4(1) to (3), sections 5 and 6 and sections 8 to 11, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 2",
+   "lean": "Invalid field `pt2`: The environment does not contain `UKLaw.Provision.pt2`, so it is not possible to project the field `pt2` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(6)(b)",
+   "from_uri": "ukpga/1975/59/section/14/6/b",
+   "phrase": "Parts II and III of Schedule 6",
+   "snippet": "Schedules 1 and 2, paragraphs 2 to 5 of Schedule 3, Schedule 4 and Parts II and III of Schedule 6,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 6 exists but has no Pt. 3",
+   "lean": "Invalid field `pt3`: The environment does not contain `UKLaw.Provision.pt3`, so it is not possible to project the field `pt3` from an expression\n  sch6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(6)(b)",
+   "from_uri": "ukpga/1975/59/section/14/6/b",
+   "phrase": "Parts II and III of Schedule 6",
+   "snippet": "Schedules 1 and 2, paragraphs 2 to 5 of Schedule 3, Schedule 4 and Parts II and III of Schedule 6,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt3"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 4 para. 5",
+   "uri": "ukpga/1975/59/schedule/4/paragraph/5",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Examination in Republic of Ireland to Assist Court in Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

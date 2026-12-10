@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1993/46",
+ "title": "Health Service Commissioners Act 1993",
+ "valid": "2026-09-30",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 463,
+  "refs": 98,
+  "skipped_provisions": 35,
+  "relative_refs": 38,
+  "adjusted_levels": 0,
+  "live_provisions": 420
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 3 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(1C)`: The environment does not contain `UKLaw.Provision.«sp(1C)»`, so it is not possible to project the field `sp(1C)` from an expression\n  s3.«ss(1A)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 12(1A)",
+   "from_uri": "ukpga/1993/46/section/12/1A",
+   "phrase": "section 3(1A) (1C) or (1E)",
+   "snippet": "For the purposes of an investigation pursuant to a complaint under section 3(1A) (1C) or (1E) the Commissioner may require any person who in his opinion is able to",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(1A).sp(1C)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 3 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `sp(1E)`: The environment does not contain `UKLaw.Provision.«sp(1E)»`, so it is not possible to project the field `sp(1E)` from an expression\n  s3.«ss(1A)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 12(1A)",
+   "from_uri": "ukpga/1993/46/section/12/1A",
+   "phrase": "section 3(1A) (1C) or (1E)",
+   "snippet": "For the purposes of an investigation pursuant to a complaint under section 3(1A) (1C) or (1E) the Commissioner may require any person who in his opinion is able to",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(1A).sp(1E)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

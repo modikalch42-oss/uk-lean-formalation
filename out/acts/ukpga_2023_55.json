@@ -1,0 +1,113 @@
+{
+ "act": "ukpga/2023/55",
+ "title": "Levelling-up and Regeneration Act 2023",
+ "valid": "2026-11-26",
+ "unapplied_effects": 76,
+ "stats": {
+  "provisions": 5816,
+  "refs": 996,
+  "skipped_provisions": 2242,
+  "relative_refs": 466,
+  "adjusted_levels": 0,
+  "live_provisions": 5788
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_55.s25.«ss(9)»` has been deprecated: s. 25(9) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/55/section/25/9)",
+   "hint": "s. 25(9): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/55/section/25/9",
+   "context": "stale",
+   "from": "s. 10(7)(b)",
+   "from_uri": "ukpga/2023/55/section/10/7/b",
+   "phrase": "sections 14(4) and 25(9) and (12)",
+   "snippet": "sections 14(4) and 25(9) and (12) (procedure for CCA consents).",
+   "title": "",
+   "from_status": "live",
+   "target": "s25.ss(9)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_55.s52` has been deprecated: s. 52 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/55/section/52)",
+   "hint": "s. 52: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/55/section/52",
+   "context": "historic",
+   "from": "s. 30(10)(b)",
+   "from_uri": "ukpga/2023/55/section/30/10/b",
+   "phrase": "section 52(1)",
+   "snippet": "under regulations made under section 52(1) (general power of competence),",
+   "title": "",
+   "from_status": "live",
+   "target": "s52.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s336`",
+   "confidence": "low",
+   "from": "s. 96(2)(d)",
+   "from_uri": "ukpga/2023/55/section/96/2/d",
+   "phrase": "section 336",
+   "snippet": "in section 336—",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s336"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s341`",
+   "confidence": "low",
+   "from": "s. 96(2)(f)",
+   "from_uri": "ukpga/2023/55/section/96/2/f",
+   "phrase": "section 341",
+   "snippet": "in section 341—",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s341"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 13 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt13\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 254(3)(a)",
+   "from_uri": "ukpga/2023/55/section/254/3/a",
+   "phrase": "Chapter 1",
+   "snippet": "Chapter 1 (including Schedule 13 so far as it relates to Chapter 1 of Part 3) e",
+   "title": "",
+   "from_status": "live",
+   "target": "pt13.ch1"
+  },
+  {
+   "kind": "dangling-historic",
+   "hint": "the text itself says this refers to a repealed or earlier version",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt13\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 254(3)(b)",
+   "from_uri": "ukpga/2023/55/section/254/3/b",
+   "phrase": "Chapters 2 to 6",
+   "snippet": "an amendment or repeal made by Chapters 2 to 6 has the same extent as the provision amended or repealed;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt13.ch2"
+  },
+  {
+   "kind": "dangling-historic",
+   "hint": "the text itself says this refers to a repealed or earlier version",
+   "lean": "Invalid field `ch6`: The environment does not contain `UKLaw.Provision.ch6`, so it is not possible to project the field `ch6` from an expression\n  pt13\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 254(3)(b)",
+   "from_uri": "ukpga/2023/55/section/254/3/b",
+   "phrase": "Chapters 2 to 6",
+   "snippet": "an amendment or repeal made by Chapters 2 to 6 has the same extent as the provision amended or repealed;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt13.ch6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

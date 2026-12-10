@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/40",
+ "title": "An Act to ascertain the Weight of Trusses of Straw, and to punish Deceits in the Sale of Hay and Straw in Trusses in London, and within the Weekly Bills of Mortality, and within the Distance of thirty Miles thereof; and to prevent common Salesmen of Hay and Straw from buying the same on their own Account to sell again; and also to restrain Salesmen, Brokers or Factors in Cattle, from buying on their own Account to sell again, any Live Cattle in London, or within the Weekly Bills of Mortality, or which are driving up thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

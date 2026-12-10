@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/28-29/111",
+ "title": "Navy and Marines (Property Of Deceased) Act 1865",
+ "valid": "2005-12-05",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 32,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

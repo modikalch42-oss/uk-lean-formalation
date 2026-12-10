@@ -1,0 +1,73 @@
+{
+ "act": "ukpga/2014/29",
+ "title": "Wales Act 2014",
+ "valid": "2025-11-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 304,
+  "refs": 56,
+  "skipped_provisions": 177,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 276
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s37.«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 4(3)(a)",
+   "from_uri": "ukpga/2014/29/section/4/3/a",
+   "phrase": "section 37(5)",
+   "snippet": "section 37(5) (power to impose requirements on current or former members of staff o",
+   "title": "",
+   "from_status": "live",
+   "target": "s37.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s52.«ss(7)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 4(3)(b)",
+   "from_uri": "ukpga/2014/29/section/4/3/b",
+   "phrase": "section 52(7)(a) and (8)",
+   "snippet": "section 52(7)(a) and (8) (power to pay pensions in respect of current or former members of sta",
+   "title": "",
+   "from_status": "live",
+   "target": "s52.ss(7).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s52.«ss(8)»`",
+   "confidence": "low",
+   "from": "s. 4(3)(b)",
+   "from_uri": "ukpga/2014/29/section/4/3/b",
+   "phrase": "section 52(7)(a) and (8)",
+   "snippet": "section 52(7)(a) and (8) (power to pay pensions in respect of current or former members of sta",
+   "title": "",
+   "from_status": "live",
+   "target": "s52.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_29.s22` has been deprecated: s. 22 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2014/29/section/22)",
+   "hint": "s. 22: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2014/29/section/22",
+   "context": "stale",
+   "from": "s. 23(9)(c)",
+   "from_uri": "ukpga/2014/29/section/23/9/c",
+   "phrase": "section 22",
+   "snippet": "section 22 (budgetary procedures).",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

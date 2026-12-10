@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/55/186",
+ "title": "An Act for granting an additional Sum of Money for providing a suitable Residence and Estate for the Duke of Wellington and his Heirs, in Consideration of the eminent and signal Services performed by the said Duke to His Majesty and the Public.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

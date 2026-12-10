@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2014/1",
+ "title": "Mesothelioma Act 2014",
+ "valid": "2023-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 300,
+  "refs": 54,
+  "skipped_provisions": 59,
+  "relative_refs": 23,
+  "adjusted_levels": 0,
+  "live_provisions": 300
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 11 [list item 1]",
+   "from_uri": "",
+   "phrase": "Part 1",
+   "snippet": "Part 1 allows benefits and other sums to be recovered from scheme payments,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 11 [list item 2]",
+   "from_uri": "",
+   "phrase": "Part 2",
+   "snippet": "Part 2 allows scheme payments to be recovered from compensation, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 11 [list item 3]",
+   "from_uri": "",
+   "phrase": "Part 3",
+   "snippet": "Part 3 contains related amendments to do with information sharing.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

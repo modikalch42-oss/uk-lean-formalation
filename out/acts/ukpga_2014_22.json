@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/22",
+ "title": "Immigration Act 2014",
+ "valid": "2026-02-04",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 2128,
+  "refs": 335,
+  "skipped_provisions": 652,
+  "relative_refs": 131,
+  "adjusted_levels": 0,
+  "live_provisions": 2112
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

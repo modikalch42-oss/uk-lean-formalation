@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/14",
+ "title": "Consumer Credit Act 2006",
+ "valid": "2015-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 299,
+  "refs": 0,
+  "skipped_provisions": 192,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 223
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

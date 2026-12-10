@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1972/59",
+ "title": "Administration of Justice (Scotland) Act 1972",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 6,
+  "skipped_provisions": 0,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_59.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/59/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/59/section/3",
+   "context": "stale",
+   "from": "s. 5(3)",
+   "from_uri": "ukpga/1972/59/section/5/3",
+   "phrase": "Sections 1 and 3",
+   "snippet": "Sections 1 and 3 of this Act shall come into operation on such day as the Secretary of",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

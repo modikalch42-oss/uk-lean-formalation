@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/40",
+ "title": "An Act for amending and rendering more effectual an Act made in the Twenty seventh Year of the Reign of His late Majesty King George the Second, intituled, An Act for discharging the Corporation of the Governor, Bailiffs and Commonalty of the Company of Conservators of the Great Level of the Fens, commonly called Bedford Level, from a Debt due to the Duke of Bedford and Earl of Lincoln; and for enabling the Proprietors of Lands in the North Level, Part of the said Great Level, to raise Money to discharge the Proportion of the said North Level in the Debts of the said Corporation; and for ascertaining and appropriating the Taxes to be laid on the said North Level; and for the more effectual draining and preserving the said North Level, and divers Lands adjoining thereto, in the Manor of Crowland; so far as the same relates to the several Fen Lands lying in the Second District in the said Act described.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

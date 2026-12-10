@@ -1,0 +1,73 @@
+{
+ "act": "ukpga/2002/9",
+ "title": "Land Registration Act 2002",
+ "valid": "2026-10-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1782,
+  "refs": 361,
+  "skipped_provisions": 248,
+  "relative_refs": 181,
+  "adjusted_levels": 0,
+  "live_provisions": 1759
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_9.s113` has been deprecated: s. 113 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/9/section/113)",
+   "hint": "s. 113: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/9/section/113",
+   "context": "stale",
+   "from": "s. 128(3)(b)",
+   "from_uri": "ukpga/2002/9/section/128/3/b",
+   "phrase": "section 100(3), 102 or 113",
+   "snippet": "an order under section 100(3), 102 or 113,",
+   "title": "",
+   "from_status": "live",
+   "target": "s113"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(f)»`",
+   "confidence": "low",
+   "from": "Sch. 4A para. 3(3)",
+   "from_uri": "ukpga/2002/9/schedule/4A/paragraph/3/3",
+   "phrase": "paragraph (f)",
+   "snippet": "In sub-paragraph (2), in paragraph (f)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(f)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (1)”, but the provision with that number is Sch. 12 para. 14(1)",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "Sch. 12 para. 14(1)(a)",
+   "from_uri": "ukpga/2002/9/schedule/12/paragraph/14/1/a",
+   "phrase": "subsection (1)",
+   "snippet": "in subsection (1), the words “Subject to subsection (3),”, and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (3)”, but the provision with that number is Sch. 12 para. 14(3)",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "high",
+   "from": "Sch. 12 para. 14(1)(b)",
+   "from_uri": "ukpga/2002/9/schedule/12/paragraph/14/1/b",
+   "phrase": "subsection (3)",
+   "snippet": "subsection (3).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

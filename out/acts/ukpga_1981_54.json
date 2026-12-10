@@ -1,0 +1,243 @@
+{
+ "act": "ukpga/1981/54",
+ "title": "Senior Courts Act 1981",
+ "valid": "2026-10-01",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 1654,
+  "refs": 352,
+  "skipped_provisions": 118,
+  "relative_refs": 240,
+  "adjusted_levels": 0,
+  "live_provisions": 1569
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 10(3)(i)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s10.«ss(3)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 10(3)(ii)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s10.«ss(3)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 42(1A)(a)",
+   "from_uri": "ukpga/1981/54/part/II/chapter/n2/crossheading/powers/section/42/1A/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s42.«ss(1A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 42(1A)(b)",
+   "from_uri": "ukpga/1981/54/part/II/chapter/n2/crossheading/powers/section/42/1A/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s42.«ss(1A)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 72(5)(a)",
+   "from_uri": "ukpga/1981/54/part/III/chapter/n2/crossheading/other-provisions/section/72/5/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s72.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 72(5)(b)",
+   "from_uri": "ukpga/1981/54/part/III/chapter/n2/crossheading/other-provisions/section/72/5/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.s72.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3(e)",
+   "from_uri": "ukpga/1981/54/schedule/1/crossheading/family-division/paragraph/3/en2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.sch1.p3.«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3(i)",
+   "from_uri": "ukpga/1981/54/schedule/1/crossheading/family-division/paragraph/3/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_54.sch1.p3.«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s51D`",
+   "confidence": "high",
+   "from": "s. 76(3)",
+   "from_uri": "ukpga/1981/54/section/76/3",
+   "phrase": "section 51D",
+   "snippet": "prosecutor, if dissatisfied with the place of trial as specified in a section 51D notice or as fixed by the Crown Court, may apply to the Crown Court f",
+   "title": "",
+   "from_status": "live",
+   "target": "s51D"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_54.s143` has been deprecated: s. 143 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/54/section/143)",
+   "hint": "s. 143: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/54/section/143",
+   "context": "commencement",
+   "from": "s. 153(3)",
+   "from_uri": "ukpga/1981/54/section/153/3",
+   "phrase": "Sections 72, 143 and 152(2)",
+   "snippet": "Sections 72, 143 and 152(2) and this section shall come into force on the passing of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s143"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_54.s152.«ss(2)»` has been deprecated: s. 152(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/54/section/152/2)",
+   "hint": "s. 152(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/54/section/152/2",
+   "context": "commencement",
+   "from": "s. 153(3)",
+   "from_uri": "ukpga/1981/54/section/153/3",
+   "phrase": "Sections 72, 143 and 152(2)",
+   "snippet": "Sections 72, 143 and 152(2) and this section shall come into force on the passing of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s152.ss(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 54",
+   "uri": "ukpga/1981/54/section/54",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Court of civil division."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and repealed/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and repealed/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 3",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and repealed/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 1",
+   "detail": "repealed/E+W and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 para. 2",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

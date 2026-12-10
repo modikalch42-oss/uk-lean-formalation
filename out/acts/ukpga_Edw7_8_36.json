@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/8/36",
+ "title": "Small Holdings and Allotments Act 1908",
+ "valid": "2006-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 208,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 166
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

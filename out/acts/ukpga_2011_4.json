@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2011/4",
+ "title": "Budget Responsibility and National Audit Act 2011",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 782,
+  "refs": 143,
+  "skipped_provisions": 193,
+  "relative_refs": 42,
+  "adjusted_levels": 0,
+  "live_provisions": 770
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_4.sch6` has been deprecated: Sch. 6 — marked as repealed (https://www.legislation.gov.uk/ukpga/2011/4/schedule/6)",
+   "hint": "Sch. 6: marked as repealed",
+   "target_uri": "ukpga/2011/4/schedule/6",
+   "context": "commencement",
+   "from": "s. 29(2)",
+   "from_uri": "ukpga/2011/4/section/29/2",
+   "phrase": "Schedule 6",
+   "snippet": "Section 27 and Schedule 6 come into force at the end of the period of 2 months beginning with t",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/7",
+ "title": "An Act for indemnifying such Persons as have acted for the Service of the Public, in advising or carrying into Execution the Order of Council of the twenty sixth Day of September last, for laying an Embargo on all Ships laden with Wheat or Wheat Flour; and for preventing Suits in consequence of the said Embargo.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

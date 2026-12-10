@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/25",
+ "title": "Public Service Pensions Act 2013",
+ "valid": "2026-07-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 940,
+  "refs": 265,
+  "skipped_provisions": 195,
+  "relative_refs": 118,
+  "adjusted_levels": 0,
+  "live_provisions": 933
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/56",
+ "title": "Parliamentary Constituencies Act 1986",
+ "valid": "2021-12-08",
+ "unapplied_effects": 34,
+ "stats": {
+  "provisions": 287,
+  "refs": 67,
+  "skipped_provisions": 24,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 266
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/50",
+ "title": "Age of Legal Capacity (Scotland) Act 1991",
+ "valid": "2012-07-17",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 138,
+  "refs": 11,
+  "skipped_provisions": 34,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 118
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

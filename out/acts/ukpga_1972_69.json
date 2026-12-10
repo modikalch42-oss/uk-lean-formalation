@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1972/69",
+ "title": "Horserace Totalisator and Betting Levy Boards Act 1972",
+ "valid": "1997-02-27",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 32,
+  "refs": 2,
+  "skipped_provisions": 7,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1972/69/section/1/2",
+   "phrase": "paragraph (a)",
+   "snippet": "Any approval for the purposes of paragraph (a) . . .of subsection (1) of this section shall be given by order made b",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

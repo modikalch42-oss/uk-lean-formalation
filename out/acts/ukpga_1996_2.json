@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/2",
+ "title": "Hong Kong (Overseas Public Servants) Act 1996",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

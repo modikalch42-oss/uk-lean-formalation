@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/Vict/32-33/115",
+ "title": "Metropolitan Public Carriage Act 1869",
+ "valid": "2016-12-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 102,
+  "refs": 23,
+  "skipped_provisions": 2,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 99
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(1)",
+   "from_uri": "ukpga/Vict/32-33/115/section/9/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_32_33_115.s9.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(4)",
+   "from_uri": "ukpga/Vict/32-33/115/section/9/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_32_33_115.s9.«ss(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 9(2)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 9(3)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

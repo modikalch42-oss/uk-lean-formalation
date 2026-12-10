@@ -1,0 +1,39 @@
+{
+ "act": "ukpga/2011/23",
+ "title": "Terrorism Prevention and Investigation Measures Act 2011",
+ "valid": "2026-06-29",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1411,
+  "refs": 330,
+  "skipped_provisions": 178,
+  "relative_refs": 145,
+  "adjusted_levels": 0,
+  "live_provisions": 1402
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (c) of paragraph 8(2) of Schedule 1”, but the provision with that number is Sch. 1 para. 8(2)(c)",
+   "lean": "Invalid field `sp(c)`: The environment does not contain `UKLaw.Provision.«sp(c)»`, so it is not possible to project the field `sp(c)` from an expression\n  sch1.p8.«sp(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 26(3)(d)(iii)",
+   "from_uri": "ukpga/2011/23/section/26/3/d/iii",
+   "phrase": "sub-paragraph (c) of paragraph 8(2) of Schedule 1",
+   "snippet": "a requirement of the kind referred to in sub-paragraph (c) of paragraph 8(2) of Schedule 1, which may in particular relate to association or communication which",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p8.sp(2).sp(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 20(7)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

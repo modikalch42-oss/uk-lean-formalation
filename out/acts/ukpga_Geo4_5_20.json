@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/20",
+ "title": "An Act to regulate the Conveyance of Packets containing reissuable Country Bank Notes by the Post, and to charge Rates of Postage thereon; to prevent Letters and Packets being sent otherwise than by the Post; to punish Persons embezzling printed Proceedings in Parliament or Newspapers; and to allow the President of the Commissioners of Revenue Enquiry to send and receive Letters and Packets free from the Duty of Postage.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

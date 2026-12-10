@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/6/55",
+ "title": "Public Trustee Act 1906",
+ "valid": "2026-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 110,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 106
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

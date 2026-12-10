@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/113",
+ "title": "An Act to prevent the further Circulation of Dollars and Tokens, issued by the Governor and Company of the Bank of England, for the Convenience of the Public.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

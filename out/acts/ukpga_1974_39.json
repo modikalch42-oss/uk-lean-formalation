@@ -1,0 +1,92 @@
+{
+ "act": "ukpga/1974/39",
+ "title": "Consumer Credit Act 1974",
+ "valid": "2026-09-30",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 2263,
+  "refs": 645,
+  "skipped_provisions": 148,
+  "relative_refs": 326,
+  "adjusted_levels": 1,
+  "live_provisions": 1947
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 86B(12)",
+   "from_uri": "ukpga/1974/39/section/86B/12n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1974_39.s86B.«ss(12)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)(b)”, but the provision with that number is s. 8(3)(b)",
+   "lean": "Unknown identifier `«p(3)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 8(3A)",
+   "from_uri": "ukpga/1974/39/section/8/3A",
+   "phrase": "paragraph (3)(b)",
+   "snippet": "A reference in paragraph (3)(b) to any land or building—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3).p(b)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "“(2)” appears in the text of s. 67 but is not marked up as a separate provision on legislation.gov.uk",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 67",
+   "from_uri": "ukpga/1974/39/section/67",
+   "phrase": "subsection (2)",
+   "snippet": "(1) Subject to subsection (2) a regulated agreement may be cancelled by the debtor or hirer in acco",
+   "title": "Cancellable agreements.",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(ii)»`",
+   "confidence": "low",
+   "from": "s. 69(5)",
+   "from_uri": "ukpga/1974/39/section/69/5",
+   "phrase": "subsection (1)(i) or (ii)",
+   "snippet": "ns may exclude linked transactions of the prescribed description from subsection (1)(i) or (ii).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(ii)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_39.s160A` has been deprecated: s. 160A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/39/section/160A)",
+   "hint": "s. 160A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/39/section/160A",
+   "context": "stale",
+   "from": "s. 189(1) [list item 32]",
+   "from_uri": "",
+   "phrase": "section 160A",
+   "snippet": "“credit intermediary” has the meaning given by section 160A;",
+   "title": "",
+   "from_status": "live",
+   "target": "s160A"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 144",
+   "uri": "ukpga/1974/39/section/144",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Appeal from county court in Northern Ireland."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

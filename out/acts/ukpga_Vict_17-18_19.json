@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/17-18/19",
+ "title": "An Act for facilitating the Payment of Her Majesty's Navy, and the Payment and Distribution of Prize, Bounty, Salvage, and other Monies to and amongst the Officers and Crews of Her Majesty's Ships and Vessels of War; and for the better Regulation of the Accounts relating thereto.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

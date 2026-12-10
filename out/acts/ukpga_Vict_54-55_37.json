@@ -1,0 +1,130 @@
+{
+ "act": "ukpga/Vict/54-55/37",
+ "title": "Fisheries Act 1891",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Sch. para. 1",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/3/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch.sch.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Sch. para. 2",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/3/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch.sch.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/6",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/7",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Vict/54-55/37/schedule/part/8",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Vict_54_55_37.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

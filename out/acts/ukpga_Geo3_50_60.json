@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/60",
+ "title": "An Act for permitting the Exportation to Newfoundland of Foreign Salt, Duty-free, from the Import Warehouses at the Port of Bristol; and for repealing so much of an Act of the last Session as allows Salt, the Produce of any Part of Europe South of Cape Finisterre, to be shipped in any Port of Europe direct to certain Ports in North America.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

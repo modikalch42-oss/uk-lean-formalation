@@ -1,0 +1,130 @@
+import UKLaw.Core
+/-!
+# Finance (1909–10) Act 1910
+Generated from https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/data.xml (revised text as at 1993-11-05; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_Edw7and1Geo5_10_8
+
+@[deprecated "Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/part/I)" (since := "revised text 1993-11-05")]
+def «pt1» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/part/I"
+@[deprecated "s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/132.)" (since := "revised text 1993-11-05")]
+def «s1» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/132."
+@[deprecated "s. 33 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/33)" (since := "revised text 1993-11-05")]
+def «s33» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/33"
+@[deprecated "s. 33(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/33/1)" (since := "revised text 1993-11-05")]
+def «s33».«ss(1)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/33/1"
+@[deprecated "s. 33(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/33/2)" (since := "revised text 1993-11-05")]
+def «s33».«ss(2)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/33/2"
+@[deprecated "s. 34 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/3442.)" (since := "revised text 1993-11-05")]
+def «s34» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/3442."
+def «pt2» : Provision := live "ukpga/Edw7and1Geo5/10/8/part/2"
+@[deprecated "s. 43 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/4345.)" (since := "revised text 1993-11-05")]
+def «s43» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/4345."
+@[deprecated "s. 46 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/46)" (since := "revised text 1993-11-05")]
+def «s46» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/46"
+@[deprecated "s. 47 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/47)" (since := "revised text 1993-11-05")]
+def «s47» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/47"
+@[deprecated "s. 48 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/4852.)" (since := "revised text 1993-11-05")]
+def «s48» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/4852."
+@[deprecated "s. 53 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/53)" (since := "revised text 1993-11-05")]
+def «s53» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/53"
+@[deprecated "s. 54–56 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/5456)" (since := "revised text 1993-11-05")]
+def «s54–56» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/5456"
+@[deprecated "s. 57 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/57)" (since := "revised text 1993-11-05")]
+def «s57» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/57"
+@[deprecated "s. 58 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/58)" (since := "revised text 1993-11-05")]
+def «s58» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/58"
+@[deprecated "s. 59 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/59)" (since := "revised text 1993-11-05")]
+def «s59» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/59"
+@[deprecated "s. 60 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/60)" (since := "revised text 1993-11-05")]
+def «s60» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/60"
+@[deprecated "s. 61 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/61)" (since := "revised text 1993-11-05")]
+def «s61» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/61"
+@[deprecated "s. 62 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/62)" (since := "revised text 1993-11-05")]
+def «s62» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/62"
+@[deprecated "s. 63 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/63)" (since := "revised text 1993-11-05")]
+def «s63» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/63"
+@[deprecated "s. 64 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/64)" (since := "revised text 1993-11-05")]
+def «s64» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/64"
+@[deprecated "s. 65 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/65)" (since := "revised text 1993-11-05")]
+def «s65» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/65"
+@[deprecated "s. 66–72 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/6672)" (since := "revised text 1993-11-05")]
+def «s66–72» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/6672"
+def «pt5» : Provision := live "ukpga/Edw7and1Geo5/10/8/part/V"
+@[deprecated "s. 73 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/73)" (since := "revised text 1993-11-05")]
+def «s73» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/73"
+@[deprecated "s. 74 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/74)" (since := "revised text 1993-11-05")]
+def «s74» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/74"
+@[deprecated "s. 75 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/7576.)" (since := "revised text 1993-11-05")]
+def «s75» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/7576."
+@[deprecated "s. 77-79 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/7779)" (since := "revised text 1993-11-05")]
+def «s77-79» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/7779"
+@[deprecated "Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/part/4)" (since := "revised text 1993-11-05")]
+def «pt4» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/part/4"
+@[deprecated "s. 80 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/80)" (since := "revised text 1993-11-05")]
+def «s80» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/80"
+@[deprecated "s. 81 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/81)" (since := "revised text 1993-11-05")]
+def «s81» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/81"
+@[deprecated "s. 81(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/81/1)" (since := "revised text 1993-11-05")]
+def «s81».«ss(1)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/81/1"
+@[deprecated "s. 81(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/81/23.)" (since := "revised text 1993-11-05")]
+def «s81».«ss(2)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/81/23."
+@[deprecated "s. 82 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/82)" (since := "revised text 1993-11-05")]
+def «s82» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/82"
+@[deprecated "s. 83 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/83)" (since := "revised text 1993-11-05")]
+def «s83» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/83"
+@[deprecated "s. 84 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/8486.)" (since := "revised text 1993-11-05")]
+def «s84» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/8486."
+@[deprecated "s. 87 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/87)" (since := "revised text 1993-11-05")]
+def «s87» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/87"
+@[deprecated "s. 88 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/88)" (since := "revised text 1993-11-05")]
+def «s88» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/88"
+@[deprecated "s. 88(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/88/1)" (since := "revised text 1993-11-05")]
+def «s88».«ss(1)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/88/1"
+@[deprecated "s. 88(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/88/2)" (since := "revised text 1993-11-05")]
+def «s88».«ss(2)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/88/2"
+@[deprecated "s. 88(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/88/3)" (since := "revised text 1993-11-05")]
+def «s88».«ss(3)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/88/3"
+@[deprecated "s. 89 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/89)" (since := "revised text 1993-11-05")]
+def «s89» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/89"
+@[deprecated "s. 90 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/9091.)" (since := "revised text 1993-11-05")]
+def «s90» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/9091."
+def «pt8» : Provision := live "ukpga/Edw7and1Geo5/10/8/part/VIII"
+@[deprecated "s. 92 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/92)" (since := "revised text 1993-11-05")]
+def «s92» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/92"
+@[deprecated "s. 93 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/93)" (since := "revised text 1993-11-05")]
+def «s93» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/93"
+def «s94» : Provision := live "ukpga/Edw7and1Geo5/10/8/section/94"
+@[deprecated "s. 95 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/95)" (since := "revised text 1993-11-05")]
+def «s95» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/95"
+def «s96» : Provision := live "ukpga/Edw7and1Geo5/10/8/section/96"
+def «s96».«ss(1)» : Provision := live "ukpga/Edw7and1Geo5/10/8/section/96/1"
+@[deprecated "s. 96(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/96/3)" (since := "revised text 1993-11-05")]
+def «s96».«ss(3)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/96/3"
+@[deprecated "s. 96(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/96/4)" (since := "revised text 1993-11-05")]
+def «s96».«ss(4)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/96/4"
+def «s96».«ss(5)» : Provision := live "ukpga/Edw7and1Geo5/10/8/section/96/5"
+@[deprecated "s. 96(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/section/96/6)" (since := "revised text 1993-11-05")]
+def «s96».«ss(6)» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/section/96/6"
+def «s96».«ss(7)» : Provision := live "ukpga/Edw7and1Geo5/10/8/section/96/7"
+@[deprecated "Sch. FIRST — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/FIRST)" (since := "revised text 1993-11-05")]
+def «schFIRST» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/FIRST"
+@[deprecated "Sch. SECOND — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/SECOND)" (since := "revised text 1993-11-05")]
+def «schSECOND» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/SECOND"
+@[deprecated "Sch. THIRD — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/THIRD)" (since := "revised text 1993-11-05")]
+def «schTHIRD» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/THIRD"
+@[deprecated "Sch. THIRD Pt. Pt_1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/THIRD/part/Pt.1)" (since := "revised text 1993-11-05")]
+def «schTHIRD».«ptPt_1» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/THIRD/part/Pt.1"
+@[deprecated "Sch. THIRD Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/THIRD/part/2)" (since := "revised text 1993-11-05")]
+def «schTHIRD».«pt2» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/THIRD/part/2"
+@[deprecated "Sch. FOURTH — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/FOURTH)" (since := "revised text 1993-11-05")]
+def «schFOURTH» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/FOURTH"
+@[deprecated "Sch. FIFTH — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/FIFTH)" (since := "revised text 1993-11-05")]
+def «schFIFTH» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/FIFTH"
+@[deprecated "Sch. SIXTH — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/schedule/SIXTH)" (since := "revised text 1993-11-05")]
+def «schSIXTH» : Provision := repealed "ukpga/Edw7and1Geo5/10/8/schedule/SIXTH"
+end UKLaw.ukpga_Edw7and1Geo5_10_8
+

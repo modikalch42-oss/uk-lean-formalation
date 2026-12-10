@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/8-9/35",
+ "title": "Infeftment Act 1845",
+ "valid": "1995-08-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 11,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/97",
+ "title": "An Act for improving the Navigation of the River Hull and Frodingham Beck, from Ake Beck Mouth, to the Clough on the East Corner of Fishholme; and for extending the said Navigation from the said Clough, into or near the Town of Great Driffield, in the East Riding of the County of York.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

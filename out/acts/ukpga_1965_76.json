@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/76",
+ "title": "Southern Rhodesia Act 1965",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 5,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

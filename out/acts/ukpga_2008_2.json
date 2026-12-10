@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/2",
+ "title": "Banking (Special Provisions) Act 2008",
+ "valid": "2023-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 464,
+  "refs": 164,
+  "skipped_provisions": 118,
+  "relative_refs": 71,
+  "adjusted_levels": 0,
+  "live_provisions": 463
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

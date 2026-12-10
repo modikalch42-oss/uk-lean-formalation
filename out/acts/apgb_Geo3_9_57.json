@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/57",
+ "title": "An Act for continuing Two Acts made in the Sixth Year of King George the First, and in the Seventh Year of His late Majesty, for laying a Duty of Two Pennies Scots, or One Sixth Part of a Penny Sterling, upon every Pint of Ale or Beer that shall be vended or sold within the Town of Montrose and Privileges thereof, for supplying the said Town with fresh Water; and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

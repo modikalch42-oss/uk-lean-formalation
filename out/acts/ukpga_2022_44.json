@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2022/44",
+ "title": "Energy Prices Act 2022",
+ "valid": "2026-10-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 884,
+  "refs": 169,
+  "skipped_provisions": 152,
+  "relative_refs": 46,
+  "adjusted_levels": 0,
+  "live_provisions": 884
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 16",
+   "uri": "ukpga/2022/44/section/16",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Temporary requirement for electricity generators to make payments"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

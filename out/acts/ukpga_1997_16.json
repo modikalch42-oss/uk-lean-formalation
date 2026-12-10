@@ -1,0 +1,302 @@
+{
+ "act": "ukpga/1997/16",
+ "title": "Finance Act 1997",
+ "valid": "2026-04-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1561,
+  "refs": 222,
+  "skipped_provisions": 521,
+  "relative_refs": 138,
+  "adjusted_levels": 0,
+  "live_provisions": 1349
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 1",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/1n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 2",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 1",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/1n3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 2",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/2n3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 1",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/1n4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 2",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/2n4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 3",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 3(a)",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/3/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p3.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 3(c)",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/3/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p3.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 1",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/1n5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 2",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/2n5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 3",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/3n3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 4",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VI/paragraph/4n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 1",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 2",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 3",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 4",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 5",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 18 para. 6",
+   "from_uri": "ukpga/1997/16/schedule/18/part/VII/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_16.sch18.p6` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_16.s56.«ss(2)»` has been deprecated: s. 56(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/16/section/56/2)",
+   "hint": "s. 56(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/16/section/56/2",
+   "context": "stale",
+   "from": "s. 56(3)",
+   "from_uri": "ukpga/1997/16/section/56/3",
+   "phrase": "subsection (2)",
+   "snippet": "Subsection (1) above shall apply for the year 1997-98 and, subject to subsection (2) above, for subsequent years of assessment.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 60(4)",
+   "from_uri": "ukpga/1997/16/section/60/4",
+   "phrase": "paragraph (c)",
+   "snippet": "Subsections (2) to (4) and, in subsection (5), paragraph (c) and the word “and” immediately preceding it shall cease to have effec",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s132.«ss(3)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 88(2)",
+   "from_uri": "ukpga/1997/16/section/88/2",
+   "phrase": "paragraph (a) of subsection (3) of section 132",
+   "snippet": "In paragraph (a) of subsection (3) of section 132 (meaning of conversion of securities)—",
+   "title": "",
+   "from_status": "live",
+   "target": "s132.ss(3).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch28B.p13.«sp(6)»`",
+   "confidence": "low",
+   "from": "Sch. 7 para. 5(3)",
+   "from_uri": "ukpga/1997/16/schedule/7/paragraph/5/3",
+   "phrase": "paragraph 13(6) of Schedule 28B",
+   "snippet": "For the purposes of sub-paragraph (2) above, any reference in paragraph 13(6) of Schedule 28B to shares shall be taken as a reference to shares within the meaning ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch28B.p13.sp(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_16.sch15.p9.«sp(2)»` has been deprecated: Sch. 15 para. 9(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/16/schedule/15/paragraph/9/2)",
+   "hint": "Sch. 15 para. 9(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/16/schedule/15/paragraph/9/2",
+   "context": "stale",
+   "from": "Sch. 15 para. 9(1)",
+   "from_uri": "ukpga/1997/16/schedule/15/paragraph/9/1",
+   "phrase": "sub-paragraph (2)",
+   "snippet": "Subject to sub-paragraph (2) below, this Schedule has effect—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 18 para. 3(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

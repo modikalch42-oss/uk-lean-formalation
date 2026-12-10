@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/41",
+ "title": "Fire Services Act 1947",
+ "valid": "2021-01-21",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 104,
+  "refs": 3,
+  "skipped_provisions": 4,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 50
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

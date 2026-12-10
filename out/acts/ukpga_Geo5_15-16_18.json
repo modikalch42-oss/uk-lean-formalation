@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/Geo5/15-16/18",
+ "title": "Settled Land Act 1925",
+ "valid": "2026-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 886,
+  "refs": 20,
+  "skipped_provisions": 132,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 825
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 110(2)(a)",
+   "from_uri": "ukpga/Geo5/15-16/18/part/VII/section/110/2/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_18.s110.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 110(2)(b)",
+   "from_uri": "ukpga/Geo5/15-16/18/part/VII/section/110/2/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_18.s110.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 110(2)(c)",
+   "from_uri": "ukpga/Geo5/15-16/18/part/VII/section/110/2/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_18.s110.«ss(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 110(2)(d)",
+   "from_uri": "ukpga/Geo5/15-16/18/part/VII/section/110/2/dn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_18.s110.«ss(2)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

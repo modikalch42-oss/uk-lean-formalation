@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/51-52/64",
+ "title": "Law of Libel Amendment Act 1888",
+ "valid": "2010-01-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

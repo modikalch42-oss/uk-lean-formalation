@@ -1,0 +1,285 @@
+{
+ "act": "ukpga/1995/50",
+ "title": "Disability Discrimination Act 1995",
+ "valid": "2020-01-27",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 2867,
+  "refs": 60,
+  "skipped_provisions": 10,
+  "relative_refs": 22,
+  "adjusted_levels": 0,
+  "live_provisions": 1195
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 54A(1)",
+   "from_uri": "ukpga/1995/50/section/54A/1",
+   "phrase": "Part II or III",
+   "snippet": "ving practical guidance on how to avoid acts which are unlawful under Part II or III of this Act or Part III of the 2005 Order, or on any other matter rel",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 54A(1)",
+   "from_uri": "ukpga/1995/50/section/54A/1",
+   "phrase": "Part II or III",
+   "snippet": " or on any other matter relating to the operation of any provision of Part II or III of this Act or Part III of the 2005 Order, to—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s21B` has been deprecated: s. 21B — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/21B/england+wales+scotland)",
+   "hint": "s. 21B: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/21B/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 54A(1)(ba)",
+   "from_uri": "ukpga/1995/50/section/54A/1/ba",
+   "phrase": "section 21B",
+   "snippet": "public authorities within the meaning given by section 21B;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s21F` has been deprecated: s. 21F — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/21F)",
+   "hint": "s. 21F: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/21F",
+   "context": "stale",
+   "from": "s. 54A(1)(bb)",
+   "from_uri": "ukpga/1995/50/section/54A/1/bb",
+   "phrase": "section 21F",
+   "snippet": "associations to which section 21F applies;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21F"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 54A(1)(d)",
+   "from_uri": "ukpga/1995/50/section/54A/1/d",
+   "phrase": "Part II or III",
+   "snippet": "other persons to whom the provisions of Part II or III of this Act or Part III of the 2005 Order apply.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 54A(1A)",
+   "from_uri": "ukpga/1995/50/section/54A/1A",
+   "phrase": "Part II or III",
+   "snippet": "with a view to—in any field of activity regulated by any provision of Part II or III of this Act or Part III of the 2005 Order.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s49A` has been deprecated: s. 49A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/49A/england+wales+scotland)",
+   "hint": "s. 49A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/49A/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 54A(1C)",
+   "from_uri": "ukpga/1995/50/section/54A/1C",
+   "phrase": "section 49A",
+   "snippet": "practice giving practical guidance to persons subject to duties under section 49A on how to perform those duties.",
+   "title": "",
+   "from_status": "live",
+   "target": "s49A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s58` has been deprecated: s. 58 — repealed (https://www.legislation.gov.uk/ukpga/1995/50/section/58)",
+   "hint": "s. 58: repealed",
+   "target_uri": "ukpga/1995/50/section/58",
+   "context": "stale",
+   "from": "s. 64B(2)",
+   "from_uri": "ukpga/1995/50/section/64B/2",
+   "phrase": "section 58",
+   "snippet": "For the purposes of section 58 –",
+   "title": "",
+   "from_status": "live",
+   "target": "s58"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 64B(3)(a)",
+   "from_uri": "ukpga/1995/50/section/64B/3/a",
+   "phrase": "Part II or III",
+   "snippet": " chief officer of police in any proceedings brought against him under Part II or III, and any costs incurred by him in any such proceedings so far as not ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/part/III",
+   "context": "stale",
+   "from": "s. 64B(4)(a)",
+   "from_uri": "ukpga/1995/50/section/64B/4/a",
+   "phrase": "Part II or III",
+   "snippet": "any compensation, damages or costs awarded in proceedings under Part II or III against a person under the direction and control of the chief officer",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s17A.«ss(1)»` has been deprecated: s. 17A(1) — repealed (https://www.legislation.gov.uk/ukpga/1995/50/section/17A/1)",
+   "hint": "s. 17A(1): repealed",
+   "target_uri": "ukpga/1995/50/section/17A/1",
+   "context": "stale",
+   "from": "Sch. 3A para. 2(1)(a)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/2/1/a",
+   "phrase": "section 17A(1) or 25(8)",
+   "snippet": "to a contract settling a complaint to which section 17A(1) or 25(8) applies where the contract is made with the assistance of the Agency;",
+   "title": "",
+   "from_status": "live",
+   "target": "s17A.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s25.«ss(8)»` has been deprecated: s. 25(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/25/8)",
+   "hint": "s. 25(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/25/8",
+   "context": "stale",
+   "from": "Sch. 3A para. 2(1)(a)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/2/1/a",
+   "phrase": "section 17A(1) or 25(8)",
+   "snippet": "to a contract settling a complaint to which section 17A(1) or 25(8) applies where the contract is made with the assistance of the Agency;",
+   "title": "",
+   "from_status": "live",
+   "target": "s25.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s17A.«ss(1)»` has been deprecated: s. 17A(1) — repealed (https://www.legislation.gov.uk/ukpga/1995/50/section/17A/1)",
+   "hint": "s. 17A(1): repealed",
+   "target_uri": "ukpga/1995/50/section/17A/1",
+   "context": "stale",
+   "from": "Sch. 3A para. 2(1)(b)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/2/1/b",
+   "phrase": "section 17A(1) or 25(8)",
+   "snippet": "to a contract settling a complaint to which section 17A(1) or 25(8) applies if the conditions regulating compromise contracts under this ",
+   "title": "",
+   "from_status": "live",
+   "target": "s17A.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s25.«ss(8)»` has been deprecated: s. 25(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/25/8)",
+   "hint": "s. 25(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/25/8",
+   "context": "stale",
+   "from": "Sch. 3A para. 2(1)(b)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/2/1/b",
+   "phrase": "section 17A(1) or 25(8)",
+   "snippet": "to a contract settling a complaint to which section 17A(1) or 25(8) applies if the conditions regulating compromise contracts under this ",
+   "title": "",
+   "from_status": "live",
+   "target": "s25.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/13/england+wales+scotland)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/13/england+wales+scotland",
+   "context": "stale",
+   "from": "Sch. 3A para. 4(1)(c)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/4/1/c",
+   "phrase": "section 13",
+   "snippet": "any rule made by a trade organisation (within the meaning of section 13) or a qualifications body (within the meaning of section 14A) for app",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_50.s14A` has been deprecated: s. 14A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/50/section/14A/england+wales+scotland)",
+   "hint": "s. 14A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/50/section/14A/england+wales+scotland",
+   "context": "stale",
+   "from": "Sch. 3A para. 4(1)(c)",
+   "from_uri": "ukpga/1995/50/schedule/3A/paragraph/4/1/c",
+   "phrase": "section 14A",
+   "snippet": "eaning of section 13) or a qualifications body (within the meaning of section 14A) for application to –",
+   "title": "",
+   "from_status": "live",
+   "target": "s14A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 59(2A)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 59(2A)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 59(2A)(b)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 64(2A)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3A Pt. 1",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3A Pt. 2",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3A Pt. 3",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. 47(2)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

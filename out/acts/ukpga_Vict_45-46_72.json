@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/45-46/72",
+ "title": "Revenue, Friendly Societies, and National Debt Act 1882",
+ "valid": "2004-07-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

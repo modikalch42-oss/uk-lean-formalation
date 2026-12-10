@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2025/34",
+ "title": "Planning and Infrastructure Act 2025",
+ "valid": "2026-11-26",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 2130,
+  "refs": 206,
+  "skipped_provisions": 1196,
+  "relative_refs": 74,
+  "adjusted_levels": 0,
+  "live_provisions": 2130
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 88(1) exists but has no (b)(i)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 88(2)(b)",
+   "from_uri": "ukpga/2025/34/section/88/2/b",
+   "phrase": "subsection (1)(b)(i)",
+   "snippet": "ii) or (iii) is met (reading the reference to an authorised person in subsection (1)(b)(i) as a reference to a person authorised by the relevant authority).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b).sp(i)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

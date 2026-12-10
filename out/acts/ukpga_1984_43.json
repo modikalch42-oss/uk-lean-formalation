@@ -1,0 +1,79 @@
+{
+ "act": "ukpga/1984/43",
+ "title": "Finance Act 1984",
+ "valid": "2024-02-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 412,
+  "refs": 37,
+  "skipped_provisions": 98,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 260
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 2",
+   "from_uri": "ukpga/1984/43/part/II",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_43.pt2` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 4",
+   "from_uri": "ukpga/1984/43/part/IV",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_43.pt4` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 6",
+   "from_uri": "ukpga/1984/43/part/VI",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1984_43.pt6` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 73(4)(a)",
+   "from_uri": "ukpga/1984/43/section/73/4/a",
+   "phrase": "paragraph (a) of subsection (3)",
+   "snippet": "paragraph (a) of subsection (3), and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3A)»`",
+   "confidence": "high",
+   "from": "s. 73(4)(b)",
+   "from_uri": "ukpga/1984/43/section/73/4/b",
+   "phrase": "subsection (3A)",
+   "snippet": "subsection (3A),",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3A)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

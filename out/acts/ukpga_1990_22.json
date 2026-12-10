@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1990/22",
+ "title": "Term and Quarter Days (Scotland) Act 1990",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 19,
+  "skipped_provisions": 8,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

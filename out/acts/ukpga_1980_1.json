@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1980/1",
+ "title": "Petroleum Revenue Tax Act 1980",
+ "valid": "2009-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 40,
+  "refs": 16,
+  "skipped_provisions": 17,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s7.«ss(1)»`",
+   "confidence": "low",
+   "from": "Sch. para. 3",
+   "from_uri": "ukpga/1980/1/schedule/paragraph/3",
+   "phrase": "section 7(1)",
+   "snippet": "graph 2 above may be reduced by any allowable loss in accordance with section 7(1) and shall be reduced in accordance with section 8 by reference to the",
+   "title": "Computation of Payment on Account",
+   "from_status": "live",
+   "target": "s7.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s8`",
+   "confidence": "low",
+   "from": "Sch. para. 3",
+   "from_uri": "ukpga/1980/1/schedule/paragraph/3",
+   "phrase": "section 8",
+   "snippet": " accordance with section 7(1) and shall be reduced in accordance with section 8 by reference to the participator’s share, if any, of the oil allowanc",
+   "title": "Computation of Payment on Account",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "low",
+   "from": "Sch. para. 4(1)(b)",
+   "from_uri": "ukpga/1980/1/schedule/paragraph/4/1/b",
+   "phrase": "section 9",
+   "snippet": "applying the limit imposed by section 9.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "low",
+   "from": "Sch. para. 4(2)",
+   "from_uri": "ukpga/1980/1/schedule/paragraph/4/2",
+   "phrase": "section 9",
+   "snippet": "In applying section 9 under this paragraph —",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

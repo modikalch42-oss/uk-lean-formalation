@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/13",
+ "title": "National Loans Act 1968",
+ "valid": "2023-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 322,
+  "refs": 62,
+  "skipped_provisions": 21,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 288
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

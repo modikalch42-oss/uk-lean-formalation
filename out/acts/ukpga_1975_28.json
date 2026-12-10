@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1975/28",
+ "title": "Housing Rents and Subsidies (Scotland) Act 1975",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 6,
+  "skipped_provisions": 11,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6`",
+   "confidence": "high",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1975/28/section/17/2",
+   "phrase": "sections 6 to 13",
+   "snippet": "The Housing (Scotland) Acts 1966 to 1974 and this Act (except sections 6 to 13) may be cited together as the Housing (Scotland) Acts 1966 to 1975.",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s13`",
+   "confidence": "high",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1975/28/section/17/2",
+   "phrase": "sections 6 to 13",
+   "snippet": "The Housing (Scotland) Acts 1966 to 1974 and this Act (except sections 6 to 13) may be cited together as the Housing (Scotland) Acts 1966 to 1975.",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s7`",
+   "confidence": "high",
+   "from": "s. 17(3)",
+   "from_uri": "ukpga/1975/28/section/17/3",
+   "phrase": "sections 7 to 11",
+   "snippet": "The Rent (Scotland) Acts 1971 to 1974 and sections 7 to 11 of this Act may be cited together as the Rent (Scotland) Acts 1971 to",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s11`",
+   "confidence": "high",
+   "from": "s. 17(3)",
+   "from_uri": "ukpga/1975/28/section/17/3",
+   "phrase": "sections 7 to 11",
+   "snippet": "The Rent (Scotland) Acts 1971 to 1974 and sections 7 to 11 of this Act may be cited together as the Rent (Scotland) Acts 1971 to",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

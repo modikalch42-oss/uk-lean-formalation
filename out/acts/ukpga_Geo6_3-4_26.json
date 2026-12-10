@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/3-4/26",
+ "title": "Superannuation Schemes (War Service) Act 1940",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 1,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

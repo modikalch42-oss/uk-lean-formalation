@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/1",
+ "title": "An Act to amend and continue, until One Month after the Conclusion of the present War, the Provisions contained in an Act passed in the Session of Parliament of the Thirty-sixth and thirty seventh Years of His present Majesty, Chapter Ninety one, videlicet, on the Twenty-second of June One thousand seven hundred and ninety - seven, for the Restriction on Payments of Cash by the Bank.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

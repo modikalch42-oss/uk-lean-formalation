@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/45",
+ "title": "An Act to continue and render more effectual several Acts passed for repairing the Road leading from The Stones End, in the Parish of Saint Leonard Shoreditch, in the County of Middlesex, to the farthermost Part of the Northern Road, in the Parish of Enfield, in the same County, next to the Parish of Cheshunt, in the County of Hertford; and for amending the Road from The Watch House in Edmonton to The Market Place in Enfield.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

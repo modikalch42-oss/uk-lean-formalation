@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/26",
+ "title": "Children, Schools and Families Act 2010",
+ "valid": "2016-04-06",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 118,
+  "refs": 12,
+  "skipped_provisions": 32,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 80
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

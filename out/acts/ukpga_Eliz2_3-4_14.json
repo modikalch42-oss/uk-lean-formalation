@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/3-4/14",
+ "title": "Imperial War Museum Act 1955",
+ "valid": "1992-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 18
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

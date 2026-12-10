@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/48-49/72",
+ "title": "Housing of the Working Classes Act 1885",
+ "valid": "2012-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

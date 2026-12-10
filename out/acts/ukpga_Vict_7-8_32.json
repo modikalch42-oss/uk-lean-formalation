@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/7-8/32",
+ "title": "Bank Charter Act 1844",
+ "valid": "2012-05-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

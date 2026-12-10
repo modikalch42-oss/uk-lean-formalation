@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1976/69",
+ "title": "Companies Act 1976",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 443,
+  "refs": 142,
+  "skipped_provisions": 73,
+  "relative_refs": 95,
+  "adjusted_levels": 0,
+  "live_provisions": 443
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/1976/69/section/4/1/enacted",
+   "phrase": "subsection (6)",
+   "snippet": "y accounting reference period of a company any of the requirements of subsection (6) or of subsection (7) of section 1 above is not complied with before t",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 4(1)(b)",
+   "from_uri": "ukpga/1976/69/section/4/1/b/enacted",
+   "phrase": "subsection (6)",
+   "snippet": "before the earliest day by which all the requirements of subsection (6) or of subsection (7) have been complied with.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 4(1)(b)",
+   "from_uri": "ukpga/1976/69/section/4/1/b/enacted",
+   "phrase": "subsection (7)",
+   "snippet": "he earliest day by which all the requirements of subsection (6) or of subsection (7) have been complied with.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/1976/69/section/4/2/enacted",
+   "phrase": "subsection (6)",
+   "snippet": " offence under subsection (1) above in respect of any requirements of subsection (6) or of subsection (7) of section 1 above, it shall be a defence for hi",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 10(3) exists but has no (6)",
+   "lean": "Invalid field `sp(6)`: The environment does not contain `UKLaw.Provision.«sp(6)»`, so it is not possible to project the field `sp(6)` from an expression\n  s10.«ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/1976/69/section/11/3/enacted",
+   "phrase": "section 10(3)(6)",
+   "snippet": "s referring to the date determined by the company for the purposes of section 10(3)(6) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(3).sp(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s107`",
+   "confidence": "low",
+   "from": "s. 23(5)(b)",
+   "from_uri": "ukpga/1976/69/section/23/5/b/enacted",
+   "phrase": "section 107",
+   "snippet": "section 107 shall continue to apply in relation to any change in the situation of",
+   "title": "",
+   "from_status": "live",
+   "target": "s107"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

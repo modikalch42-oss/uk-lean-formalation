@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/29",
+ "title": "National Assistance Act 1948",
+ "valid": "2019-04-04",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 221,
+  "refs": 0,
+  "skipped_provisions": 26,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 97
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

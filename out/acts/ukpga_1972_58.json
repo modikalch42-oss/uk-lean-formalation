@@ -1,0 +1,101 @@
+{
+ "act": "ukpga/1972/58",
+ "title": "National Health Service (Scotland) Act 1972",
+ "valid": "2010-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 127,
+  "refs": 17,
+  "skipped_provisions": 5,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 97
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s39`",
+   "confidence": "high",
+   "from": "s. 27(2)",
+   "from_uri": "ukpga/1972/58/section/27/2",
+   "phrase": "section 39",
+   "snippet": "terests in property, heritable or moveable (other than those to which section 39 of this Act relates), held by a local health authority or by an educa",
+   "title": "",
+   "from_status": "live",
+   "target": "s39"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s39`",
+   "confidence": "high",
+   "from": "s. 27(3)",
+   "from_uri": "ukpga/1972/58/section/27/3",
+   "phrase": "section 39",
+   "snippet": "f this section, all rights and liabilities (other than those to which section 39 of this Act relates), to which a local health authority or an educati",
+   "title": "",
+   "from_status": "live",
+   "target": "s39"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s19.«ss(3)»`",
+   "confidence": "high",
+   "from": "s. 33(2)(a)",
+   "from_uri": "ukpga/1972/58/section/33/2/a",
+   "phrase": "section 19(3)",
+   "snippet": "pointed day in the exercise of functions to which an order made under section 19(3) of this Act relates; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s19.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_58.s29` has been deprecated: s. 29 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/58/section/2931.)",
+   "hint": "s. 29: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/58/section/2931.",
+   "context": "historic",
+   "from": "s. 35(1)",
+   "from_uri": "ukpga/1972/58/section/35/1",
+   "phrase": "sections 29 to 34",
+   "snippet": "Any direction or order made under sections 29 to 34 of this Act may contain provision for the determination of any questi",
+   "title": "",
+   "from_status": "live",
+   "target": "s29"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_58.s29` has been deprecated: s. 29 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/58/section/2931.)",
+   "hint": "s. 29: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/58/section/2931.",
+   "context": "historic",
+   "from": "s. 35(2)",
+   "from_uri": "ukpga/1972/58/section/35/2",
+   "phrase": "sections 29 to 34",
+   "snippet": "Any direction or order made under sections 29 to 34 of this Act may provide that, for the purposes of any enactment speci",
+   "title": "",
+   "from_status": "live",
+   "target": "s29"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_58.s29` has been deprecated: s. 29 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/58/section/2931.)",
+   "hint": "s. 29: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/58/section/2931.",
+   "context": "stale",
+   "from": "s. 36",
+   "from_uri": "ukpga/1972/58/section/36",
+   "phrase": "sections 29 to 34",
+   "snippet": "Any person who objects to his transfer by virtue of sections 29 to 34 of this Act or any condition attaching thereto may make representatio",
+   "title": "Representations to Staff Commission.",
+   "from_status": "live",
+   "target": "s29"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

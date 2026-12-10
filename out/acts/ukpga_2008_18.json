@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2008/18",
+ "title": "Crossrail Act 2008",
+ "valid": "2026-04-29",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 2578,
+  "refs": 764,
+  "skipped_provisions": 494,
+  "relative_refs": 427,
+  "adjusted_levels": 0,
+  "live_provisions": 2576
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s65.«ss(8)»`",
+   "confidence": "low",
+   "from": "s. 21(3)(b)",
+   "from_uri": "ukpga/2008/18/section/21/3/b",
+   "phrase": "section 65(8)",
+   "snippet": "section 65(8) (corresponding provision in relation to consent for registered noise ",
+   "title": "",
+   "from_status": "live",
+   "target": "s65.ss(8)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (4)”, but the provision with that number is Sch. 2 para. 5(4)",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 5(8)",
+   "from_uri": "ukpga/2008/18/schedule/2/paragraph/5/8",
+   "phrase": "subsection (4)",
+   "snippet": ") shall apply to the service of notices under this paragraph with, in subsection (4), the substitution for the words from “authority” to “document is to b",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (4)”, but the provision with that number is Sch. 2 para. 6(4)",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 6(8)",
+   "from_uri": "ukpga/2008/18/schedule/2/paragraph/6/8",
+   "phrase": "subsection (4)",
+   "snippet": ") shall apply to the service of notices under this paragraph with, in subsection (4), the substitution for the words from “authority” to “document is to b",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

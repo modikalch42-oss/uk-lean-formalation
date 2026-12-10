@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/19-20/25",
+ "title": "Local Government (Scotland) Act 1929",
+ "valid": "1997-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 61,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

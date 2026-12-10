@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/26",
+ "title": "Supported Housing (Regulatory Oversight) Act 2023",
+ "valid": "2023-08-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 47,
+  "skipped_provisions": 1,
+  "relative_refs": 36,
+  "adjusted_levels": 0,
+  "live_provisions": 203
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

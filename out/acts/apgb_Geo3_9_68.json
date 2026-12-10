@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/68",
+ "title": "An Act for amending the Road from Bishopsgate Bridge, in the City of Norwich, to a Stone formerly called the Two Mile Stone, where the Norwich Road joins the Caister Caufeway, Two Miles and a Half short of the Town of Great Yarmouth.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1972/38",
+ "title": "Matrimonial Proceedings (Polygamous Marriages) Act 1972",
+ "valid": "1996-01-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

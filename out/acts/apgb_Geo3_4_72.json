@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/72",
+ "title": "An Act for continuing one Moiety of the Duties, granted by an Act of the eleventh and twelfth Year of King William the Third, for the Repair of Dover Harbour, and which have been, by several other Acts, continued till the twelfth Day of May one thousand seven hundred and sixty five; and for applying the same to completing and keeping in Repair the Harbour of Rye, in the County of Sussex, and for more effectually completing and keeping in Repair the said Harbour.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

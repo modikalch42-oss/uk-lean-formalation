@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/6-7/39",
+ "title": "Pensions Appeal Tribunals Act 1943",
+ "valid": "2022-11-22",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 298,
+  "refs": 70,
+  "skipped_provisions": 5,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 272
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

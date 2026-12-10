@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/60",
+ "title": "An Act for repealing an Act passed in the First Year of King James the First, intituled, An Act concerning Tanners, Curriers, Shoemakers, and other Artificers occupying the cutting of Leather; and also for repealing and amending certain Parts of several other Acts of Parliament relating thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

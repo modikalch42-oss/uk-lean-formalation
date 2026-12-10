@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Eliz2/9-10/47",
+ "title": "Mock Auctions Act 1961 (repealed)",
+ "valid": "2008-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 4,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

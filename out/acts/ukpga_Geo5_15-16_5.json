@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/5",
+ "title": "Law of Property (Amendment) Act 1924",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 40,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

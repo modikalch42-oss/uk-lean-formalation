@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/Geo5/24-25/49",
+ "title": "Whaling Industry (Regulation) Act 1934",
+ "valid": "2015-03-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 110,
+  "refs": 3,
+  "skipped_provisions": 24,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 104
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/24-25/49/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_24_25_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/24-25/49/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_24_25_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/24-25/49/schedule/part/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_24_25_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/24-25/49/schedule/part/IV",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_24_25_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,68 @@
+{
+ "act": "ukpga/Geo6/11-12/47",
+ "title": "Agricultural Wages Act 1948",
+ "valid": "2014-12-31",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 210,
+  "refs": 22,
+  "skipped_provisions": 9,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_47.s3A` has been deprecated: s. 3A — repealed (https://www.legislation.gov.uk/ukpga/Geo6/11-12/47/section/3A)",
+   "hint": "s. 3A: repealed",
+   "target_uri": "ukpga/Geo6/11-12/47/section/3A",
+   "context": "stale",
+   "from": "s. 12(8)",
+   "from_uri": "ukpga/Geo6/11-12/47/section/12/8",
+   "phrase": "section 3A",
+   "snippet": "ave effect for the purposes of this Act, are exercisable by virtue of section 3A of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s3A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_47.s3A.«ss(1)»` has been deprecated: s. 3A(1) — repealed (https://www.legislation.gov.uk/ukpga/Geo6/11-12/47/section/3A/1)",
+   "hint": "s. 3A(1): repealed",
+   "target_uri": "ukpga/Geo6/11-12/47/section/3A/1",
+   "context": "stale",
+   "from": "s. 12(9)",
+   "from_uri": "ukpga/Geo6/11-12/47/section/12/9",
+   "phrase": "subsection (1) of section 3A",
+   "snippet": "ns of the National Minimum Wage Act 1998 ” has the same meaning as in subsection (1) of section 3A of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s3A.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_11_12_47.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/11-12/47/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/11-12/47/section/3",
+   "context": "stale",
+   "from": "s. 15A(2)(a)",
+   "from_uri": "ukpga/Geo6/11-12/47/section/15A/2/a",
+   "phrase": "section 3",
+   "snippet": "ny failure to allow holidays directed to be allowed by an order under section 3 of this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 3A(“)(b)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

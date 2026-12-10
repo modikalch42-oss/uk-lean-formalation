@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/25",
+ "title": "National Security and Investment Act 2021",
+ "valid": "2023-05-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 954,
+  "refs": 237,
+  "skipped_provisions": 59,
+  "relative_refs": 88,
+  "adjusted_levels": 0,
+  "live_provisions": 954
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/49/73",
+ "title": "An Act to grant to His Majesty Duties upon Spirits made or distilled in Ireland, and upon British Spirits imported into Ireland, and upon Licences to sell Spirituous Liquors in Ireland in Quantities not less than Two Gallons.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/58",
+ "title": "Criminal Justice Act 1948",
+ "valid": "2013-05-28",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 159,
+  "refs": 4,
+  "skipped_provisions": 7,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

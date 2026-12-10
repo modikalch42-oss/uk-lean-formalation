@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1971/61",
+ "title": "Mineral Workings (Offshore Installations) Act 1971",
+ "valid": "1996-07-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 114,
+  "refs": 4,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 46
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_61.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/61/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/61/section/3",
+   "context": "stale",
+   "from": "s. 9(3)",
+   "from_uri": "ukpga/1971/61/section/9/3",
+   "phrase": "section 3",
+   "snippet": "In proceedings for an offence under section 3, . . .of this Act, it shall be a defence for the accused to prove—",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_61.s7.«ss(2)»` has been deprecated: s. 7(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/61/section/7/2)",
+   "hint": "s. 7(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/61/section/7/2",
+   "context": "stale",
+   "from": "s. 11(4)",
+   "from_uri": "ukpga/1971/61/section/11/4",
+   "phrase": "section 7(2)(b)",
+   "snippet": "is Act, nor any defences afforded by regulations made in pursuance of section 7(2)(b) of this Act, shall afford a defence in any civil proceedings, whether",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(2).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

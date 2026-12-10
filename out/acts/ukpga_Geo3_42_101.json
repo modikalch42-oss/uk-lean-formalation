@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/101",
+ "title": "An Act for repealing the Rates and Duties of Postage upon Letters to and from France and the Batavian Republick from and to London, and for granting other Rates and Duties in lieu thereof; and for exempting from the Duty of Tonnage the Ships and Vessels to be employed in conveying the Mails of Letters from France to the United Kingdom of Great Britain and Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1967/28",
+ "title": "Superannuation (Miscellaneous Provisions) Act 1967",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 95,
+  "refs": 15,
+  "skipped_provisions": 19,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_28.s11.«ss(2)»` has been deprecated: s. 11(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/28/section/11/2)",
+   "hint": "s. 11(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/28/section/11/2",
+   "context": "stale",
+   "from": "s. 11(1)",
+   "from_uri": "ukpga/1967/28/section/11/1",
+   "phrase": "subsections (2) to (5)",
+   "snippet": "d of as employment of the same class, and the enactments specified in subsections (2) to (5) of this section shall accordingly have effect subject to the amendmen",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

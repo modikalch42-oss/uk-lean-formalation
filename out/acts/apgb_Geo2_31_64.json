@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/64",
+ "title": "An Act for enlarging the Terms and Powers of two Acts of Parliament, one passed in the nineteenth Year of the Reign of His present Majesty, intituled, An Act for enlarging the Term and Powers granted by an Act passed in the twelfth Year of the Reign of His late Majesty King George the First, for repairing the Road from the City of Gloucester to Stone, and other Roads therein mentioned; and for making the said Act more effectual; and the other passed in the twenty second Year of the Reign of His present Majesty, intituled, An Act for continuing two Acts of Parliament, the one passed in the thirteenth Year of the Reign of His late Majesty King George the First, for amending the several Roads leading from the City of Bristol; and the other passed in the fourth Year of the Reign of His present Majesty, to explain and amend the same Act; and for making the said Acts more effectual; and also for repairing other Roads therein mentioned; and for making all the said Acts more effectual; and for repairing, widening and keeping in Repair, several other Roads.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

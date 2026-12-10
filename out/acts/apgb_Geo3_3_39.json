@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/39",
+ "title": "An Act for making a Navigation from the River Humber, by a Canal or Cut, at or near Tetney Haven, to the River Ludd, in the Parish of Alvingham, in the County of Lincoln; and for continuing the said Navigation in or near the said River, from thence, to or near the Town of Louth, in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

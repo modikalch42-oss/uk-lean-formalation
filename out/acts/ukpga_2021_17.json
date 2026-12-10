@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/17",
+ "title": "Domestic Abuse Act 2021",
+ "valid": "2026-11-25",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1393,
+  "refs": 338,
+  "skipped_provisions": 178,
+  "relative_refs": 145,
+  "adjusted_levels": 0,
+  "live_provisions": 1384
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

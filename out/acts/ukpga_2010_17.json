@@ -1,0 +1,79 @@
+{
+ "act": "ukpga/2010/17",
+ "title": "Crime and Security Act 2010",
+ "valid": "2022-04-28",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 510,
+  "refs": 96,
+  "skipped_provisions": 229,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 503
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(9A)»`",
+   "confidence": "high",
+   "from": "s. 2(8)",
+   "from_uri": "ukpga/2010/17/section/2/8",
+   "phrase": "subsection (9A)",
+   "snippet": "In that section, in subsection (9A)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(9A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7A)»`",
+   "confidence": "high",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/2010/17/section/4/2",
+   "phrase": "subsection (7A)",
+   "snippet": "In that section, in subsection (7A)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(7A)»`",
+   "confidence": "low",
+   "from": "s. 10(2)",
+   "from_uri": "ukpga/2010/17/section/10/2",
+   "phrase": "paragraph (7A)",
+   "snippet": "In that Article, in paragraph (7A)—",
+   "title": "",
+   "from_status": "prospective",
+   "target": "p(7A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_17.s34` has been deprecated: s. 34 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/17/section/34)",
+   "hint": "s. 34: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/17/section/34",
+   "context": "stale",
+   "from": "s. 59(4)(c)(iii)",
+   "from_uri": "ukpga/2010/17/section/59/4/c/iii",
+   "phrase": "sections 34 to 39",
+   "snippet": "sections 34 to 39 (gang-related violence).",
+   "title": "",
+   "from_status": "live",
+   "target": "s34"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 44(2)",
+   "detail": "prospective/E+W+S+N.I.+NI and prospective/NI"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

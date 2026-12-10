@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1963/55",
+ "title": "Zanzibar Act 1963",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 5,
+  "skipped_provisions": 10,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1963/55/section/1/2",
+   "phrase": "Part I",
+   "snippet": " Act shall apply to the enactments there mentioned (of which those in Part I are enactments applicable to Commonwealth countries having fully resp",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1963/55/section/1/2",
+   "phrase": "Part II",
+   "snippet": " Commonwealth countries having fully responsible status, and those in Part II are thereby excepted from the operation of section 1(1) of this Act),",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

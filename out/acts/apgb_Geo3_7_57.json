@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/57",
+ "title": "An Act for establishing an Agreement for the Payment of the annual Sum of four hundred thousand Pounds, for a limited Time, by the East India Company, in respect of the Territorial Acquisitions and Revenues lately obtained in the East Indies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

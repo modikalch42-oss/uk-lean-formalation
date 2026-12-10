@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/4",
+ "title": "Charities (Protection and Social Investment) Act 2016",
+ "valid": "2018-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 1,
+  "skipped_provisions": 107,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 123
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

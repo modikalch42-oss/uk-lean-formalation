@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Eliz2/6-7/55",
+ "title": "Local Government Act 1958",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 89,
+  "refs": 1,
+  "skipped_provisions": 3,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_55.s60.«ss(1)»` has been deprecated: s. 60(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/6-7/55/section/60/1)",
+   "hint": "s. 60(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/6-7/55/section/60/1",
+   "context": "stale",
+   "from": "s. 60(2)",
+   "from_uri": "ukpga/Eliz2/6-7/55/section/60/2",
+   "phrase": "subsection (1)",
+   "snippet": "able to the provisions of any such order or scheme as is mentioned in subsection (1) of this section or of any scheme or order under sections forty-three ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

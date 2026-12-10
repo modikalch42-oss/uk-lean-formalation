@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/9-10/36",
+ "title": "Statutory Instruments Act 1946",
+ "valid": "2026-07-08",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 61,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

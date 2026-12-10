@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/1-2/28",
+ "title": "Dogs (Protection of Livestock) Act 1953",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 118,
+  "refs": 29,
+  "skipped_provisions": 0,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 117
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

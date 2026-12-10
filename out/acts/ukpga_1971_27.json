@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1971/27",
+ "title": "Powers of Attorney Act 1971",
+ "valid": "2023-11-18",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 62,
+  "refs": 7,
+  "skipped_provisions": 5,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 56
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

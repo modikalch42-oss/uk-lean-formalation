@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1963/18",
+ "title": "Stock Transfer Act 1963",
+ "valid": "2017-12-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 53,
+  "refs": 9,
+  "skipped_provisions": 2,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1963_18.s5.«ss(3)»` has been deprecated: s. 5(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1963/18/section/5/3)",
+   "hint": "s. 5(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1963/18/section/5/3",
+   "context": "commencement",
+   "from": "s. 6(2)",
+   "from_uri": "ukpga/1963/18/section/6/2",
+   "phrase": "Subsection (3) of section 5",
+   "snippet": "Subsection (3) of section 5 of this Act shall come into force on the passing of this Act, and the",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

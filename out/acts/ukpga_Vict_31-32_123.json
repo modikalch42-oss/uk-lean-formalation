@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/31-32/123",
+ "title": "Salmon Fisheries (Scotland) Act 1868",
+ "valid": "2018-01-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 45,
+  "refs": 4,
+  "skipped_provisions": 3,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

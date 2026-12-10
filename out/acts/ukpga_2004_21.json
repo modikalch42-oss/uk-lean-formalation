@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/21",
+ "title": "Fire and Rescue Services Act 2004",
+ "valid": "2026-06-29",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 1942,
+  "refs": 567,
+  "skipped_provisions": 503,
+  "relative_refs": 270,
+  "adjusted_levels": 0,
+  "live_provisions": 1928
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/88",
+ "title": "An Act to continue and render more effectual several Acts of Parliament for repairing the Highways from that Part of Counter's Bridge which lies in the Parish of Kensington, in the County of Middlesex, leading through the Towns of Brentford and Hounslow, to the Powder Mills, in the Road to Staines; and to Cranford Bridge, in the said County, in the Road to Colnbrook; and for repairing, turning or altering the Highway leading from the said Road, at or near the End of Sion Lane, to the Town of Isleworth, in the said County, and from thence to a Gate on the South Side of Teddington Field; and also the Highway leading out of the said Great Road, near Smallberry Green Turnpike, to a House known by the Sign of The George, in the Town of Isleworth aforesaid; and for lighting and watering Part of the said Highways.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

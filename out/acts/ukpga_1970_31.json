@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1970/31",
+ "title": "Administration of Justice Act 1970",
+ "valid": "2025-04-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 342,
+  "refs": 24,
+  "skipped_provisions": 87,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 243
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

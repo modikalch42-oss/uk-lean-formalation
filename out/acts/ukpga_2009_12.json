@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2009/12",
+ "title": "Political Parties and Elections Act 2009",
+ "valid": "2022-04-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 410,
+  "refs": 31,
+  "skipped_provisions": 288,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 395
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_12.s26` has been deprecated: s. 26 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/12/section/26)",
+   "hint": "s. 26: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/12/section/26",
+   "context": "stale",
+   "from": "s. 43(5)(e)",
+   "from_uri": "ukpga/2009/12/section/43/5/e",
+   "phrase": "section 26",
+   "snippet": "section 26,",
+   "title": "",
+   "from_status": "live",
+   "target": "s26"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_12.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/12/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/12/section/32",
+   "context": "stale",
+   "from": "s. 43(5)(f)",
+   "from_uri": "ukpga/2009/12/section/43/5/f",
+   "phrase": "section 32(6)",
+   "snippet": "section 32(6),",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

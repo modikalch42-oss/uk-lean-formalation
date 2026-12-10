@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/69",
+ "title": "An Act to continue and render more effectual an Act made in the fifteenth Year of His present Majesty's Reign, intituled, An Act for laying a Duty of two Pennies Scots, or one sixth Part of a Penny Sterling, upon every Scots Pint of Ale and Beer which shall be brewed for Sale, brought into, tapped or sold, within the Town of Kirkcaldy, and Liberties thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

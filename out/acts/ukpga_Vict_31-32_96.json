@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/31-32/96",
+ "title": "Ecclesiastical Buildings and Glebes (Scotland) Act 1868",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 34,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

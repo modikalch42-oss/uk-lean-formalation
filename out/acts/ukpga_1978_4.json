@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/4",
+ "title": "Local Government (Scotland) Act 1978",
+ "valid": "2002-10-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/3-4/27",
+ "title": "Public Libraries (Scotland) Act 1955",
+ "valid": "1996-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

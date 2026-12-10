@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/46/60",
+ "title": "An Act for amending an Act passed in Ireland, in the Twenty ninth Year of King George the Second, intituled An Act for amending and making more effectual the several Laws relating to the First Fruits payable out of Ecclesiastical Benefices in this Kingdom; and for the better Regulation and Management of the Charitable Bequest of Doctor Hugh Boulter, late Lord Archbishop of Armagh, for augmenting the Maintenance of poor Clergy in this Kingdom, so far only as relates to the said charitable Bequest.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

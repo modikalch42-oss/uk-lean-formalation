@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/10/7",
+ "title": "Roman Catholic Relief Act 1829",
+ "valid": "2025-04-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

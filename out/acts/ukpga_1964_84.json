@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1964/84",
+ "title": "Criminal Procedure (Insanity) Act 1964",
+ "valid": "2020-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 168,
+  "refs": 33,
+  "skipped_provisions": 56,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 157
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

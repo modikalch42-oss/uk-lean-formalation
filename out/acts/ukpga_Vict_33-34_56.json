@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/33-34/56",
+ "title": "Limited Owners Residences Act 1870",
+ "valid": "1991-02-02",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

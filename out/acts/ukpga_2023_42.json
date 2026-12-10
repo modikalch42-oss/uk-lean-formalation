@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/2023/42",
+ "title": "Powers of Attorney Act 2023",
+ "valid": "2023-11-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 3,
+  "skipped_provisions": 42,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

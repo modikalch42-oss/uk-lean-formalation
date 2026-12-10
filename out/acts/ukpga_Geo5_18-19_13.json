@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/18-19/13",
+ "title": "Currency and Banknotes Act 1928",
+ "valid": "2009-11-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 1,
+  "skipped_provisions": 9,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/25",
+ "title": "Industrial Development Act 1985",
+ "valid": "2011-04-22",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 22,
+  "refs": 0,
+  "skipped_provisions": 16,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/2020/11",
+ "title": "Divorce, Dissolution and Separation Act 2020",
+ "valid": "2022-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 387,
+  "refs": 4,
+  "skipped_provisions": 325,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 387
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2020/11/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2020_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2020/11/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2020_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2020/11/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2020_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

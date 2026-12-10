@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/9/32",
+ "title": "Duties on Marriages etc. Act 1697",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IX",
+   "uri": "aep/Will3/9/32/section/IX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons chargeable after 1st Aug. 1698, to tender Duty to Collector within 20 Days after due."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

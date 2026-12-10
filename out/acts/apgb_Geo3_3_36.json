@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/36",
+ "title": "An Act for repairing, widening, turning and keeping in Repair, the Road from the Town of Cambridge to Ely, and from thence to Soham; and for building a Bridge cross the River Ouze, at or near a Place called Stretham Ferry, in the County of Cambridge.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

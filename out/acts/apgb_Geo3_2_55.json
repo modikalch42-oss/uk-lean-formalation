@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/55",
+ "title": "An Act for continuing and rendering more effectual an Act passed in the tenth Year of His late Majesty King George the Second, intituled, An Act for continuing an Act passed in the third Year of the Reign of His Majesty King George the First, for laying a Duty of Two Pennies Scots, or one sixth Part of a Penny Sterling, on every Pint of Ale or Beer, that shall be vended or sold within the Town of Dumfries, and Privileges thereof, for paying the Debts of the said Town, and for building a Church, and making a Harbour there; and for laying a Duty on the Tonnage of Shipping, and a Duty on Goods imported and exported, into and out of the Port of the said Town, for the better repairing of the said Harbour.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

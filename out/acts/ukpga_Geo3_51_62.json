@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/62",
+ "title": "An Act to permit Rum and other Spirits, the Produce of the British Colonies in the West Indies, to be imported into Nova Scotia and New Brunswick, and the Islands of Cape Breton, Prince Edward and Newfoundland, from the Island of Bermuda.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1991/33",
+ "title": "Agriculture and Forestry (Financial Provisions) Act 1991",
+ "valid": "2025-06-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 58,
+  "refs": 11,
+  "skipped_provisions": 0,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 48
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1991/33/schedule/part",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1991_33.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

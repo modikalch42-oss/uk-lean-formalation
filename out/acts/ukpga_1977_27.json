@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/27",
+ "title": "Presumption of Death (Scotland) Act 1977",
+ "valid": "2014-12-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 119,
+  "refs": 38,
+  "skipped_provisions": 2,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 119
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

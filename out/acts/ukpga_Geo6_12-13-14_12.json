@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/12",
+ "title": "Pensions Appeal Tribunals Act 1949",
+ "valid": "2001-04-09",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

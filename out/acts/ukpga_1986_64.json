@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1986/64",
+ "title": "Public Order Act 1986",
+ "valid": "2026-06-29",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 756,
+  "refs": 225,
+  "skipped_provisions": 75,
+  "relative_refs": 169,
+  "adjusted_levels": 0,
+  "live_provisions": 698
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 2 para. 3(3)(c)",
+   "from_uri": "ukpga/1986/64/schedule/2/crossheading/civic-government-scotland-act-1982-c45/paragraph/3/3/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1986_64.sch2.p3.«sp(3)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_64.s10.«ss(1)»` has been deprecated: s. 10(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/64/section/10/1)",
+   "hint": "s. 10(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/64/section/10/1",
+   "context": "historic",
+   "from": "s. 10(3)",
+   "from_uri": "ukpga/1986/64/section/10/3",
+   "phrase": "subsections (1) and (2)",
+   "snippet": "ng into force of this section (other than the enactments mentioned in subsections (1) and (2) above) shall be construed in accordance with section 1 above if they ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_64.s10.«ss(1)»` has been deprecated: s. 10(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/64/section/10/1)",
+   "hint": "s. 10(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/64/section/10/1",
+   "context": "historic",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/1986/64/section/10/4",
+   "phrase": "subsections (1) to (3)",
+   "snippet": "Subject to subsections (1) to (3) above and unless a different intention appears, nothing in this Part ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 38(2)",
+   "from_uri": "ukpga/1986/64/section/38/2",
+   "phrase": "paragraph (a)",
+   "snippet": "o an offence for a person, with any such intention as is mentioned in paragraph (a), (c)or (d) of subsection (1), to threaten that he or another will do,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

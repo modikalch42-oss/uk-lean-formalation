@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1988/7",
+ "title": "Social Security Act 1988",
+ "valid": "2019-02-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 122,
+  "refs": 22,
+  "skipped_provisions": 14,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 102
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_7.s9` has been deprecated: s. 9 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/7/section/9)",
+   "hint": "s. 9: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/7/section/9",
+   "context": "stale",
+   "from": "s. 15(2)",
+   "from_uri": "ukpga/1988/7/section/15/2",
+   "phrase": "section 9",
+   "snippet": "to be the amount of the administrative expenses incurred by him under section 9 above, excluding any category of expenses which the Treasury may dire",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_7.s17` has been deprecated: s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/7/section/17)",
+   "hint": "s. 17: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/7/section/17",
+   "context": "stale",
+   "from": "s. 18(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 17",
+   "snippet": "section 17;",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_7.s14.«ss(1)»` has been deprecated: s. 14(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/7/section/14/1)",
+   "hint": "s. 14(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/7/section/14/1",
+   "context": "stale",
+   "from": "s. 19(1)",
+   "from_uri": "ukpga/1988/7/section/19/1",
+   "phrase": "Subsection (1) of section 14",
+   "snippet": "Subsection (1) of section 14 above extends only to England and Wales and subsection (2) of that se",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_7.s17` has been deprecated: s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/7/section/17)",
+   "hint": "s. 17: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/7/section/17",
+   "context": "stale",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1988/7/section/19/2",
+   "phrase": "Sections 17 and 20(1)",
+   "snippet": "Sections 17 and 20(1) of this Act and this section extend to Northern Ireland, and section ",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

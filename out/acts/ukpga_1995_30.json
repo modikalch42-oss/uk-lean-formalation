@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/30",
+ "title": "Landlord and Tenant (Covenants) Act 1995",
+ "valid": "2022-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 391,
+  "refs": 114,
+  "skipped_provisions": 35,
+  "relative_refs": 49,
+  "adjusted_levels": 0,
+  "live_provisions": 391
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/105",
+ "title": "An Act for making and maintaining a Navigable Cut or Canal from a Place called Hammerside Hill, in the Parish of Ulverstone in the County Palatine of Lancaster, to a Place called Weint End, near the Town of Ulverstone aforesaid.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

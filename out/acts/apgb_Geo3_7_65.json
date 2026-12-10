@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/65",
+ "title": "An Act for continuing, altering and amending, two Acts of Parliament of the twelfth of King George the First, and of the tenth of His late Majesty, for repairing several Roads leading into the City of Worcester; and for amending several other Roads near or adjoining thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

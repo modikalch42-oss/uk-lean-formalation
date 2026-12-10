@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/6/41",
+ "title": "Marine Insurance Act 1906",
+ "valid": "2016-08-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 328,
+  "refs": 0,
+  "skipped_provisions": 11,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 320
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "aep/Will3/9/44",
+ "title": "East India Company Act 1697",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. LXVI",
+   "uri": "aep/Will3/9/44/section/LXVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": ""
+  },
+  {
+   "kind": "brackets",
+   "at": "s. LXXIV",
+   "uri": "aep/Will3/9/44/section/LXXIV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Ships not in the Service of the said Company, cleared from England for the East Indies, before 1st July 1698, not liable to Forfeitures."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

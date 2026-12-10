@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/10-11/16",
+ "title": "Imperial War Museum Act 1920",
+ "valid": "2023-05-03",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 37,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 34
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

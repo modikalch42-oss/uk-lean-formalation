@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1978/3",
+ "title": "Refuse Disposal (Amenity) Act 1978",
+ "valid": "2012-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 191,
+  "refs": 61,
+  "skipped_provisions": 17,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 179
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_3.s6.«ss(5)»` has been deprecated: s. 6(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/3/section/6/5)",
+   "hint": "s. 6(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/3/section/6/5",
+   "context": "stale",
+   "from": "s. 6(4)",
+   "from_uri": "ukpga/1978/3/section/6/4",
+   "phrase": "subsection (5)",
+   "snippet": "Subject to subsection (5) below, a local authority by whom any thing is removed in pursuance of",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

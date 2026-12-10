@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1-2/50",
+ "title": "An Act to alter and amend an Act made in the Fifty-ninth Year of the Reign of His late Majesty King George the Third, intituled An Act to regulate the Making and Sale of Bread out of the City of London and the liberties thereof, and beyond the Weekly Bills of Mortality and Ten Miles of the Royal Exchange, where no Assize is set; and for establishing other Provisions and regulations relative thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,197 @@
+{
+ "act": "ukpga/2001/2",
+ "title": "Capital Allowances Act 2001",
+ "valid": "2026-05-01",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 9595,
+  "refs": 2574,
+  "skipped_provisions": 794,
+  "relative_refs": 966,
+  "adjusted_levels": 0,
+  "live_provisions": 9275
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_2.pt4A` has been deprecated: Pt. 4A — marked as repealed (https://www.legislation.gov.uk/ukpga/2001/2/part/4A)",
+   "hint": "Pt. 4A: marked as repealed",
+   "target_uri": "ukpga/2001/2/part/4A",
+   "context": "stale",
+   "from": "s. 1A(12) [list item 2](a)",
+   "from_uri": "",
+   "phrase": "Part 2, 4A, 5, 6, 7, 8 or 10",
+   "snippet": "a disposal value for the purposes of Part 2, 4A, 5, 6, 7, 8 or 10, or",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4A"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 6",
+   "lean": "Invalid field `ch6`: The environment does not contain `UKLaw.Provision.ch6`, so it is not possible to project the field `ch6` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 6C(1)(e)",
+   "from_uri": "ukpga/2001/2/section/6C/1/e",
+   "phrase": "Chapter 6",
+   "snippet": "a qualifying partnership trade carried on by a Northern Ireland Chapter 6 firm, except to the extent that it is an excluded activity,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch6"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 6C(1)(f)",
+   "from_uri": "ukpga/2001/2/section/6C/1/f",
+   "phrase": "Chapter 7",
+   "snippet": "er than an excluded financial trade, carried on by a Northern Ireland Chapter 7 firm, to the extent that the trade—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_2.s243` has been deprecated: s. 243 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/2/section/243)",
+   "hint": "s. 243: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/2/section/243",
+   "context": "stale",
+   "from": "s. 57(3) [list item 6]",
+   "from_uri": "",
+   "phrase": "section 218(1), 218ZA(1) or (3),  228(2), 229A, 242(2), or 243(2)",
+   "snippet": "section 218(1), 218ZA(1) or (3),  228(2), 229A, 242(2), or 243(2) (general anti-avoidance provisions).",
+   "title": "",
+   "from_status": "live",
+   "target": "s243.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s18A`",
+   "confidence": "high",
+   "from": "s. 62A(6)",
+   "from_uri": "ukpga/2001/2/section/62A/6",
+   "phrase": "section 18A",
+   "snippet": "nting period” means the accounting period in which the election under section 18A is made or an earlier accounting period ending less than 6 years befo",
+   "title": "",
+   "from_status": "live",
+   "target": "s18A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_2.s243` has been deprecated: s. 243 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/2/section/243)",
+   "hint": "s. 243: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/2/section/243",
+   "context": "stale",
+   "from": "s. 246(2)",
+   "from_uri": "ukpga/2001/2/section/246/2",
+   "phrase": "sections 242 and 243",
+   "snippet": "Section 232 (meaning of connected person) applies for the purposes of sections 242 and 243.",
+   "title": "",
+   "from_status": "live",
+   "target": "s243"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 439A(3)(b)",
+   "from_uri": "ukpga/2001/2/section/439A/3/b",
+   "phrase": "Chapter 7",
+   "snippet": "nditure is incurred would, if the partnership were a Northern Ireland Chapter 7 firm, be an NI rate activity treated as a separate trade, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch7"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 439A(3)(c)",
+   "from_uri": "ukpga/2001/2/section/439A/3/c",
+   "phrase": "Chapter 7",
+   "snippet": "the partnership subsequently becomes a Northern Ireland Chapter 7 firm.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch7"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 6 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt6\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 439A(4)",
+   "from_uri": "ukpga/2001/2/section/439A/4",
+   "phrase": "Chapter 7",
+   "snippet": "irst chargeable period in which the partnership is a Northern Ireland Chapter 7 firm.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6.ch7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_2.s82` has been deprecated: s. 82 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/2/section/82)",
+   "hint": "s. 82: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/2/section/82",
+   "context": "historic",
+   "from": "s. 570B(3)",
+   "from_uri": "ukpga/2001/2/section/570B/3",
+   "phrase": "section 82(4)(d)",
+   "snippet": "s made under section 45P, 45R, 70YJ or 270BNC or any order made under section 82(4)(d).",
+   "title": "",
+   "from_status": "live",
+   "target": "s82.ss(4).p(d)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 23",
+   "uri": "ukpga/2001/2/section/23",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Expenditure unaffected by sections 21 and 22"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 45O",
+   "uri": "ukpga/2001/2/section/45O",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Expenditure on plant and machinery for use in special tax sites"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 218ZA",
+   "uri": "ukpga/2001/2/section/218ZA",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Restrictions on writing-down allowances: section 215"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 262AF",
+   "uri": "ukpga/2001/2/section/262AF",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Co-ownership schemes: definitions relating to schemes"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 270BNA",
+   "uri": "ukpga/2001/2/section/270BNA",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Meaning of “special tax site qualifying expenditure”"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 560",
+   "uri": "ukpga/2001/2/section/560",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Transfer of insurance company business"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

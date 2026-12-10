@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/22",
+ "title": "Housing and Planning Act 2016",
+ "valid": "2026-10-31",
+ "unapplied_effects": 34,
+ "stats": {
+  "provisions": 2807,
+  "refs": 363,
+  "skipped_provisions": 1150,
+  "relative_refs": 162,
+  "adjusted_levels": 0,
+  "live_provisions": 2792
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

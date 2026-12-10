@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1991/3",
+ "title": "Statutory Sick Pay Act 1991",
+ "valid": "1992-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 7,
+  "skipped_provisions": 7,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_3.s3.«ss(3)»` has been deprecated: s. 3(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/3/section/3/3)",
+   "hint": "s. 3(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/3/section/3/3",
+   "context": "commencement",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/1991/3/section/4/2",
+   "phrase": "section 3(1) and (3) to (6)",
+   "snippet": "Except for section 3(1) and (3) to (6) above and this section (which come into force on the passing of this ",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_3.s4.«ss(5)»` has been deprecated: s. 4(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/3/section/4/5)",
+   "hint": "s. 4(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/3/section/4/5",
+   "context": "stale",
+   "from": "s. 4(6)",
+   "from_uri": "ukpga/1991/3/section/4/6",
+   "phrase": "Subsections (1), (2), (4) and (5)",
+   "snippet": "Subsections (1), (2), (4) and (5) above and this subsection extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

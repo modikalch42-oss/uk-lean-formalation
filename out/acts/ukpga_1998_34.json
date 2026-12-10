@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1998/34",
+ "title": "Private Hire Vehicles (London) Act 1998",
+ "valid": "2024-06-25",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 447,
+  "refs": 94,
+  "skipped_provisions": 26,
+  "relative_refs": 59,
+  "adjusted_levels": 0,
+  "live_provisions": 446
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 32",
+   "uri": "ukpga/1998/34/section/32",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Regulations."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

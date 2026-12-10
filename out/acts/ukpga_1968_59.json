@@ -1,0 +1,60 @@
+{
+ "act": "ukpga/1968/59",
+ "title": "Hovercraft Act 1968",
+ "valid": "2015-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 85,
+  "refs": 10,
+  "skipped_provisions": 21,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(n)»`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1968/59/section/1/2",
+   "phrase": "paragraph (n)",
+   "snippet": "ng the generality of any other of those paragraphs, and in particular paragraph (n) shall not prejudice paragraph (h).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(n)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(h)»`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1968/59/section/1/2",
+   "phrase": "paragraph (h)",
+   "snippet": "those paragraphs, and in particular paragraph (n) shall not prejudice paragraph (h).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(h)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_59.s2.«ss(5)»` has been deprecated: s. 2(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/59/section/2/5)",
+   "hint": "s. 2(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/59/section/2/5",
+   "context": "stale",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/1968/59/section/4/2",
+   "phrase": "section 2(5)",
+   "snippet": "Subject to section 2(5) of this Act, any reference in this Act to any enactment or instrument",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

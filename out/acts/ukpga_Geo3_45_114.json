@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/114",
+ "title": "An Act for enabling the Commissioners of the Treasury of Great Britain, to advance a certain Sum of Money to the Lord Provost, Magistrates and Council of the City of Edinburgh, towards the Completion of the Docks and other Works in the Harbour of Leith.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

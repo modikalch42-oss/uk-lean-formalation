@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/52/96",
+ "title": "An Act for applying the Amount of the Bounties on certain Linens exported from Great Britain towards defraying the Charge of the Loan made and Stock created in the present Session of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

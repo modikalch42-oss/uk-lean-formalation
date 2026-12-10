@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/5-6/10",
+ "title": "Orphans, London Act 1694",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 29,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IX",
+   "uri": "aep/WillandMar/5-6/10/section/IX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Duty upon Coals brought into London."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

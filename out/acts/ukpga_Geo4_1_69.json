@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1/69",
+ "title": "An Act to alter and amend an Act passed in the Fifty-sixth Year of His late Majesty, for erecting a Harbour for Ships to the Eastward of Dunleary, within the Port of Dublin; and to provide for the Erection of a Western Pier to the said Harbour of Dunleary.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

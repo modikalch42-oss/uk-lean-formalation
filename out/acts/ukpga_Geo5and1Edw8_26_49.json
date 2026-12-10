@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5and1Edw8/26/49",
+ "title": "Public Health Act 1936",
+ "valid": "2026-04-28",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 609,
+  "refs": 24,
+  "skipped_provisions": 105,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 461
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

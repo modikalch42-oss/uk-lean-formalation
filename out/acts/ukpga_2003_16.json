@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2003/16",
+ "title": "Marine Safety Act 2003",
+ "valid": "2004-11-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 1,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_16.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/16/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/16/section/2",
+   "context": "stale",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/2003/16/section/5/2",
+   "phrase": "section 2",
+   "snippet": "But section 2 extends to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

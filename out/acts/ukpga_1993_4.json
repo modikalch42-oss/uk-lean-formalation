@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1993/4",
+ "title": "Consolidated Fund Act 1993 (repealed 19.7.1995)",
+ "valid": "1995-07-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

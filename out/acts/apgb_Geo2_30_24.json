@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/24",
+ "title": "An Act for the more effectual Punishment of Persons who shall attain, or attempt to attain Possession of Goods or Money, by false or untrue Pretences; for preventing the unlawful Pawning of Goods; for the easy Redemption of Goods pawned; and for preventing Gaming in the Public Houses by Journeymen, Labourers, Servants and Apprentices.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1996/3",
+ "title": "Wild Mammals (Protection) Act 1996",
+ "valid": "2020-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 24,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 5(1)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

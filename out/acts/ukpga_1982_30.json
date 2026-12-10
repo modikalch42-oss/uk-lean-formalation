@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1982/30",
+ "title": "Local Government (Miscellaneous Provisions) Act 1982",
+ "valid": "2026-10-05",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 954,
+  "refs": 254,
+  "skipped_provisions": 110,
+  "relative_refs": 152,
+  "adjusted_levels": 1,
+  "live_provisions": 886
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

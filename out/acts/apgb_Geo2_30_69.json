@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/69",
+ "title": "An Act for amending, widening and keeping in Repair the Roads from the Town of Wrexham, in the County of Denbigh, to Pentre Bridge, in the County of Flint; and from the Town of Mold to Northopp, Holywell and Rhuddlan, in the same County; and from thence to the Ferry House opposite to the Town of Conway, in the County of Carnarvon; and from Ruthin to the said Town of Mold.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/1994/28",
+ "title": "Merchant Shipping (Salvage and Pollution) Act 1994 (repealed 1.1.1996)",
+ "valid": "2014-04-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 176,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

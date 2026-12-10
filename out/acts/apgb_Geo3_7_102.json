@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/102",
+ "title": "An Act to continue and render more effectual three Acts for repairing the Highways between Tyburn and Uxbridge, in the County of Middlesex; and for amending the Road leading from Brent Bridge over Hanwell Heath, through the Parishes of Hanwell, New Brentford and Ealing, to the great Western Road, in the said County; and for Lighting, Watching and Watering, the Highway between Tyburn and Kensington Gravel Pits.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

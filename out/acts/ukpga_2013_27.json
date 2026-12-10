@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2013/27",
+ "title": "Growth and Infrastructure Act 2013",
+ "valid": "2024-11-16",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 324,
+  "refs": 41,
+  "skipped_provisions": 263,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 322
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_27.s7.«ss(5)»` has been deprecated: s. 7(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2013/27/section/7/5)",
+   "hint": "s. 7(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2013/27/section/7/5",
+   "context": "stale",
+   "from": "s. 32(3)(a)",
+   "from_uri": "ukpga/2013/27/section/32/3/a",
+   "phrase": "section 7(5)",
+   "snippet": "an order under section 7(5);",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2013_27.s30` has been deprecated: s. 30 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2013/27/section/30)",
+   "hint": "s. 30: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2013/27/section/30",
+   "context": "commencement",
+   "from": "s. 35(3)",
+   "from_uri": "ukpga/2013/27/section/35/3",
+   "phrase": "Sections 11, 12, 17, 18, 29 and 30",
+   "snippet": "Sections 11, 12, 17, 18, 29 and 30 come into force at the end of two months beginning with the day on wh",
+   "title": "",
+   "from_status": "live",
+   "target": "s30"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

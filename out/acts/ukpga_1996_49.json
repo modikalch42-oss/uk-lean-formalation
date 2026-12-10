@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1996/49",
+ "title": "Asylum and Immigration Act 1996",
+ "valid": "2024-04-25",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 116,
+  "refs": 3,
+  "skipped_provisions": 46,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_49.s11` has been deprecated: s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/49/section/11)",
+   "hint": "s. 11: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/49/section/11",
+   "context": "commencement",
+   "from": "s. 13(3)",
+   "from_uri": "ukpga/1996/49/section/13/3",
+   "phrase": "section 11",
+   "snippet": "This Act, except section 11 and Schedule 1, shall come into force on such day as the Secretary of",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

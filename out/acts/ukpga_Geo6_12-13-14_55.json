@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/55",
+ "title": "Prevention of Damage by Pests Act 1949",
+ "valid": "2018-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 148,
+  "refs": 10,
+  "skipped_provisions": 15,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/1976/77",
+ "title": "Weights and Measures &c. Act 1976",
+ "valid": "1991-05-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 93,
+  "refs": 16,
+  "skipped_provisions": 41,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 88
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch4`",
+   "confidence": "high",
+   "from": "s. 15(2)",
+   "from_uri": "ukpga/1976/77/section/15/2",
+   "phrase": "Schedules 4 and 5",
+   "snippet": "This Act, except Schedules 4 and 5, shall come into operation on the expiration of the period of one mon",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch5`",
+   "confidence": "high",
+   "from": "s. 15(2)",
+   "from_uri": "ukpga/1976/77/section/15/2",
+   "phrase": "Schedules 4 and 5",
+   "snippet": "This Act, except Schedules 4 and 5, shall come into operation on the expiration of the period of one mon",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4`",
+   "confidence": "high",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1976/77/section/15/3",
+   "phrase": "sections 4, 8 and 9",
+   "snippet": "This Act, except sections 4, 8 and 9 and Schedules 3 and 4, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s8`",
+   "confidence": "high",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1976/77/section/15/3",
+   "phrase": "sections 4, 8 and 9",
+   "snippet": "This Act, except sections 4, 8 and 9 and Schedules 3 and 4, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "high",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1976/77/section/15/3",
+   "phrase": "sections 4, 8 and 9",
+   "snippet": "This Act, except sections 4, 8 and 9 and Schedules 3 and 4, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch3`",
+   "confidence": "high",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1976/77/section/15/3",
+   "phrase": "Schedules 3 and 4",
+   "snippet": "This Act, except sections 4, 8 and 9 and Schedules 3 and 4, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch4`",
+   "confidence": "high",
+   "from": "s. 15(3)",
+   "from_uri": "ukpga/1976/77/section/15/3",
+   "phrase": "Schedules 3 and 4",
+   "snippet": "This Act, except sections 4, 8 and 9 and Schedules 3 and 4, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

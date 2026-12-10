@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/1998/2",
+ "title": "Public Processions (Northern Ireland) Act 1998",
+ "valid": "2016-03-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 443,
+  "refs": 100,
+  "skipped_provisions": 54,
+  "relative_refs": 66,
+  "adjusted_levels": 0,
+  "live_provisions": 442
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(a)",
+   "from_uri": "ukpga/1998/2/section/17/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_2.s17.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(b)",
+   "from_uri": "ukpga/1998/2/section/17/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_2.s17.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(b) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_2.s17.«ss(1)».«p(b)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/8-9/20",
+ "title": "Railways Clauses Consolidation Act 1845",
+ "valid": "2024-12-18",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 248,
+  "refs": 2,
+  "skipped_provisions": 9,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 212
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

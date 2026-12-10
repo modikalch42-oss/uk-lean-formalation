@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/15-16/45",
+ "title": "An Act for making a Turnpike Road between Stone Creek and Sunk Island Church in the County of York, and between Sunk Island Church and Patrington Haven, and for consolidating with such Roads the present Turnpike Road from Sunk Island Church to Ottringham, and for constructing Quays and Wharfs at Stone Creek.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

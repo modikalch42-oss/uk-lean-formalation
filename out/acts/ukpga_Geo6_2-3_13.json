@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/2-3/13",
+ "title": "Cancer Act 1939",
+ "valid": "2008-10-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 44,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

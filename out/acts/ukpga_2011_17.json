@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2011/17",
+ "title": "Coinage (Measurement) Act 2011",
+ "valid": "2012-01-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

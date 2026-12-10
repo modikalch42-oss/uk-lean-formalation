@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/32",
+ "title": "Social Security (Up-rating of Benefits) Act 2021",
+ "valid": "2021-11-17",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

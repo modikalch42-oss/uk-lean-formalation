@@ -1,0 +1,81 @@
+{
+ "act": "ukpga/1971/48",
+ "title": "Criminal Damage Act 1971",
+ "valid": "2008-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 69,
+  "refs": 12,
+  "skipped_provisions": 10,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1971/48/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1971_48.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1971/48/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1971_48.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1971/48/schedule/part/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1971_48.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_48.s12.«ss(4)»` has been deprecated: s. 12(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/48/section/12/4)",
+   "hint": "s. 12(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/48/section/12/4",
+   "context": "stale",
+   "from": "s. 12(3)",
+   "from_uri": "ukpga/1971/48/section/12/3",
+   "phrase": "subsections (4) to (6)",
+   "snippet": "Except as provided by subsections (4) to (6) below, this Act does not extend to Scotland or Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_48.s11.«ss(2)»` has been deprecated: s. 11(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/48/section/11/2)",
+   "hint": "s. 11(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/48/section/11/2",
+   "context": "stale",
+   "from": "s. 12(6)",
+   "from_uri": "ukpga/1971/48/section/12/6",
+   "phrase": "section 11(2)",
+   "snippet": "uch of section 11(8) above as relates thereto extend to Scotland; and section 11(2) of this Act, Part III of that Schedule and so much of section 11(8) a",
+   "title": "",
+   "from_status": "live",
+   "target": "s11.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

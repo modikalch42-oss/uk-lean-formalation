@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/105",
+ "title": "An Act for improving and supporting the Navigation of the River Iver, otherwise Yeo, from the Town of Ivelchester, to Bicknell Bridge, in the Parish of Huish Episcopi in the County of Somerset, and for making a Navigable Cut from thence into a certain Drain, called Portlake Rhine, in the Parish of Langport, in the same County, and for making the said Drain navigable from thence to the River Parrett, below Great Bow Bridge in the Town of Langport.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

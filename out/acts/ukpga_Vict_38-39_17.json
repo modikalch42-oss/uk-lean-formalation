@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Vict/38-39/17",
+ "title": "Explosives Act 1875",
+ "valid": "2015-08-17",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 229,
+  "refs": 1,
+  "skipped_provisions": 6,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 102
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 23(3)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

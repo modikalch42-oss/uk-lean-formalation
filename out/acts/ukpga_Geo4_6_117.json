@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/6/117",
+ "title": "An Act to repeal the Excise Duties and Drawbacks on Flint-Glass in Great Britain, and to impose other Duties and another Drawback in lieu thereof, throughout the United Kingdom; and to continue the Jurisdiction and Powers for recovering Penalties under Customs and Excise Laws in Ireland, until further Provision can be made.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/55",
+ "title": "Crown Estate Act 1961",
+ "valid": "2025-05-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 153,
+  "refs": 20,
+  "skipped_provisions": 31,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

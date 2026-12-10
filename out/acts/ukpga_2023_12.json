@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/12",
+ "title": "Ballot Secrecy Act 2023",
+ "valid": "2024-05-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 5,
+  "skipped_provisions": 6,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

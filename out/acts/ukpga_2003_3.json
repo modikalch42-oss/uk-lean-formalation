@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/3",
+ "title": "Northern Ireland Assembly Elections Act 2003",
+ "valid": "2003-05-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

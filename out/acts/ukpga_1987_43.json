@@ -1,0 +1,94 @@
+{
+ "act": "ukpga/1987/43",
+ "title": "Consumer Protection Act 1987",
+ "valid": "2024-10-14",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 671,
+  "refs": 153,
+  "skipped_provisions": 102,
+  "relative_refs": 71,
+  "adjusted_levels": 0,
+  "live_provisions": 642
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 19(1)(a)",
+   "from_uri": "ukpga/1987/43/part/II/section/19/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_43.s19.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 19(1)(b)",
+   "from_uri": "ukpga/1987/43/part/II/section/19/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_43.s19.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 19(1)(c)",
+   "from_uri": "ukpga/1987/43/part/II/section/19/1/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1987_43.s19.«ss(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_43.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/43/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/43/part/III",
+   "context": "stale",
+   "from": "s. 45(1) [list item 15]",
+   "from_uri": "",
+   "phrase": "Part III",
+   "snippet": "of the safety provisions or of any of the provisions made by or under Part III of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_43.s23` has been deprecated: s. 23 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/43/section/23)",
+   "hint": "s. 23: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/43/section/23",
+   "context": "historic",
+   "from": "Sch. 1 para. 11",
+   "from_uri": "ukpga/1987/43/schedule/1/paragraph/11",
+   "phrase": "Section 23",
+   "snippet": "Section 23 shall cease to have effect, but for the avoidance of doubt it is decl",
+   "title": "Scotland",
+   "from_status": "live",
+   "target": "s23"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 4 exists but has no Pt. 2",
+   "lean": "Invalid field `pt2`: The environment does not contain `UKLaw.Provision.pt2`, so it is not possible to project the field `pt2` from an expression\n  sch4\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 11",
+   "from_uri": "ukpga/1987/43/schedule/1/paragraph/11",
+   "phrase": "Part II of Schedule 4",
+   "snippet": " but for the avoidance of doubt it is declared that the amendments in Part II of Schedule 4 shall continue to have effect.",
+   "title": "Scotland",
+   "from_status": "live",
+   "target": "sch4.pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

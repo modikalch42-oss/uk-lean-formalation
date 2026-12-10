@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/6",
+ "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2025",
+ "valid": "2025-03-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 62,
+  "refs": 13,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,86 @@
+{
+ "act": "ukpga/1988/32",
+ "title": "Civil Evidence (Scotland) Act 1988",
+ "valid": "2013-06-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 65,
+  "refs": 9,
+  "skipped_provisions": 13,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(a)",
+   "from_uri": "ukpga/1988/32/section/9/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(b)",
+   "from_uri": "ukpga/1988/32/section/9/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(c)",
+   "from_uri": "ukpga/1988/32/section/9/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(d)",
+   "from_uri": "ukpga/1988/32/section/9/dn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(d) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(d)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(d) [list item 2]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_32.s9.«p(d)».li2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

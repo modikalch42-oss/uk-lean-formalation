@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/24-25/100",
+ "title": "Offences against the Person Act 1861",
+ "valid": "2026-04-29",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 67,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

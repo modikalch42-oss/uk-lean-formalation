@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/32",
+ "title": "An Act for repealing the Duty granted by an Act made in the sixth Year of the Reign of His late Majesty, on Silver Plate, made, wrought, touched, affayed or marked in Great Britain; and for granting a Duty on Licences, to be taken out by all Persons dealing in Gold or Silver Plate; and for discontinuing all Drawbacks upon Silver Plate exported; and for more effectually preventing Frauds and Abuses in the Marking or Stamping of Gold or Silver Plate.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

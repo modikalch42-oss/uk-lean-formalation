@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/115",
+ "title": "An Act for making and maintaining a Navigable Canal from the River Dun Navigation Cut, in the Township of Swinton, to or near the Town of Barnsley in the Parish of Silkstone, in the West Riding of the County of York; and certain Collateral Cuts branching out of the said Canal.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

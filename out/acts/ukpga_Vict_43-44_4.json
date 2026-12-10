@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/43-44/4",
+ "title": "Judicial Factors (Scotland) Act 1880",
+ "valid": "2002-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 26,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

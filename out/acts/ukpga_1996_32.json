@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/32",
+ "title": "Trading Schemes Act 1996",
+ "valid": "1997-02-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

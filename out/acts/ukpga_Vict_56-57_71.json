@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/56-57/71",
+ "title": "Sale of Goods Act 1893",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 232,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 232
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

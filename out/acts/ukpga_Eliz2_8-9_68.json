@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/8-9/68",
+ "title": "Noise Abatement Act 1960",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 46,
+  "refs": 4,
+  "skipped_provisions": 11,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 46
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

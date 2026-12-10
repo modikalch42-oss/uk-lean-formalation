@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/4-5/48",
+ "title": "Feudal Casualties (Scotland) Act 1914",
+ "valid": "1995-08-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 55,
+  "refs": 4,
+  "skipped_provisions": 7,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

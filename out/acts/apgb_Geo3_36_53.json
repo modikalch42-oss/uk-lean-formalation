@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/53",
+ "title": "An Act for indemnifying all Persons who have been concerned in advising or carrying into Execution an Order of His Majesty in Council respecting the Exportation of Rock Salt; for preventing Suits in consequence of the same; for authorizing His Majesty to prohibit the Exportation or carrying coastwise of Rock Salt; and for making further Provisions relative thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

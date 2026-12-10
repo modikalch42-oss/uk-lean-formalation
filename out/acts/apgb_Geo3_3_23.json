@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/23",
+ "title": "An Act to explain, amend and render more effectual an Act made in the last Session of Parliament, intituled, An Act for paving, cleansing and lighting the Squares, Streets and Lanes, within the City and Liberty of Westminster, the Parishes of Saint Giles in the Fields, Saint George the Martyr, Saint George Bloomsbury, that Part of the Parish of Saint Andrew's Holborn, which lies in the County of Middlesex, the several Liberties of the Rolls and Savoy, and that Part of the Duchy of Lancaster which lies in the County of Middlesex, and for preventing Annoyances therein; and for other Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

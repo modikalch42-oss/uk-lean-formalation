@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/37",
+ "title": "Elections Act 2022",
+ "valid": "2026-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 2154,
+  "refs": 277,
+  "skipped_provisions": 1009,
+  "relative_refs": 97,
+  "adjusted_levels": 0,
+  "live_provisions": 2154
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

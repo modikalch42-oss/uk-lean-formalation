@@ -1,0 +1,70 @@
+{
+ "act": "ukpga/2002/36",
+ "title": "Tobacco Advertising and Promotion Act 2002",
+ "valid": "2026-10-29",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 300,
+  "refs": 93,
+  "skipped_provisions": 4,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 285
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_36.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/36/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/36/section/9",
+   "context": "stale",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/2002/36/section/11/3",
+   "phrase": "section 2, 3,3A, 7A, 7C, 7D, 8, 9 or 10",
+   "snippet": "esponding exception to have effect for the purposes of offences under section 2, 3,3A, 7A, 7C, 7D, 8, 9 or 10.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_36.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/36/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/36/section/9",
+   "context": "stale",
+   "from": "s. 19(3)",
+   "from_uri": "ukpga/2002/36/section/19/3",
+   "phrase": "sections 7C, 7D, 8, 9 or 11",
+   "snippet": "y instrument containing an order under section 7 or regulations under sections 7C, 7D, 8, 9 or 11 is to be made—",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_36.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/36/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/36/section/9",
+   "context": "stale",
+   "from": "Sch. para. 1 [list item 2]",
+   "from_uri": "",
+   "phrase": "section 2, 3A, 7D, 8, 9 or 11",
+   "snippet": "“relevant offence” is an offence under section 2, 3A, 7D, 8, 9 or 11.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 14",
+   "uri": "ukpga/2002/36/section/14",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Powers of entry, etc"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

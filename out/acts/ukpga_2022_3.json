@@ -1,0 +1,41 @@
+{
+ "act": "ukpga/2022/3",
+ "title": "Finance Act 2022",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 4295,
+  "refs": 657,
+  "skipped_provisions": 1370,
+  "relative_refs": 280,
+  "adjusted_levels": 0,
+  "live_provisions": 4279
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 90",
+   "uri": "ukpga/2022/3/section/90",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Sections 87, 88 and 89: interpretation etc"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 13 para. 1",
+   "uri": "ukpga/2022/3/schedule/13/paragraph/1",
+   "detail": "4 opening bracket(s) “(” never closed",
+   "title": "Liability to penalty"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 17 para. 18",
+   "uri": "ukpga/2022/3/schedule/17/paragraph/18",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "General exemption"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

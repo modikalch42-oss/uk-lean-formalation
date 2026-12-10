@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/9/45",
+ "title": "An Act to amend and to make perpetual, and to extend to the whole of the United Kingdom, certain Provisions contained in several Acts for regulating the Rectification, compounding, dealing in, or retailing of Spirits, and for preventing private Distillation, in Scotland; and to provide for the Payment of the Duty on Malt used in making of Spirits from Malt only.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

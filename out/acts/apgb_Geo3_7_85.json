@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/85",
+ "title": "An Act for paving the Streets and other Places in that Part of the Parish of Saint Botolph Aldgate, which lies in the County of Middlesex, and Part of a Street called East Smithfield in the Precinct of Saint Catherine; and for cleansing, lighting and watching the same, and preventing Obstructions and Annoyances therein.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

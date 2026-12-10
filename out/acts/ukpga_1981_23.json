@@ -1,0 +1,102 @@
+{
+ "act": "ukpga/1981/23",
+ "title": "Local Government (Miscellaneous Provisions) (Scotland) Act 1981",
+ "valid": "2016-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 180,
+  "refs": 13,
+  "skipped_provisions": 79,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 125
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4`",
+   "confidence": "high",
+   "from": "s. 13",
+   "from_uri": "ukpga/1981/23/section/13",
+   "phrase": "Sections 4 to 10",
+   "snippet": "Sections 4 to 10 of this Act have no effect as regards any financial year earlier than",
+   "title": "Effect of sections 4 to 10.",
+   "from_status": "live",
+   "target": "s4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_23.s10` has been deprecated: s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/23/section/10)",
+   "hint": "s. 10: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/23/section/10",
+   "context": "stale",
+   "from": "s. 13",
+   "from_uri": "ukpga/1981/23/section/13",
+   "phrase": "Sections 4 to 10",
+   "snippet": "Sections 4 to 10 of this Act have no effect as regards any financial year earlier than",
+   "title": "Effect of sections 4 to 10.",
+   "from_status": "live",
+   "target": "s10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_23.s14` has been deprecated: s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/23/section/14)",
+   "hint": "s. 14: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/23/section/14",
+   "context": "stale",
+   "from": "s. 17",
+   "from_uri": "ukpga/1981/23/section/17",
+   "phrase": "sections 14 to 16",
+   "snippet": "The amendments made by sections 14 to 16 of this Act have effect as regards rate support grants payable for th",
+   "title": "Effect of sections 14 to 16.",
+   "from_status": "live",
+   "target": "s14"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_23.s11` has been deprecated: s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/23/section/11)",
+   "hint": "s. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/23/section/11",
+   "context": "commencement",
+   "from": "s. 43(2)",
+   "from_uri": "ukpga/1981/23/section/43/2",
+   "phrase": "Section 11",
+   "snippet": "Section 11 of this Act shall come into force on 1st January 1982.",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4`",
+   "confidence": "high",
+   "from": "s. 43(3)",
+   "from_uri": "ukpga/1981/23/section/43/3",
+   "phrase": "Sections 4 to 10",
+   "snippet": "Sections 4 to 10 of this Act and, in so far as relating to section 4(2) of the Local G",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_23.s10` has been deprecated: s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/23/section/10)",
+   "hint": "s. 10: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/23/section/10",
+   "context": "commencement",
+   "from": "s. 43(3)",
+   "from_uri": "ukpga/1981/23/section/43/3",
+   "phrase": "Sections 4 to 10",
+   "snippet": "Sections 4 to 10 of this Act and, in so far as relating to section 4(2) of the Local G",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/14",
+ "title": "Animals (Scientific Procedures) Act 1986",
+ "valid": "2026-06-19",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1013,
+  "refs": 282,
+  "skipped_provisions": 47,
+  "relative_refs": 117,
+  "adjusted_levels": 0,
+  "live_provisions": 983
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

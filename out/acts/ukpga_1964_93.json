@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1964/93",
+ "title": "Gambia Independence Act 1964",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 49,
+  "refs": 3,
+  "skipped_provisions": 14,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

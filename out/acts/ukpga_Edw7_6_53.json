@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/6/53",
+ "title": "Notice of Accidents Act 1906",
+ "valid": "1998-02-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/1967/80",
+ "title": "Criminal Justice Act 1967",
+ "valid": "2026-06-29",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 328,
+  "refs": 36,
+  "skipped_provisions": 50,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 194
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_80.s60` has been deprecated: s. 60 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/80/section/60)",
+   "hint": "s. 60: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/80/section/60",
+   "context": "historic",
+   "from": "s. 100(2A)",
+   "from_uri": "ukpga/1967/80/section/100/2A",
+   "phrase": "section 60(1A)",
+   "snippet": "An order shall not be made under section 60(1A) of this Act unless a draft of the order has been laid before Parliame",
+   "title": "",
+   "from_status": "live",
+   "target": "s60.ss(1A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_80.s63` has been deprecated: s. 63 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/80/section/63)",
+   "hint": "s. 63: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/80/section/63",
+   "context": "stale",
+   "from": "s. 106(2)(c)",
+   "from_uri": "ukpga/1967/80/section/106/2/c",
+   "phrase": "sections 63, 65, 66, 67 and 71",
+   "snippet": "Part III (except sections 63, 65, 66, 67 and 71) and Schedule 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "s63"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_80.s67` has been deprecated: s. 67 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/80/section/67)",
+   "hint": "s. 67: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/80/section/67",
+   "context": "stale",
+   "from": "s. 106(2)(c)",
+   "from_uri": "ukpga/1967/80/section/106/2/c",
+   "phrase": "sections 63, 65, 66, 67 and 71",
+   "snippet": "Part III (except sections 63, 65, 66, 67 and 71) and Schedule 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "s67"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_80.sch2` has been deprecated: Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/80/schedule/2)",
+   "hint": "Sch. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/80/schedule/2",
+   "context": "stale",
+   "from": "s. 106(2)(c)",
+   "from_uri": "ukpga/1967/80/section/106/2/c",
+   "phrase": "Schedule 2",
+   "snippet": "Part III (except sections 63, 65, 66, 67 and 71) and Schedule 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5`",
+   "confidence": "high",
+   "from": "s. 106(2)(d)",
+   "from_uri": "ukpga/1967/80/section/106/2/d",
+   "phrase": "Part V",
+   "snippet": "Part V;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

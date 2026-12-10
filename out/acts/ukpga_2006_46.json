@@ -1,0 +1,433 @@
+{
+ "act": "ukpga/2006/46",
+ "title": "Companies Act 2006",
+ "valid": "2026-11-27",
+ "unapplied_effects": 43,
+ "stats": {
+  "provisions": 18467,
+  "refs": 4574,
+  "skipped_provisions": 827,
+  "relative_refs": 1516,
+  "adjusted_levels": 0,
+  "live_provisions": 17729
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 525(1)(a)",
+   "from_uri": "ukpga/2006/46/part/16/chapter/4/crossheading/statement-by-auditor-on-ceasing-to-hold-office/section/525/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2006_46.s525.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 899(2)(c)",
+   "from_uri": "ukpga/2006/46/part/26/crossheading/court-sanction-for-compromise-or-arrangement/section/899/2/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2006_46.s899.«ss(2)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 1099(3)(f)",
+   "from_uri": "ukpga/2006/46/section/1099/3/f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2006_46.s1099.«ss(3)».«p(f)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s276` has been deprecated: s. 276 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/276)",
+   "hint": "s. 276: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/276",
+   "context": "stale",
+   "from": "s. 272(4)(b)",
+   "from_uri": "ukpga/2006/46/section/272/4/b",
+   "phrase": "section 276",
+   "snippet": "giving notice of it under section 276,",
+   "title": "",
+   "from_status": "live",
+   "target": "s276"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s276` has been deprecated: s. 276 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/276)",
+   "hint": "s. 276: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/276",
+   "context": "stale",
+   "from": "s. 272(5)",
+   "from_uri": "ukpga/2006/46/section/272/5",
+   "phrase": "section 276",
+   "snippet": "tment, it must comply with the direction by giving notice of it under section 276 before the end of the period specified in the direction.",
+   "title": "",
+   "from_status": "live",
+   "target": "s276"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s417` has been deprecated: s. 417 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/417)",
+   "hint": "s. 417: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/417",
+   "context": "stale",
+   "from": "s. 467(4)",
+   "from_uri": "ukpga/2006/46/section/467/4",
+   "phrase": "section 417(7)",
+   "snippet": "This section does not prevent a company from taking advantage of section 417(7) (business review: non-financial information) by reason only of its ha",
+   "title": "",
+   "from_status": "live",
+   "target": "s417.ss(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 475(4)",
+   "from_uri": "ukpga/2006/46/section/475/4",
+   "phrase": "subsection (2) or (3)",
+   "snippet": "The statement required by subsection (2) or (3) must appear on the balance sheet above the signature required by sect",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 477(5) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 475(2) and (3)",
+   "snippet": "section 475(2) and (3) (requirements as to statements to be contained in balance sheet),",
+   "title": "",
+   "from_status": "live",
+   "target": "s475.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 479A(3) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 475(2) and (3)",
+   "snippet": "section 475(2) and (3) (requirements as to statements contained in balance sheet), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s475.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 480(3) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 475(2) and (3)",
+   "snippet": "section 475(2) and (3) (requirements as to statements to be contained in balance sheet),",
+   "title": "",
+   "from_status": "live",
+   "target": "s475.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 482(4)",
+   "from_uri": "ukpga/2006/46/section/482/4",
+   "phrase": "section 475(2)",
+   "snippet": "This section has effect subject to section 475(2) (balance sheet to contain statement that company entitled to exemptio",
+   "title": "",
+   "from_status": "live",
+   "target": "s475.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s475.«ss(2)»` has been deprecated: s. 475(2) — repealed (https://www.legislation.gov.uk/ukpga/2006/46/section/475/2)",
+   "hint": "s. 475(2): repealed",
+   "target_uri": "ukpga/2006/46/section/475/2",
+   "context": "stale",
+   "from": "s. 519A(3)(b)",
+   "from_uri": "ukpga/2006/46/section/519A/3/b",
+   "phrase": "section 475(2)",
+   "snippet": " to include in its balance sheet a statement of the type described in section 475(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s475.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s601.«ss(3)»` has been deprecated: s. 601(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/601/3)",
+   "hint": "s. 601(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/601/3",
+   "context": "stale",
+   "from": "s. 599(1)(c)",
+   "from_uri": "ukpga/2006/46/section/599/1/c",
+   "phrase": "section 601(3)",
+   "snippet": " than the date on which copies have to be circulated to members under section 601(3).",
+   "title": "",
+   "from_status": "live",
+   "target": "s601.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s780` has been deprecated: s. 780 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/780)",
+   "hint": "s. 780: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/780",
+   "context": "stale",
+   "from": "s. 782(1)(c)",
+   "from_uri": "ukpga/2006/46/section/782/1/c",
+   "phrase": "section 780(1)",
+   "snippet": "section 780(1) (duty of company as to issue of certificates etc on surrender of shar",
+   "title": "",
+   "from_status": "live",
+   "target": "s780.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s835` has been deprecated: s. 835 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/835)",
+   "hint": "s. 835: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/835",
+   "context": "stale",
+   "from": "s. 830(3)",
+   "from_uri": "ukpga/2006/46/section/830/3",
+   "phrase": "sections 832, 833A and 835",
+   "snippet": "Subsection (2) has effect subject to sections 832, 833A and 835 (investment companies and Solvency 2 insurance companies).",
+   "title": "",
+   "from_status": "live",
+   "target": "s835"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s835` has been deprecated: s. 835 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/835)",
+   "hint": "s. 835: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/835",
+   "context": "stale",
+   "from": "s. 831(6)",
+   "from_uri": "ukpga/2006/46/section/831/6",
+   "phrase": "sections 832 and 835",
+   "snippet": "Subsection (1) has effect subject to sections 832 and 835 (investment companies etc: distributions out of accumulated revenue p",
+   "title": "",
+   "from_status": "live",
+   "target": "s835"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s1079A` has been deprecated: s. 1079A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/1079A)",
+   "hint": "s. 1079A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/1079A",
+   "context": "stale",
+   "from": "s. 1059A(3) [list item 4]",
+   "from_uri": "",
+   "phrase": "sections 1077 to 1079A",
+   "snippet": "sections 1077 to 1079A (public notice of certain information),",
+   "title": "",
+   "from_status": "live",
+   "target": "s1079A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2A)»`",
+   "confidence": "high",
+   "from": "s. 1084(3)",
+   "from_uri": "ukpga/2006/46/section/1084/3n1",
+   "phrase": "subsection (2) or (2A)",
+   "snippet": "Records in respect of which a direction is given under subsection (2) or (2A) are to be disposed of under the enactments relating to the Public Rec",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s167A` has been deprecated: s. 167A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/167A)",
+   "hint": "s. 167A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/167A",
+   "context": "stale",
+   "from": "s. 1087B(3)(a)",
+   "from_uri": "ukpga/2006/46/section/1087B/3/a",
+   "phrase": "section 167A",
+   "snippet": " in circumstances where the subscribers gave notice of election under section 167A (election to keep information on central register) in respect of the ",
+   "title": "",
+   "from_status": "live",
+   "target": "s167A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_46.s167D` has been deprecated: s. 167D — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/46/section/167D)",
+   "hint": "s. 167D: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/46/section/167D",
+   "context": "stale",
+   "from": "s. 1087B(3)(b)",
+   "from_uri": "ukpga/2006/46/section/1087B/3/b",
+   "phrase": "section 167D",
+   "snippet": "a document delivered by the company under section 167D (duty to notify registrar of changes while election in force);",
+   "title": "",
+   "from_status": "live",
+   "target": "s167D"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1030",
+   "uri": "ukpga/2006/46/section/1030",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "When application to the court may be made"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 1099",
+   "uri": "ukpga/2006/46/section/1099",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "The registrar's index of company names"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 1278",
+   "uri": "ukpga/2006/46/section/1278",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Institutions to which information provisions apply"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 12A(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 113(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 113(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 113(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 415A(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(4)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(5)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 444(6)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 445(7)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 445(7)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 445(7)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 446(5)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 446(5)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 446(5)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 475(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1139(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1139(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1139(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1139(3)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

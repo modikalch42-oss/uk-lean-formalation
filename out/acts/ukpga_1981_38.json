@@ -1,0 +1,102 @@
+{
+ "act": "ukpga/1981/38",
+ "title": "British Telecommunications Act 1981",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 386,
+  "refs": 33,
+  "skipped_provisions": 50,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 182
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_38.s59` has been deprecated: s. 59 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/38/section/59)",
+   "hint": "s. 59: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/38/section/59",
+   "context": "stale",
+   "from": "s. 78(2)",
+   "from_uri": "ukpga/1981/38/section/78/2",
+   "phrase": "sections 59 and 63 to 70",
+   "snippet": "This Part, except sections 59 and 63 to 70, shall extend to the Isle of Man and the Channel Islands.",
+   "title": "",
+   "from_status": "live",
+   "target": "s59"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_38.s63` has been deprecated: s. 63 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/38/section/63)",
+   "hint": "s. 63: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/38/section/63",
+   "context": "stale",
+   "from": "s. 78(2)",
+   "from_uri": "ukpga/1981/38/section/78/2",
+   "phrase": "sections 59 and 63 to 70",
+   "snippet": "This Part, except sections 59 and 63 to 70, shall extend to the Isle of Man and the Channel Islands.",
+   "title": "",
+   "from_status": "live",
+   "target": "s63"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_38.s70` has been deprecated: s. 70 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/38/section/70)",
+   "hint": "s. 70: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/38/section/70",
+   "context": "stale",
+   "from": "s. 78(2)",
+   "from_uri": "ukpga/1981/38/section/78/2",
+   "phrase": "sections 59 and 63 to 70",
+   "snippet": "This Part, except sections 59 and 63 to 70, shall extend to the Isle of Man and the Channel Islands.",
+   "title": "",
+   "from_status": "live",
+   "target": "s70"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_38.s1.«ss(2)»` has been deprecated: s. 1(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/38/section/1/2)",
+   "hint": "s. 1(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/38/section/1/2",
+   "context": "commencement",
+   "from": "s. 85(1) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 1(2)",
+   "snippet": "“the appointed day” has the meaning given by section 1(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 1(3)",
+   "from_uri": "ukpga/1981/38/schedule/2/paragraph/1/3",
+   "phrase": "paragraph (a)",
+   "snippet": "n the application of sub-paragraph (2) to Northern Ireland “lease” in paragraph (a) includes a fee farm grant whether or not that grant creates the relat",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "low",
+   "from": "Sch. 2 para. 9",
+   "from_uri": "ukpga/1981/38/schedule/2/paragraph/9",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "t (whether expressly or by necessary implication) paragraph 8, except sub-paragraph (a) thereof, shall apply in relation to any statutory provision, any prov",
+   "title": "Provisions as to Transfers of Property, Rights and Liabilities",
+   "from_status": "live",
+   "target": "sp(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

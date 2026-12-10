@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2000/36",
+ "title": "Freedom of Information Act 2000",
+ "valid": "2026-10-08",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1431,
+  "refs": 534,
+  "skipped_provisions": 150,
+  "relative_refs": 203,
+  "adjusted_levels": 0,
+  "live_provisions": 1375
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_36.s49` has been deprecated: s. 49 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/36/section/49)",
+   "hint": "s. 49: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/36/section/49",
+   "context": "stale",
+   "from": "s. 87(1)(e)",
+   "from_uri": "ukpga/2000/36/section/87/1/e",
+   "phrase": "section 49",
+   "snippet": "section 49,",
+   "title": "",
+   "from_status": "live",
+   "target": "s49"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_36.sch2.p17` has been deprecated: Sch. 2 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/36/schedule/2/paragraph/17)",
+   "hint": "Sch. 2 para. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/36/schedule/2/paragraph/17",
+   "context": "stale",
+   "from": "s. 87(1)(i)",
+   "from_uri": "ukpga/2000/36/section/87/1/i",
+   "phrase": "paragraphs 2 and 17 to 22 of Schedule 2",
+   "snippet": "paragraphs 2 and 17 to 22 of Schedule 2 (and section 18(4) so far as relating to those paragraphs),",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p17"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_36.s18.«ss(1)»` has been deprecated: s. 18(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/36/section/18/1)",
+   "hint": "s. 18(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/36/section/18/1",
+   "context": "stale",
+   "from": "s. 87(2)(a)",
+   "from_uri": "ukpga/2000/36/section/87/2/a",
+   "phrase": "section 18(1)",
+   "snippet": "section 18(1),",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1966/4",
+ "title": "Mines (Working Facilities And Support) Act 1966",
+ "valid": "2025-11-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 120,
+  "refs": 21,
+  "skipped_provisions": 18,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 113
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

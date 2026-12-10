@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/26",
+ "title": "Local Government Act 1948",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 201,
+  "refs": 7,
+  "skipped_provisions": 17,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 98
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

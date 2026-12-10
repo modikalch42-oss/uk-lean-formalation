@@ -1,0 +1,108 @@
+{
+ "act": "ukpga/1984/54",
+ "title": "Roads (Scotland) Act 1984",
+ "valid": "2024-01-01",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 2595,
+  "refs": 836,
+  "skipped_provisions": 686,
+  "relative_refs": 445,
+  "adjusted_levels": 1,
+  "live_provisions": 2518
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_54.s5.«ss(5)»` has been deprecated: s. 5(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/54/section/5/5)",
+   "hint": "s. 5(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/54/section/5/5",
+   "context": "stale",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1984/54/section/19/2",
+   "phrase": "section 5(4) and (5)",
+   "snippet": "Without prejudice to section 5(4) and (5) of this Act, before constructing a road other than a trunk road under",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_54.s77.«ss(3)»` has been deprecated: s. 77(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/54/section/77/3)",
+   "hint": "s. 77(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/54/section/77/3",
+   "context": "stale",
+   "from": "s. 77(1)",
+   "from_uri": "ukpga/1984/54/section/77/1",
+   "phrase": "subsections (2) and (3)",
+   "snippet": "Subject to subsections (2) and (3) below, where, as regards navigable waters over which there is a swing",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 99(5)",
+   "from_uri": "ukpga/1984/54/section/99/5",
+   "phrase": "subsection (2) or (3)",
+   "snippet": "apply in respect of works and excavations executed as is mentioned in subsection (2) or (3) above as the said subsections (4) and (10) apply in respect of works ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(i)»`",
+   "confidence": "low",
+   "from": "s. 104(1)",
+   "from_uri": "ukpga/1984/54/section/104/1",
+   "phrase": "sub-paragraph (i)",
+   "snippet": " land is required in connection with such an order as is mentioned in sub-paragraph (i) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(i)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s206.«ss(1)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 104(1)(b)(ii)",
+   "from_uri": "ukpga/1984/54/section/104/1/b/ii",
+   "phrase": "section 206(1)(a) or (b)",
+   "snippet": "to be provided as an alternative to a right of way extinguished under section 206(1)(a) or (b),",
+   "title": "",
+   "from_status": "live",
+   "target": "s206.ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s206.«ss(1)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 104(1)(b)(ii)",
+   "from_uri": "ukpga/1984/54/section/104/1/b/ii",
+   "phrase": "section 206(1)(a) or (b)",
+   "snippet": "to be provided as an alternative to a right of way extinguished under section 206(1)(a) or (b),",
+   "title": "",
+   "from_status": "live",
+   "target": "s206.ss(1).p(b)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 1A para. 1",
+   "uri": "ukpga/1984/54/schedule/1A/paragraph/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "INFORMATION FOR INCLUSION IN ENVIRONMENTAL IMPACT ASSESSMENT REPORTS"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

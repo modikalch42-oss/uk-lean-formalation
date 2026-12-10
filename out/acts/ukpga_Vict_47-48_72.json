@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/47-48/72",
+ "title": "Disused Burial Grounds Act 1884",
+ "valid": "2018-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

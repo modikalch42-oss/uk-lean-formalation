@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/5-6/31",
+ "title": "Occupiers’ Liability Act 1957",
+ "valid": "2005-05-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

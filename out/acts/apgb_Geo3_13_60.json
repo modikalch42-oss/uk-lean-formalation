@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/60",
+ "title": "An Act for draining and preserving certain Lands and Grounds in the Parishes of Tid Saint Giles and Newton, in the Isle of Ely, in the County of Cambridge; and in Tid Saint Mary's, in the County of Lincoln.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

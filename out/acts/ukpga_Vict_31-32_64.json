@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/31-32/64",
+ "title": "Land Registers (Scotland) Act 1868",
+ "valid": "2022-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 54,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

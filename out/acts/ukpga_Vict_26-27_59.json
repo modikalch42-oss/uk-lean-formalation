@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/26-27/59",
+ "title": "An Act for confirming a Scheme of the Charity Commissioners for the Management of the Charities in the Borough of Ruthin in the County of Denbigh, comprising the Hospital of Christ and its subsidiary Endowments, the Grammar School, Edward Lloyd's Foundation, and Bishop Goodman's Charity.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

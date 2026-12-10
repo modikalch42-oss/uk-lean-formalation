@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1976/19",
+ "title": "Seychelles Act 1976",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 1,
+  "skipped_provisions": 7,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_19.s5.«ss(3)»` has been deprecated: s. 5(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/19/section/5/3)",
+   "hint": "s. 5(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/19/section/5/3",
+   "context": "commencement",
+   "from": "s. 5(1)",
+   "from_uri": "ukpga/1976/19/section/5/1",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3) of this section, all law to which this section applies, whether being",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

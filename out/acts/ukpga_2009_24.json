@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/2009/24",
+ "title": "Welfare Reform Act 2009",
+ "valid": "2026-07-01",
+ "unapplied_effects": 25,
+ "stats": {
+  "provisions": 741,
+  "refs": 87,
+  "skipped_provisions": 414,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 707
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 39(6) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  s39.«ss(6)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 44(4)",
+   "from_uri": "ukpga/2009/24/section/44/4",
+   "phrase": "Subsections (6)(a) and (7)(a) of section 39",
+   "snippet": "Subsections (6)(a) and (7)(a) of section 39 do not restrict the power to make a pilot scheme; and accordingly a p",
+   "title": "",
+   "from_status": "live",
+   "target": "s39.ss(6).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_24.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/24/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/24/section/1",
+   "context": "stale",
+   "from": "s. 61(1) [list item 1]",
+   "from_uri": "",
+   "phrase": "sections 1 and 2",
+   "snippet": "sections 1 and 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_24.s8` has been deprecated: s. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/24/section/8)",
+   "hint": "s. 8: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/24/section/8",
+   "context": "stale",
+   "from": "s. 61(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 8",
+   "snippet": "section 8;",
+   "title": "",
+   "from_status": "live",
+   "target": "s8"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_24.s11` has been deprecated: s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/24/section/11)",
+   "hint": "s. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/24/section/11",
+   "context": "stale",
+   "from": "s. 61(1) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 11",
+   "snippet": "section 11;",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_24.sch3` has been deprecated: Sch. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/2009/24/schedule/3)",
+   "hint": "Sch. 3: marked as repealed",
+   "target_uri": "ukpga/2009/24/schedule/3",
+   "context": "stale",
+   "from": "s. 61(1) [list item 11]",
+   "from_uri": "",
+   "phrase": "Schedule 3",
+   "snippet": "Schedule 3.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/71",
+ "title": "Employment Protection Act 1975",
+ "valid": "2026-04-07",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 322,
+  "refs": 0,
+  "skipped_provisions": 93,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 122
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

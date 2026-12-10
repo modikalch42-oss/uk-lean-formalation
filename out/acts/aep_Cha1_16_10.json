@@ -1,0 +1,19 @@
+{
+ "act": "aep/Cha1/16/10",
+ "title": "Habeas Corpus Act 1640",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 7,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

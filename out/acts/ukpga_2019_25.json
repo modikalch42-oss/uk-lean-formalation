@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/25",
+ "title": "Kew Gardens (Leases) Act 2019",
+ "valid": "2019-11-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 11,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

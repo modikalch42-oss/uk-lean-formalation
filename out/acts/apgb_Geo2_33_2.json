@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/2",
+ "title": "An Act to enable His Majesty's Lieutenants of the several Counties, Ridings or Places, in that Part of Great Britain called England, to proceed in the Execution of the Laws relating to the Militia, notwithstanding any Suspension of the same; and for other Purposes relating to the said Laws.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

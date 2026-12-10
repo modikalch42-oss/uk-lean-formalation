@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Will4and1Vict/7/26",
+ "title": "Wills Act 1837",
+ "valid": "2022-04-06",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 132,
+  "refs": 19,
+  "skipped_provisions": 7,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 125
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 33",
+   "uri": "ukpga/Will4and1Vict/7/26/section/33",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Gifts to children or other issue who leave issue living at the testator’s death shall not lapse."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

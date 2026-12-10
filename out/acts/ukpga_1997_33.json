@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1997/33",
+ "title": "Confiscation of Alcohol (Young Persons) Act 1997",
+ "valid": "2010-01-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 22,
+  "refs": 6,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(7)(a)",
+   "from_uri": "ukpga/1997/33/section/1/7/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_33.s1.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(7)(b)",
+   "from_uri": "ukpga/1997/33/section/1/7/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_33.s1.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

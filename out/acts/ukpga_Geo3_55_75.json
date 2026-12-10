@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/55/75",
+ "title": "An Act to continue the Encouragement of Persons making Discoveries for finding the Longitude at Sea, or other useful Discoveries and Improvements in Navigation, and for making Experiments relating thereto; and for discharging certain Debts incurred by the Commissioners of the Longitude, in carrying the Acts relating thereto into Execution.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

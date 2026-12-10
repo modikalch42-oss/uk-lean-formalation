@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/10/62",
+ "title": "An Act for the repairing, widening and keeping in Repair, the Road leading from Eaton Bridge Turnpike Road at Cockbum Hill, in the Parish of Westerham, in the County of Kent, through the Village of Limpsfield, to the Village of Titsey, over Botley Hill, Worms Heath and Willingham Common, to the Turnpike Road leading from Croydon to Godstone, in the County of Surrey.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

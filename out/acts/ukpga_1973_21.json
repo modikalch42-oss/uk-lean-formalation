@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1973/21",
+ "title": "Overseas Pensions Act 1973",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 64,
+  "refs": 25,
+  "skipped_provisions": 14,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 64
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

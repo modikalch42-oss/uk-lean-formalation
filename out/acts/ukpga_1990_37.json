@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/1990/37",
+ "title": "Human Fertilisation and Embryology Act 1990",
+ "valid": "2024-11-28",
+ "unapplied_effects": 24,
+ "stats": {
+  "provisions": 2056,
+  "refs": 700,
+  "skipped_provisions": 369,
+  "relative_refs": 353,
+  "adjusted_levels": 0,
+  "live_provisions": 2028
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 4(4)",
+   "from_uri": "ukpga/1990/37/schedule/1/paragraph/4/4",
+   "phrase": "paragraphs (a) and (b)",
+   "snippet": ", (b) or (c) above, and that at least one member falls within each of paragraphs (a) and (b).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 4(4)",
+   "from_uri": "ukpga/1990/37/schedule/1/paragraph/4/4",
+   "phrase": "paragraphs (a) and (b)",
+   "snippet": ", (b) or (c) above, and that at least one member falls within each of paragraphs (a) and (b).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (2)”, but the provision with that number is Sch. 1 para. 5B(2)",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 5B(3)",
+   "from_uri": "ukpga/1990/37/schedule/1/paragraph/5B/3",
+   "phrase": "subsection (2)",
+   "snippet": "A notice under subsection (2) is treated as being received by the member—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (1) to (4) of paragraph 18”, but the provision with that number is Sch. 3 para. 18(1)",
+   "lean": "Invalid field `p(1)`: The environment does not contain `UKLaw.Provision.«p(1)»`, so it is not possible to project the field `p(1)` from an expression\n  p18\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 16(1)(b)",
+   "from_uri": "ukpga/1990/37/schedule/3/paragraph/16/1/b",
+   "phrase": "paragraphs (1) to (4) of paragraph 18",
+   "snippet": "that paragraphs (1) to (4) of paragraph 18 have been complied with, and",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.p(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (1) to (4) of paragraph 18”, but the provision with that number is Sch. 3 para. 18(4)",
+   "lean": "Invalid field `p(4)`: The environment does not contain `UKLaw.Provision.«p(4)»`, so it is not possible to project the field `p(4)` from an expression\n  p18\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 16(1)(b)",
+   "from_uri": "ukpga/1990/37/schedule/3/paragraph/16/1/b",
+   "phrase": "paragraphs (1) to (4) of paragraph 18",
+   "snippet": "that paragraphs (1) to (4) of paragraph 18 have been complied with, and",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.p(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

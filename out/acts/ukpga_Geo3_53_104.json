@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/53/104",
+ "title": "An Act to permit the Entry into Ireland, for Home Consumption, of Sugar, the Produce or Manufacture of Martinique, Mariegalante, Guadaloupe, Saint Eustatia, Saint Martin and Saba, at a lower Rate of Duty than is payable upon Sugar not of the British Plantations.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

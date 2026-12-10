@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1973/13",
+ "title": "Supply of Goods (Implied Terms) Act 1973",
+ "valid": "2015-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 100,
+  "refs": 14,
+  "skipped_provisions": 19,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 83
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/1973/13/section/11/2",
+   "phrase": "subsection (1)",
+   "snippet": "s regards England and Wales and Northern Ireland, the term implied by subsection (1) above is a condition.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_13.s13` has been deprecated: s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/13/section/13)",
+   "hint": "s. 13: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/13/section/13",
+   "context": "stale",
+   "from": "s. 15(4)",
+   "from_uri": "ukpga/1973/13/section/15/4",
+   "phrase": "sections 8 to 13",
+   "snippet": "Nothing in sections 8 to 13 above shall prejudice the operation of any other enactment including ",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

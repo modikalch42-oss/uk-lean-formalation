@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/63",
+ "title": "An Act for vesting the capital Messuage, with the Appurtenances, situate in Kevin Street, in the City of Dublin, called The Palace of the Archbishop of Dublin at Saint Sepulchre's, in His Majesty, His Heirs and Successors; and for applying the Purchase Money, together with another Sum therein mentioned, in Manner and for the Purposes therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

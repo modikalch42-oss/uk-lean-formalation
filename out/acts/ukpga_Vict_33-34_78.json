@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/33-34/78",
+ "title": "Tramways Act 1870",
+ "valid": "2012-01-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 131,
+  "refs": 5,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 103
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

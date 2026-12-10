@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/33",
+ "title": "State Immunity Act 1978",
+ "valid": "2023-02-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 207,
+  "refs": 59,
+  "skipped_provisions": 15,
+  "relative_refs": 34,
+  "adjusted_levels": 0,
+  "live_provisions": 206
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

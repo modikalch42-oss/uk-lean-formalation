@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/7",
+ "title": "An Act to revive and make perpetual Two Acts of the Thirty-seventh Year of His present Majesty, the one in the Parliament of Great Britain, and the other in the Parliament of Ireland, for the better Prevention and Punishment of Attempts to seduce Persons serving in His Majesty's Forces by Sea or Land from their Duty and Allegiance to His Majesty, or to incite them to Mutiny or Disobedience.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

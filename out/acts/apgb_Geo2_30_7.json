@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/7",
+ "title": "An Act to discontinue for a limited Time the Duties upon Corn and Flour imported; and also upon such Corn, Grain, Meal, Bread, Biscuit and Flour, as have been or shall be taken from the Enemy, and brought into this Kingdom.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

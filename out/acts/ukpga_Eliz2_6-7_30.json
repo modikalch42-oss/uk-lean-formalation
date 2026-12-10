@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Eliz2/6-7/30",
+ "title": "Land Powers (Defence) Act 1958",
+ "valid": "2024-11-04",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 370,
+  "refs": 25,
+  "skipped_provisions": 87,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 341
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 14",
+   "uri": "ukpga/Eliz2/6-7/30/section/14",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Wayleave orders for oil pipe-lines and accessory works."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

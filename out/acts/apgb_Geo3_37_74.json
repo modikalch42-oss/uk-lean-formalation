@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/74",
+ "title": "An Act to enable the East India Company to pay the Expences of two Regiments of Infantry to be raised for the Defence and Protection of the House and Warehouses of the said Company, and for such Public Services as are mentioned in an Act made in the thirty fourth Year of the Reign of His present Majesty, intituled, An Act for encouraging and disciplining such Corps or Companies of Men as shall voluntarily enrol themselves for the Defence of their Counties, Towns or Coasts, or for the general Defence of the Kingdom during the present War.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

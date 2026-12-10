@@ -1,0 +1,143 @@
+{
+ "act": "ukpga/1996/16",
+ "title": "Police Act 1996",
+ "valid": "2026-09-29",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 2194,
+  "refs": 487,
+  "skipped_provisions": 185,
+  "relative_refs": 249,
+  "adjusted_levels": 0,
+  "live_provisions": 1957
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_16.s38` has been deprecated: s. 38 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/16/section/38)",
+   "hint": "s. 38: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/16/section/38",
+   "context": "stale",
+   "from": "s. 23AA(3)",
+   "from_uri": "ukpga/1996/16/section/23AA/3",
+   "phrase": "section 38",
+   "snippet": "he assisted force unless those persons are, by virtue of the relevant section 38 designation, authorised to discharge those functions for the purposes",
+   "title": "",
+   "from_status": "live",
+   "target": "s38"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_16.s38` has been deprecated: s. 38 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/16/section/38)",
+   "hint": "s. 38: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/16/section/38",
+   "context": "stale",
+   "from": "s. 23AA(6) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 38",
+   "snippet": "ection 38 designation”, in relation to a designated person, means the section 38 designation relating to the person;",
+   "title": "",
+   "from_status": "live",
+   "target": "s38"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_16.s23.«ss(6)»` has been deprecated: s. 23(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/16/section/23/6)",
+   "hint": "s. 23(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/16/section/23/6",
+   "context": "stale",
+   "from": "s. 23C(5)",
+   "from_uri": "ukpga/1996/16/section/23C/5",
+   "phrase": "section 23(6)",
+   "snippet": " may be brought to an end by agreement between the parties to it; and section 23(6) or section 23A(6) applies to an agreement under this subsection.",
+   "title": "",
+   "from_status": "live",
+   "target": "s23.ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(aa)»`",
+   "confidence": "high",
+   "from": "s. 97(8)",
+   "from_uri": "ukpga/1996/16/section/97/8",
+   "phrase": "paragraph (aa), (b), (c)",
+   "snippet": "A member of a police force engaged on relevant service within paragraph (aa), (b), (c),, (ch), (ch), (ci), (d) or (i) of subsection (1 —",
+   "title": "",
+   "from_status": "live",
+   "target": "p(aa)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 97(8)",
+   "from_uri": "ukpga/1996/16/section/97/8",
+   "phrase": "paragraph (aa), (b), (c)",
+   "snippet": "A member of a police force engaged on relevant service within paragraph (aa), (b), (c),, (ch), (ch), (ci), (d) or (i) of subsection (1 —",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_16.sch5` has been deprecated: Sch. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/1996/16/schedule/5)",
+   "hint": "Sch. 5: marked as repealed",
+   "target_uri": "ukpga/1996/16/schedule/5",
+   "context": "stale",
+   "from": "s. 104(2) [list item 2]",
+   "from_uri": "",
+   "phrase": "Schedules 5 and 6",
+   "snippet": "Part IV (including Schedules 5 and 6) other than section 88,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_16.s21` has been deprecated: s. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/16/section/21)",
+   "hint": "s. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/16/section/21",
+   "context": "stale",
+   "from": "s. 105(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 21",
+   "snippet": "section 21;",
+   "title": "",
+   "from_status": "live",
+   "target": "s21"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)”, but the provision with that number is Sch. 4A para. 5(3)",
+   "lean": "Unknown identifier `«p(3)»`",
+   "confidence": "low",
+   "from": "Sch. 4A para. 5(2)(b)",
+   "from_uri": "ukpga/1996/16/schedule/4A/paragraph/5/2/b",
+   "phrase": "paragraph (3)",
+   "snippet": "what inspections the chief inspectors within paragraph (3) (or their inspectorates) propose to carry out in the exercise of any ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 97",
+   "uri": "ukpga/1996/16/section/97",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Police officers engaged on service outside their force."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 97(1)(ch)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

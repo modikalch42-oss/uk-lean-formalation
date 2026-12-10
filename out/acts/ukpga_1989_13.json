@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1989/13",
+ "title": "Dock Work Act 1989",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 76,
+  "refs": 6,
+  "skipped_provisions": 33,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_13.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/13/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/13/section/2",
+   "context": "stale",
+   "from": "s. 8(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 2(5)",
+   "snippet": "lution date” means the date specified by the Secretary of State under section 2(5);",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_13.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/13/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/13/section/1",
+   "context": "stale",
+   "from": "s. 8(2) [list item 5]",
+   "from_uri": "",
+   "phrase": "section 1(1)",
+   "snippet": "“the 1967 Scheme” means the Scheme referred to in section 1(1);",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_13.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/13/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/13/section/1",
+   "context": "historic",
+   "from": "s. 8(2)(b) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 1(4)",
+   "snippet": "“the transitional period” has the meaning given by section 1(4).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

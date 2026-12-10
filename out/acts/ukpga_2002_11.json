@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/2002/11",
+ "title": "Office of Communications Act 2002",
+ "valid": "2022-11-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 229,
+  "refs": 43,
+  "skipped_provisions": 4,
+  "relative_refs": 33,
+  "adjusted_levels": 0,
+  "live_provisions": 220
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_11.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/11/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/11/section/2",
+   "context": "commencement",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/2002/11/section/7/2",
+   "phrase": "Sections 1, 2 and 3",
+   "snippet": "Sections 1, 2 and 3 and the Schedule shall come into force on such day as the Secretary o",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. para. 18 has no (a) directly; the provision is now Sch. para. 18(1)(a) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  p18\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. para. 16(d)",
+   "from_uri": "ukpga/2002/11/schedule/paragraph/16/d",
+   "phrase": "paragraph 18(a)",
+   "snippet": "of anything done by an employee or member of OFCOM under paragraph 18(a).",
+   "title": "",
+   "from_status": "live",
+   "target": "p18.p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

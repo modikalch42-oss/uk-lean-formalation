@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1974/14",
+ "title": "National Insurance Act 1974",
+ "valid": "1994-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

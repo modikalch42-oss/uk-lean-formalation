@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/1975/52",
+ "title": "Safety of Sports Grounds Act 1975",
+ "valid": "2011-11-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 232,
+  "refs": 47,
+  "skipped_provisions": 24,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 227
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(a)",
+   "from_uri": "ukpga/1975/52/section/17/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_52.s17.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(b)",
+   "from_uri": "ukpga/1975/52/section/17/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_52.s17.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 2(2B)",
+   "detail": "live/S and live/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 4(1A)",
+   "detail": "live/S and live/E+W"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

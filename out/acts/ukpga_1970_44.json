@@ -1,0 +1,120 @@
+{
+ "act": "ukpga/1970/44",
+ "title": "Chronically Sick and Disabled Persons Act 1970",
+ "valid": "2021-07-17",
+ "unapplied_effects": 37,
+ "stats": {
+  "provisions": 283,
+  "refs": 88,
+  "skipped_provisions": 11,
+  "relative_refs": 47,
+  "adjusted_levels": 0,
+  "live_provisions": 251
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1970/44/section/17/2n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s17.«ss(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 21(4BA)",
+   "from_uri": "ukpga/1970/44/section/21/4BAn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s21.«ss(4BA)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 21(4BA)(a)",
+   "from_uri": "ukpga/1970/44/section/21/4BA/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s21.«ss(4BA)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 21(4BA)(b)",
+   "from_uri": "ukpga/1970/44/section/21/4BA/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s21.«ss(4BA)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 21(4BB)",
+   "from_uri": "ukpga/1970/44/section/21/4BBn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s21.«ss(4BB)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 21(4BC)",
+   "from_uri": "ukpga/1970/44/section/21/4BCn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1970_44.s21.«ss(4BC)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_44.s23.«ss(3)»` has been deprecated: s. 23(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/44/section/23/3)",
+   "hint": "s. 23(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/44/section/23/3",
+   "context": "stale",
+   "from": "s. 23(2)(d)",
+   "from_uri": "ukpga/1970/44/section/23/2/d",
+   "phrase": "subsection (3)",
+   "snippet": "subsection (3) (which makes provision as to the coming into operation of section 5) ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_44.s1.«ss(1)»` has been deprecated: s. 1(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1970/44/section/1/1)",
+   "hint": "s. 1(1): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1970/44/section/1/1",
+   "context": "stale",
+   "from": "s. 29(2)",
+   "from_uri": "ukpga/1970/44/section/29/2",
+   "phrase": "Sections 1(1) and (2) and 2(1)",
+   "snippet": "Sections 1(1) and (2) and 2(1) of this Act shall apply to Scotland so however that—",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 21(8A)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

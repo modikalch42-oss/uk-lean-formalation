@@ -1,0 +1,31 @@
+{
+ "act": "aep/Cha2/12/9",
+ "title": "Poll Tax Act 1660",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. V",
+   "from_uri": "aep/Cha2/12/9/section/Vn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha2_12_9.sV` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

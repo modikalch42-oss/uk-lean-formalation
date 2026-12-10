@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/7-8/30",
+ "title": "Taxation, etc. Act 1695",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/Will3/7-8/30/section/II/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Directions for Distillers, &c. drawing Brandy, &c. from Corn."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

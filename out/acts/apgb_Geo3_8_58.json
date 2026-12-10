@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/58",
+ "title": "An Act for taking down the present Shire House in the Market Place of the Town of Hertford, in the County of Hertford; and for building a new one on a more extensive and commodious Plan in the Market Place of the said Town.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

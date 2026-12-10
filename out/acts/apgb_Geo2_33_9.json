@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/9",
+ "title": "An Act for preventing the excessive Use of Spirituous Liquors, by laying additional Duties thereon; for shortening the Prohibition of making Low Wines and Spirits from Wheat, Barley, Malt or other Grain, and from Meal, Flour and Bran; for encouraging the Exportation of British made Spirits; and for more effectually securing the Duties payable upon Spirits, and preventing the fraudulent relanding or Importation thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

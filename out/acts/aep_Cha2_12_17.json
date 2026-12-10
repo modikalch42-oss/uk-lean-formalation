@@ -1,0 +1,31 @@
+{
+ "act": "aep/Cha2/12/17",
+ "title": "Restoring of Ministers Act 1660",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. XXVIII",
+   "from_uri": "aep/Cha2/12/17/section/XXVIIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha2_12_17.sXXVIII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

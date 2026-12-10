@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/13/70",
+ "title": "An Act to continue an Act made in the Thirty first Year of the Reign of His late Majesty King George the Second, intituled, An Act for the Encouragement of the Exportation of Culm to Lisbon, in the Kingdom of Portugal; and for charging a higher Duty upon Culm exported thither in Foreign Shipping.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

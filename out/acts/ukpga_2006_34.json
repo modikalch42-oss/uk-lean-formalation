@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2006/34",
+ "title": "Civil Aviation Act 2006",
+ "valid": "2014-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 84,
+  "refs": 13,
+  "skipped_provisions": 49,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 83
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_34.sch2.p5` has been deprecated: Sch. 2 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/34/schedule/2/paragraph/5)",
+   "hint": "Sch. 2 para. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/34/schedule/2/paragraph/5",
+   "context": "stale",
+   "from": "s. 14(7)",
+   "from_uri": "ukpga/2006/34/section/14/7",
+   "phrase": "paragraphs 2 and 5 of Schedule 2",
+   "snippet": "Section 4, and paragraphs 2 and 5 of Schedule 2, extend to England and Wales and Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

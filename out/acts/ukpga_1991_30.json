@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/30",
+ "title": "Welfare of Animals at Slaughter Act 1991",
+ "valid": "2013-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

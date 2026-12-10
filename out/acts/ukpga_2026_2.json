@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/2",
+ "title": "Sentencing Act 2026",
+ "valid": "2026-10-05",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 928,
+  "refs": 37,
+  "skipped_provisions": 781,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 928
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

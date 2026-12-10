@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/20-21/43",
+ "title": "Road Traffic Act 1930",
+ "valid": "1996-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 100,
+  "refs": 1,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/44",
+ "title": "Foreign Corporations Act 1991",
+ "valid": "1991-09-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 3,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

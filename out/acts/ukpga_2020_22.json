@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/22",
+ "title": "Fisheries Act 2020",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 3242,
+  "refs": 417,
+  "skipped_provisions": 1049,
+  "relative_refs": 154,
+  "adjusted_levels": 0,
+  "live_provisions": 3242
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

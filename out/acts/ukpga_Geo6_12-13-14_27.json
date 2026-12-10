@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Geo6/12-13-14/27",
+ "title": "Juries Act 1949",
+ "valid": "1999-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 43,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 32",
+   "uri": "ukpga/Geo6/12-13-14/27/section/32",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation of Part II."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

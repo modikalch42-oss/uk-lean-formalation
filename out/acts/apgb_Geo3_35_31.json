@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/31",
+ "title": "An Act for extending the Provisions of an Act made in the thirty fourth Year of the Reign of His present Majesty, to Catters, Luggers, Shallops, Wherries, Smacks or Yawls of any Built whatever; for amending an Act made in the twenty eighth Year of the Reign of His present Majesty, more effectually to secure the Performance of Quarantine, and for amending several Laws relative to the Revenue of Customs; for amending an Act made in the thirty third Year of the Reign of His present Majesty, intituled, An Act for the Relief of the Captors of Prizes, with respect to the bringing and landing certain Prize Goods in this Kingdom; and for authorizing the Commissioners of Excise at Edinburgh, to grant Licences to Manufactures and Dealers in Tobacco and Snuff, within the Limits of the Chief Office of Excise at Edinburgh.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

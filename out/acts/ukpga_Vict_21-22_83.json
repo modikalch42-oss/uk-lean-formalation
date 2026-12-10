@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/21-22/83",
+ "title": "Universities (Scotland) Act 1858",
+ "valid": "2016-12-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

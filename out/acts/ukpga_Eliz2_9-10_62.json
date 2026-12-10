@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Eliz2/9-10/62",
+ "title": "Trustee Investments Act 1961",
+ "valid": "2026-10-05",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 319,
+  "refs": 23,
+  "skipped_provisions": 18,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 255
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 11",
+   "uri": "ukpga/Eliz2/9-10/62/section/11",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Local Authority investment schemes."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3Sess2/47/46",
+ "title": "An Act to repeal certain Provisions of an Act, passed in the Forty sixth Year of His present Majesty, for enquiring into the State of Windsor Forest, in the County of Berks, and for ascertaining the Boundaries of the said Forest, and of the Lands of the Crown within the same; and to amend the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

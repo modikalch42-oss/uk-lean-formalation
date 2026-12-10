@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/39",
+ "title": "Commonwealth Act 2002",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 3,
+  "skipped_provisions": 25,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

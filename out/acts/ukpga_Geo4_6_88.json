@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/6/88",
+ "title": "An Act to make Provision for the Salaries of certain Bishops and other Ecclesiastical Dignitaries and Ministers, in the Diocese of Jamaica, and in the Diocese of Barbadoes and the Leeward Islands; and to enable His Majesty to grant Annuities to such Bishops upon the Resignation of their Offices.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

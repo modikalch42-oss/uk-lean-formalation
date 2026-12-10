@@ -1,0 +1,148 @@
+{
+ "act": "ukpga/2023/53",
+ "title": "Non-Domestic Rating Act 2023",
+ "valid": "2025-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 422,
+  "refs": 32,
+  "skipped_provisions": 274,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 408
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/53/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_53.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/53/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_53.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2023/53/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2023_53.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/3",
+   "context": "stale",
+   "from": "s. 19(1)(a)",
+   "from_uri": "ukpga/2023/53/section/19/1/a",
+   "phrase": "sections 1 to 6, 9, 14, 15(3)(b) and (c)(i), 16, 17(1)(a) and (2) to (10), 18, and 20",
+   "snippet": "sections 1 to 6, 9, 14, 15(3)(b) and (c)(i), 16, 17(1)(a) and (2) to (10), 18, and 20,",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(3).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/3",
+   "context": "stale",
+   "from": "s. 19(1)(a)",
+   "from_uri": "ukpga/2023/53/section/19/1/a",
+   "phrase": "sections 1 to 6, 9, 14, 15(3)(b) and (c)(i), 16, 17(1)(a) and (2) to (10), 18, and 20",
+   "snippet": "sections 1 to 6, 9, 14, 15(3)(b) and (c)(i), 16, 17(1)(a) and (2) to (10), 18, and 20,",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(3).p(c).sp(i)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/3",
+   "context": "commencement",
+   "from": "s. 19(5)",
+   "from_uri": "ukpga/2023/53/section/19/5",
+   "phrase": "Section 15(3)(a), (c)(ii), (d) and (4)",
+   "snippet": "Section 15(3)(a), (c)(ii), (d) and (4) (and section 15(1) so far as relating to those subsections) come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(3).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/3",
+   "context": "commencement",
+   "from": "s. 19(5)",
+   "from_uri": "ukpga/2023/53/section/19/5",
+   "phrase": "Section 15(3)(a), (c)(ii), (d) and (4)",
+   "snippet": "Section 15(3)(a), (c)(ii), (d) and (4) (and section 15(1) so far as relating to those subsections) come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(3).p(c).sp(ii)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(3)»` has been deprecated: s. 15(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/3)",
+   "hint": "s. 15(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/3",
+   "context": "commencement",
+   "from": "s. 19(5)",
+   "from_uri": "ukpga/2023/53/section/19/5",
+   "phrase": "Section 15(3)(a), (c)(ii), (d) and (4)",
+   "snippet": "Section 15(3)(a), (c)(ii), (d) and (4) (and section 15(1) so far as relating to those subsections) come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(3).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2023_53.s15.«ss(4)»` has been deprecated: s. 15(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2023/53/section/15/4)",
+   "hint": "s. 15(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2023/53/section/15/4",
+   "context": "commencement",
+   "from": "s. 19(5)",
+   "from_uri": "ukpga/2023/53/section/19/5",
+   "phrase": "Section 15(3)(a), (c)(ii), (d) and (4)",
+   "snippet": "Section 15(3)(a), (c)(ii), (d) and (4) (and section 15(1) so far as relating to those subsections) come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

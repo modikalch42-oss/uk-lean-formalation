@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/29",
+ "title": "Trustee Act 2000",
+ "valid": "2025-05-19",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 505,
+  "refs": 146,
+  "skipped_provisions": 116,
+  "relative_refs": 40,
+  "adjusted_levels": 0,
+  "live_provisions": 493
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

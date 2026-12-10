@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/18",
+ "title": "Statistics and Registration Service Act 2007",
+ "valid": "2026-09-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1156,
+  "refs": 304,
+  "skipped_provisions": 228,
+  "relative_refs": 178,
+  "adjusted_levels": 0,
+  "live_provisions": 1147
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/2017/28",
+ "title": "Farriers (Registration) Act 2017",
+ "valid": "2017-09-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 3,
+  "skipped_provisions": 16,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2017/28/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2017_28.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2017/28/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2017_28.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2017/28/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2017_28.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

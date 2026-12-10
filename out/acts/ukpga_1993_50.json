@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/50",
+ "title": "Statute Law (Repeals) Act 1993",
+ "valid": "2023-12-20",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 98,
+  "refs": 2,
+  "skipped_provisions": 50,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

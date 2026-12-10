@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/3-4/29",
+ "title": "Finance Act 1940",
+ "valid": "1991-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 412,
+  "refs": 24,
+  "skipped_provisions": 91,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 380
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

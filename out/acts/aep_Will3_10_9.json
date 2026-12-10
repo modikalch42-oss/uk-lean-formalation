@@ -1,0 +1,31 @@
+{
+ "act": "aep/Will3/10/9",
+ "title": "Land Tax Act 1698",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 93,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 93
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. LXVIII",
+   "from_uri": "aep/Will3/10/9/section/LXVIIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Will3_10_9.sLXVIII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

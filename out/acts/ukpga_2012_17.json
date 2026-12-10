@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2012/17",
+ "title": "Local Government Finance Act 2012",
+ "valid": "2015-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 460,
+  "refs": 14,
+  "skipped_provisions": 381,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 459
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 10(3)(b)",
+   "from_uri": "ukpga/2012/17/section/10/3/b",
+   "phrase": "Part 2",
+   "snippet": "Part 2 contains other amendments.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/70",
+ "title": "An Act for repairing and widening the Road leading from the East Side of Barnsley Common, in the County of York, to the Middle of Grange Moor, and from thence to White Cross; and also the Road from the Guide Post, in Barugh, to a Rivulet called Barugh Brook, and from thence for two hundred Yards over and beyond the same Rivulet or Brook into the Township of Cawthorne, in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

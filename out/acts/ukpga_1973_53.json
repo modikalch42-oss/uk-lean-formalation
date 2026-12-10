@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1973/53",
+ "title": "Northern Ireland (Emergency Provisions) Act 1973",
+ "valid": "2023-11-18",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 52,
+  "refs": 1,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 30(5)",
+   "from_uri": "ukpga/1973/53/section/30/5",
+   "phrase": "section 4(1)",
+   "snippet": "Where before the coming into force of section 4(1) above,  on the commencement of this Act, a person has been committed ",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

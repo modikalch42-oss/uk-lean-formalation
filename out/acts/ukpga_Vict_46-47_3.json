@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/46-47/3",
+ "title": "Explosive Substances Act 1883",
+ "valid": "2016-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 2,
+  "skipped_provisions": 12,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

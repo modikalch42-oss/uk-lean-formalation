@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/9/64",
+ "title": "An Act to continue and render more effectual several Acts passed in the Sixth and Twelfth Years of King George the First, and the Twenty eighth Year of His late Majesty, for repairing the Roads from Stevenage, in the County of Hertford, to Biggleswade, in the County of Bedford, and other Roads therein mentioned; and for repairing and widening the Road from Radwell Corner to the Turnpike Road at Arlesey, in the County of Bedford.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

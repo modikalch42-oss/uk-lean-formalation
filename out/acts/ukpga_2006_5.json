@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/5",
+ "title": "Transport (Wales) Act 2006",
+ "valid": "2022-02-28",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 140,
+  "refs": 16,
+  "skipped_provisions": 11,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 132
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

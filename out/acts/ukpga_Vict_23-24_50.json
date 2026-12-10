@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/23-24/50",
+ "title": "An Act to abolish the Annuity Tax in Edinburgh and Montrose, and to make Provision in regard to the Stipends of the Ministers in that City and Burgh, and also to make Provision for the Patronage of the Church of North Leith.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

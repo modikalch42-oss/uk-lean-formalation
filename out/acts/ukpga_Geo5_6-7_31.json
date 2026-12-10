@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/6-7/31",
+ "title": "Police, Factories, & c. (Miscellaneous Provisions) Act 1916",
+ "valid": "2016-11-09",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

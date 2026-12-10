@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/56",
+ "title": "Finance Act 1958",
+ "valid": "2008-07-21",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 40,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

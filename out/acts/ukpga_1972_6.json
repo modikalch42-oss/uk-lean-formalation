@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1972/6",
+ "title": "Summer Time Act 1972",
+ "valid": "2002-03-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 3,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_6.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/6/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/6/section/2",
+   "context": "historic",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/1972/6/section/5/2",
+   "phrase": "section 2",
+   "snippet": "An Order in Council made under section 2 above may make different provision with respect to Great Britain and ",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1991/54",
+ "title": "Deer Act 1991",
+ "valid": "2018-05-24",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 199,
+  "refs": 83,
+  "skipped_provisions": 6,
+  "relative_refs": 37,
+  "adjusted_levels": 0,
+  "live_provisions": 190
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_54.s17.«ss(5)»` has been deprecated: s. 17(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/54/section/17/5)",
+   "hint": "s. 17(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/54/section/17/5",
+   "context": "stale",
+   "from": "s. 18(2)",
+   "from_uri": "ukpga/1991/54/section/18/2",
+   "phrase": "section 17(5)",
+   "snippet": "With the exception of section 17(5) above, which extends to Scotland only, this Act extends to England an",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

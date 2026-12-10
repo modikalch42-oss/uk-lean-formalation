@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Geo6/10-11/37",
+ "title": "Northern Ireland Act 1947",
+ "valid": "1999-12-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 1,
+  "skipped_provisions": 11,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 23
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_10_11_37.s9.«ss(1)»` has been deprecated: s. 9(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/10-11/37/section/9/1)",
+   "hint": "s. 9(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/10-11/37/section/9/1",
+   "context": "stale",
+   "from": "s. 9(4)",
+   "from_uri": "ukpga/Geo6/10-11/37/section/9/4",
+   "phrase": "paragraph (b) of subsection (1)",
+   "snippet": "of that Schedule (being amendments consequential on the provisions of paragraph (b) of subsection (1) of this section).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

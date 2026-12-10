@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1/106",
+ "title": "An Act to enable Chaplains in the Navy, presented to either of the Livings of Simonburn, Wark, Bellingham, Thorneyburn, Fallstone, or Greystead, in the County of Northumberland, to receive their Half Pay; and for other Purposes relating to the said Livings.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

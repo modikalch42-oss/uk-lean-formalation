@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/34",
+ "title": "Arms Control and Disarmament (Inspections) Act 2003",
+ "valid": "2003-11-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 1,
+  "skipped_provisions": 23,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

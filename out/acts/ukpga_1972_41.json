@@ -1,0 +1,44 @@
+{
+ "act": "ukpga/1972/41",
+ "title": "Finance Act 1972",
+ "valid": "2009-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 107,
+  "refs": 1,
+  "skipped_provisions": 23,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 28 Pt. 7",
+   "from_uri": "ukpga/1972/41/schedule/28/part/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_41.sch28.pt7` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s85.«ss(6)»`",
+   "confidence": "high",
+   "from": "s. 96(3)",
+   "from_uri": "ukpga/1972/41/section/96/3",
+   "phrase": "section 85(6)",
+   "snippet": "s its income charged to corporation tax for that period as defined in section 85(6) above as originally enacted.",
+   "title": "",
+   "from_status": "live",
+   "target": "s85.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

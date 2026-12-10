@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1968/20",
+ "title": "Courts-Martial (Appeals) Act 1968",
+ "valid": "2024-10-16",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 607,
+  "refs": 178,
+  "skipped_provisions": 18,
+  "relative_refs": 81,
+  "adjusted_levels": 0,
+  "live_provisions": 549
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 52(e)",
+   "from_uri": "ukpga/1968/20/part/IV/section/52/en2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_20.s52.«p(e)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1`",
+   "confidence": "high",
+   "from": "s. 20(6)",
+   "from_uri": "ukpga/1968/20/section/20/6",
+   "phrase": "Schedule 1",
+   "snippet": "Schedule 1 to this Act contains additional provisions applicable to a retrial au",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1.p2`",
+   "confidence": "high",
+   "from": "s. 21(1B)",
+   "from_uri": "ukpga/1968/20/section/21/1B",
+   "phrase": "paragraph 2 of Schedule 1",
+   "snippet": "Sections 19 and 20 and paragraph 2 of Schedule 1 apply in relation to appeals under this section as they apply in rela",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_20.s16.«ss(5)»` has been deprecated: s. 16(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/20/section/16/5)",
+   "hint": "s. 16(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/20/section/16/5",
+   "context": "stale",
+   "from": "s. 22(3A)(b)",
+   "from_uri": "ukpga/1968/20/section/22/3A/b",
+   "phrase": "section 16(2) to (5)",
+   "snippet": "section 16(2) to (5) apply as they apply for the purposes of section 16.",
+   "title": "",
+   "from_status": "live",
+   "target": "s16.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1.p2`",
+   "confidence": "high",
+   "from": "s. 25(2)(b)",
+   "from_uri": "ukpga/1968/20/section/25/2/b",
+   "phrase": "paragraph 2 of Schedule 1",
+   "snippet": "if such an order is made, section 20 and paragraph 2 of Schedule 1 apply in relation to the case as they apply in relation to a case in ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_20.s16.«ss(5)»` has been deprecated: s. 16(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/20/section/16/5)",
+   "hint": "s. 16(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/20/section/16/5",
+   "context": "historic",
+   "from": "s. 25B(3)",
+   "from_uri": "ukpga/1968/20/section/25B/3n1",
+   "phrase": "Section 16(5)",
+   "snippet": "Section 16(5) applies in relation to interim hospital orders made by virtue of this",
+   "title": "",
+   "from_status": "live",
+   "target": "s16.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

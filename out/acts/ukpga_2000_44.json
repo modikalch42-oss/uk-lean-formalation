@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/44",
+ "title": "Sexual Offences (Amendment) Act 2000",
+ "valid": "2010-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/43",
+ "title": "Statute Law (Repeals) Act 1998",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 3,
+  "skipped_provisions": 15,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

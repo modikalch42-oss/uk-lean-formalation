@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/38",
+ "title": "Prohibition of Female Circumcision Act 1985",
+ "valid": "2005-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

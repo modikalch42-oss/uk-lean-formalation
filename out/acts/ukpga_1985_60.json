@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1985/60",
+ "title": "Child Abduction and Custody Act 1985",
+ "valid": "2020-12-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 234,
+  "refs": 33,
+  "skipped_provisions": 30,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 214
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 1",
+   "uri": "ukpga/1985/60/schedule/3/paragraph/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "England and Wales"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 5",
+   "uri": "ukpga/1985/60/schedule/3/paragraph/5",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Scotland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

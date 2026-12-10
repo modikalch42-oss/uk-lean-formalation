@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2021/11",
+ "title": "Counter-Terrorism and Sentencing Act 2021",
+ "valid": "2026-03-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1298,
+  "refs": 83,
+  "skipped_provisions": 821,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 1295
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch17`",
+   "confidence": "low",
+   "from": "s. 2(b)",
+   "from_uri": "ukpga/2021/11/section/2/b",
+   "phrase": "Schedule 17",
+   "snippet": "after Schedule 17 insert, as Schedule 17A, the Schedule set out in Schedule 2 to this A",
+   "title": "",
+   "from_status": "live",
+   "target": "sch17"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch17A`",
+   "confidence": "low",
+   "from": "s. 2(b)",
+   "from_uri": "ukpga/2021/11/section/2/b",
+   "phrase": "Schedule 17A",
+   "snippet": "after Schedule 17 insert, as Schedule 17A, the Schedule set out in Schedule 2 to this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch17A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

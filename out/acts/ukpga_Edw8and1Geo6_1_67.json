@@ -1,0 +1,107 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/67",
+ "title": "Factories Act 1937",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1040,
+  "refs": 97,
+  "skipped_provisions": 56,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 1040
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(c)(i)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/part/I/section/1/c/in2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_67.s1.«p(c)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(c)(ii)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/part/I/section/1/c/iin2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Edw8and1Geo6_1_67.s1.«p(c)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(e)»`",
+   "confidence": "low",
+   "from": "s. 30(2)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/section/30/2/enacted",
+   "phrase": "paragraph (e)",
+   "snippet": "For the purpose of the provisions of the foregoing subsection, except paragraph (e), any set of receivers supplied with steam through a single pipe and f",
+   "title": "",
+   "from_status": "live",
+   "target": "p(e)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 30(2)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/section/30/2/enacted",
+   "phrase": "paragraphs (d) and (e)",
+   "snippet": "d as one receiver, and for the purpose of the said provisions, except paragraphs (d) and (e), any other set of receivers supplied with steam through a single pipe",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(e)»`",
+   "confidence": "low",
+   "from": "s. 30(2)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/section/30/2/enacted",
+   "phrase": "paragraphs (d) and (e)",
+   "snippet": "d as one receiver, and for the purpose of the said provisions, except paragraphs (d) and (e), any other set of receivers supplied with steam through a single pipe",
+   "title": "",
+   "from_status": "live",
+   "target": "p(e)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)».«sp(iii)»`",
+   "confidence": "low",
+   "from": "s. 52(4)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/section/52/4/enacted",
+   "phrase": "sub-paragraphs (iii) and (iv) of paragraph (a)",
+   "snippet": " the readings of the dry and wet bulb thermometers, the provisions of sub-paragraphs (iii) and (iv) of paragraph (a) of this section shall not apply as respects that room so long as at l",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(iii)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)».«sp(iv)»`",
+   "confidence": "low",
+   "from": "s. 52(4)",
+   "from_uri": "ukpga/Edw8and1Geo6/1/67/section/52/4/enacted",
+   "phrase": "sub-paragraphs (iii) and (iv) of paragraph (a)",
+   "snippet": " the readings of the dry and wet bulb thermometers, the provisions of sub-paragraphs (iii) and (iv) of paragraph (a) of this section shall not apply as respects that room so long as at l",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a).sp(iv)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

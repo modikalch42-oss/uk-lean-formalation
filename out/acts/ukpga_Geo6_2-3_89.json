@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/2-3/89",
+ "title": "Trading with the Enemy Act",
+ "valid": "1995-11-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 121,
+  "refs": 5,
+  "skipped_provisions": 9,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 116
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

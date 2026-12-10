@@ -1,0 +1,81 @@
+{
+ "act": "ukpga/1969/48",
+ "title": "Post Office Act 1969",
+ "valid": "2013-06-25",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 725,
+  "refs": 7,
+  "skipped_provisions": 165,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 248
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 5",
+   "from_uri": "ukpga/1969/48/section/5",
+   "phrase": "subsection (3)",
+   "snippet": "which lays on him a duty of consultation before making an order under subsection (3)) shall each be construed as referring to the Minister.",
+   "title": "Transfer to the Minister of the Postmaster General’s power to make orders under the Recorded Delivery Service Act 1962.",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_48.s16` has been deprecated: s. 16 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/48/section/16)",
+   "hint": "s. 16: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/48/section/16",
+   "context": "commencement",
+   "from": "s. 22(2)",
+   "from_uri": "ukpga/1969/48/section/22/2",
+   "phrase": "section 16",
+   "snippet": " Despatch Company, Limited, that vest in the Post Office by virtue of section 16 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s16"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_48.s77` has been deprecated: s. 77 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/48/section/77)",
+   "hint": "s. 77: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/48/section/77",
+   "context": "stale",
+   "from": "s. 88(1)(a)",
+   "from_uri": "ukpga/1969/48/section/88/1/a",
+   "phrase": "sections 76 and 77",
+   "snippet": "this Part of this Act, except sections 76 and 77 and any provision which, by its terms, is limited in its operation to",
+   "title": "",
+   "from_status": "live",
+   "target": "s77"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_48.sch1` has been deprecated: Sch. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1969/48/schedule/1)",
+   "hint": "Sch. 1: marked as repealed",
+   "target_uri": "ukpga/1969/48/schedule/1",
+   "context": "stale",
+   "from": "s. 88(1)(b)",
+   "from_uri": "ukpga/1969/48/section/88/1/b",
+   "phrase": "Schedules 1 and 2",
+   "snippet": "Schedules 1 and 2 to this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 para. 93(4)(h)(i)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/Vict/43-44/34",
+ "title": "Debtors (Scotland) Act 1880",
+ "valid": "1993-04-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(1)",
+   "from_uri": "ukpga/Vict/43-44/34/section/4/1.",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_43_44_34.s4.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

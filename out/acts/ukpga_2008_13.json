@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2008/13",
+ "title": "Regulatory Enforcement and Sanctions Act 2008",
+ "valid": "2026-10-29",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 1341,
+  "refs": 462,
+  "skipped_provisions": 28,
+  "relative_refs": 231,
+  "adjusted_levels": 0,
+  "live_provisions": 1236
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_13.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/13/section/32",
+   "context": "stale",
+   "from": "s. 25(2)",
+   "from_uri": "ukpga/2008/13/section/25/2",
+   "phrase": "Sections 27 to 32",
+   "snippet": "Sections 27 to 32 apply in any case where a primary authority is nominated under this s",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_13.sch4` has been deprecated: Sch. 4 — repealed (https://www.legislation.gov.uk/ukpga/2008/13/schedule/4)",
+   "hint": "Sch. 4: repealed",
+   "target_uri": "ukpga/2008/13/schedule/4",
+   "context": "stale",
+   "from": "s. 28(7)",
+   "from_uri": "ukpga/2008/13/section/28/7",
+   "phrase": "Schedule 4",
+   "snippet": "Schedule 4 (which makes provision for questions arising under this section to be",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_13.sch4` has been deprecated: Sch. 4 — repealed (https://www.legislation.gov.uk/ukpga/2008/13/schedule/4)",
+   "hint": "Sch. 4: repealed",
+   "target_uri": "ukpga/2008/13/schedule/4",
+   "context": "stale",
+   "from": "s. 28(8)",
+   "from_uri": "ukpga/2008/13/section/28/8",
+   "phrase": "Schedule 4",
+   "snippet": "y time during which the authority is prohibited under this section or Schedule 4 from taking the action is to be disregarded in calculating that perio",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

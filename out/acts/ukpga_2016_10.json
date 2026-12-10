@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/10",
+ "title": "NHS (Charitable Trusts Etc) Act 2016",
+ "valid": "2022-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 198,
+  "refs": 30,
+  "skipped_provisions": 99,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 195
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

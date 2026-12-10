@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/84",
+ "title": "An Act to explain an Act passed in the Twenty-second Year of His present Majesty, for better securing the Freedom of Election of Members to serve in Parliament, by disabling certain Officers employed in the Collection or Management of His Majesty's Revenues from giving their Votes at such Elections, so far as relates to Coal Meters and Corn Meters of the City of London.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2001/3",
+ "title": "Vehicles (Crime) Act 2001",
+ "valid": "2018-07-19",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 314,
+  "refs": 98,
+  "skipped_provisions": 46,
+  "relative_refs": 64,
+  "adjusted_levels": 0,
+  "live_provisions": 295
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_3.s38.«ss(5)».«p(c)»` has been deprecated: s. 38(5)(c) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/3/section/38/5/c)",
+   "hint": "s. 38(5)(c): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/3/section/38/5/c",
+   "context": "stale",
+   "from": "s. 38(5)(d)",
+   "from_uri": "ukpga/2001/3/section/38/5/d",
+   "phrase": "paragraphs (a) to (c)",
+   "snippet": "any body or other person not falling within paragraphs (a) to (c) and so far as exercising functions of a public nature.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_3.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/3/part/1)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/3/part/1",
+   "context": "commencement",
+   "from": "s. 44",
+   "from_uri": "ukpga/2001/3/section/44",
+   "phrase": "Parts 1 to 3",
+   "snippet": "Parts 1 to 3 and section 43 and the Schedule shall come into force on such day as ",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_3.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/3/part/1)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/3/part/1",
+   "context": "stale",
+   "from": "s. 45(1)",
+   "from_uri": "ukpga/2001/3/section/45/1",
+   "phrase": "Part 1",
+   "snippet": "Part 1 and sections 35, 37 and 38 extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

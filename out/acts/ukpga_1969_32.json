@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1969/32",
+ "title": "Finance Act 1969",
+ "valid": "2026-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 145,
+  "refs": 12,
+  "skipped_provisions": 36,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 7 para. 1(b)",
+   "from_uri": "ukpga/1969/32/schedule/7/paragraph/1/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1969_32.sch7.p1.«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

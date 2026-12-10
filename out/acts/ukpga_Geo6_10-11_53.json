@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Geo6/10-11/53",
+ "title": "Town and Country Planning (Scotland) Act 1947",
+ "valid": "1997-05-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 39,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_10_11_53.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/10-11/53/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/10-11/53/part/III",
+   "context": "stale",
+   "from": "s. 113(1) [list item 2]",
+   "from_uri": "",
+   "phrase": "Part III",
+   "snippet": "ed by this section, and, in relation to the acquisition of land under Part III of this Act, includes any interest or right in or over land;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

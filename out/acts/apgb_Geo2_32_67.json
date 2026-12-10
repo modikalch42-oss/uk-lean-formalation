@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/67",
+ "title": "An Act for repairing the Road from the South End of the South Street, in the Parish of South Malling, near the Town of Lewes, to Glynbridge; and from thence through Firle Street under the Hill, to Longbridge, in the Parish of Alfriston, in the County of Sussex.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,132 @@
+{
+ "act": "ukpga/1975/51",
+ "title": "Salmon and Freshwater Fisheries Act 1975",
+ "valid": "2022-06-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 631,
+  "refs": 143,
+  "skipped_provisions": 27,
+  "relative_refs": 60,
+  "adjusted_levels": 0,
+  "live_provisions": 554
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 2 para. 6",
+   "from_uri": "ukpga/1975/51/schedule/2/crossheading/duty-on-licences/paragraph/6n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_51.sch2.p6` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 2 para. 9",
+   "from_uri": "ukpga/1975/51/schedule/2/crossheading/net-etc-licences-for-salmon-and-trout-fishing/paragraph/9n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_51.sch2.p9` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_51.sch3.p31` has been deprecated: Sch. 3 para. 31 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/51/schedule/3/paragraph/31)",
+   "hint": "Sch. 3 para. 31: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/51/schedule/3/paragraph/31",
+   "context": "historic",
+   "from": "s. 5(5)(b)",
+   "from_uri": "ukpga/1975/51/section/5/5/b",
+   "phrase": "paragraph 31 of Schedule 3",
+   "snippet": "any byelaws made under paragraph 31 of Schedule 3 below;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p31"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_51.sch3.p13` has been deprecated: Sch. 3 para. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/51/schedule/3/paragraph/13)",
+   "hint": "Sch. 3 para. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/51/schedule/3/paragraph/13",
+   "context": "stale",
+   "from": "s. 41(3)",
+   "from_uri": "ukpga/1975/51/section/41/3",
+   "phrase": "paragraph 13 of Schedule 3",
+   "snippet": "Except so far as provision is made by paragraph 13 of Schedule 3 below, nothing in this Act shall be construed as authorising the appr",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_51.s28.«ss(1)»` has been deprecated: s. 28(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/51/section/28/1)",
+   "hint": "s. 28(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/51/section/28/1",
+   "context": "stale",
+   "from": "s. 43(3) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 28(1) and (2)",
+   "snippet": "section 28(1) and (2) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1975_51.s28.«ss(2)»` has been deprecated: s. 28(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1975/51/section/28/2)",
+   "hint": "s. 28(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1975/51/section/28/2",
+   "context": "stale",
+   "from": "s. 43(3) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 28(1) and (2)",
+   "snippet": "section 28(1) and (2) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 39(1C) exists but has no (4)",
+   "lean": "Invalid field `sp(4)`: The environment does not contain `UKLaw.Provision.«sp(4)»`, so it is not possible to project the field `sp(4)` from an expression\n  s39.«ss(1C)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 43(3) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 39(1),(1A), (1B),(1C)(4) and (5)",
+   "snippet": "section 39(1),(1A), (1B),(1C)(4) and (5) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "s39.ss(1C).sp(4)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 39(1C) exists but has no (5)",
+   "lean": "Invalid field `sp(5)`: The environment does not contain `UKLaw.Provision.«sp(5)»`, so it is not possible to project the field `sp(5)` from an expression\n  s39.«ss(1C)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 43(3) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 39(1),(1A), (1B),(1C)(4) and (5)",
+   "snippet": "section 39(1),(1A), (1B),(1C)(4) and (5) above,",
+   "title": "",
+   "from_status": "live",
+   "target": "s39.ss(1C).sp(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1975/51/section/5",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Prohibition of use of explosives, poisons or electrical devices and of destruction of dams etc."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

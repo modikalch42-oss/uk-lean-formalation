@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1-2/96",
+ "title": "An Act for charging a Duty on British Spirits brought into certain Parts of the District of Lisburne in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

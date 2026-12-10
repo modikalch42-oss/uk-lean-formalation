@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/14-15/26",
+ "title": "Salmon and Freshwater Fisheries (Protection) (Scotland) Act 1951 (repealed)",
+ "valid": "2018-01-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 158,
+  "refs": 25,
+  "skipped_provisions": 10,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 155
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/45-46/50",
+ "title": "Municipal Corporations Act 1882",
+ "valid": "2007-02-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 195,
+  "refs": 0,
+  "skipped_provisions": 14,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 72
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

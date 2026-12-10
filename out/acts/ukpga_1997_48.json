@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/1997/48",
+ "title": "Crime and Punishment (Scotland) Act 1997",
+ "valid": "2022-05-17",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 481,
+  "refs": 26,
+  "skipped_provisions": 349,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 438
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_48.s45` has been deprecated: s. 45 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/48/section/45)",
+   "hint": "s. 45: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/48/section/45",
+   "context": "commencement",
+   "from": "s. 65(2)",
+   "from_uri": "ukpga/1997/48/section/65/2",
+   "phrase": "sections 45 and 46",
+   "snippet": "This Act, except sections 45 and 46, shall come into force on such day as the Secretary of State may by o",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_48.s46` has been deprecated: s. 46 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/48/section/46)",
+   "hint": "s. 46: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/48/section/46",
+   "context": "commencement",
+   "from": "s. 65(2)",
+   "from_uri": "ukpga/1997/48/section/65/2",
+   "phrase": "sections 45 and 46",
+   "snippet": "This Act, except sections 45 and 46, shall come into force on such day as the Secretary of State may by o",
+   "title": "",
+   "from_status": "live",
+   "target": "s46"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_48.s4` has been deprecated: s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/48/section/4)",
+   "hint": "s. 4: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/48/section/4",
+   "context": "stale",
+   "from": "s. 65(6)",
+   "from_uri": "ukpga/1997/48/section/65/6",
+   "phrase": "Section 4(3) and (5)",
+   "snippet": "Section 4(3) and (5) of this Act shall extend to England and Wales, and section 37(4) of t",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_48.s4` has been deprecated: s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/48/section/4)",
+   "hint": "s. 4: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/48/section/4",
+   "context": "stale",
+   "from": "s. 65(6)",
+   "from_uri": "ukpga/1997/48/section/65/6",
+   "phrase": "Section 4(3) and (5)",
+   "snippet": "Section 4(3) and (5) of this Act shall extend to England and Wales, and section 37(4) of t",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s37.«ss(4)»`",
+   "confidence": "high",
+   "from": "s. 65(6)",
+   "from_uri": "ukpga/1997/48/section/65/6",
+   "phrase": "section 37(4)",
+   "snippet": "ction 4(3) and (5) of this Act shall extend to England and Wales, and section 37(4) of this Act shall extend to England and Wales and Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s37.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

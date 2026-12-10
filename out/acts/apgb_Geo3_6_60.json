@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/6/60",
+ "title": "An Act for discontinuing the Use of several Roads leading into and over Fisherwick Park, in the County of Stafford, and for building and maintaining a public Bridge cross the River Tame, at or near Elford Mill Ford, in the said County; and for repairing, and keeping in Repair, the Road from such Bridge to Hademore Gate, in the Road leading through Whittington to Lichfield.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

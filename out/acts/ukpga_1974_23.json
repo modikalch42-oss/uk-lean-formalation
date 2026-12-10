@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1974/23",
+ "title": "Juries Act 1974",
+ "valid": "2022-06-28",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 361,
+  "refs": 146,
+  "skipped_provisions": 16,
+  "relative_refs": 75,
+  "adjusted_levels": 0,
+  "live_provisions": 350
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 20H(1) exists but has no (b)(ii)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 20H(5)(a)",
+   "from_uri": "ukpga/1974/23/section/20H/5/a",
+   "phrase": "subsection (1)(b)(ii)",
+   "snippet": "subsection (1)(b)(ii);",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b).sp(ii)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 20H(4) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 20H(5)(b)",
+   "from_uri": "ukpga/1974/23/section/20H/5/b",
+   "phrase": "subsection (4)(b)",
+   "snippet": "subsection (4)(b);",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

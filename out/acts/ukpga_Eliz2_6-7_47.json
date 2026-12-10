@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Eliz2/6-7/47",
+ "title": "Agricultural Marketing Act 1958",
+ "valid": "2026-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 479,
+  "refs": 32,
+  "skipped_provisions": 57,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 389
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/Eliz2/6-7/47/section/7/2",
+   "phrase": "paragraph (d)",
+   "snippet": "A provision included in a scheme by virtue of paragraph (d) or paragraph (e) of the foregoing subsection shall be so framed as to",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

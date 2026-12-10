@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/5/93",
+ "title": "An Act for repairing, widening, turning, altering and keeping in Repair, the Roads leading from the Port Town and Borough of Minehead, through Dunster and Timberscombe, to Hele Bridge, and through the Town of Dulverton, and by the River of Brusbford Green to Ex Bridge, in the County of Somerset, and from thence to Batham Bridge, in the Town of Bampton, in the County of Devon; and also the Road leading from the said Port Town and Borough of Minehead, through Carhampton and Billbrooke to Harrow Gate, in the Parish of Stogumber, in the County of Somerset; and also the Road leading from Carhampton aforesaid, through the Town of Watchet, in the Parish of Saint Decumans, in the County of Somerset, to or near the Village of Rydon, and by Long Cross Barn, to the End of the Bridgewater Turnpike Road, in the Town of Nether Stowey, in the County of Somerset; and also from the said Town of Watchet to Tower Hill, in the Village of Williton, in the Parish of Saint D cumans, and from the said Town of Watchet, by way of Five Bells, to Fair Cross, and from thence to Stickle Path, over Brendon Hill, to Robery Lane, and to Bampton, in the said County of Devon.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

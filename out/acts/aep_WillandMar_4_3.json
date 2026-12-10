@@ -1,0 +1,41 @@
+{
+ "act": "aep/WillandMar/4/3",
+ "title": "Taxation, etc. Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XI",
+   "uri": "aep/WillandMar/4/3/section/XI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Contributor, upon demanding Half yearly Payment, to bring a Certificate from Minister and Churchwarden of Nominee's Life."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XII",
+   "uri": "aep/WillandMar/4/3/section/XII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Proceedings where Nominee is in Scotland or beyond Sea."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXIII",
+   "uri": "aep/WillandMar/4/3/section/XXIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons contributing upon Sur-vivorship may change it into an Annuity of £14 per Cent. for Life."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

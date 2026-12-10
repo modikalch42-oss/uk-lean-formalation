@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/22",
+ "title": "An Act for the more easy and effectual Recovery of the Penalties and Forfeitures inflicted by Acts of Parliament relating to the Trade or Revenues of the British Colonies and Plantations in America.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

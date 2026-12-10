@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/129",
+ "title": "An Act to repeal so much of an Act passed in the Eighth Year of the Reign of Queen Elizabeth, intituled, An Act to take away the Benefit of Clergy from certain Offenders for Felony, as takes away the Benefit of Clergy from Persons stealing privily from the Person of another; and for more effectually preventing the Crime of Larceny from the Person.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

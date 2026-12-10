@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/4",
+ "title": "An Act to amend an Act made in the First and Second Years of the Reign of His present Majesty, for regulating the Proceedings in the Civil Side of the Court of King's Bench, and also in the Court of Common Pleas, and in the Pleas or Common Law Side of the Court of Exchequer, in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

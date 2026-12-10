@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/48",
+ "title": "Land Drainage Act 1961",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 374,
+  "refs": 27,
+  "skipped_provisions": 206,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 374
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

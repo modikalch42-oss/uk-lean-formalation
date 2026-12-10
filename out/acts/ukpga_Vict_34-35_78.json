@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/34-35/78",
+ "title": "Regulation of Railways Act 1871",
+ "valid": "2005-06-07",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 38,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

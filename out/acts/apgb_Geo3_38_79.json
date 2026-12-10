@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/79",
+ "title": "An Act more effectually to prevent, during the War, Persons, being His Majesty's Subjects, from voluntarily repairing to or remaining in France, or any Country or Place united to France, or occupied by the Armies of France; and to prevent Correspondence with such Persons, and with His Majesty's Enemies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

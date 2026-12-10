@@ -1,0 +1,104 @@
+{
+ "act": "ukpga/2002/7",
+ "title": "Homelessness Act 2002",
+ "valid": "2026-05-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 165,
+  "refs": 22,
+  "skipped_provisions": 78,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 163
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s193`",
+   "confidence": "low",
+   "from": "s. 6(2)",
+   "from_uri": "ukpga/2002/7/section/6/2",
+   "phrase": "section 193",
+   "snippet": "ately before the commencement of this section, is owed the duty under section 193 as it applies to a person who comes to be owed that duty after that c",
+   "title": "",
+   "from_status": "live",
+   "target": "s193"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s197.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/2002/7/section/9/2",
+   "phrase": "section 197(2)",
+   "snippet": "ent, is a person to whom a local housing authority owe the duty under section 197(2) (instead of the duty under section 193 or 195) shall be treated at co",
+   "title": "",
+   "from_status": "live",
+   "target": "s197.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s193`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/2002/7/section/9/2",
+   "phrase": "section 193 or 195",
+   "snippet": "uthority owe the duty under section 197(2) (instead of the duty under section 193 or 195) shall be treated at commencement as a person to whom the authority o",
+   "title": "",
+   "from_status": "live",
+   "target": "s193"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s195`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/2002/7/section/9/2",
+   "phrase": "section 193 or 195",
+   "snippet": "uthority owe the duty under section 197(2) (instead of the duty under section 193 or 195) shall be treated at commencement as a person to whom the authority o",
+   "title": "",
+   "from_status": "live",
+   "target": "s195"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s193`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/2002/7/section/9/2",
+   "phrase": "section 193",
+   "snippet": " at commencement as a person to whom the authority owe the duty under section 193 (the main homelessness duty) or, if at that time he is threatened wit",
+   "title": "",
+   "from_status": "live",
+   "target": "s193"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s195.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/2002/7/section/9/2",
+   "phrase": "section 195(2)",
+   "snippet": "essness duty) or, if at that time he is threatened with homelessness, section 195(2) (duty in case of threatened homelessness).",
+   "title": "",
+   "from_status": "live",
+   "target": "s195.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 7(1)",
+   "detail": "repealed/- and live/E"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

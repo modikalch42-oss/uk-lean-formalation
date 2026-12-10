@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/50-51/42",
+ "title": "Public Libraries Consolidation (Scotland) Act 1887",
+ "valid": "1996-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

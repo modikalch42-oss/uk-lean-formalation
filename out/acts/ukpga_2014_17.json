@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/17",
+ "title": "Gambling (Licensing and Advertising) Act 2014",
+ "valid": "2017-01-31",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 59,
+  "refs": 12,
+  "skipped_provisions": 15,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 59
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

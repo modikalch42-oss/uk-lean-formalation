@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/43/106",
+ "title": "An Act to enable the Commissioners of First Fruits in Ireland to lend certain Sums of Money (Interest free), to Incumbents of Benefices there, for the Purpose of enabling them to erect or purchase Glebe Houses and Offices convenient for their Residence; and to purchase Glebe Lands fit and convenient for the Erection of such Houses and Offices; and to make Provision for the Repayment of all Loans so to be made by the said Commissioners.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

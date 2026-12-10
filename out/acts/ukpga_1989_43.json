@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/43",
+ "title": "Statute Law (Repeals) Act 1989",
+ "valid": "",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 45,
+  "refs": 1,
+  "skipped_provisions": 21,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

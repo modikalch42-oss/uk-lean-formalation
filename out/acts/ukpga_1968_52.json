@@ -1,0 +1,103 @@
+{
+ "act": "ukpga/1968/52",
+ "title": "Caravan Sites Act 1968",
+ "valid": "2025-05-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 129,
+  "refs": 12,
+  "skipped_provisions": 2,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 64
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 3(3)(b)",
+   "from_uri": "ukpga/1968/52/section/3/3/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1968_52.s3.«ss(3)».«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_52.s3.«ss(1)».«p(c)».«sp(i)»` has been deprecated: s. 3(1)(c)(i) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1968/52/section/3/1/c/i)",
+   "hint": "s. 3(1)(c)(i): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1968/52/section/3/1/c/i",
+   "context": "stale",
+   "from": "s. 3(1AA)(b)(i)",
+   "from_uri": "ukpga/1968/52/section/3/1AA/b/i",
+   "phrase": "subsection (1)(c)(i) or (ii)",
+   "snippet": "the occupier to do any of the things mentioned in subsection (1)(c)(i) or (ii), or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c).sp(i)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_52.s3.«ss(1)».«p(c)».«sp(ii)»` has been deprecated: s. 3(1)(c)(ii) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1968/52/section/3/1/c/ii)",
+   "hint": "s. 3(1)(c)(ii): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1968/52/section/3/1/c/ii",
+   "context": "stale",
+   "from": "s. 3(1AA)(b)(i)",
+   "from_uri": "ukpga/1968/52/section/3/1AA/b/i",
+   "phrase": "subsection (1)(c)(i) or (ii)",
+   "snippet": "the occupier to do any of the things mentioned in subsection (1)(c)(i) or (ii), or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(c).sp(ii)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/1968/52/section/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Application of Part 1."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 3(1)(c)",
+   "detail": "live/E+W and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 3(1)(c)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 3(1)(c)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 3(3)(a)",
+   "detail": "repealed/E+W and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 3(4A)",
+   "detail": "repealed/E+W and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 4(6)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 4(6)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

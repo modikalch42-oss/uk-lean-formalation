@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/54",
+ "title": "Weeds Act 1959",
+ "valid": "2006-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 56,
+  "refs": 5,
+  "skipped_provisions": 4,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/126",
+ "title": "An Act to prevent the counterfeiting any Copper Coin in this Realm, made or to be made, current by Proclamation, or any foreign Gold or Silver Coin; and to prevent the bringing into this Realm, or uttering, any counterfeit foreign Gold or Silver Coin.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

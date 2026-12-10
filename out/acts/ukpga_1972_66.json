@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1972/66",
+ "title": "Poisons Act 1972",
+ "valid": "2023-10-01",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 313,
+  "refs": 91,
+  "skipped_provisions": 21,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 295
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 2A(3)",
+   "from_uri": "ukpga/1972/66/section/2A/3",
+   "phrase": "Parts 3 and 4",
+   "snippet": "of Schedule 1A, regard must be had to the desirability of restricting Parts 3 and 4 to substances that meet each of the following criteria—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4`",
+   "confidence": "low",
+   "from": "s. 2A(3)",
+   "from_uri": "ukpga/1972/66/section/2A/3",
+   "phrase": "Parts 3 and 4",
+   "snippet": "of Schedule 1A, regard must be had to the desirability of restricting Parts 3 and 4 to substances that meet each of the following criteria—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/65",
+ "title": "Local Government (Contracts) Act 1997",
+ "valid": "2015-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 107,
+  "refs": 31,
+  "skipped_provisions": 0,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 102
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/7-8/31",
+ "title": "Taxation, etc. (No. 2) Act 1695",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 85,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. LXX",
+   "uri": "aep/Will3/7-8/31/section/LXX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": ""
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

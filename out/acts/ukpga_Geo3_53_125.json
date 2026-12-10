@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/53/125",
+ "title": "An Act to allow a Bounty upon the Exportation of Stuffs of Silk ornamented with Embroidery, Tambour, Needle Work, Lace or Fringe; and upon the Exportation of Ribbons made of Silk mixed with Incle or Cotton.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1992/3",
+ "title": "Severn Bridges Act 1992",
+ "valid": "2004-11-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 554,
+  "refs": 136,
+  "skipped_provisions": 35,
+  "relative_refs": 58,
+  "adjusted_levels": 0,
+  "live_provisions": 554
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (d)(i) and (ii)”, but the provision with that number is Sch. 4 para. 2(d)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  «sp(d)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 2(f)",
+   "from_uri": "ukpga/1992/3/schedule/4/paragraph/2/f",
+   "phrase": "sub-paragraph (d)(i) and (ii)",
+   "snippet": "t and likely to be incurred by the Secretary of State as mentioned in sub-paragraph (d)(i) and (ii) above after the end of the period during which tolls may be levied,",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(d).p(i)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(ii)»`",
+   "confidence": "high",
+   "from": "Sch. 4 para. 2(f)",
+   "from_uri": "ukpga/1992/3/schedule/4/paragraph/2/f",
+   "phrase": "sub-paragraph (d)(i) and (ii)",
+   "snippet": "t and likely to be incurred by the Secretary of State as mentioned in sub-paragraph (d)(i) and (ii) above after the end of the period during which tolls may be levied,",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(ii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

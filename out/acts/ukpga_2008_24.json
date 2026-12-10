@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/2008/24",
+ "title": "Employment Act 2008",
+ "valid": "2026-04-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 86,
+  "refs": 13,
+  "skipped_provisions": 53,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2008/24/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2008_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2008/24/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2008_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2008/24/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2008_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2008/24/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2008_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2008/24/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2008_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_24.s18` has been deprecated: s. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/24/section/18)",
+   "hint": "s. 18: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/24/section/18",
+   "context": "commencement",
+   "from": "s. 22(1)(f)",
+   "from_uri": "ukpga/2008/24/section/22/1/f",
+   "phrase": "sections 18 and 19",
+   "snippet": "sections 18 and 19 come into force on such day as the Secretary of State may by order ap",
+   "title": "",
+   "from_status": "live",
+   "target": "s18"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

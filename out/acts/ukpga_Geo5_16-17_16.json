@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/16-17/16",
+ "title": "Execution of Diligence (Scotland) Act 1926",
+ "valid": "2015-04-01",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

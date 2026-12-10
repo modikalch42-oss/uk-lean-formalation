@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1998/35",
+ "title": "Northern Ireland (Sentences) Act 1998",
+ "valid": "2024-05-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 319,
+  "refs": 86,
+  "skipped_provisions": 24,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 319
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 19(4) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 19(4)",
+   "from_uri": "ukpga/1998/35/section/19/4",
+   "phrase": "subsection (4)(c)",
+   "snippet": " under section 3(8) or 10(8) or 16 ceases to have effect by virtue of subsection (4)(c) above, the detention of a person while the order was in force shall n",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(c)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1998/35/section/5",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Fixed term prisoners: special cases."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 10",
+   "uri": "ukpga/1998/35/section/10",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Accelerated release."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 14",
+   "uri": "ukpga/1998/35/section/14",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Inadmissibility."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 5",
+   "uri": "ukpga/1998/35/schedule/3/paragraph/5",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Sentences passed outside Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

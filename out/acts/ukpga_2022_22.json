@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/22",
+ "title": "Animal Welfare (Sentience) Act 2022",
+ "valid": "2023-05-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 39,
+  "refs": 6,
+  "skipped_provisions": 2,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

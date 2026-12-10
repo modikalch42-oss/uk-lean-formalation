@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/65",
+ "title": "An Act to explain and amend an Act passed in the Thirty-ninth Year of His Majesty's Reign, intituled, An Act for the more effectual Suppression of Societies established for seditious and treasonable Purposes, and for better preventing treasonable and seditious Practices, so far as respects certain Penalties on Printers and Publishers.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

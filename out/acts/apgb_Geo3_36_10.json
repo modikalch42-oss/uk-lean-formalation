@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/10",
+ "title": "An Act for the better Relief of the Poor, within the several Hundreds, Towns, and Districts, in that Part of Great Britain called England, incorporated by divers Acts of Parliament for the Purpose of the better Maintenance and Employment of the Poor; and for enlarging the Powers of the Guardians of the Poor, within the said several Hundreds, Towns, and Districts, as to the Assessments to be made upon the several Parishes, Hamlets, and Places, within their respective Hundreds, Towns, and Districts, for the Support and Maintenance of the Poor.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

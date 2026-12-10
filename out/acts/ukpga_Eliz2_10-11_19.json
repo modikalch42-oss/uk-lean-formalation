@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/10-11/19",
+ "title": "West Indies Act 1962",
+ "valid": "1991-04-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 49,
+  "refs": 2,
+  "skipped_provisions": 7,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 44
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

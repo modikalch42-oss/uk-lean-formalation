@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/5/83",
+ "title": "An Act for amending the Road from Chatteris Ferry, through Chatteris and Marsh, to Wisbech Saint Peters; and from thence to Tid Gate, in the Isle of Ely; and from Wisbech aforesaid, through Outwell, to Downham Bridge, in the County of Norfolk; and for repealing the several Acts for repairing the said Road between Wisbech and March.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

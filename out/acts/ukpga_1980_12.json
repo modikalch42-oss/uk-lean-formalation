@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/12",
+ "title": "Bees Act 1980",
+ "valid": "2026-03-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 61,
+  "refs": 7,
+  "skipped_provisions": 6,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

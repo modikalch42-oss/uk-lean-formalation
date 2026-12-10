@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/43",
+ "title": "Public Records (Scotland) Act 1937",
+ "valid": "2015-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 78,
+  "refs": 6,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 63
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

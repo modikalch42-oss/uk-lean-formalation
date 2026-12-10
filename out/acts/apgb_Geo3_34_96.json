@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/34/96",
+ "title": "An Act for paving, cleansing, lighting, watching, watering and otherwise improving and keeping in Repair the Streets, Squares and other public Passages and Places which are and shall be made upon certain Pieces of Ground in the Parishes of Saint Pancras, Saint George the Martyr, and Saint George Bloomsbury, or some or one of them, in the County of Middlesex, belonging to the Hospital for the Maintenance and Education of exposed and deserted young Children, commonly called The Foundling Hospital.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

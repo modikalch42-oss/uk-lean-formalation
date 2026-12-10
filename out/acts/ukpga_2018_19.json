@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2018/19",
+ "title": "Haulage Permits and Trailer Registration Act 2018",
+ "valid": "2019-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 344,
+  "refs": 81,
+  "skipped_provisions": 52,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 344
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/19/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_19.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/19/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_19.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

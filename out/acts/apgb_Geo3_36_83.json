@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/83",
+ "title": "An Act for the further Support and Maintenance of Curates within the Church of England, and for making certain Regulations respecting the Appointment of such Curates, and the Admission of Persons to Cures augmented by Queen Anne's Bounty, with respect to the Avoidance of other Benefices.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

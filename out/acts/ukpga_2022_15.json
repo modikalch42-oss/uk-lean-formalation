@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/15",
+ "title": "Nuclear Energy (Financing) Act 2022",
+ "valid": "2022-06-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 648,
+  "refs": 128,
+  "skipped_provisions": 267,
+  "relative_refs": 53,
+  "adjusted_levels": 0,
+  "live_provisions": 648
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

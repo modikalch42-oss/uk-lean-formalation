@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/35",
+ "title": "An Act for augmenting the Salaries of the Puisne Judges in the Court of King's Bench, the Judges in the Court of Common Pleas, the Barons of the Coif in the Court of Exchequer at Westminster, the Judges in the Courts of Session and Exchequer in Scotland and Justices of Chester, and the Great Sessions for the Counties in Wales.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

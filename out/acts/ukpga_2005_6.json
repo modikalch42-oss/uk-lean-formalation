@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2005/6",
+ "title": "Child Benefit Act 2005",
+ "valid": "2010-08-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 295,
+  "refs": 10,
+  "skipped_provisions": 265,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 291
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

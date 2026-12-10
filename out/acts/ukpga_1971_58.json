@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1971/58",
+ "title": "Sheriff Courts (Scotland) Act 1971",
+ "valid": "2026-08-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 129,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_58.s37.«ss(2A)»` has been deprecated: s. 37(2A) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/58/section/37/2A)",
+   "hint": "s. 37(2A): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/58/section/37/2A",
+   "context": "stale",
+   "from": "s. 37(3)(a)",
+   "from_uri": "ukpga/1971/58/section/37/3/a",
+   "phrase": "subsection (2A) (2B) or (2C)",
+   "snippet": "to remit, or not to remit, under subsection (2A) (2B) or (2C) above; or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2A).sp(2B)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_58.s37.«ss(2A)»` has been deprecated: s. 37(2A) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/58/section/37/2A)",
+   "hint": "s. 37(2A): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/58/section/37/2A",
+   "context": "stale",
+   "from": "s. 37(3)(a)",
+   "from_uri": "ukpga/1971/58/section/37/3/a",
+   "phrase": "subsection (2A) (2B) or (2C)",
+   "snippet": "to remit, or not to remit, under subsection (2A) (2B) or (2C) above; or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2A).sp(2C)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

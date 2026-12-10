@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1988/26",
+ "title": "Landlord and Tenant Act 1988",
+ "valid": "2022-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 66,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 66
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

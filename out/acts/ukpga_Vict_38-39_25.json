@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/38-39/25",
+ "title": "Public Stores Act 1875",
+ "valid": "2007-03-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 28,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 12
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

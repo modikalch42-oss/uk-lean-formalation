@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/75",
+ "title": "An Act to decrease the Duty on Cocoa Nuts imported; to exempt certain Goods from Payment of Auction Duties; to provide that the Parish of Saint Pancras shall be under the Inspection of the Head Office of Excise; and to amend certain Laws of Excise relating to Malsters in Ireland; to the Drawback on Beer exported from Great Britain; and to the Duty on Draining Tiles.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

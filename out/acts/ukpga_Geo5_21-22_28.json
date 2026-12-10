@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/21-22/28",
+ "title": "Finance Act 1931",
+ "valid": "2018-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 91,
+  "refs": 5,
+  "skipped_provisions": 4,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

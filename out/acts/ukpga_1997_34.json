@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/34",
+ "title": "Contract (Scotland) Act 1997",
+ "valid": "1997-06-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 5,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

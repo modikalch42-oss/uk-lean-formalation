@@ -1,0 +1,53 @@
+{
+ "act": "aep/Cha1/16/2",
+ "title": "Taxation Act 1640",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. XVII",
+   "from_uri": "aep/Cha1/16/2/section/XVIIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha1_16_2.sXVII` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. XIX",
+   "from_uri": "aep/Cha1/16/2/section/XIXn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha1_16_2.sXIX` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. XX",
+   "from_uri": "aep/Cha1/16/2/section/XXn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha1_16_2.sXX` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

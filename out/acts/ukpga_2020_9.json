@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2020/9",
+ "title": "Sentencing (Pre-consolidation Amendments) Act 2020",
+ "valid": "2020-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 325,
+  "refs": 13,
+  "skipped_provisions": 94,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 184
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 1 para. 1",
+   "uri": "ukpga/2020/9/schedule/1/paragraph/1",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Section 1: exceptions"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

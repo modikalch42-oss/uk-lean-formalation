@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/23",
+ "title": "Marine Navigation Act 2013",
+ "valid": "2013-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 75,
+  "refs": 12,
+  "skipped_provisions": 33,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 75
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

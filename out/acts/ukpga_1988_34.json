@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1988/34",
+ "title": "Legal Aid Act 1988",
+ "valid": "2013-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 312,
+  "refs": 13,
+  "skipped_provisions": 27,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 61
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_34.s12` has been deprecated: s. 12 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/34/section/12)",
+   "hint": "s. 12: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/34/section/12",
+   "context": "stale",
+   "from": "s. 47(6)",
+   "from_uri": "ukpga/1988/34/section/47/6",
+   "phrase": "sections 12(3) and 17(3)",
+   "snippet": "This Act, with the exception of sections 12(3) and 17(3), section 44 and Schedule 4 and the amendments or repeals of the enact",
+   "title": "",
+   "from_status": "live",
+   "target": "s12.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_34.s17` has been deprecated: s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/34/section/17)",
+   "hint": "s. 17: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/34/section/17",
+   "context": "stale",
+   "from": "s. 47(6)",
+   "from_uri": "ukpga/1988/34/section/47/6",
+   "phrase": "sections 12(3) and 17(3)",
+   "snippet": "This Act, with the exception of sections 12(3) and 17(3), section 44 and Schedule 4 and the amendments or repeals of the enact",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_34.s45` has been deprecated: s. 45 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/34/section/45)",
+   "hint": "s. 45: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/34/section/45",
+   "context": "stale",
+   "from": "s. 47(6)",
+   "from_uri": "ukpga/1988/34/section/47/6",
+   "phrase": "section 45(3)",
+   "snippet": "dule 4 and the amendments or repeals of the enactments referred to in section 45(3), extends to England and Wales only and section 44 and Schedule 4 exte",
+   "title": "",
+   "from_status": "live",
+   "target": "s45.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

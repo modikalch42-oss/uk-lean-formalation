@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Geo6/2-3/33",
+ "title": "Marriage Act 1939",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 11,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_2_3_33.s2.«ss(2)»` has been deprecated: s. 2(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/2-3/33/section/2/2)",
+   "hint": "s. 2(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/2-3/33/section/2/2",
+   "context": "stale",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/Geo6/2-3/33/section/2/3",
+   "phrase": "subsection (2)",
+   "snippet": " British Subjects (Facilities) Act, 1915, and the enactments to which subsection (2) of this section applies are the said section three and the said parag",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

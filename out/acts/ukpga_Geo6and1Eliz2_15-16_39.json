@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/39",
+ "title": "Motor Vehicles (International Circulation) Act 1952",
+ "valid": "1993-11-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 29,
+  "refs": 2,
+  "skipped_provisions": 7,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

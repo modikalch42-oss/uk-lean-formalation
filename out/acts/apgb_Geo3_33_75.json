@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/75",
+ "title": "An Act to explain, amend and render more effectual an Act passed in the eleventh Year of His present Majesty's Reign, intituled, An Act for consolidating, extending and rendering more effectual the Powers granted by several Acts of Parliament, for making, enlarging, amending and cleansing the Vaults, Drains and Seavers within the City of London, and Liberties thereof and for paving, cleansing and lighting the Streets, Lanes, Squares, Yards, Courts, Alleys, Passages and Places, and preventing and removing Obstructions and Annoyances within the same.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

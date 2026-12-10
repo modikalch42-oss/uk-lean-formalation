@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Geo5/15-16/23",
+ "title": "Administration of Estates Act 1925",
+ "valid": "2022-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 401,
+  "refs": 50,
+  "skipped_provisions": 21,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 368
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_23.sch1A.p2` has been deprecated: Sch. 1A para. 2 — repealed (https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/schedule/1A/paragraph/2)",
+   "hint": "Sch. 1A para. 2: repealed",
+   "target_uri": "ukpga/Geo5/15-16/23/schedule/1A/paragraph/2",
+   "context": "stale",
+   "from": "Sch. 1A para. 3(3)",
+   "from_uri": "ukpga/Geo5/15-16/23/schedule/1A/paragraph/3/3",
+   "phrase": "paragraph 2",
+   "snippet": "The first order under sub-paragraph (1) supersedes paragraph 2 of this Schedule.",
+   "title": "",
+   "from_status": "live",
+   "target": "p2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

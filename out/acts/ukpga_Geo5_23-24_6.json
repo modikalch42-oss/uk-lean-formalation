@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/23-24/6",
+ "title": "Visiting Forces (British Commonwealth) Act 1933",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 13,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

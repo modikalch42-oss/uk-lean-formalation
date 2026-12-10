@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2002/16",
+ "title": "State Pension Credit Act 2002",
+ "valid": "2026-07-01",
+ "unapplied_effects": 25,
+ "stats": {
+  "provisions": 507,
+  "refs": 86,
+  "skipped_provisions": 167,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 494
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 11 [list item 3]",
+   "from_uri": "",
+   "phrase": "Part 3",
+   "snippet": "Part 3 makes miscellaneous and supplementary provision.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s172`",
+   "confidence": "low",
+   "from": "s. 17(3)(a)",
+   "from_uri": "ukpga/2002/16/section/17/3/a",
+   "phrase": "section 172",
+   "snippet": "section 172 (references to Great Britain or United Kingdom to include reference t",
+   "title": "",
+   "from_status": "live",
+   "target": "s172"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s173`",
+   "confidence": "low",
+   "from": "s. 17(3)(b)",
+   "from_uri": "ukpga/2002/16/section/17/3/b",
+   "phrase": "section 173",
+   "snippet": "section 173 (meaning of attaining an age etc),",
+   "title": "",
+   "from_status": "live",
+   "target": "s173"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

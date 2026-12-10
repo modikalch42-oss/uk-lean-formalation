@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/13",
+ "title": "Presumption of Death Act 2013",
+ "valid": "2026-11-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 251,
+  "refs": 70,
+  "skipped_provisions": 27,
+  "relative_refs": 32,
+  "adjusted_levels": 0,
+  "live_provisions": 251
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

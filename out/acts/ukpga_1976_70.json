@@ -1,0 +1,79 @@
+{
+ "act": "ukpga/1976/70",
+ "title": "Land Drainage Act 1976",
+ "valid": "2002-03-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 126,
+  "refs": 8,
+  "skipped_provisions": 4,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 1(1)(a)",
+   "from_uri": "ukpga/1976/70/schedule/5/paragraph/1/1/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_70.sch5.p1.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 1(1)(b)",
+   "from_uri": "ukpga/1976/70/schedule/5/paragraph/1/1/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_70.sch5.p1.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 5 para. 1(1)(c)",
+   "from_uri": "ukpga/1976/70/schedule/5/paragraph/1/1/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_70.sch5.p1.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(2)»`",
+   "confidence": "low",
+   "from": "Sch. 5 para. 1(1)",
+   "from_uri": "ukpga/1976/70/schedule/5/paragraph/1/1",
+   "phrase": "sub-paragraph (2)",
+   "snippet": "In this Act, subject to any order under sub-paragraph (2) below, “the metropolitan watercourses” means—and  (2) The Secretary o",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (b)”, but the provision with that number is Sch. 5 para. 4(1)(b)",
+   "lean": "Unknown identifier `«sp(b)»`",
+   "confidence": "high",
+   "from": "Sch. 5 para. 4(1)(c)",
+   "from_uri": "ukpga/1976/70/schedule/5/paragraph/4/1/c",
+   "phrase": "sub-paragraph (b)",
+   "snippet": "any local statutory provisions other than the enactments mentioned in sub-paragraph (b) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

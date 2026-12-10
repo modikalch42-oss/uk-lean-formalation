@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/86",
+ "title": "Criminal Justice Act 1925",
+ "valid": "2026-10-15",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 77,
+  "refs": 0,
+  "skipped_provisions": 21,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 29
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

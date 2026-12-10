@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2014/14",
+ "title": "Co-operative and Community Benefit Societies Act 2014",
+ "valid": "2023-08-29",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 2343,
+  "refs": 459,
+  "skipped_provisions": 629,
+  "relative_refs": 167,
+  "adjusted_levels": 0,
+  "live_provisions": 2340
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 47",
+   "uri": "ukpga/2014/14/section/47",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Application of sections 43 and 45 to charitable societies"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

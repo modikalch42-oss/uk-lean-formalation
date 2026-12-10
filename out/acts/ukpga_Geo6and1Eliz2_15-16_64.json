@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/64",
+ "title": "Intestates’ Estates Act 1952",
+ "valid": "2014-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 142,
+  "refs": 9,
+  "skipped_provisions": 79,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 134
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/48",
+ "title": "Agriculture Act 1947",
+ "valid": "2022-03-10",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 251,
+  "refs": 16,
+  "skipped_provisions": 8,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 180
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

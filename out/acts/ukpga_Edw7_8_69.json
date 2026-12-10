@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Edw7/8/69",
+ "title": "Companies (Consolidation) Act 1908",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1380,
+  "refs": 6,
+  "skipped_provisions": 47,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 1380
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 230",
+   "uri": "ukpga/Edw7/8/69/section/230/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Investment of surplus funds on general account."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/6",
+ "title": "Biodiversity Beyond National Jurisdiction Act 2026",
+ "valid": "2026-08-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 487,
+  "refs": 76,
+  "skipped_provisions": 127,
+  "relative_refs": 34,
+  "adjusted_levels": 0,
+  "live_provisions": 487
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

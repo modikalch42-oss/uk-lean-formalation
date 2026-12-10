@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/55/140",
+ "title": "An Act to make further Provisions for the Collection of certain Duties on Male Servants, Carriages and Horses; and in respect of Houses in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

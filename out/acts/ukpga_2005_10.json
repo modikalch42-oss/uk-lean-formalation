@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2005/10",
+ "title": "Public Services Ombudsman (Wales) Act 2005",
+ "valid": "2019-07-23",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 1562,
+  "refs": 360,
+  "skipped_provisions": 412,
+  "relative_refs": 187,
+  "adjusted_levels": 0,
+  "live_provisions": 1526
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/22",
+ "title": "Northern Ireland (Executive Formation etc) Act 2019",
+ "valid": "2022-02-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 97,
+  "refs": 35,
+  "skipped_provisions": 1,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 90
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

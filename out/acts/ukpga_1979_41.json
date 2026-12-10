@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1979/41",
+ "title": "Pneumoconiosis etc. (Workers’ Compensation) Act 1979",
+ "valid": "2019-12-02",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 126,
+  "refs": 23,
+  "skipped_provisions": 0,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 124
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 3(2A)",
+   "detail": "live/E+W and live/S"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

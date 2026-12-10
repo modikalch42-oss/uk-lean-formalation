@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1984/14",
+ "title": "Anatomy Act 1984",
+ "valid": "2026-03-02",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 313,
+  "refs": 193,
+  "skipped_provisions": 4,
+  "relative_refs": 92,
+  "adjusted_levels": 0,
+  "live_provisions": 306
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_14.s10.«ss(5)»` has been deprecated: s. 10(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/14/section/10/5)",
+   "hint": "s. 10(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/14/section/10/5",
+   "context": "stale",
+   "from": "s. 10(2)",
+   "from_uri": "ukpga/1984/14/section/10/2",
+   "phrase": "subsections (3) to (5)",
+   "snippet": "Where—he may (subject to subsections (3) to (5)) enter and inspect the premises for that purpose.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 4",
+   "uri": "ukpga/1984/14/section/4",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Lawful examinations."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2010/27",
+ "title": "Energy Act 2010",
+ "valid": "2024-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 666,
+  "refs": 135,
+  "skipped_provisions": 183,
+  "relative_refs": 57,
+  "adjusted_levels": 0,
+  "live_provisions": 666
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 14A(8)",
+   "from_uri": "ukpga/2010/27/section/14A/8",
+   "phrase": "paragraph (a)",
+   "snippet": " time as that specified or to be specified in the scheme mentioned in paragraph (a).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

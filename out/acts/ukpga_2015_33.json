@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/2015/33",
+ "title": "Finance (No. 2) Act 2015",
+ "valid": "2020-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2034,
+  "refs": 275,
+  "skipped_provisions": 1012,
+  "relative_refs": 137,
+  "adjusted_levels": 0,
+  "live_provisions": 2028
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s67A.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 47(5)(a)",
+   "from_uri": "ukpga/2015/33/section/47/5/a",
+   "phrase": "sections 67A(1) and 67B(1)",
+   "snippet": "the announcement for the purposes of sections 67A(1) and 67B(1) is to be taken to have been made on 8 July 2015,",
+   "title": "",
+   "from_status": "live",
+   "target": "s67A.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s67B.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 47(5)(a)",
+   "from_uri": "ukpga/2015/33/section/47/5/a",
+   "phrase": "sections 67A(1) and 67B(1)",
+   "snippet": "the announcement for the purposes of sections 67A(1) and 67B(1) is to be taken to have been made on 8 July 2015,",
+   "title": "",
+   "from_status": "live",
+   "target": "s67B.ss(1)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "Sch. 8 para. 10(3)(a) is in the text, but legislation.gov.uk tags it as Sch. 8 para. 10(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «sp(3)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 8 para. 10(2)",
+   "from_uri": "ukpga/2015/33/schedule/8/paragraph/10/2",
+   "phrase": "sub-paragraph (3)(a)",
+   "snippet": "The persons who may object are—but only P may object on the ground in sub-paragraph (3)(a).",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(3).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

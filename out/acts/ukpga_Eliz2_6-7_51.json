@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/51",
+ "title": "Public Records Act 1958",
+ "valid": "2026-11-09",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 330,
+  "refs": 11,
+  "skipped_provisions": 7,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 256
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

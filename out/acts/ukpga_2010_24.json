@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2010/24",
+ "title": "Digital Economy Act 2010",
+ "valid": "2024-08-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 276,
+  "refs": 14,
+  "skipped_provisions": 220,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 267
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2010_24.s28` has been deprecated: s. 28 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2010/24/section/28)",
+   "hint": "s. 28: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2010/24/section/28",
+   "context": "stale",
+   "from": "s. 47(1)(a)",
+   "from_uri": "ukpga/2010/24/section/47/1/a",
+   "phrase": "section 28(8)",
+   "snippet": "section 28(8), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(8)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/100",
+ "title": "An Act for draining and improving, and for inclosing, dividing and allotting certain Tracts of Common and Waste Lands called Marshland Smeeth and Marshland Fen lying within the Country of Marshland in the County of Norfolk, and for stinting and regulating the Stocking, Feeding and Depasturing of the said Smeeth and Fen, until the Inclosure, Division and Allotment thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1972/35",
+ "title": "Defective Premises Act 1972",
+ "valid": "2022-06-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 73,
+  "refs": 8,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 73
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

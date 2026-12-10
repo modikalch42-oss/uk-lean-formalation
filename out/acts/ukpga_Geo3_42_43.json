@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/43",
+ "title": "An Act for granting to His Majesty certain Duties on Goods imported into and exported from Great Britain, and on the Tonnage of Ships and Vessels entering Outwards or Inwards in any Port of Great Britain to or from Foreign Parts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

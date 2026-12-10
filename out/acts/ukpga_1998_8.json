@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/8",
+ "title": "Employment Rights (Dispute Resolution) Act 1998",
+ "valid": "2010-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 138,
+  "refs": 8,
+  "skipped_provisions": 90,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 118
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

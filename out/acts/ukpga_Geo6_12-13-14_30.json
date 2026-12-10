@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/30",
+ "title": "Agricultural Wages (Scotland) Act 1949",
+ "valid": "2025-06-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 197,
+  "refs": 31,
+  "skipped_provisions": 33,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 180
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

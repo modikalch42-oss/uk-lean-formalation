@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/24-25/47",
+ "title": "Harbours and Passing Tolls, &c. Act 1861",
+ "valid": "2020-02-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 53,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

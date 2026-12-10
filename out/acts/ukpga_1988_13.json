@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1988/13",
+ "title": "Coroners Act 1988",
+ "valid": "2024-05-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 61,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_13.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/13/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/13/section/1",
+   "context": "historic",
+   "from": "s. 13(4)",
+   "from_uri": "ukpga/1988/13/section/13/1n1",
+   "phrase": "section 1",
+   "snippet": "e purposes of this section, “coroner” means a coroner appointed under section 1 of this Act, or a senior coroner, area coroner or assistant coroner a",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

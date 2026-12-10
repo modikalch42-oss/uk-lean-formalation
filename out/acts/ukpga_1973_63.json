@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1973/63",
+ "title": "Government Trading Funds Act 1973",
+ "valid": "2003-06-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 138,
+  "refs": 42,
+  "skipped_provisions": 5,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 133
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_63.s2B.«ss(8)»` has been deprecated: s. 2B(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/63/section/2B/8)",
+   "hint": "s. 2B(8): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/63/section/2B/8",
+   "context": "stale",
+   "from": "s. 1(7) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 2B(8)",
+   "snippet": "“order” except in section 2B(8) of this Act means an order under this section,",
+   "title": "",
+   "from_status": "live",
+   "target": "s2B.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_63.s2B.«ss(6)»` has been deprecated: s. 2B(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/63/section/2B/6)",
+   "hint": "s. 2B(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/63/section/2B/6",
+   "context": "stale",
+   "from": "s. 2B(2)",
+   "from_uri": "ukpga/1973/63/section/2B/2",
+   "phrase": "subsection (6)",
+   "snippet": "Subject to subsection (6) below, the authorised lender may issue by way of loan to a trading fu",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

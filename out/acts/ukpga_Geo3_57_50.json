@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/50",
+ "title": "An Act to continue an Act made in the Fifty-fourth Year of His present Majesty's Reign, intituled, An Act to provide for the preserving and restoring of Peace in such Parts of Ireland as may at any time be disturbed by seditious Persons, or by Persons entering into unlawful Combinations or Conspiracies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

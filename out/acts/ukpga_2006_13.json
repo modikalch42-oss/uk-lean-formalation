@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/13",
+ "title": "Immigration, Asylum and Nationality Act 2006",
+ "valid": "2026-10-01",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 690,
+  "refs": 147,
+  "skipped_provisions": 99,
+  "relative_refs": 76,
+  "adjusted_levels": 0,
+  "live_provisions": 660
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

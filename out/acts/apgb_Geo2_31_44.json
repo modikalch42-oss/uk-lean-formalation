@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/44",
+ "title": "An Act for repairing the Road from the Village of Magor, to the Bridge-foot in the Town of Chepstow, in the County of Monmouth; and other Roads in the Counties of Monmouth and Gloucester.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

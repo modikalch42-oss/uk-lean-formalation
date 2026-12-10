@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/1",
+ "title": "Stamp Duty Land Tax Act 2015",
+ "valid": "2015-02-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 95,
+  "refs": 0,
+  "skipped_provisions": 83,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

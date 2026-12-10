@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/3",
+ "title": "Medicines and Medical Devices Act 2021",
+ "valid": "2024-03-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1051,
+  "refs": 277,
+  "skipped_provisions": 118,
+  "relative_refs": 115,
+  "adjusted_levels": 0,
+  "live_provisions": 1051
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

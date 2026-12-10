@@ -1,0 +1,145 @@
+{
+ "act": "ukpga/1978/23",
+ "title": "Judicature (Northern Ireland) Act 1978",
+ "valid": "2026-09-17",
+ "unapplied_effects": 52,
+ "stats": {
+  "provisions": 1365,
+  "refs": 263,
+  "skipped_provisions": 69,
+  "relative_refs": 164,
+  "adjusted_levels": 0,
+  "live_provisions": 1218
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 51H(2)",
+   "from_uri": "ukpga/1978/23/part/IV/section/51H/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s51H.«ss(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 51H(2)(a)",
+   "from_uri": "ukpga/1978/23/part/IV/section/51H/2/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s51H.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 51H(2)(b)",
+   "from_uri": "ukpga/1978/23/part/IV/section/51H/2/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s51H.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 51H(3)",
+   "from_uri": "ukpga/1978/23/part/IV/section/51H/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s51H.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 51H(4)",
+   "from_uri": "ukpga/1978/23/part/IV/section/51H/4n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s51H.«ss(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 94A(5)(a)",
+   "from_uri": "ukpga/1978/23/part/VIII/section/94A/5/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s94A.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 94A(5)(b)",
+   "from_uri": "ukpga/1978/23/part/VIII/section/94A/5/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_23.s94A.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_23.s83` has been deprecated: s. 83 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/23/section/83)",
+   "hint": "s. 83: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/23/section/83",
+   "context": "stale",
+   "from": "s. 84(3)",
+   "from_uri": "ukpga/1978/23/section/84/3",
+   "phrase": "sections 83 and 85",
+   "snippet": "In this section and sections 83 and 85 “statutory deposit” means money deposited with the Accountant General",
+   "title": "",
+   "from_status": "live",
+   "target": "s83"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "“sub-paragraph (2) (3) or (3A)” runs two same-level labels together ((2)(3)); Sch. 1 para. 4(3) exists — probably a missing comma",
+   "lean": "Invalid field `sp(3)`: The environment does not contain `UKLaw.Provision.«sp(3)»`, so it is not possible to project the field `sp(3)` from an expression\n  «sp(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 4(4)",
+   "from_uri": "ukpga/1978/23/schedule/1/paragraph/4/4",
+   "phrase": "sub-paragraph (2) (3) or (3A)",
+   "snippet": "order is made or the defendant is released or discharged by virtue of sub-paragraph (2) (3) or (3A) before the appeal is disposed of, the defendant shall not be liable t",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2).sp(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "“sub-paragraph (2) (3) or (3A)” runs two same-level labels together ((2)3A)); Sch. 1 para. 4(3A) exists — probably a missing comma",
+   "lean": "Invalid field `sp(3A)`: The environment does not contain `UKLaw.Provision.«sp(3A)»`, so it is not possible to project the field `sp(3A)` from an expression\n  «sp(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 4(4)",
+   "from_uri": "ukpga/1978/23/schedule/1/paragraph/4/4",
+   "phrase": "sub-paragraph (2) (3) or (3A)",
+   "snippet": "order is made or the defendant is released or discharged by virtue of sub-paragraph (2) (3) or (3A) before the appeal is disposed of, the defendant shall not be liable t",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2).sp(3A)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 35",
+   "uri": "ukpga/1978/23/section/35",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Appeals to Court of Appeal from High Court."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

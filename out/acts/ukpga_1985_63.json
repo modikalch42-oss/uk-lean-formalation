@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1985/63",
+ "title": "Water (Fluoridation) Act 1985",
+ "valid": "2009-02-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(1)(a)",
+   "from_uri": "ukpga/1985/63/section/5/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_63.s5.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(1)(b)",
+   "from_uri": "ukpga/1985/63/section/5/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_63.s5.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

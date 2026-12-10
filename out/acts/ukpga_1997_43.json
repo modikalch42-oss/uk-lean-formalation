@@ -1,0 +1,139 @@
+{
+ "act": "ukpga/1997/43",
+ "title": "Crime (Sentences) Act 1997",
+ "valid": "2026-06-01",
+ "unapplied_effects": 35,
+ "stats": {
+  "provisions": 1059,
+  "refs": 258,
+  "skipped_provisions": 237,
+  "relative_refs": 102,
+  "adjusted_levels": 0,
+  "live_provisions": 846
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 32 exists but has no (2)",
+   "lean": "Invalid field `ss(2)`: The environment does not contain `UKLaw.Provision.«ss(2)»`, so it is not possible to project the field `ss(2)` from an expression\n  s32\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 31(1A)(a)",
+   "from_uri": "ukpga/1997/43/section/31/1A/a",
+   "phrase": "section 32(1) or (2)",
+   "snippet": "it is previously revoked under section 32(1) or (2) below; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s32.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch2.p8` has been deprecated: Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/2/paragraph/8)",
+   "hint": "Sch. 2 para. 8: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/2/paragraph/8",
+   "context": "stale",
+   "from": "s. 57(6)(b)",
+   "from_uri": "ukpga/1997/43/section/57/6/b",
+   "phrase": "paragraphs 1 and 5 to 8 of Schedule 2",
+   "snippet": "paragraphs 1 and 5 to 8 of Schedule 2 and section 42 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p8"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch3.p6` has been deprecated: Sch. 3 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/3/paragraph/6)",
+   "hint": "Sch. 3 para. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/3/paragraph/6",
+   "context": "stale",
+   "from": "s. 57(6)(c)",
+   "from_uri": "ukpga/1997/43/section/57/6/c",
+   "phrase": "paragraphs 1 and 6 to 10 of Schedule 3",
+   "snippet": "paragraphs 1 and 6 to 10 of Schedule 3 and section 48 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch3.p10` has been deprecated: Sch. 3 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/3/paragraph/10)",
+   "hint": "Sch. 3 para. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/3/paragraph/10",
+   "context": "stale",
+   "from": "s. 57(6)(c)",
+   "from_uri": "ukpga/1997/43/section/57/6/c",
+   "phrase": "paragraphs 1 and 6 to 10 of Schedule 3",
+   "snippet": "paragraphs 1 and 6 to 10 of Schedule 3 and section 48 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch2.p9` has been deprecated: Sch. 2 para. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/2/paragraph/9)",
+   "hint": "Sch. 2 para. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/2/paragraph/9",
+   "context": "stale",
+   "from": "s. 57(7)(a)",
+   "from_uri": "ukpga/1997/43/section/57/7/a",
+   "phrase": "paragraphs 1, 9 and 10 of Schedule 2",
+   "snippet": "paragraphs 1, 9 and 10 of Schedule 2 and section 42 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch2.p10` has been deprecated: Sch. 2 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/2/paragraph/10)",
+   "hint": "Sch. 2 para. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/2/paragraph/10",
+   "context": "stale",
+   "from": "s. 57(7)(a)",
+   "from_uri": "ukpga/1997/43/section/57/7/a",
+   "phrase": "paragraphs 1, 9 and 10 of Schedule 2",
+   "snippet": "paragraphs 1, 9 and 10 of Schedule 2 and section 42 so far as relating to those paragraphs;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p10"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch3.p7` has been deprecated: Sch. 3 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/3/paragraph/7)",
+   "hint": "Sch. 3 para. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/3/paragraph/7",
+   "context": "stale",
+   "from": "s. 57(7)(b)",
+   "from_uri": "ukpga/1997/43/section/57/7/b",
+   "phrase": "paragraphs 2, 3, 7 and 8 of Schedule 3",
+   "snippet": "paragraphs 2, 3, 7 and 8 of Schedule 3 and section 48 so far as relating to those paragraphs; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_43.sch3.p8` has been deprecated: Sch. 3 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/43/schedule/3/paragraph/8)",
+   "hint": "Sch. 3 para. 8: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/43/schedule/3/paragraph/8",
+   "context": "stale",
+   "from": "s. 57(7)(b)",
+   "from_uri": "ukpga/1997/43/section/57/7/b",
+   "phrase": "paragraphs 2, 3, 7 and 8 of Schedule 3",
+   "snippet": "paragraphs 2, 3, 7 and 8 of Schedule 3 and section 48 so far as relating to those paragraphs; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p8"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 34",
+   "uri": "ukpga/1997/43/section/34",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation of Chapter II."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

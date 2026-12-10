@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/Geo6/2-3/72",
+ "title": "Landlord and Tenant (War Damage) Act 1939",
+ "valid": "2025-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 181,
+  "refs": 3,
+  "skipped_provisions": 36,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 176
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/Geo6/2-3/72/section/9/2",
+   "phrase": "paragraph (b)",
+   "snippet": "The terms imposed by the court under paragraph (b) or paragraph (c) of the last foregoing subsection may include such al",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(12)»`",
+   "confidence": "low",
+   "from": "s. 18(4)",
+   "from_uri": "ukpga/Geo6/2-3/72/section/18/4",
+   "phrase": "subsection (12)",
+   "snippet": "The said section eighty-four shall, notwithstanding anything in subsection (12) thereof, apply to restrictions affecting interests created by the lea",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(12)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

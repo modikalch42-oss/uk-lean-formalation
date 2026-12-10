@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/35",
+ "title": "Judicial Review and Courts Act 2022",
+ "valid": "2026-09-07",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 1007,
+  "refs": 112,
+  "skipped_provisions": 588,
+  "relative_refs": 55,
+  "adjusted_levels": 0,
+  "live_provisions": 1007
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

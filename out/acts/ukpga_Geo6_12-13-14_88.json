@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo6/12-13-14/88",
+ "title": "Registered Designs Act 1949",
+ "valid": "2025-01-01",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 1218,
+  "refs": 294,
+  "skipped_provisions": 85,
+  "relative_refs": 137,
+  "adjusted_levels": 0,
+  "live_provisions": 1163
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_88.s3.«ss(2)»` has been deprecated: s. 3(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/88/section/3/2)",
+   "hint": "s. 3(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/12-13-14/88/section/3/2",
+   "context": "stale",
+   "from": "s. 3A(3)",
+   "from_uri": "ukpga/Geo6/12-13-14/88/section/3A/3",
+   "phrase": "section 3(2) or (3) or 14",
+   "snippet": "If it appears to the registrar that the applicant is not under section 3(2) or (3) or 14 entitled to apply for the registration of a design included in the ap",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 1B para. 1",
+   "uri": "ukpga/Geo6/12-13-14/88/schedule/1B/paragraph/1",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "International designs in respect of which the European Union is designated to be treated as registered under the Act"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

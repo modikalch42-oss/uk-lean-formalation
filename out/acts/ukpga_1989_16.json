@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1989/16",
+ "title": "Parking Act 1989",
+ "valid": "1996-09-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 63,
+  "refs": 2,
+  "skipped_provisions": 36,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 59
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 1(4)",
+   "from_uri": "ukpga/1989/16/section/1/4",
+   "phrase": "Subsections (4) to (7)",
+   "snippet": "Subsections (4) to (7) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

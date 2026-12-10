@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/23",
+ "title": "Control of Horses Act 2015",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

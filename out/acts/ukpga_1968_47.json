@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1968/47",
+ "title": "Sewerage (Scotland) Act 1968",
+ "valid": "2025-11-01",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 528,
+  "refs": 179,
+  "skipped_provisions": 25,
+  "relative_refs": 112,
+  "adjusted_levels": 0,
+  "live_provisions": 501
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_47.s27.«ss(6)»` has been deprecated: s. 27(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/47/section/27/6)",
+   "hint": "s. 27(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/47/section/27/6",
+   "context": "stale",
+   "from": "s. 28(2)",
+   "from_uri": "ukpga/1968/47/section/28/2",
+   "phrase": "section 27(6)",
+   "snippet": "h has been the subject of a reference to the Secretary of State under section 27(6) above shall be decided and so intimated by Scottish Water within a pe",
+   "title": "",
+   "from_status": "live",
+   "target": "s27.ss(6)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 50(2) exists but has no (aa)",
+   "lean": "Invalid field `p(aa)`: The environment does not contain `UKLaw.Provision.«p(aa)»`, so it is not possible to project the field `p(aa)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 50(4)",
+   "from_uri": "ukpga/1968/47/section/50/4",
+   "phrase": "paragraph (aa) of subsection (2)",
+   "snippet": "In paragraph (aa) of subsection (2) above, “ prescribed ” means prescribed by the Secretary of State by r",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(aa)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

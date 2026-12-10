@@ -1,0 +1,97 @@
+{
+ "act": "ukpga/1987/27",
+ "title": "Fire Safety and Safety of Places of Sport Act 1987",
+ "valid": "2006-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 364,
+  "refs": 54,
+  "skipped_provisions": 114,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 314
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_27.s22.«ss(6)»` has been deprecated: s. 22(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/27/section/22/6)",
+   "hint": "s. 22(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/27/section/22/6",
+   "context": "stale",
+   "from": "s. 22(1)",
+   "from_uri": "ukpga/1987/27/section/22/1",
+   "phrase": "subsections (2) to (6)",
+   "snippet": "f local authority) shall have effect with the amendments specified in subsections (2) to (6) below.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_27.s42` has been deprecated: s. 42 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/27/section/42)",
+   "hint": "s. 42: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/27/section/42",
+   "context": "stale",
+   "from": "s. 50(3)(a)",
+   "from_uri": "ukpga/1987/27/section/50/3/a",
+   "phrase": "sections 42 and 43",
+   "snippet": "in Part IV, sections 42 and 43 extend to England and Wales only and section 44 extends to Scotland o",
+   "title": "",
+   "from_status": "live",
+   "target": "s42"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_27.s43` has been deprecated: s. 43 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/27/section/43)",
+   "hint": "s. 43: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/27/section/43",
+   "context": "stale",
+   "from": "s. 50(3)(a)",
+   "from_uri": "ukpga/1987/27/section/50/3/a",
+   "phrase": "sections 42 and 43",
+   "snippet": "in Part IV, sections 42 and 43 extend to England and Wales only and section 44 extends to Scotland o",
+   "title": "",
+   "from_status": "live",
+   "target": "s43"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1987_27.s46` has been deprecated: s. 46 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1987/27/section/46)",
+   "hint": "s. 46: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1987/27/section/46",
+   "context": "stale",
+   "from": "s. 50(3)(b)",
+   "from_uri": "ukpga/1987/27/section/50/3/b",
+   "phrase": "sections 46 and 47",
+   "snippet": "in Part V, sections 46 and 47 extend to England and Wales only and section 48 extends to Scotland o",
+   "title": "",
+   "from_status": "live",
+   "target": "s46"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 27(3A)",
+   "detail": "live/E+W and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 29(1A)",
+   "detail": "live/E+W and live/S"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 30(8)(d)",
+   "detail": "repealed/S and live/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 35(c)",
+   "detail": "repealed/S and live/E+W"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

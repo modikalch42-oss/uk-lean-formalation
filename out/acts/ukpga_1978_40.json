@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1978/40",
+ "title": "Rating (Disabled Persons) Act 1978",
+ "valid": "2023-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 149,
+  "refs": 58,
+  "skipped_provisions": 16,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 149
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5(5)",
+   "from_uri": "ukpga/1978/40/crossheading/provisions-for-scotland/section/5/5n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1978_40.s5.«ss(5)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

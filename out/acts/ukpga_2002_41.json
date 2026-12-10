@@ -1,0 +1,168 @@
+{
+ "act": "ukpga/2002/41",
+ "title": "Nationality, Immigration and Asylum Act 2002",
+ "valid": "2026-09-01",
+ "unapplied_effects": 114,
+ "stats": {
+  "provisions": 2175,
+  "refs": 502,
+  "skipped_provisions": 377,
+  "relative_refs": 221,
+  "adjusted_levels": 0,
+  "live_provisions": 1965
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.sch4.p2` has been deprecated: Sch. 4 para. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/41/schedule/4/paragraph/2)",
+   "hint": "Sch. 4 para. 2: marked as repealed",
+   "target_uri": "ukpga/2002/41/schedule/4/paragraph/2",
+   "context": "stale",
+   "from": "s. 16(3)(a)",
+   "from_uri": "ukpga/2002/41/section/16/3/a",
+   "phrase": "paragraph 2 of Schedule 4",
+   "snippet": "d for the purpose of Part 5 in accordance with a determination  under paragraph 2 of Schedule 4;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 75(1) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 75(2)",
+   "from_uri": "ukpga/2002/41/section/75/2",
+   "phrase": "Subsection (1)(a)",
+   "snippet": "Subsection (1)(a) (which is redundant) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 94 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(6B)`: The environment does not contain `UKLaw.Provision.«ss(6B)»`, so it is not possible to project the field `ss(6B)` from an expression\n  s94\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 112(5)",
+   "from_uri": "ukpga/2002/41/section/112/5",
+   "phrase": "section 94(6) or (6B)",
+   "snippet": "An order under section 94(6) or (6B) ...—",
+   "title": "",
+   "from_status": "live",
+   "target": "s94.ss(6B)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 155",
+   "from_uri": "ukpga/2002/41/section/155",
+   "phrase": "subsection (1)",
+   "snippet": "L of the Immigration Act 1971 (c. 77) (interpretation) (which becomes subsection (1))—",
+   "title": "Sections 153 and 154: supplemental",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s6` has been deprecated: s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/6)",
+   "hint": "s. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/6",
+   "context": "stale",
+   "from": "s. 162(2)(a)",
+   "from_uri": "ukpga/2002/41/section/162/2/a",
+   "phrase": "section 6",
+   "snippet": "section 6,",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s11` has been deprecated: s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/11)",
+   "hint": "s. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/11",
+   "context": "stale",
+   "from": "s. 162(2)(d)",
+   "from_uri": "ukpga/2002/41/section/162/2/d",
+   "phrase": "section 11",
+   "snippet": "section 11,",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s69` has been deprecated: s. 69 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/69)",
+   "hint": "s. 69: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/69",
+   "context": "stale",
+   "from": "s. 162(2)(u)",
+   "from_uri": "ukpga/2002/41/section/162/2/u",
+   "phrase": "section 69",
+   "snippet": "section 69,",
+   "title": "",
+   "from_status": "live",
+   "target": "s69"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s115` has been deprecated: s. 115 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/115)",
+   "hint": "s. 115: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/115",
+   "context": "stale",
+   "from": "s. 162(2)(w)",
+   "from_uri": "ukpga/2002/41/section/162/2/w",
+   "phrase": "section 115",
+   "snippet": "section 115 and paragraph 29 of Schedule 7 (and the relevant entry in Schedule 9)",
+   "title": "",
+   "from_status": "live",
+   "target": "s115"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s145` has been deprecated: s. 145 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/145)",
+   "hint": "s. 145: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/145",
+   "context": "stale",
+   "from": "s. 163(2)",
+   "from_uri": "ukpga/2002/41/section/163/2",
+   "phrase": "Sections 145 and 146",
+   "snippet": "Sections 145 and 146 extend only to—",
+   "title": "",
+   "from_status": "live",
+   "target": "s145"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_41.s146` has been deprecated: s. 146 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/41/section/146)",
+   "hint": "s. 146: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/41/section/146",
+   "context": "stale",
+   "from": "s. 163(2)",
+   "from_uri": "ukpga/2002/41/section/163/2",
+   "phrase": "Sections 145 and 146",
+   "snippet": "Sections 145 and 146 extend only to—",
+   "title": "",
+   "from_status": "live",
+   "target": "s146"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 36(9)(b)(i)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 36(9)(b)(ii)",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

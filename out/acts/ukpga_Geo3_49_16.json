@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/49/16",
+ "title": "An Act to allow the Importation of Rum and other Spirits from the Island of Bermuda into the Province of Lower Canada, without Payment of Duty, on the same Terms and Conditions as such Importation may be made directly from His Majesty's Sugar Colonies in the West Indies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

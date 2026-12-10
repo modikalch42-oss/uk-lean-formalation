@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1977/43",
+ "title": "Protection from Eviction Act 1977",
+ "valid": "2026-05-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 296,
+  "refs": 47,
+  "skipped_provisions": 34,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 291
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 5(1)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

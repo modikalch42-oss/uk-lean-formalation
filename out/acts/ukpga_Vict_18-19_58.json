@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/18-19/58",
+ "title": "Duchy Of Lancaster Lands Act 1855",
+ "valid": "1991-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

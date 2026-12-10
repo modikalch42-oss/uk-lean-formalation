@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/24",
+ "title": "Fire Safety Act 2021",
+ "valid": "2022-05-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 9,
+  "skipped_provisions": 11,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

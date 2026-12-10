@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1968/60",
+ "title": "Theft Act 1968",
+ "valid": "2013-05-28",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 277,
+  "refs": 54,
+  "skipped_provisions": 32,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 238
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_60.s26.«ss(2)»` has been deprecated: s. 26(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/60/section/26/2)",
+   "hint": "s. 26(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/60/section/26/2",
+   "context": "commencement",
+   "from": "s. 26(5)",
+   "from_uri": "ukpga/1968/60/section/26/5",
+   "phrase": "subsection (2)",
+   "snippet": " is to be construed in accordance with section 24 of this Act; and in subsection (2) above the references to handling stolen goods shall include any corre",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

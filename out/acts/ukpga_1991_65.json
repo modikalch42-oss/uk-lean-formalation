@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/65",
+ "title": "Dangerous Dogs Act 1991",
+ "valid": "2024-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 149,
+  "refs": 82,
+  "skipped_provisions": 12,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 147
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

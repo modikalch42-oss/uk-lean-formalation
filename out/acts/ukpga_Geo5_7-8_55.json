@@ -1,0 +1,125 @@
+{
+ "act": "ukpga/Geo5/7-8/55",
+ "title": "Chequers Estate Act 1917",
+ "valid": "2016-12-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 114,
+  "refs": 0,
+  "skipped_provisions": 8,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 110
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/6",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/7",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/8",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo5/7-8/55/schedule/part/9",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo5_7_8_55.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. para. 1(g)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

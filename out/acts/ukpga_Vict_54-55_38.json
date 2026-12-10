@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/Vict/54-55/38",
+ "title": "Stamp Duties Management Act 1891",
+ "valid": "2019-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 91,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 73
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(7)(a)",
+   "from_uri": "ukpga/Vict/54-55/38/crossheading/allowance-for-spoiled-stamps/section/9/7/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_54_55_38.s9.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 9(7)(b)",
+   "from_uri": "ukpga/Vict/54-55/38/crossheading/allowance-for-spoiled-stamps/section/9/7/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_54_55_38.s9.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 9(7)(c)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

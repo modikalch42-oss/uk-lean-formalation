@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/1976/38",
+ "title": "Dangerous Wild Animals Act 1976",
+ "valid": "2022-06-08",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 106,
+  "refs": 24,
+  "skipped_provisions": 2,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 101
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 2(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 2(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 5(3)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

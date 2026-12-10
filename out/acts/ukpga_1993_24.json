@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1993/24",
+ "title": "Video Recordings Act 1993",
+ "valid": "1997-08-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 13,
+  "refs": 2,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_24.s5` has been deprecated: s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/24/section/5)",
+   "hint": "s. 5: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/24/section/5",
+   "context": "stale",
+   "from": "s. 6(3)",
+   "from_uri": "ukpga/1993/24/section/6/3",
+   "phrase": "Section 5",
+   "snippet": "Section 5 above extends to Scotland only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_24.s5` has been deprecated: s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/24/section/5)",
+   "hint": "s. 5: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/24/section/5",
+   "context": "stale",
+   "from": "s. 6(4)",
+   "from_uri": "ukpga/1993/24/section/6/4",
+   "phrase": "section 5",
+   "snippet": "This Act (apart from section 5) extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

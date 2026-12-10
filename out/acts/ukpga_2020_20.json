@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/20",
+ "title": "Immigration and Social Security Co-ordination (EU Withdrawal) Act 2020",
+ "valid": "2024-04-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 222,
+  "refs": 47,
+  "skipped_provisions": 56,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 217
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

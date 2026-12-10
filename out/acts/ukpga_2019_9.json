@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/9",
+ "title": "Stalking Protection Act 2019",
+ "valid": "2023-02-07",
+ "unapplied_effects": 28,
+ "stats": {
+  "provisions": 183,
+  "refs": 51,
+  "skipped_provisions": 0,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 183
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2014/28",
+ "title": "Childcare Payments Act 2014",
+ "valid": "2018-02-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1020,
+  "refs": 351,
+  "skipped_provisions": 45,
+  "relative_refs": 144,
+  "adjusted_levels": 0,
+  "live_provisions": 1020
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 55(5)",
+   "from_uri": "ukpga/2014/28/section/55/5",
+   "phrase": "paragraph (c)",
+   "snippet": "ection (2) is to be taken to have discharged any relevant debt within paragraph (c) only if any relevant debt within paragraph (b) has been discharged.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 55(5)",
+   "from_uri": "ukpga/2014/28/section/55/5",
+   "phrase": "paragraph (b)",
+   "snippet": "y relevant debt within paragraph (c) only if any relevant debt within paragraph (b) has been discharged.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

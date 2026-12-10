@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/4/69",
+ "title": "An Act to repeal certain Duties of Customs in Great Britain, and to grant other Duties in lieu thereof; to grant certain Bounties on Salted Provisions and Silk Manufactures exported; and to make more effectual Regulations for collecting the Duties of Customs.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

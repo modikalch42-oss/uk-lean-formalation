@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1997/46",
+ "title": "National Health Service (Primary Care) Act 1997",
+ "valid": "2007-03-01",
+ "unapplied_effects": 31,
+ "stats": {
+  "provisions": 549,
+  "refs": 21,
+  "skipped_provisions": 142,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 203
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_46.s7` has been deprecated: s. 7 — repealed (for E+S+W) (https://www.legislation.gov.uk/ukpga/1997/46/section/7)",
+   "hint": "s. 7: repealed (for E+S+W)",
+   "target_uri": "ukpga/1997/46/section/7",
+   "context": "stale",
+   "from": "s. 21(3)",
+   "from_uri": "ukpga/1997/46/section/21/3",
+   "phrase": "section 7",
+   "snippet": "articular to reviews of pilot schemes which have been conducted under section 7, that it would be in the interests of any part of the health service ",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_46.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/46/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/46/section/32",
+   "context": "stale",
+   "from": "s. 38(2)",
+   "from_uri": "ukpga/1997/46/section/38/2",
+   "phrase": "sections 32 to 34",
+   "snippet": "This section does not apply in relation to the provisions of sections 32 to 34.",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_46.s40` has been deprecated: s. 40 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/46/section/40)",
+   "hint": "s. 40: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/46/section/40",
+   "context": "commencement",
+   "from": "s. 41(2)",
+   "from_uri": "ukpga/1997/46/section/41/2",
+   "phrase": "Sections 38 to 40",
+   "snippet": "Sections 38 to 40 and subsections (1) to (9) and (13) and (14) of this section come int",
+   "title": "",
+   "from_status": "live",
+   "target": "s40"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/37",
+ "title": "Parliamentary Costs Act 2006",
+ "valid": "2011-12-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 190,
+  "refs": 57,
+  "skipped_provisions": 16,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 190
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

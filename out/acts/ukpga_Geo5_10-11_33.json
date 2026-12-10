@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/10-11/33",
+ "title": "Maintenance Orders (Facilities for Enforcement) Act 1920",
+ "valid": "2014-04-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 76,
+  "refs": 4,
+  "skipped_provisions": 20,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

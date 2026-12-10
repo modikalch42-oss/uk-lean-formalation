@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/9-10/57",
+ "title": "Acquisition of Land (Assessment of Compensation) Act 1919",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 62,
+  "refs": 0,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

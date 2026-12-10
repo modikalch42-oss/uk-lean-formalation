@@ -1,0 +1,75 @@
+{
+ "act": "ukpga/2003/20",
+ "title": "Railways and Transport Safety Act 2003",
+ "valid": "2026-06-29",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1745,
+  "refs": 288,
+  "skipped_provisions": 265,
+  "relative_refs": 136,
+  "adjusted_levels": 0,
+  "live_provisions": 1721
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s412.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 114(4)(a)",
+   "from_uri": "ukpga/2003/20/section/114/4/a",
+   "phrase": "section 412(3)",
+   "snippet": "have been transferred under a scheme which provided for section 412(3) not to apply in relation to the transfer in reliance on subsection (1",
+   "title": "",
+   "from_status": "live",
+   "target": "s412.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_20.s104` has been deprecated: s. 104 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/20/section/104)",
+   "hint": "s. 104: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/20/section/104",
+   "context": "commencement",
+   "from": "s. 120(5)",
+   "from_uri": "ukpga/2003/20/section/120/5",
+   "phrase": "Section 104",
+   "snippet": "Section 104 (and the relevant entry in Schedule 8) shall come into force on the p",
+   "title": "",
+   "from_status": "live",
+   "target": "s104"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_20.s109` has been deprecated: s. 109 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/20/section/109)",
+   "hint": "s. 109: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/20/section/109",
+   "context": "stale",
+   "from": "s. 121(1)(f)",
+   "from_uri": "ukpga/2003/20/section/121/1/f",
+   "phrase": "sections 103(6), 109(2) and 112(9)",
+   "snippet": "sections 103(6), 109(2) and 112(9) (in Part 6).",
+   "title": "",
+   "from_status": "live",
+   "target": "s109.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_20.s109` has been deprecated: s. 109 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/20/section/109)",
+   "hint": "s. 109: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/20/section/109",
+   "context": "stale",
+   "from": "s. 121(3)(b)",
+   "from_uri": "ukpga/2003/20/section/121/3/b",
+   "phrase": "section 109",
+   "snippet": "does not apply to section 109.",
+   "title": "",
+   "from_status": "live",
+   "target": "s109"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

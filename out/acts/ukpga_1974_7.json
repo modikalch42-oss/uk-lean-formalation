@@ -1,0 +1,74 @@
+{
+ "act": "ukpga/1974/7",
+ "title": "Local Government Act 1974",
+ "valid": "2026-10-05",
+ "unapplied_effects": 52,
+ "stats": {
+  "provisions": 964,
+  "refs": 307,
+  "skipped_provisions": 33,
+  "relative_refs": 162,
+  "adjusted_levels": 0,
+  "live_provisions": 856
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s16`",
+   "confidence": "high",
+   "from": "s. 43(2)",
+   "from_uri": "ukpga/1974/7/section/43/2",
+   "phrase": "sections 16 and 22",
+   "snippet": "Part II, other than sections 16 and 22, and sections 35, 37 and 42 of this Act and Schedules 6 to 8 to this ",
+   "title": "",
+   "from_status": "live",
+   "target": "s16"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s22`",
+   "confidence": "high",
+   "from": "s. 43(2)",
+   "from_uri": "ukpga/1974/7/section/43/2",
+   "phrase": "sections 16 and 22",
+   "snippet": "Part II, other than sections 16 and 22, and sections 35, 37 and 42 of this Act and Schedules 6 to 8 to this ",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_7.s37` has been deprecated: s. 37 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/7/section/37)",
+   "hint": "s. 37: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/7/section/37",
+   "context": "stale",
+   "from": "s. 43(2)",
+   "from_uri": "ukpga/1974/7/section/43/2",
+   "phrase": "sections 35, 37 and 42",
+   "snippet": "Part II, other than sections 16 and 22, and sections 35, 37 and 42 of this Act and Schedules 6 to 8 to this Act shall come into operatio",
+   "title": "",
+   "from_status": "live",
+   "target": "s37"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1974_7.s25.«ss(1)».«p(ba)»` has been deprecated: s. 25(1)(ba) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1974/7/section/25/1/ba)",
+   "hint": "s. 25(1)(ba): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1974/7/section/25/1/ba",
+   "context": "stale",
+   "from": "Sch. 5 para. 6",
+   "from_uri": "ukpga/1974/7/schedule/5/paragraph/6",
+   "phrase": "section 25(1)(ba) or (bb)",
+   "snippet": "Action taken by or on behalf of an authority mentioned in section 25(1)(ba) or (bb) of this Act which is —",
+   "title": "Matters not Subject to Investigation",
+   "from_status": "live",
+   "target": "s25.ss(1).p(ba)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

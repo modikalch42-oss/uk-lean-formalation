@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1983/44",
+ "title": "National Audit Act 1983",
+ "valid": "2022-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 145,
+  "refs": 39,
+  "skipped_provisions": 5,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 118
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

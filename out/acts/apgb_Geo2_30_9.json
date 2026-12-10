@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/9",
+ "title": "An Act to prohibit for a limited Time the Exportation of Corn, Grain, Meal, Malt, Flour, Bread, Biscuit, Starch, Beef, Pork, Bacon and other Victual (except Fish and Roots and Rice, to be exported to any Part of Europe Southward of Cape Finisterre) from His Majesty's Colonies and Plantations in America, unless to Great Britain or Ireland, or to some of the said Colonies and Plantations; and to permit the Importation of Corn and Flour into Great Britain and Ireland, in Neutral Ships; and to allow the Exportation of Wheat, Barley, Oats, Meal and Flour, from Great Britain to the Isle of Man, for the Use of the Inhabitants there.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

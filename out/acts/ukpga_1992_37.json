@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1992/37",
+ "title": "Further and Higher Education (Scotland) Act 1992",
+ "valid": "2026-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 986,
+  "refs": 233,
+  "skipped_provisions": 261,
+  "relative_refs": 120,
+  "adjusted_levels": 0,
+  "live_provisions": 904
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (aa)”, but the provision with that number is s. 12(2)(aa)",
+   "lean": "Unknown identifier `«sp(aa)»`",
+   "confidence": "low",
+   "from": "s. 12(2)(b)",
+   "from_uri": "ukpga/1992/37/section/12/2/b",
+   "phrase": "sub-paragraph (aa)",
+   "snippet": "form of further education or any course of instruction provided under sub-paragraph (aa);",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(aa)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_37.s1.«ss(4)»` has been deprecated: s. 1(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/37/section/1/4)",
+   "hint": "s. 1(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/37/section/1/4",
+   "context": "stale",
+   "from": "s. 36(2)",
+   "from_uri": "ukpga/1992/37/section/36/2",
+   "phrase": "section 1(4)",
+   "snippet": "n who has a learning difficulty shall be construed in accordance with section 1(4) of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

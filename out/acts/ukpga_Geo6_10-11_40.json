@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/Geo6/10-11/40",
+ "title": "Industrial Organisation and Development Act 1947",
+ "valid": "2018-05-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 146,
+  "refs": 11,
+  "skipped_provisions": 10,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 138
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 2(6)",
+   "from_uri": "ukpga/Geo6/10-11/40/section/2/6",
+   "phrase": "paragraphs (a) and (b)",
+   "snippet": "to be members of a development council of the categories specified in paragraphs (a) and (b) respectively of subsection (3) of this section, the Board or Minister",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 2(6)",
+   "from_uri": "ukpga/Geo6/10-11/40/section/2/6",
+   "phrase": "paragraphs (a) and (b)",
+   "snippet": "to be members of a development council of the categories specified in paragraphs (a) and (b) respectively of subsection (3) of this section, the Board or Minister",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

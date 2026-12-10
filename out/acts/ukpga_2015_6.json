@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/6",
+ "title": "Counter-Terrorism and Security Act 2015",
+ "valid": "2026-09-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 1210,
+  "refs": 268,
+  "skipped_provisions": 162,
+  "relative_refs": 108,
+  "adjusted_levels": 0,
+  "live_provisions": 1201
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3Sess1/47/21",
+ "title": "An Act to provide for regulating and securing the Collection of certain Rates and Taxes in Ireland, in respect of Dwelling Houses, Fire Hearths, Windows, Male Servants, Horses, Dogs, and Carriages.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

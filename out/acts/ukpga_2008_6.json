@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/6",
+ "title": "Child Maintenance and Other Payments Act 2008",
+ "valid": "2023-09-20",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 844,
+  "refs": 69,
+  "skipped_provisions": 382,
+  "relative_refs": 29,
+  "adjusted_levels": 0,
+  "live_provisions": 654
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

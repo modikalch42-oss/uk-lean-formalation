@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/49-50/22",
+ "title": "Metropolitan Police Act 1886",
+ "valid": "2000-07-03",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

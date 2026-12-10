@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/6-7/9",
+ "title": "Public Accounts Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/WillandMar/6-7/9/section/II/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Two of the said Commissioners, before they execute the Office, to take the following Oath; and the other Commissioners to take the same Oath before the said Two Commissioners."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

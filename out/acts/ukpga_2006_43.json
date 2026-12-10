@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/43",
+ "title": "National Health Service (Consequential Provisions) Act 2006",
+ "valid": "2025-09-10",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1016,
+  "refs": 1,
+  "skipped_provisions": 673,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 953
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

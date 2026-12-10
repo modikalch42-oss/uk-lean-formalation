@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/106",
+ "title": "An Act for amending and rendering more effectual an Act passed in the twenty eighth Year of the Reign of His present Majesty, intituled, An Act to explain, amend and enlarge, the Powers of so much of two Acts, passed in the eleventh and fifteenth Years of the Reign of His present Majesty, for improving and completing the Navigation of the Rivers Thames and Isis, from the City of London, to the Town of Cricklade, in the County of Wilts, as relates to the Navigation of the said Rivers, from the Boundary of the Jurisdiction of the City of London, near Staines in the County of Middlesex, to the said Town of Cricklade; and for extending and enlarging the Powers of the said several Acts passed in the eleventh and fifteenth Years of the Reign of His said present Majesty, so far as the same relate to the improving and completing of the Navigation of the said Rivers, from the Jurisdiction of the City of London, near Staines in the County of Middlesex, to the Town of Cricklade in the County of Wilts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

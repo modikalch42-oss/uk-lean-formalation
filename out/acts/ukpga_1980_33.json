@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/33",
+ "title": "Industry Act 1980",
+ "valid": "2025-09-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 77,
+  "refs": 10,
+  "skipped_provisions": 11,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 48
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

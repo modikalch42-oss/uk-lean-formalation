@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1985/17",
+ "title": "Reserve Forces (Safeguard of Employment) Act 1985",
+ "valid": "2022-03-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 234,
+  "refs": 53,
+  "skipped_provisions": 22,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 226
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(2)(a)",
+   "from_uri": "ukpga/1985/17/crossheading/applications-to-reinstatement-committees-and-appeals/section/8/2/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_17.s8.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

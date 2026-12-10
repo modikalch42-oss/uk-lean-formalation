@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/56",
+ "title": "Married Women’s Policies of Assurance (Scotland) (Amendment) Act 1980",
+ "valid": "1991-02-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 31,
+  "refs": 1,
+  "skipped_provisions": 7,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

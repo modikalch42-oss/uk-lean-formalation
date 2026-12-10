@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/1",
+ "title": "European Union (Withdrawal Agreement) Act 2020",
+ "valid": "2024-02-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1336,
+  "refs": 276,
+  "skipped_provisions": 507,
+  "relative_refs": 126,
+  "adjusted_levels": 0,
+  "live_provisions": 1316
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

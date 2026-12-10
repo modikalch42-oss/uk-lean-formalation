@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/48",
+ "title": "Housing (Homeless Persons) Act 1977",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 271,
+  "refs": 97,
+  "skipped_provisions": 6,
+  "relative_refs": 65,
+  "adjusted_levels": 0,
+  "live_provisions": 271
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

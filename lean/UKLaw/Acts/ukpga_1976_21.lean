@@ -1,0 +1,134 @@
+import UKLaw.Core
+/-!
+# Crofting Reform (Scotland) Act 1976
+Generated from https://www.legislation.gov.uk/ukpga/1976/21/data.xml (revised text as at 1994-01-05; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_1976_21
+
+@[deprecated "s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/1)" (since := "revised text 1994-01-05")]
+def «s1» : Provision := repealed "ukpga/1976/21/section/1"
+@[deprecated "s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/2)" (since := "revised text 1994-01-05")]
+def «s2» : Provision := repealed "ukpga/1976/21/section/2"
+@[deprecated "s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/3)" (since := "revised text 1994-01-05")]
+def «s3» : Provision := repealed "ukpga/1976/21/section/3"
+@[deprecated "s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/4)" (since := "revised text 1994-01-05")]
+def «s4» : Provision := repealed "ukpga/1976/21/section/4"
+@[deprecated "s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/5)" (since := "revised text 1994-01-05")]
+def «s5» : Provision := repealed "ukpga/1976/21/section/5"
+@[deprecated "s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/6)" (since := "revised text 1994-01-05")]
+def «s6» : Provision := repealed "ukpga/1976/21/section/6"
+@[deprecated "s. 7 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/7)" (since := "revised text 1994-01-05")]
+def «s7» : Provision := repealed "ukpga/1976/21/section/7"
+@[deprecated "s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/8)" (since := "revised text 1994-01-05")]
+def «s8» : Provision := repealed "ukpga/1976/21/section/8"
+@[deprecated "s. 9 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/9)" (since := "revised text 1994-01-05")]
+def «s9» : Provision := repealed "ukpga/1976/21/section/9"
+@[deprecated "s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/10)" (since := "revised text 1994-01-05")]
+def «s10» : Provision := repealed "ukpga/1976/21/section/10"
+@[deprecated "s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/11)" (since := "revised text 1994-01-05")]
+def «s11» : Provision := repealed "ukpga/1976/21/section/11"
+@[deprecated "s. 12 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/12)" (since := "revised text 1994-01-05")]
+def «s12» : Provision := repealed "ukpga/1976/21/section/12"
+@[deprecated "s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/13)" (since := "revised text 1994-01-05")]
+def «s13» : Provision := repealed "ukpga/1976/21/section/13"
+@[deprecated "s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/14)" (since := "revised text 1994-01-05")]
+def «s14» : Provision := repealed "ukpga/1976/21/section/14"
+@[deprecated "s. 15 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/15)" (since := "revised text 1994-01-05")]
+def «s15» : Provision := repealed "ukpga/1976/21/section/15"
+@[deprecated "s. 16 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/16)" (since := "revised text 1994-01-05")]
+def «s16» : Provision := repealed "ukpga/1976/21/section/16"
+def «s17» : Provision := live "ukpga/1976/21/section/17"
+@[deprecated "s. 17(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/17/1)" (since := "revised text 1994-01-05")]
+def «s17».«ss(1)» : Provision := repealed "ukpga/1976/21/section/17/1"
+def «s17».«ss(2)» : Provision := live "ukpga/1976/21/section/17/2"
+@[deprecated "s. 18 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/18)" (since := "revised text 1994-01-05")]
+def «s18» : Provision := repealed "ukpga/1976/21/section/18"
+@[deprecated "s. 19 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/19)" (since := "revised text 1994-01-05")]
+def «s19» : Provision := repealed "ukpga/1976/21/section/19"
+@[deprecated "s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/20)" (since := "revised text 1994-01-05")]
+def «s20» : Provision := repealed "ukpga/1976/21/section/20"
+@[deprecated "s. 21 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/21)" (since := "revised text 1994-01-05")]
+def «s21» : Provision := repealed "ukpga/1976/21/section/21"
+@[deprecated "s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/22)" (since := "revised text 1994-01-05")]
+def «s22» : Provision := repealed "ukpga/1976/21/section/22"
+@[deprecated "s. 23 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/section/23)" (since := "revised text 1994-01-05")]
+def «s23» : Provision := repealed "ukpga/1976/21/section/23"
+@[deprecated "Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1)" (since := "revised text 1994-01-05")]
+def «sch1» : Provision := repealed "ukpga/1976/21/schedule/1"
+@[deprecated "Sch. 1 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/1)" (since := "revised text 1994-01-05")]
+def «sch1».«p1» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/1"
+@[deprecated "Sch. 1 para. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/2)" (since := "revised text 1994-01-05")]
+def «sch1».«p2» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/2"
+@[deprecated "Sch. 1 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/3)" (since := "revised text 1994-01-05")]
+def «sch1».«p3» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/3"
+@[deprecated "Sch. 1 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/4)" (since := "revised text 1994-01-05")]
+def «sch1».«p4» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/4"
+@[deprecated "Sch. 1 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/5)" (since := "revised text 1994-01-05")]
+def «sch1».«p5» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/5"
+@[deprecated "Sch. 1 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/6)" (since := "revised text 1994-01-05")]
+def «sch1».«p6» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/6"
+@[deprecated "Sch. 1 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/7)" (since := "revised text 1994-01-05")]
+def «sch1».«p7» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/7"
+@[deprecated "Sch. 1 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/8)" (since := "revised text 1994-01-05")]
+def «sch1».«p8» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/8"
+@[deprecated "Sch. 1 para. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/1/paragraph/9)" (since := "revised text 1994-01-05")]
+def «sch1».«p9» : Provision := repealed "ukpga/1976/21/schedule/1/paragraph/9"
+@[deprecated "Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2)" (since := "revised text 1994-01-05")]
+def «sch2» : Provision := repealed "ukpga/1976/21/schedule/2"
+@[deprecated "Sch. 2 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/1)" (since := "revised text 1994-01-05")]
+def «sch2».«p1» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/1"
+@[deprecated "Sch. 2 para. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/2)" (since := "revised text 1994-01-05")]
+def «sch2».«p2» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/2"
+@[deprecated "Sch. 2 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/3)" (since := "revised text 1994-01-05")]
+def «sch2».«p3» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/3"
+@[deprecated "Sch. 2 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/4)" (since := "revised text 1994-01-05")]
+def «sch2».«p4» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/4"
+@[deprecated "Sch. 2 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/5)" (since := "revised text 1994-01-05")]
+def «sch2».«p5» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/5"
+@[deprecated "Sch. 2 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/6)" (since := "revised text 1994-01-05")]
+def «sch2».«p6» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/6"
+@[deprecated "Sch. 2 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/7)" (since := "revised text 1994-01-05")]
+def «sch2».«p7» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/7"
+@[deprecated "Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/8)" (since := "revised text 1994-01-05")]
+def «sch2».«p8» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/8"
+@[deprecated "Sch. 2 para. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/9)" (since := "revised text 1994-01-05")]
+def «sch2».«p9» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/9"
+@[deprecated "Sch. 2 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/10)" (since := "revised text 1994-01-05")]
+def «sch2».«p10» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/10"
+@[deprecated "Sch. 2 para. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/11)" (since := "revised text 1994-01-05")]
+def «sch2».«p11» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/11"
+@[deprecated "Sch. 2 para. 12 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/12)" (since := "revised text 1994-01-05")]
+def «sch2».«p12» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/12"
+@[deprecated "Sch. 2 para. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/13)" (since := "revised text 1994-01-05")]
+def «sch2».«p13» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/13"
+@[deprecated "Sch. 2 para. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/14)" (since := "revised text 1994-01-05")]
+def «sch2».«p14» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/14"
+@[deprecated "Sch. 2 para. 15 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/15)" (since := "revised text 1994-01-05")]
+def «sch2».«p15» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/15"
+@[deprecated "Sch. 2 para. 16 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/16)" (since := "revised text 1994-01-05")]
+def «sch2».«p16» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/16"
+@[deprecated "Sch. 2 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/17)" (since := "revised text 1994-01-05")]
+def «sch2».«p17» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/17"
+@[deprecated "Sch. 2 para. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/18)" (since := "revised text 1994-01-05")]
+def «sch2».«p18» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/18"
+@[deprecated "Sch. 2 para. 19 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/19)" (since := "revised text 1994-01-05")]
+def «sch2».«p19» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/19"
+@[deprecated "Sch. 2 para. 20 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/20)" (since := "revised text 1994-01-05")]
+def «sch2».«p20» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/20"
+@[deprecated "Sch. 2 para. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/21)" (since := "revised text 1994-01-05")]
+def «sch2».«p21» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/21"
+@[deprecated "Sch. 2 para. 22 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/22)" (since := "revised text 1994-01-05")]
+def «sch2».«p22» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/22"
+@[deprecated "Sch. 2 para. 23 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/23)" (since := "revised text 1994-01-05")]
+def «sch2».«p23» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/23"
+@[deprecated "Sch. 2 para. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/24)" (since := "revised text 1994-01-05")]
+def «sch2».«p24» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/24"
+@[deprecated "Sch. 2 para. 25 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/2/paragraph/25)" (since := "revised text 1994-01-05")]
+def «sch2».«p25» : Provision := repealed "ukpga/1976/21/schedule/2/paragraph/25"
+@[deprecated "Sch. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/21/schedule/3)" (since := "revised text 1994-01-05")]
+def «sch3» : Provision := repealed "ukpga/1976/21/schedule/3"
+end UKLaw.ukpga_1976_21
+

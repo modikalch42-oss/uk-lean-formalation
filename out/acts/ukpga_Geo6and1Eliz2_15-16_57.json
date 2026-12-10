@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6and1Eliz2/15-16/57",
+ "title": "Marine And Aviation Insurance (War Risks) Act 1952",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 74,
+  "refs": 6,
+  "skipped_provisions": 36,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 67
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/21",
+ "title": "Water Act 2014",
+ "valid": "2024-01-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 2557,
+  "refs": 308,
+  "skipped_provisions": 1423,
+  "relative_refs": 132,
+  "adjusted_levels": 0,
+  "live_provisions": 2548
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

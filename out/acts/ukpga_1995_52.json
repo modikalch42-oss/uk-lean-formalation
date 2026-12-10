@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/52",
+ "title": "Mental Health (Patients in the Community) Act 1995",
+ "valid": "2008-11-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 3,
+  "skipped_provisions": 34,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

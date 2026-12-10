@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1983/25",
+ "title": "Energy Act 1983",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 6,
+  "skipped_provisions": 21,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 49
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch2.p11`",
+   "confidence": "high",
+   "from": "s. 38(2)(a)",
+   "from_uri": "ukpga/1983/25/section/38/2/a",
+   "phrase": "paragraph 11 of Schedule 2",
+   "snippet": "Part I (except paragraph 11 of Schedule 2), and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

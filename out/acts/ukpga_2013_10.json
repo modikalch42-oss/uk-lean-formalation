@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/10",
+ "title": "Scrap Metal Dealers Act 2013",
+ "valid": "2021-06-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 475,
+  "refs": 139,
+  "skipped_provisions": 23,
+  "relative_refs": 70,
+  "adjusted_levels": 0,
+  "live_provisions": 475
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

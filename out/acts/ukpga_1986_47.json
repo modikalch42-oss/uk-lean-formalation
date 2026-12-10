@@ -1,0 +1,199 @@
+{
+ "act": "ukpga/1986/47",
+ "title": "Legal Aid (Scotland) Act 1986",
+ "valid": "2024-04-30",
+ "unapplied_effects": 36,
+ "stats": {
+  "provisions": 1375,
+  "refs": 581,
+  "skipped_provisions": 93,
+  "relative_refs": 292,
+  "adjusted_levels": 0,
+  "live_provisions": 1336
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC`",
+   "confidence": "high",
+   "from": "s. 4(3)(aa)",
+   "from_uri": "ukpga/1986/47/section/4/3/aa",
+   "phrase": "section 11, 11A, 25AA or 25AC",
+   "snippet": "any contribution payable to the Board by any person in pursuance of section 11, 11A, 25AA or 25AC of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 9A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s9A.«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 8A(1)(b)",
+   "from_uri": "ukpga/1986/47/section/8A/1/b",
+   "phrase": "section 9A(2)",
+   "snippet": "the criteria mentioned in section 9A(2).",
+   "title": "",
+   "from_status": "live",
+   "target": "s9A.ss(2)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 9A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s9A`",
+   "confidence": "high",
+   "from": "s. 9(2)(dda)",
+   "from_uri": "ukpga/1986/47/section/9/2/dda",
+   "phrase": "sections 9A and 11A",
+   "snippet": "tion which relates to such criminal proceedings as may be prescribed, sections 9A and 11A are to apply instead of sections 8 and 11;",
+   "title": "",
+   "from_status": "live",
+   "target": "s9A"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 9A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s9A`",
+   "confidence": "high",
+   "from": "s. 11(2A)",
+   "from_uri": "ukpga/1986/47/section/11/2A",
+   "phrase": "section 9A",
+   "snippet": "d assistance (other than assistance by way of representation to which section 9A applies) has been provided by a solicitor employed by the Board under",
+   "title": "",
+   "from_status": "live",
+   "target": "s9A"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 9A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s9A.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 11A(1)(a)",
+   "from_uri": "ukpga/1986/47/section/11A/1/a",
+   "phrase": "section 9A(1)",
+   "snippet": "ce by way of representation has been made available to a client under section 9A(1) (“the assistance”), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s9A.ss(1)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 6 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  s6.«ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 12B(3)(a)",
+   "from_uri": "ukpga/1986/47/section/12B/3/a",
+   "phrase": "section 6(1)(c)",
+   "snippet": "“advice and assistance” as defined in section 6(1)(c) is limited to the extent to which it is competent for the adviser to ",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(1).p(c)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC`",
+   "confidence": "high",
+   "from": "s. 33ZA(1)",
+   "from_uri": "ukpga/1986/47/section/33ZA/1",
+   "phrase": "section 11A, 25AA or 25AC",
+   "snippet": "yable under section 11 (in so far as relating to criminal matters) or section 11A, 25AA or 25AC.",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC.«ss(3)»`",
+   "confidence": "high",
+   "from": "s. 33A(5)(a)",
+   "from_uri": "ukpga/1986/47/section/33A/5/a",
+   "phrase": "section 11(2), 11A(2) or 25AC(3)",
+   "snippet": "firstly, out of any amount payable by the client in accordance with section 11(2), 11A(2) or 25AC(3) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC.ss(3)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC.«ss(4)».«p(a)»`",
+   "confidence": "high",
+   "from": "s. 33A(5A)",
+   "from_uri": "ukpga/1986/47/section/33A/5A",
+   "phrase": "section 25AC(4)(a)",
+   "snippet": "t which it is for the Board to collect (whether under section 11A(3), section 25AC(4)(a), or any regulations made under section 33ZA(1)).",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC.ss(4).p(a)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC.«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 36(2)(b)",
+   "from_uri": "ukpga/1986/47/section/36/2/b",
+   "phrase": "section 8, 10(2), 11(2), 11A(1), 15, 17(2) and 25AC(2)",
+   "snippet": "substitute different amounts for any of the amounts specified in section 8, 10(2), 11(2), 11A(1), 15, 17(2) and 25AC(2) of this Act and the power to substitute different amounts for the amo",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC.ss(2)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 25AC is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s25AC.«ss(2)»`",
+   "confidence": "high",
+   "from": "s. 36(2)(b)",
+   "from_uri": "ukpga/1986/47/section/36/2/b",
+   "phrase": "sections 10(2), 11A(1) and 25AC(2)",
+   "snippet": "he power to substitute different amounts for the amounts specified in sections 10(2), 11A(1) and 25AC(2) and, in so far as relating to criminal matters, sections 8 and 11(2) ",
+   "title": "",
+   "from_status": "live",
+   "target": "s25AC.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_47.sch1.p2.«sp(4)»` has been deprecated: Sch. 1 para. 2(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/47/schedule/1/paragraph/2/4)",
+   "hint": "Sch. 1 para. 2(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/47/schedule/1/paragraph/2/4",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(3)",
+   "from_uri": "ukpga/1986/47/schedule/1/paragraph/2/3",
+   "phrase": "sub-paragraph (4)",
+   "snippet": "Subject to sub-paragraph (4) below, the Board shall not be exempt from any tax, duty, rate, levy o",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(4)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 31",
+   "uri": "ukpga/1986/47/section/31",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Solicitors and counsel."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 Pt. 2 para. 4",
+   "uri": "ukpga/1986/47/schedule/2/paragraph/4",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Excepted Proceedings"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 Pt. 2 para. 5",
+   "uri": "ukpga/1986/47/schedule/2/paragraph/5",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Excepted Proceedings"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

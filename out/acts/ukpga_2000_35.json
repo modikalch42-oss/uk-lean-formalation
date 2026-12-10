@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/35",
+ "title": "Children (Leaving Care) Act 2000",
+ "valid": "2016-04-06",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 54,
+  "refs": 14,
+  "skipped_provisions": 22,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 54
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

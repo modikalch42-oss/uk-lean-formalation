@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/2006/3",
+ "title": "Equality Act 2006",
+ "valid": "2024-10-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1121,
+  "refs": 225,
+  "skipped_provisions": 154,
+  "relative_refs": 74,
+  "adjusted_levels": 0,
+  "live_provisions": 994
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_3.s25` has been deprecated: s. 25 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/3/section/25)",
+   "hint": "s. 25: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/3/section/25",
+   "context": "stale",
+   "from": "s. 6(3)(a)",
+   "from_uri": "ukpga/2006/3/section/6/3/a",
+   "phrase": "sections 16, 20, 21, 24, 25, 31 and 32",
+   "snippet": " purpose of the exercise of a function of the Commission under any of sections 16, 20, 21, 24, 25, 31 and 32,",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_3.sch1.pt5` has been deprecated: Sch. 1 Pt. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/2006/3/schedule/1/part/5)",
+   "hint": "Sch. 1 Pt. 5: marked as repealed",
+   "target_uri": "ukpga/2006/3/schedule/1/part/5",
+   "context": "stale",
+   "from": "s. 39(3)(e)",
+   "from_uri": "ukpga/2006/3/section/39/3/e",
+   "phrase": "Part 5 of Schedule 1",
+   "snippet": "Part 5 of Schedule 1.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.pt5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_3.s86` has been deprecated: s. 86 — marked as repealed (https://www.legislation.gov.uk/ukpga/2006/3/section/86)",
+   "hint": "s. 86: marked as repealed",
+   "target_uri": "ukpga/2006/3/section/86",
+   "context": "commencement",
+   "from": "s. 93(1)",
+   "from_uri": "ukpga/2006/3/section/93/1",
+   "phrase": "sections 41, 42 and 86",
+   "snippet": "The preceding provisions of this Act, except for sections 41, 42 and 86, shall come into force in accordance with provision made by the Secre",
+   "title": "",
+   "from_status": "live",
+   "target": "s86"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_3.sch1.p52` has been deprecated: Sch. 1 para. 52 — marked as repealed (https://www.legislation.gov.uk/ukpga/2006/3/schedule/1/paragraph/52)",
+   "hint": "Sch. 1 para. 52: marked as repealed",
+   "target_uri": "ukpga/2006/3/schedule/1/paragraph/52",
+   "context": "stale",
+   "from": "Sch. 1 para. 10(2)",
+   "from_uri": "ukpga/2006/3/schedule/1/paragraph/10/2",
+   "phrase": "Paragraphs 15, 21, 22, 29, 30 and 52",
+   "snippet": "Paragraphs 15, 21, 22, 29, 30 and 52 make provision about delegation to committees.",
+   "title": "",
+   "from_status": "live",
+   "target": "p52"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_3.sch1.p52` has been deprecated: Sch. 1 para. 52 — marked as repealed (https://www.legislation.gov.uk/ukpga/2006/3/schedule/1/paragraph/52)",
+   "hint": "Sch. 1 para. 52: marked as repealed",
+   "target_uri": "ukpga/2006/3/schedule/1/paragraph/52",
+   "context": "stale",
+   "from": "Sch. 1 para. 15(2)",
+   "from_uri": "ukpga/2006/3/schedule/1/paragraph/15/2",
+   "phrase": "paragraphs 21, 22, 29, 30 and 52",
+   "snippet": "This paragraph is subject to paragraphs 21, 22, 29, 30 and 52.",
+   "title": "",
+   "from_status": "live",
+   "target": "p52"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

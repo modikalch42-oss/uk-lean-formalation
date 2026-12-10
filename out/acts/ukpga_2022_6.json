@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/6",
+ "title": "Charities Act 2022",
+ "valid": "2025-11-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 397,
+  "refs": 7,
+  "skipped_provisions": 323,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 397
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

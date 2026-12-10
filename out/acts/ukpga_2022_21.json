@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/21",
+ "title": "Skills and Post-16 Education Act 2022",
+ "valid": "2026-09-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 475,
+  "refs": 84,
+  "skipped_provisions": 115,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 470
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

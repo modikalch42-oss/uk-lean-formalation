@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1997/20",
+ "title": "British Nationality (Hong Kong) Act 1997",
+ "valid": "2010-01-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 66,
+  "refs": 11,
+  "skipped_provisions": 12,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (b)”, but the provision with that number is (1) para. 1(1)(b)",
+   "lean": "Unknown identifier `«sp(b)»`",
+   "confidence": "high",
+   "from": "(1) para. 1(1)(c)(iv)",
+   "from_uri": "ukpga/1997/20/schedule/n1/paragraph/1/1/c/iv",
+   "phrase": "sub-paragraph (b)",
+   "snippet": "opted (whether or not in Hong Kong) in the circumstances specified in sub-paragraph (b) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

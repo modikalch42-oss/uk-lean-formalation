@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/19",
+ "title": "Emergency Laws (Repeal) Act 1959",
+ "valid": "2009-03-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/77",
+ "title": "An Act for repairing and widening the Road from the Swan Inn at Leatherhead, to the Maypole at the upper End of Spital or Somerset Street, in the Parish of Stoake, near the Town of Guldeford [Guildford] in the County of Surrey.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

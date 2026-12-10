@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1985/43",
+ "title": "Local Government (Access to Information) Act 1985",
+ "valid": "1998-09-11",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 40,
+  "refs": 2,
+  "skipped_provisions": 23,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 2 exists but has no para. 3",
+   "lean": "Invalid field `p3`: The environment does not contain `UKLaw.Provision.p3`, so it is not possible to project the field `p3` from an expression\n  sch2\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 4",
+   "from_uri": "ukpga/1985/43/section/4",
+   "phrase": "paragraph 3 of Schedule 2",
+   "snippet": "Except for this section and section 3 in so far as it relates to paragraph 3 of Schedule 2, this Act shall not extend to Northern Ireland.",
+   "title": "Extent.",
+   "from_status": "live",
+   "target": "sch2.p3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

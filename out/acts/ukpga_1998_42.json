@@ -1,0 +1,56 @@
+{
+ "act": "ukpga/1998/42",
+ "title": "Human Rights Act 1998",
+ "valid": "2026-11-17",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 494,
+  "refs": 92,
+  "skipped_provisions": 24,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 487
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_42.s21.«ss(5)»` has been deprecated: s. 21(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/42/section/21/5)",
+   "hint": "s. 21(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/42/section/21/5",
+   "context": "commencement",
+   "from": "s. 22(2)",
+   "from_uri": "ukpga/1998/42/section/22/2",
+   "phrase": "Sections 18, 20 and 21(5)",
+   "snippet": "Sections 18, 20 and 21(5) and this section come into force on the passing of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s21.ss(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 18",
+   "uri": "ukpga/1998/42/section/18",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Appointment to European Court of Human Rights."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 20",
+   "uri": "ukpga/1998/42/section/20",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Orders etc. under this Act."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 4 para. 4",
+   "uri": "ukpga/1998/42/schedule/4/paragraph/4",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Judicial Pensions"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

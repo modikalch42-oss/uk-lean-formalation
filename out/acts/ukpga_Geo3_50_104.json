@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/104",
+ "title": "An Act for altering the Amount of certain Duties of Assessed Taxes granted by an Act passed in the Forty eighth Year of His present Majesty's Reign, and for granting to His Majesty certain other Duties of Assessed Taxes on the Articles therein mentioned.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

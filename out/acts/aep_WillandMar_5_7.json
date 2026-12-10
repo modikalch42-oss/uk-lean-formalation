@@ -1,0 +1,34 @@
+{
+ "act": "aep/WillandMar/5/7",
+ "title": "House of Commons (Disqualification) Act 1693",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 58,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 58
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XXXVI",
+   "uri": "aep/WillandMar/5/7/section/XXXVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Their Majesties may appoint Managers."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. LIX",
+   "uri": "aep/WillandMar/5/7/section/LIX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "No Members of the Commons, except Commissioners of Treasury, Customs, Excise, and Land Tax, to be Farmers."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

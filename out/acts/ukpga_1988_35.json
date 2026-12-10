@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1988/35",
+ "title": "British Steel Act 1988",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 215,
+  "refs": 43,
+  "skipped_provisions": 77,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 204
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_35.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/35/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/35/section/2",
+   "context": "commencement",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/1988/35/section/1/1",
+   "phrase": "section 2(3)",
+   "snippet": "was entitled or subject immediately before that day shall (subject to section 2(3)) become by virtue of this section property, rights and liabilities of",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_35.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/35/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/35/section/2",
+   "context": "stale",
+   "from": "s. 7(1)",
+   "from_uri": "ukpga/1988/35/section/7/1",
+   "phrase": "section 2(3)",
+   "snippet": "f the Corporation’s public dividend capital extinguished by virtue of section 2(3), a sum equal to the amount of the difference shall be carried by the ",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_35.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/35/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/35/section/2",
+   "context": "stale",
+   "from": "s. 15(1) [list item 7]",
+   "from_uri": "",
+   "phrase": "section 2(2)",
+   "snippet": "in relation to the Corporation, shall be construed in accordance with section 2(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_35.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/35/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/35/section/2",
+   "context": "commencement",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1988/35/section/17/2",
+   "phrase": "Sections 2 and 15(1)",
+   "snippet": "Sections 2 and 15(1) and this section shall come into force on the day on which this Act i",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

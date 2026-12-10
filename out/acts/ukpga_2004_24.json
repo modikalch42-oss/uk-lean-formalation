@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2004/24",
+ "title": "Employment Relations Act 2004",
+ "valid": "2026-10-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 469,
+  "refs": 26,
+  "skipped_provisions": 321,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 437
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2004_24.s46` has been deprecated: s. 46 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2004/24/section/46)",
+   "hint": "s. 46: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2004/24/section/46",
+   "context": "stale",
+   "from": "s. 58",
+   "from_uri": "ukpga/2004/24/section/58",
+   "phrase": "sections 43 to 46",
+   "snippet": "made only for purposes corresponding to those of this Act (other than sections 43 to 46)—",
+   "title": "Corresponding provision for Northern Ireland",
+   "from_status": "live",
+   "target": "s46"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

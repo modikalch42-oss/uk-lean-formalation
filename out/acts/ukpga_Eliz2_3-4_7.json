@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/3-4/7",
+ "title": "Fisheries Act 1955",
+ "valid": "2014-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 1,
+  "skipped_provisions": 7,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

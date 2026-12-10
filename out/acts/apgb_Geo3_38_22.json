@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/22",
+ "title": "An Act for settling and securing a certain Annuity on Adam Lord Viscount Duncan, and the two next Persons to whom the Title of Viscount Duncan shall descend, in consideration of the eminent Service performed by the said Adam Lord Viscount Duncan to His Majesty and the Public.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1996/10",
+ "title": "Audit (Miscellaneous Provisions) Act 1996",
+ "valid": "1998-09-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 2,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_10.s5` has been deprecated: s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/10/section/5/england+wales)",
+   "hint": "s. 5: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/10/section/5/england+wales",
+   "context": "stale",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/1996/10/section/7/2",
+   "phrase": "sections 4 and 5",
+   "snippet": "This Act, apart from this section and sections 4 and 5, does not extend to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

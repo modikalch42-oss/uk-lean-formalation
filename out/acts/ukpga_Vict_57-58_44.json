@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/57-58/44",
+ "title": "Heritable Securities (Scotland) Act 1894",
+ "valid": "2011-03-01",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 121,
+  "refs": 42,
+  "skipped_provisions": 1,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 113
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

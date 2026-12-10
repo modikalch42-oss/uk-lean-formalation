@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/33",
+ "title": "Prisoners’ Earnings Act 1996",
+ "valid": "2024-08-28",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 47,
+  "refs": 9,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

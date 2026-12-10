@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/62-63/30",
+ "title": "Commons Act 1899",
+ "valid": "2015-03-31",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 56,
+  "refs": 1,
+  "skipped_provisions": 16,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 54
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

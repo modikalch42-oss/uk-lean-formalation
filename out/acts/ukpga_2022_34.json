@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/34",
+ "title": "British Sign Language Act 2022",
+ "valid": "2024-10-30",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 66,
+  "refs": 10,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

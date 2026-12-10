@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/Geo6/12-13-14/67",
+ "title": "Civil Aviation Act 1949",
+ "valid": "",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 778,
+  "refs": 50,
+  "skipped_provisions": 139,
+  "relative_refs": 18,
+  "adjusted_levels": 0,
+  "live_provisions": 778
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 63(1) [list item 4]",
+   "from_uri": "",
+   "phrase": "paragraph (b)",
+   "snippet": "s below, the Minister of Transport, in relation to those indicated in paragraph (b) thereof, the Minister of Fuel and Power (but in relation to the under",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 63(1) [list item 4]",
+   "from_uri": "",
+   "phrase": "paragraph (c)",
+   "snippet": " Board, the Secretary of State) and in relation to those indicated in paragraph (c) thereof the Minister of Health except in Scotland and in Scotland the",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

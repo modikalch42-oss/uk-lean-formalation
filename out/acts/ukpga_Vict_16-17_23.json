@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/16-17/23",
+ "title": "An Act for redeeming or commuting the Annuity payable to the South Sea Company, and certain Annuities of Three Pounds per Centum per Annum, and for creating new Annuities of Three Pounds Ten Shillings per Centum per Annum, and Two Pounds Ten Shillings per Centum per Annum, and issuing Exchequer Bonds.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

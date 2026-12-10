@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/54",
+ "title": "An Act for amending, widening and keeping in Repair, the Road from Castle Street, at the End of the Town of Hinckley, to Lutterworth Town's End, and from or near the Guide Post, at Walcot Town's End in the County of Leicester, to the Eighty Mile Stone in Welford Field in the County of Northampton.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

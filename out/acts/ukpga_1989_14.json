@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/14",
+ "title": "Control of Pollution (Amendment) Act 1989",
+ "valid": "2026-07-16",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 233,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "aep/WillandMarSess2/1/1",
+ "title": "Taxation (No. 3) Act 1688",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 53,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

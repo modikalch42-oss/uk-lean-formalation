@@ -1,0 +1,54 @@
+{
+ "act": "ukpga/1996/27",
+ "title": "Family Law Act 1996",
+ "valid": "2026-11-25",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 1138,
+  "refs": 249,
+  "skipped_provisions": 201,
+  "relative_refs": 112,
+  "adjusted_levels": 0,
+  "live_provisions": 1057
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 5 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(8)`: The environment does not contain `UKLaw.Provision.«ss(8)»`, so it is not possible to project the field `ss(8)` from an expression\n  s5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 65(3)",
+   "from_uri": "ukpga/1996/27/section/65/3",
+   "phrase": "section 5(8) or 67(3)",
+   "snippet": "es or regulations made under this Act, other than an order made under section 5(8) or 67(3), shall be subject to annulment by a resolution of either House of Par",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(8)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 5 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(8)`: The environment does not contain `UKLaw.Provision.«ss(8)»`, so it is not possible to project the field `ss(8)` from an expression\n  s5\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 65(4)",
+   "from_uri": "ukpga/1996/27/section/65/4",
+   "phrase": "section 5(8)",
+   "snippet": "No order shall be made under section 5(8) unless a draft of the order has been laid before, and approved by a r",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(8)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 30",
+   "uri": "ukpga/1996/27/section/30",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Rights concerning home where one spouse or civil partner has no estate, etc."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

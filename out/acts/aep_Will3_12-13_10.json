@@ -1,0 +1,34 @@
+{
+ "act": "aep/Will3/12-13/10",
+ "title": "Taxation: Members of Parliament Act 1700",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 97,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 97
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XC",
+   "uri": "aep/Will3/12-13/10/section/XC/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "XC. Proviso for Persons who by Misfortune have burnt, lost, or destroyed Million Lottery Tickets, Malt Tickets, or Exchequer Bills."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XCIII",
+   "uri": "aep/Will3/12-13/10/section/XCIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "XCIII. Recital of Stat. 9 W. III. c. 10. § 6."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

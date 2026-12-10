@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/2-3/75",
+ "title": "Compensation (Defence) Act 1939",
+ "valid": "2022-05-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 148,
+  "refs": 20,
+  "skipped_provisions": 15,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 142
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

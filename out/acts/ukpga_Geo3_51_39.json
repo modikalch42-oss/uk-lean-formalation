@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/51/39",
+ "title": "An Act to repeal so much of an Act, passed in the Parliament of Ireland in the Third Year of the Reign of His present Majesty, intituled, An Act for the better Regulation of the Linen and Hemp Manufactures, as takes away the Benefit of Clergy from Felons convicted of stealing Cloth from Bleaching Grounds; and for more effectually preventing such Felonies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

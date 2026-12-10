@@ -1,0 +1,130 @@
+import UKLaw.Core
+/-!
+# Crofters Holdings (Scotland) Act 1886
+Generated from https://www.legislation.gov.uk/ukpga/Vict/49-50/29/data.xml (revised text as at 2009-04-01; 3 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_Vict_49_50_29
+
+def «pt1» : Provision := live "ukpga/Vict/49-50/29/part/I"
+def «s1» : Provision := live "ukpga/Vict/49-50/29/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/Vict/49-50/29/section/1/1"
+def «s1».«ss(2)» : Provision := live "ukpga/Vict/49-50/29/section/1/2"
+def «s1».«ss(3)» : Provision := live "ukpga/Vict/49-50/29/section/1/3"
+def «s1».«ss(4)» : Provision := live "ukpga/Vict/49-50/29/section/1/4"
+def «s1».«ss(5)» : Provision := live "ukpga/Vict/49-50/29/section/1/5"
+def «s1».«ss(6)» : Provision := live "ukpga/Vict/49-50/29/section/1/6"
+def «s1».«ss(7)» : Provision := live "ukpga/Vict/49-50/29/section/1/7"
+def «s1».«ss(7)».«li1» : Provision := live ""
+def «s1».«ss(7)».«li2» : Provision := live ""
+def «s1».«ss(7)».«li3» : Provision := live ""
+def «s1».«ss(7)».«li4» : Provision := live ""
+def «s1».«ss(7)».«li5» : Provision := live ""
+def «s1».«ss(7)».«li6» : Provision := live ""
+def «s1».«ss(7)».«li7» : Provision := live ""
+def «s1».«ss(8)» : Provision := live "ukpga/Vict/49-50/29/section/1/8"
+def «s2» : Provision := live "ukpga/Vict/49-50/29/section/2"
+@[deprecated "s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/3)" (since := "revised text 2009-04-01")]
+def «s3» : Provision := repealed "ukpga/Vict/49-50/29/section/3"
+@[deprecated "s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/4)" (since := "revised text 2009-04-01")]
+def «s4» : Provision := repealed "ukpga/Vict/49-50/29/section/4"
+def «pt2» : Provision := live "ukpga/Vict/49-50/29/part/II"
+def «s5» : Provision := live "ukpga/Vict/49-50/29/section/5"
+def «s6» : Provision := live "ukpga/Vict/49-50/29/section/6"
+def «s6».«ss(1)» : Provision := live "ukpga/Vict/49-50/29/section/6/1"
+def «s6».«ss(2)» : Provision := live "ukpga/Vict/49-50/29/section/6/2"
+def «s6».«ss(3)» : Provision := live "ukpga/Vict/49-50/29/section/6/3"
+def «s6».«ss(4)» : Provision := live "ukpga/Vict/49-50/29/section/6/4"
+def «s6».«ss(5)» : Provision := live "ukpga/Vict/49-50/29/section/6/5"
+def «pt3» : Provision := live "ukpga/Vict/49-50/29/part/III"
+def «s7» : Provision := live "ukpga/Vict/49-50/29/section/7"
+def «pt4» : Provision := live "ukpga/Vict/49-50/29/part/IV"
+def «s8» : Provision := live "ukpga/Vict/49-50/29/section/8"
+def «s8».«p(a)» : Provision := live "ukpga/Vict/49-50/29/section/8/a"
+def «s8».«p(b)» : Provision := live "ukpga/Vict/49-50/29/section/8/b"
+def «s8».«p(c)» : Provision := live "ukpga/Vict/49-50/29/section/8/c"
+def «s9» : Provision := live "ukpga/Vict/49-50/29/section/9"
+def «s9».«p(a)» : Provision := live "ukpga/Vict/49-50/29/section/9/a"
+def «s9».«p(b)» : Provision := live "ukpga/Vict/49-50/29/section/9/b"
+def «s9».«p(c)» : Provision := live "ukpga/Vict/49-50/29/section/9/c"
+def «s10» : Provision := live "ukpga/Vict/49-50/29/section/10"
+def «pt5» : Provision := live "ukpga/Vict/49-50/29/part/V"
+def «s11» : Provision := live "ukpga/Vict/49-50/29/section/11"
+def «s12» : Provision := live "ukpga/Vict/49-50/29/section/12"
+def «s12».«ss(1)» : Provision := live "ukpga/Vict/49-50/29/section/12/1"
+def «s12».«ss(2)» : Provision := live "ukpga/Vict/49-50/29/section/12/2"
+def «s13» : Provision := live "ukpga/Vict/49-50/29/section/13"
+@[deprecated "s. 13(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/13/1)" (since := "revised text 2009-04-01")]
+def «s13».«ss(1)» : Provision := repealed "ukpga/Vict/49-50/29/section/13/1"
+@[deprecated "s. 13(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/13/2)" (since := "revised text 2009-04-01")]
+def «s13».«ss(2)» : Provision := repealed "ukpga/Vict/49-50/29/section/13/2"
+def «s13».«ss(3)» : Provision := live "ukpga/Vict/49-50/29/section/13/3"
+@[deprecated "s. 13(3)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/13/3/ad)" (since := "revised text 2009-04-01")]
+def «s13».«ss(3)».«p(a)» : Provision := repealed "ukpga/Vict/49-50/29/section/13/3/ad"
+def «s13».«ss(3)».«p(e)» : Provision := live "ukpga/Vict/49-50/29/section/13/3/e"
+@[deprecated "s. 13(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/13/4)" (since := "revised text 2009-04-01")]
+def «s13».«ss(4)» : Provision := repealed "ukpga/Vict/49-50/29/section/13/4"
+@[deprecated "s. 13(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/13/5)" (since := "revised text 2009-04-01")]
+def «s13».«ss(5)» : Provision := repealed "ukpga/Vict/49-50/29/section/13/5"
+@[deprecated "s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/14)" (since := "revised text 2009-04-01")]
+def «s14» : Provision := repealed "ukpga/Vict/49-50/29/section/14"
+def «s15» : Provision := live "ukpga/Vict/49-50/29/section/15"
+def «s16» : Provision := live "ukpga/Vict/49-50/29/section/16"
+def «s16».«p(a)» : Provision := live "ukpga/Vict/49-50/29/section/16/a"
+def «s16».«p(b)» : Provision := live "ukpga/Vict/49-50/29/section/16/b"
+def «s16».«p(c)» : Provision := live "ukpga/Vict/49-50/29/section/16/c"
+def «s16».«p(d)» : Provision := live "ukpga/Vict/49-50/29/section/16/d"
+def «s16».«p(e)» : Provision := live "ukpga/Vict/49-50/29/section/16/e"
+def «s16».«p(f)» : Provision := live "ukpga/Vict/49-50/29/section/16/f"
+def «s16».«p(g)» : Provision := live "ukpga/Vict/49-50/29/section/16/g"
+def «s16».«p(h)» : Provision := live "ukpga/Vict/49-50/29/section/16/h"
+def «pt6» : Provision := live "ukpga/Vict/49-50/29/part/VI"
+@[deprecated "s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/17)" (since := "revised text 2009-04-01")]
+def «s17» : Provision := repealed "ukpga/Vict/49-50/29/section/17"
+def «s18» : Provision := live "ukpga/Vict/49-50/29/section/18"
+def «s19» : Provision := live "ukpga/Vict/49-50/29/section/19"
+def «s20» : Provision := live "ukpga/Vict/49-50/29/section/20"
+def «s21» : Provision := live "ukpga/Vict/49-50/29/section/21"
+@[deprecated "s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/22)" (since := "revised text 2009-04-01")]
+def «s22» : Provision := repealed "ukpga/Vict/49-50/29/section/22"
+@[deprecated "s. 23 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/23)" (since := "revised text 2009-04-01")]
+def «s23» : Provision := repealed "ukpga/Vict/49-50/29/section/23"
+@[deprecated "s. 24 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/24)" (since := "revised text 2009-04-01")]
+def «s24» : Provision := repealed "ukpga/Vict/49-50/29/section/24"
+@[deprecated "s. 25 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/25)" (since := "revised text 2009-04-01")]
+def «s25» : Provision := repealed "ukpga/Vict/49-50/29/section/25"
+@[deprecated "s. 26 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/26)" (since := "revised text 2009-04-01")]
+def «s26» : Provision := repealed "ukpga/Vict/49-50/29/section/26"
+@[deprecated "s. 27 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/27)" (since := "revised text 2009-04-01")]
+def «s27» : Provision := repealed "ukpga/Vict/49-50/29/section/27"
+@[deprecated "s. 28 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/28)" (since := "revised text 2009-04-01")]
+def «s28» : Provision := repealed "ukpga/Vict/49-50/29/section/28"
+@[deprecated "s. 29 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/49-50/29/section/29)" (since := "revised text 2009-04-01")]
+def «s29» : Provision := repealed "ukpga/Vict/49-50/29/section/29"
+def «s30» : Provision := live "ukpga/Vict/49-50/29/section/30"
+def «s31» : Provision := live "ukpga/Vict/49-50/29/section/31"
+def «s32» : Provision := live "ukpga/Vict/49-50/29/section/32"
+def «s33» : Provision := live "ukpga/Vict/49-50/29/section/33"
+def «s34» : Provision := live "ukpga/Vict/49-50/29/section/34"
+def «s34».«li1» : Provision := live ""
+def «s34».«li2» : Provision := live ""
+@[deprecated "s. 34 [list item 3] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2009-04-01")]
+def «s34».«li3» : Provision := repealed ""
+def «s34».«li4» : Provision := live ""
+def «s35» : Provision := live "ukpga/Vict/49-50/29/section/35"
+def «sch» : Provision := live "ukpga/Vict/49-50/29/schedule"
+def «sch».«p1» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/1"
+def «sch».«p1A» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/1A"
+def «sch».«p2» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/2"
+def «sch».«p3» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/3"
+def «sch».«p4» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/4"
+def «sch».«p5» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/5"
+def «sch».«p6» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/6"
+def «sch».«p7» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/7"
+def «sch».«p8» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/8"
+def «sch».«p9» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/9"
+def «sch».«p10» : Provision := live "ukpga/Vict/49-50/29/schedule/paragraph/10"
+end UKLaw.ukpga_Vict_49_50_29
+

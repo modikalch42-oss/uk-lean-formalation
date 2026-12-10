@@ -1,0 +1,117 @@
+{
+ "act": "ukpga/1982/39",
+ "title": "Finance Act 1982",
+ "valid": "2026-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 770,
+  "refs": 102,
+  "skipped_provisions": 193,
+  "relative_refs": 48,
+  "adjusted_levels": 0,
+  "live_provisions": 535
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 134(2)(a)",
+   "from_uri": "ukpga/1982/39/part/VI/chapter/I/section/134/2/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_39.s134.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 134(2)(b)",
+   "from_uri": "ukpga/1982/39/part/VI/chapter/I/section/134/2/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_39.s134.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_39.sch6.pt2` has been deprecated: Sch. 6 Pt. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/39/schedule/6/part/II)",
+   "hint": "Sch. 6 Pt. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/39/schedule/6/part/II",
+   "context": "stale",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/1982/39/section/8/2",
+   "phrase": "Part II of Schedule 6",
+   "snippet": "Part II of Schedule 6 shall have effect in relation to bets made at any time by reference t",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6.pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_39.s88` has been deprecated: s. 88 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/39/section/88)",
+   "hint": "s. 88: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/39/section/88",
+   "context": "stale",
+   "from": "s. 89(1)(b)",
+   "from_uri": "ukpga/1982/39/section/89/1/b",
+   "phrase": "section 88",
+   "snippet": "by the person making those disposals which, but for the provisions of section 88 above, could have been comprised in either of those disposals.",
+   "title": "",
+   "from_status": "live",
+   "target": "s88"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_39.s88` has been deprecated: s. 88 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/39/section/88)",
+   "hint": "s. 88: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/39/section/88",
+   "context": "stale",
+   "from": "s. 89(2)(b)",
+   "from_uri": "ukpga/1982/39/section/89/2/b",
+   "phrase": "section 88",
+   "snippet": "y the company making those disposals which, but for the provisions of section 88 above, could have been comprised in either of those disposals.",
+   "title": "",
+   "from_status": "live",
+   "target": "s88"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_39.s88` has been deprecated: s. 88 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/39/section/88)",
+   "hint": "s. 88: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/39/section/88",
+   "context": "stale",
+   "from": "s. 89(7)",
+   "from_uri": "ukpga/1982/39/section/89/7",
+   "phrase": "Subsection (9) of section 88",
+   "snippet": "Subsection (9) of section 88 above applies for the purposes of this section as it applies for the ",
+   "title": "",
+   "from_status": "live",
+   "target": "s88.ss(9)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1A)”, but the provision with that number is Sch. 19 para. 3(1A)",
+   "lean": "Unknown identifier `«p(1A)»`",
+   "confidence": "low",
+   "from": "Sch. 19 para. 3(1)",
+   "from_uri": "ukpga/1982/39/schedule/19/paragraph/3/1",
+   "phrase": "paragraph (1A)",
+   "snippet": "Subject to paragraph (1A) below If in any month (the relevant month) a participator in an oil f",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1A)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3 Pt. 4 Ch. Table",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

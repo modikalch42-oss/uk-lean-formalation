@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2026/24",
+ "title": "National Security (State Threats) Act 2026",
+ "valid": "2026-07-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 193,
+  "refs": 1,
+  "skipped_provisions": 140,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 193
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2026/24/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2026_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2026/24/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2026_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

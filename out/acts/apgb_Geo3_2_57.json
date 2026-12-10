@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/57",
+ "title": "An Act to amend an Act made in the thirty second Year of the Reign of His late Majesty, for repairing and widening several Roads therein mentioned, in the Counties of Southampton and Dorset; and for amending and widening the Road between Ringwood Gate, in the County of Southampton to Woolsbridge; and from thence to the Great Western Road, between a Place called Thick Thorn and Cashmore Inn.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

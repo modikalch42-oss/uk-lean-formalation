@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1996/40",
+ "title": "Party Wall etc. Act 1996",
+ "valid": "2025-04-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 273,
+  "refs": 71,
+  "skipped_provisions": 0,
+  "relative_refs": 42,
+  "adjusted_levels": 0,
+  "live_provisions": 273
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

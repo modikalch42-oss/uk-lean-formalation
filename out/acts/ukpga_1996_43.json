@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1996/43",
+ "title": "Education (Scotland) Act 1996",
+ "valid": "2026-02-26",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 164,
+  "refs": 10,
+  "skipped_provisions": 29,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 78
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1996_43.s25` has been deprecated: s. 25 — version ended 2002-04-01 (https://www.legislation.gov.uk/ukpga/1996/43/section/25)",
+   "hint": "s. 25: version ended 2002-04-01",
+   "target_uri": "ukpga/1996/43/section/25",
+   "context": "stale",
+   "from": "s. 26(1)(b)",
+   "from_uri": "ukpga/1996/43/section/26/1/b",
+   "phrase": "section 25",
+   "snippet": "any person exercising any function by virtue of section 25 of this Act and any persons who are employed by (or are directors or ",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1996_43.s23` has been deprecated: s. 23 — version ended 2002-04-01 (https://www.legislation.gov.uk/ukpga/1996/43/section/23)",
+   "hint": "s. 23: version ended 2002-04-01",
+   "target_uri": "ukpga/1996/43/section/23",
+   "context": "stale",
+   "from": "s. 26(2)",
+   "from_uri": "ukpga/1996/43/section/26/2",
+   "phrase": "section 23",
+   "snippet": "or or in connection with the exercise of any function in pursuance of section 23 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s23"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

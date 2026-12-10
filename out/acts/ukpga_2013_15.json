@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/15",
+ "title": "Antarctic Act 2013",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 301,
+  "refs": 75,
+  "skipped_provisions": 56,
+  "relative_refs": 40,
+  "adjusted_levels": 0,
+  "live_provisions": 301
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

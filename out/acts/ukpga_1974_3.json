@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1974/3",
+ "title": "Slaughterhouses Act 1974",
+ "valid": "2017-03-31",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 204,
+  "refs": 14,
+  "skipped_provisions": 32,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 140
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

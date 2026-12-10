@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/3",
+ "title": "Terrorist Offenders (Restriction of Early Release) Act 2020",
+ "valid": "2026-05-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 101,
+  "refs": 11,
+  "skipped_provisions": 82,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 97
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,88 @@
+{
+ "act": "ukpga/1973/15",
+ "title": "Administration of Justice Act 1973",
+ "valid": "2022-05-10",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 136,
+  "refs": 19,
+  "skipped_provisions": 17,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_15.s9.«ss(1)».«p(a)»` has been deprecated: s. 9(1)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/15/section/9/1/a)",
+   "hint": "s. 9(1)(a): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/15/section/9/1/a",
+   "context": "stale",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/1973/15/section/9/2",
+   "phrase": "paragraphs (a) to (e) of subsection (1)",
+   "snippet": "n, there shall be paid to the holders of judicial office mentioned in paragraphs (a) to (e) of subsection (1) above the same salaries as at the coming into force of this section.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s22.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 14(1)",
+   "from_uri": "ukpga/1973/15/section/14/1",
+   "phrase": "section 22(1)",
+   "snippet": "ons Act (Norther Ireland) 1960 the definition of “retiring salary” in section 22(1) shall be amended by omitting the word “average” and by substituting f",
+   "title": "",
+   "from_status": "live",
+   "target": "s22.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_15.sch5` has been deprecated: Sch. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/15/schedule/5)",
+   "hint": "Sch. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/15/schedule/5",
+   "context": "stale",
+   "from": "s. 21(2)(a)",
+   "from_uri": "ukpga/1973/15/section/21/2/a",
+   "phrase": "Parts IV and V of Schedule 5",
+   "snippet": "sections 9 to 12 of this Act, and the repeals made by Parts IV and V of Schedule 5, shall extend to Scotland or to Northern Ireland in so far as they af",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.pt4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1973_15.sch5` has been deprecated: Sch. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1973/15/schedule/5)",
+   "hint": "Sch. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1973/15/schedule/5",
+   "context": "stale",
+   "from": "s. 21(2)(a)",
+   "from_uri": "ukpga/1973/15/section/21/2/a",
+   "phrase": "Parts IV and V of Schedule 5",
+   "snippet": "sections 9 to 12 of this Act, and the repeals made by Parts IV and V of Schedule 5, shall extend to Scotland or to Northern Ireland in so far as they af",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.pt5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s20.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 21(2)(b)",
+   "from_uri": "ukpga/1973/15/section/21/2/b",
+   "phrase": "section 20(1)",
+   "snippet": "sections 8, 14 and 18 of this Act (together with so much of section 20(1) as relates to those sections) shall extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s20.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

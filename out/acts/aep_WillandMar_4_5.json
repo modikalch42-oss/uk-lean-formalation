@@ -1,0 +1,34 @@
+{
+ "act": "aep/WillandMar/4/5",
+ "title": "Taxation Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 21,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VIII",
+   "uri": "aep/WillandMar/4/5/section/VIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Recital of 2 W. & M. Sess. 2. c. 4."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XI",
+   "uri": "aep/WillandMar/4/5/section/XI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "1 W. & M. Sess. 2. c. 6. recited."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

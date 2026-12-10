@@ -1,0 +1,96 @@
+{
+ "act": "ukpga/1982/51",
+ "title": "Mental Health (Amendment) Act 1982",
+ "valid": "2014-03-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 219,
+  "refs": 40,
+  "skipped_provisions": 56,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 182
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 3",
+   "from_uri": "ukpga/1982/51/part/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_51.pt3` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s43`",
+   "confidence": "high",
+   "from": "s. 53(2)",
+   "from_uri": "ukpga/1982/51/section/53/2",
+   "phrase": "section 43",
+   "snippet": " in addition to any specified by regulations made for the purposes of section 43 above, which in the opinion of the Secretary of State give rise to sp",
+   "title": "",
+   "from_status": "live",
+   "target": "s43"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "high",
+   "from": "s. 54(1)",
+   "from_uri": "ukpga/1982/51/section/54/1",
+   "phrase": "Part VI",
+   "snippet": "respect of medical practitioners appointed by him for the purposes of Part VI of this Act and section 53 above and to or in respect of other person",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s43.«ss(2)».«p(a)»`",
+   "confidence": "high",
+   "from": "s. 54(1)",
+   "from_uri": "ukpga/1982/51/section/54/1",
+   "phrase": "section 43(2)(a)",
+   "snippet": "e and to or in respect of other persons appointed for the purposes of section 43(2)(a) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s43.ss(2).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 56(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 56(7)(a)",
+   "from_uri": "ukpga/1982/51/section/56/7/a",
+   "phrase": "subsection (1)(b)",
+   "snippet": "in a case under subsection (1)(b), by the patient; or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "high",
+   "from": "s. 57(2)(b)",
+   "from_uri": "ukpga/1982/51/section/57/2/b",
+   "phrase": "Part VI",
+   "snippet": "Part VI of this Act and sections 52, 53 and 55 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

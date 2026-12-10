@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/1988/49",
+ "title": "Health and Medicines Act 1988",
+ "valid": "2022-07-01",
+ "unapplied_effects": 13,
+ "stats": {
+  "provisions": 292,
+  "refs": 27,
+  "skipped_provisions": 96,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 246
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s103.«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 22(5)(b)",
+   "from_uri": "ukpga/1988/49/section/22/5/b",
+   "phrase": "section 103(3)",
+   "snippet": "the power to make them had been exercised in the manner provided by section 103(3).",
+   "title": "",
+   "from_status": "live",
+   "target": "s103.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_49.s1.«ss(1)»` has been deprecated: s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/49/section/1/1)",
+   "hint": "s. 1(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/49/section/1/1",
+   "context": "stale",
+   "from": "Sch. 1 para. 1(c)",
+   "from_uri": "ukpga/1988/49/schedule/1/paragraph/1/c",
+   "phrase": "section 1(1)",
+   "snippet": "perty, right or liability of the Corporation which vests by virtue of section 1(1) above in the successor company,",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_49.s1.«ss(1)»` has been deprecated: s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/49/section/1/1)",
+   "hint": "s. 1(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/49/section/1/1",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(a)",
+   "from_uri": "ukpga/1988/49/schedule/1/paragraph/2/a",
+   "phrase": "section 1(1)",
+   "snippet": "ights or liabilities which vest in the successor company by virtue of section 1(1) above; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_49.s1.«ss(1)»` has been deprecated: s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/49/section/1/1)",
+   "hint": "s. 1(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/49/section/1/1",
+   "context": "historic",
+   "from": "Sch. 1 para. 3(1)",
+   "from_uri": "ukpga/1988/49/schedule/1/paragraph/3/1",
+   "phrase": "section 1(1)",
+   "snippet": "declared for the avoidance of doubt that the effect of an order under section 1(1) above in relation to any contract of employment with the Corporation ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_49.s1.«ss(1)»` has been deprecated: s. 1(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/49/section/1/1)",
+   "hint": "s. 1(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/49/section/1/1",
+   "context": "historic",
+   "from": "Sch. 1 para. 3(2)(b)",
+   "from_uri": "ukpga/1988/49/schedule/1/paragraph/3/2/b",
+   "phrase": "section 1(1)",
+   "snippet": "of employment which would, immediately before the day specified under section 1(1) above, have been treated as such employment,",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

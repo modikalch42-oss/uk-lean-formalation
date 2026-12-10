@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/4",
+ "title": "Wales Act 2017",
+ "valid": "2026-02-12",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1295,
+  "refs": 146,
+  "skipped_provisions": 840,
+  "relative_refs": 58,
+  "adjusted_levels": 0,
+  "live_provisions": 1291
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

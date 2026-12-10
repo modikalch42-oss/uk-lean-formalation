@@ -1,0 +1,116 @@
+{
+ "act": "ukpga/1985/50",
+ "title": "Representation of the People Act 1985",
+ "valid": "2024-02-07",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 892,
+  "refs": 155,
+  "skipped_provisions": 275,
+  "relative_refs": 96,
+  "adjusted_levels": 0,
+  "live_provisions": 782
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_50.s2.«ss(4)»` has been deprecated: s. 2(4) — repealed (https://www.legislation.gov.uk/ukpga/1985/50/section/2/4)",
+   "hint": "s. 2(4): repealed",
+   "target_uri": "ukpga/1985/50/section/2/4",
+   "context": "stale",
+   "from": "s. 9(4)(b)",
+   "from_uri": "ukpga/1985/50/section/9/4/b",
+   "phrase": "section 2(4)",
+   "snippet": "laration, the address specified in the declaration in accordance with section 2(4) of this Act, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 11(c)",
+   "from_uri": "ukpga/1985/50/section/11/c",
+   "phrase": "Part III",
+   "snippet": "in Part III, makes provision as to absent voting at municipal elections in the Ci",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_50.s25.«ss(1)»` has been deprecated: s. 25(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/50/section/25/1)",
+   "hint": "s. 25(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/50/section/25/1",
+   "context": "commencement",
+   "from": "s. 29(3)(a)",
+   "from_uri": "ukpga/1985/50/section/29/3/a",
+   "phrase": "sections 25(1) and 27(1)",
+   "snippet": "sections 25(1) and 27(1) of this Act, this section, the amendment made by paragraph 18 of Sche",
+   "title": "",
+   "from_status": "live",
+   "target": "s25.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_50.sch4.p18` has been deprecated: Sch. 4 para. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/50/schedule/4/paragraph/18)",
+   "hint": "Sch. 4 para. 18: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/50/schedule/4/paragraph/18",
+   "context": "commencement",
+   "from": "s. 29(3)(a)",
+   "from_uri": "ukpga/1985/50/section/29/3/a",
+   "phrase": "paragraph 18 of Schedule 4",
+   "snippet": "ions 25(1) and 27(1) of this Act, this section, the amendment made by paragraph 18 of Schedule 4 to this Act and the repeal made by the entry in Schedule 5 to this Ac",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p18"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(b)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(1)(b)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(2)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

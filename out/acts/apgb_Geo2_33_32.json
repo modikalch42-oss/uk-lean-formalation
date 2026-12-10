@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/32",
+ "title": "An Act for draining and preserving certain Fen Lands and Low Grounds in the Isle of Ely and Counties of Suffolk and Norfolk, between Mildenhall River South, Plant Load and Brandon River North, bounded on the West by the River Ouse, and on the East by Winter Load, Earswell Brooke, and the Hard Lands of Mildenhall; and for impowering the Governor, Bailiffs and Commonalty of the Company of Conservators of the Great Level of the Fens, commonly called Bedford Level, to sell certain Fen Lands lying within the Limits aforesaid, commonly called Invested Land.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

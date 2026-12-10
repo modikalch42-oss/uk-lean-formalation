@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/16",
+ "title": "Sierra Leone Independence Act 1961",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 3,
+  "skipped_provisions": 11,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

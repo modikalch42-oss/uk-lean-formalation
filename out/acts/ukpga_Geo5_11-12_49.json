@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/11-12/49",
+ "title": "War Pensions Act 1921",
+ "valid": "2001-04-09",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 43,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 36
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

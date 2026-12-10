@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/1/7",
+ "title": "Finance Act 1901",
+ "valid": "2008-07-21",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 27,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

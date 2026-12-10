@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/31-32/100",
+ "title": "Court of Session Act 1868",
+ "valid": "1994-09-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 117,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 93
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

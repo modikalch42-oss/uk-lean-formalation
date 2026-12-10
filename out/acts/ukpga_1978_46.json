@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/46",
+ "title": "Employment (Continental Shelf) Act 1978",
+ "valid": "1992-10-16",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 11,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

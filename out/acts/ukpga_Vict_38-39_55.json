@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/Vict/38-39/55",
+ "title": "Public Health Act 1875",
+ "valid": "2023-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 215,
+  "refs": 1,
+  "skipped_provisions": 17,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 93
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Vict_38_39_55.s279` has been deprecated: s. 279 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/38-39/55/section/279)",
+   "hint": "s. 279: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/Vict/38-39/55/section/279",
+   "context": "historic",
+   "from": "s. 297(5)(a)",
+   "from_uri": "ukpga/Vict/38-39/55/section/297/5/a",
+   "phrase": "section 279",
+   "snippet": "in the case of an Act confirming a provisional order made under section 279 of this Act or an order amending such an Act, by an order made by the",
+   "title": "",
+   "from_status": "live",
+   "target": "s279"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,55 @@
+{
+ "act": "ukpga/Eliz2/2-3/56",
+ "title": "Landlord and Tenant Act 1954",
+ "valid": "2026-07-30",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 1216,
+  "refs": 353,
+  "skipped_provisions": 133,
+  "relative_refs": 103,
+  "adjusted_levels": 0,
+  "live_provisions": 1187
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. THIRD para. 1(a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_2_3_56.schTHIRD.p1.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. THIRD para. 1(b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_2_3_56.schTHIRD.p1.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 16(3)",
+   "from_uri": "ukpga/Eliz2/2-3/56/section/16/3",
+   "phrase": "paragraph (c)",
+   "snippet": "s section, the court shall not make any such order as is mentioned in paragraph (c) thereof unless the time of the making of the order falls earlier than",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

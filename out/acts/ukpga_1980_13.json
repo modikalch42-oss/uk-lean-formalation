@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/13",
+ "title": "Slaughter of Animals (Scotland) Act 1980",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 9,
+  "skipped_provisions": 17,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 66
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

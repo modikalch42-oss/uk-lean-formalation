@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/1991/41",
+ "title": "Arms Control and Disarmament (Inspections) Act 1991",
+ "valid": "1992-07-17",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 146,
+  "refs": 9,
+  "skipped_provisions": 10,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 146
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1991/41/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1991_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1991/41/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1991_41.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. Sch. para. 1",
+   "from_uri": "ukpga/1991/41/schedule/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_41.sch.sch.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

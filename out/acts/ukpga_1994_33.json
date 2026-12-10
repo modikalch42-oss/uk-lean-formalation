@@ -1,0 +1,225 @@
+{
+ "act": "ukpga/1994/33",
+ "title": "Criminal Justice and Public Order Act 1994",
+ "valid": "2026-06-29",
+ "unapplied_effects": 16,
+ "stats": {
+  "provisions": 3030,
+  "refs": 521,
+  "skipped_provisions": 849,
+  "relative_refs": 316,
+  "adjusted_levels": 0,
+  "live_provisions": 2835
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 60AA(6)",
+   "from_uri": "ukpga/1994/33/section/60AA/6n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s60AA.«ss(6)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 60AA(6)(b)",
+   "from_uri": "ukpga/1994/33/section/60AA/6/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s60AA.«ss(6)».«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(a)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(b)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(a)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(b)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 61(9)(b)(ii)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/b/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(b)».«sp(ii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(a)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/an4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 61(9)(b)",
+   "from_uri": "ukpga/1994/33/part/V/crossheading/powers-to-remove-trespassers-on-land/section/61/9/bn4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1994_33.s61.«ss(9)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 4 exists but has no Pt. 2",
+   "lean": "Invalid field `pt2`: The environment does not contain `UKLaw.Provision.pt2`, so it is not possible to project the field `pt2` from an expression\n  sch4\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 22(3)",
+   "from_uri": "ukpga/1994/33/section/22/3",
+   "phrase": "Part II of Schedule 4",
+   "snippet": "In Part II of Schedule 4 (management of controlled and assisted community homes)—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.pt2"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (2)”, but the provision with that number is s. 84(2)",
+   "lean": "Unknown identifier `«p(2)»`",
+   "confidence": "high",
+   "from": "s. 84(9)(a)",
+   "from_uri": "ukpga/1994/33/section/84/9/a",
+   "phrase": "paragraph (2)",
+   "snippet": "in paragraph (2)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)”, but the provision with that number is s. 84(3)",
+   "lean": "Unknown identifier `«p(3)»`",
+   "confidence": "high",
+   "from": "s. 84(9)(b)",
+   "from_uri": "ukpga/1994/33/section/84/9/b",
+   "phrase": "paragraph (3)",
+   "snippet": "in paragraph (3)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(1)».«sp(a)»`",
+   "confidence": "low",
+   "from": "s. 84(10)(a)",
+   "from_uri": "ukpga/1994/33/section/84/10/a",
+   "phrase": "sub-paragraph (a) of paragraph (1)",
+   "snippet": "in sub-paragraph (a) of paragraph (1)—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).sp(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_33.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/33/section/2)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/33/section/2",
+   "context": "stale",
+   "from": "s. 171(a)",
+   "from_uri": "ukpga/1994/33/section/171/a",
+   "phrase": "sections 2, 3, 7, 11, 96, 99, 100, 102(4), 106(1), 112(1) or 118(3)",
+   "snippet": "or making payments under contracts entered into under or by virtue of sections 2, 3, 7, 11, 96, 99, 100, 102(4), 106(1), 112(1) or 118(3) or paragraph 1 of Schedule 1;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_33.s3` has been deprecated: s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/33/section/3)",
+   "hint": "s. 3: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/33/section/3",
+   "context": "stale",
+   "from": "s. 171(a)",
+   "from_uri": "ukpga/1994/33/section/171/a",
+   "phrase": "sections 2, 3, 7, 11, 96, 99, 100, 102(4), 106(1), 112(1) or 118(3)",
+   "snippet": "or making payments under contracts entered into under or by virtue of sections 2, 3, 7, 11, 96, 99, 100, 102(4), 106(1), 112(1) or 118(3) or paragraph 1 of Schedule 1;",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 60AA(6)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 60AA(6)(b)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 60AA(6)(b)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 60AA(6)(b)(iii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 61(9)(b)(i)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

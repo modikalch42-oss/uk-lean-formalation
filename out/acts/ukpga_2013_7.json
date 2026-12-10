@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/7",
+ "title": "HGV Road User Levy Act 2013",
+ "valid": "2026-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 257,
+  "refs": 68,
+  "skipped_provisions": 14,
+  "relative_refs": 43,
+  "adjusted_levels": 0,
+  "live_provisions": 254
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,775 @@
+{
+ "act": "ukpga/1990/43",
+ "title": "Environmental Protection Act 1990",
+ "valid": "2026-12-01",
+ "unapplied_effects": 28,
+ "stats": {
+  "provisions": 5498,
+  "refs": 1639,
+  "skipped_provisions": 318,
+  "relative_refs": 929,
+  "adjusted_levels": 0,
+  "live_provisions": 4215
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s22` has been deprecated: s. 22 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/22)",
+   "hint": "s. 22: repealed",
+   "target_uri": "ukpga/1990/43/section/22",
+   "context": "stale",
+   "from": "s. 20(1)",
+   "from_uri": "ukpga/1990/43/section/20/1",
+   "phrase": "sections 21 and 22",
+   "snippet": "prescribed particulars of or relating to— but that duty is subject to sections 21 and 22 below.",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s15` has been deprecated: s. 15 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/15)",
+   "hint": "s. 15: repealed",
+   "target_uri": "ukpga/1990/43/section/15",
+   "context": "stale",
+   "from": "s. 20(1)(e)",
+   "from_uri": "ukpga/1990/43/section/20/1/e",
+   "phrase": "section 15",
+   "snippet": "appeals under section 15 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s15"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s22` has been deprecated: s. 22 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/22)",
+   "hint": "s. 22: repealed",
+   "target_uri": "ukpga/1990/43/section/22",
+   "context": "stale",
+   "from": "s. 20(5)",
+   "from_uri": "ukpga/1990/43/section/20/5",
+   "phrase": "section 22",
+   "snippet": "rmation of any description is excluded from any register by virtue of section 22 below, a statement shall be entered in the register indicating the ex",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s22` has been deprecated: s. 22 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/22)",
+   "hint": "s. 22: repealed",
+   "target_uri": "ukpga/1990/43/section/22",
+   "context": "stale",
+   "from": "s. 20(6)",
+   "from_uri": "ukpga/1990/43/section/20/6",
+   "phrase": "section 21 or 22",
+   "snippet": "or inclusion under subsection (1) or (2) above or which, by virtue of section 21 or 22 below, ought to have been excluded from the register.",
+   "title": "",
+   "from_status": "live",
+   "target": "s22"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 20(7)(a)",
+   "from_uri": "ukpga/1990/43/section/20/7/a",
+   "phrase": "paragraph (a) or (b)",
+   "snippet": "f State at which any such registers or facilities as are mentioned in paragraph (a) or (b) above are to be available or afforded to the public in pursuance of t",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s6.«ss(1)»` has been deprecated: s. 6(1) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/6/1)",
+   "hint": "s. 6(1): repealed",
+   "target_uri": "ukpga/1990/43/section/6/1",
+   "context": "stale",
+   "from": "s. 23(1)(a)",
+   "from_uri": "ukpga/1990/43/section/23/1/a/england+wales",
+   "phrase": "section 6(1)",
+   "snippet": "to contravene section 6(1) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s9.«ss(2)»` has been deprecated: s. 9(2) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/9/2)",
+   "hint": "s. 9(2): repealed",
+   "target_uri": "ukpga/1990/43/section/9/2",
+   "context": "stale",
+   "from": "s. 23(1)(b)",
+   "from_uri": "ukpga/1990/43/section/23/1/b/england+wales",
+   "phrase": "section 9(2)",
+   "snippet": "to fail to give the notice required by section 9(2) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s9.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s19.«ss(2)»` has been deprecated: s. 19(2) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/19/2)",
+   "hint": "s. 19(2): repealed",
+   "target_uri": "ukpga/1990/43/section/19/2",
+   "context": "stale",
+   "from": "s. 23(1)(g)",
+   "from_uri": "ukpga/1990/43/section/23/1/g/england+wales",
+   "phrase": "section 19(2)",
+   "snippet": "able excuse, to comply with any requirement imposed by a notice under section 19(2) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s19.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s7` has been deprecated: s. 7 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/7)",
+   "hint": "s. 7: repealed",
+   "target_uri": "ukpga/1990/43/section/7",
+   "context": "stale",
+   "from": "s. 23(1)(i)",
+   "from_uri": "ukpga/1990/43/section/23/1/i/england+wales",
+   "phrase": "section 7",
+   "snippet": "ionally to make a false entry in any record required to be kept under section 7 above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s7` has been deprecated: s. 7 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/7)",
+   "hint": "s. 7: repealed",
+   "target_uri": "ukpga/1990/43/section/7",
+   "context": "historic",
+   "from": "s. 23(1)(j)",
+   "from_uri": "ukpga/1990/43/section/23/1/j/england+wales",
+   "phrase": "section 7",
+   "snippet": "e, to forge or use a document issued or authorised to be issued under section 7 above or required for any purpose thereunder or to make or have in hi",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s26` has been deprecated: s. 26 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/26)",
+   "hint": "s. 26: repealed",
+   "target_uri": "ukpga/1990/43/section/26",
+   "context": "stale",
+   "from": "s. 23(1)(l)",
+   "from_uri": "ukpga/1990/43/section/23/1/l/england+wales",
+   "phrase": "section 26",
+   "snippet": "to fail to comply with an order made by a court under section 26 below.",
+   "title": "",
+   "from_status": "live",
+   "target": "s26"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s54` has been deprecated: s. 54 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/54)",
+   "hint": "s. 54: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/54",
+   "context": "stale",
+   "from": "s. 33(1)",
+   "from_uri": "ukpga/1990/43/section/33/1/england+wales",
+   "phrase": "section 54",
+   "snippet": "ctions (1A), (1B), (2) and (3) below and, in relation to Scotland, to section 54 below, a person shall not—",
+   "title": "",
+   "from_status": "live",
+   "target": "s54"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s49` has been deprecated: s. 49 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/49)",
+   "hint": "s. 49: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/49",
+   "context": "stale",
+   "from": "s. 48(2)",
+   "from_uri": "ukpga/1990/43/section/48/2",
+   "phrase": "section 49",
+   "snippet": "hat recycling arrangements to make, to its waste recycling plan under section 49 below.",
+   "title": "",
+   "from_status": "live",
+   "target": "s49"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s77` has been deprecated: s. 77 — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/77)",
+   "hint": "s. 77: repealed",
+   "target_uri": "ukpga/1990/43/section/77",
+   "context": "stale",
+   "from": "s. 51(7)",
+   "from_uri": "ukpga/1990/43/section/51/7",
+   "phrase": "section 77",
+   "snippet": "Subsection (1) above is subject to section 77.",
+   "title": "",
+   "from_status": "live",
+   "target": "s77"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 52(2) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 52(8)",
+   "from_uri": "ukpga/1990/43/section/52/8/england+wales",
+   "phrase": "subsections (1)(b), (2)(b), (3)(b), (4)(b) and (5)",
+   "snippet": "he determination of the net saving of expenditure for the purposes of subsections (1)(b), (2)(b), (3)(b), (4)(b) and (5) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 52(4) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 52(8)",
+   "from_uri": "ukpga/1990/43/section/52/8/england+wales",
+   "phrase": "subsections (1)(b), (2)(b), (3)(b), (4)(b) and (5)",
+   "snippet": "he determination of the net saving of expenditure for the purposes of subsections (1)(b), (2)(b), (3)(b), (4)(b) and (5) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s35A` has been deprecated: s. 35A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/35A)",
+   "hint": "s. 35A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/35A",
+   "context": "historic",
+   "from": "s. 78G(6)",
+   "from_uri": "ukpga/1990/43/section/78G/6/england+wales",
+   "phrase": "subsection (4) of section 35A",
+   "snippet": "nsation under this section as may be made by regulations by virtue of subsection (4) of section 35A above in relation to compensation under that section.",
+   "title": "",
+   "from_status": "live",
+   "target": "s35A.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s15.«ss(10)»` has been deprecated: s. 15(10) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/15/10)",
+   "hint": "s. 15(10): repealed",
+   "target_uri": "ukpga/1990/43/section/15/10",
+   "context": "stale",
+   "from": "s. 78T(5)",
+   "from_uri": "ukpga/1990/43/section/78T/5",
+   "phrase": "Subsection (10) of section 15",
+   "snippet": "Subsection (10) of section 15 above shall apply in relation to an appeal under subsection (3) above",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(10)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(g)»`",
+   "confidence": "low",
+   "from": "s. 80(9)",
+   "from_uri": "ukpga/1990/43/section/80/9/england+wales",
+   "phrase": "paragraph (g)",
+   "snippet": "ubsection (4) above in respect of a statutory nuisance falling within paragraph (g) or (ga)of section 79(1) above where the offence consists in contraven",
+   "title": "",
+   "from_status": "live",
+   "target": "p(g)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s92C` has been deprecated: s. 92C — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/92C)",
+   "hint": "s. 92C: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/92C",
+   "context": "stale",
+   "from": "s. 96(1)(b)",
+   "from_uri": "ukpga/1990/43/section/96/1/b",
+   "phrase": "section 92(9) or 92C(3)",
+   "snippet": "by a principal litter authority in pursuance of section 92(9) or 92C(3) above; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s92C.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s94A` has been deprecated: s. 94A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/94A)",
+   "hint": "s. 94A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/94A",
+   "context": "stale",
+   "from": "s. 97A(1)(b)",
+   "from_uri": "ukpga/1990/43/section/97A/1/b",
+   "phrase": "section 94A(4)(a) and (5)",
+   "snippet": "section 94A(4)(a) and (5) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s94A.ss(4).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s94A` has been deprecated: s. 94A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/94A)",
+   "hint": "s. 94A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/94A",
+   "context": "stale",
+   "from": "s. 97A(1)(b)",
+   "from_uri": "ukpga/1990/43/section/97A/1/b",
+   "phrase": "section 94A(4)(a) and (5)",
+   "snippet": "section 94A(4)(a) and (5) above;",
+   "title": "",
+   "from_status": "live",
+   "target": "s94A.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s94A` has been deprecated: s. 94A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/94A)",
+   "hint": "s. 94A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/94A",
+   "context": "stale",
+   "from": "s. 97A(2)(a)",
+   "from_uri": "ukpga/1990/43/section/97A/2/a",
+   "phrase": "section 88(6A)(a), 94A(4)(a)",
+   "snippet": "require an amount specified under section 88(6A)(a), 94A(4)(a) or paragraph 7(4)(a) of Schedule 3A to fall within a range prescribed",
+   "title": "",
+   "from_status": "live",
+   "target": "s94A.ss(4).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s94A` has been deprecated: s. 94A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/94A)",
+   "hint": "s. 94A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/94A",
+   "context": "stale",
+   "from": "s. 97A(2)(b)",
+   "from_uri": "ukpga/1990/43/section/97A/2/b",
+   "phrase": "section 88(7), 94A(5)",
+   "snippet": "and the circumstances in which, an authority can make provision under section 88(7), 94A(5) or paragraph 7(5) of Schedule 3A.",
+   "title": "",
+   "from_status": "live",
+   "target": "s94A.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s94A` has been deprecated: s. 94A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/94A)",
+   "hint": "s. 94A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/94A",
+   "context": "stale",
+   "from": "s. 97A(3)",
+   "from_uri": "ukpga/1990/43/section/97A/3",
+   "phrase": "section 88(6A)(b), 94A(4)(b)",
+   "snippet": "ute a different amount for the amount for the time being specified in section 88(6A)(b), 94A(4)(b) or paragraph 7(4)(b) of Schedule 3A.",
+   "title": "",
+   "from_status": "live",
+   "target": "s94A.ss(4).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s92A` has been deprecated: s. 92A — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/92A)",
+   "hint": "s. 92A: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/92A",
+   "context": "stale",
+   "from": "s. 97B(1)",
+   "from_uri": "ukpga/1990/43/section/97B/1",
+   "phrase": "section 92(9), 92A(9) or 92C(3)",
+   "snippet": "tted to be done in the exercise or purported exercise of the power in section 92(9), 92A(9) or 92C(3) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s92A.ss(9)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s92C` has been deprecated: s. 92C — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/92C)",
+   "hint": "s. 92C: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/92C",
+   "context": "stale",
+   "from": "s. 97B(1)",
+   "from_uri": "ukpga/1990/43/section/97B/1",
+   "phrase": "section 92(9), 92A(9) or 92C(3)",
+   "snippet": "tted to be done in the exercise or purported exercise of the power in section 92(9), 92A(9) or 92C(3) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s92C.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s92C` has been deprecated: s. 92C — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/92C)",
+   "hint": "s. 92C: marked as repealed",
+   "target_uri": "ukpga/1990/43/section/92C",
+   "context": "stale",
+   "from": "s. 97B(2)(b)",
+   "from_uri": "ukpga/1990/43/section/97B/2/b",
+   "phrase": "section 92C(3)",
+   "snippet": "in the case of the power in section 92C(3) above, any person authorised by the authority under that provision an",
+   "title": "",
+   "from_status": "live",
+   "target": "s92C.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s3.«ss(5)»` has been deprecated: s. 3(5) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/3/5)",
+   "hint": "s. 3(5): repealed",
+   "target_uri": "ukpga/1990/43/section/3/5",
+   "context": "stale",
+   "from": "s. 164(4) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 3(5) to (8)",
+   "snippet": "section 3(5) to (8);",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s3.«ss(8)»` has been deprecated: s. 3(8) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/3/8)",
+   "hint": "s. 3(8): repealed",
+   "target_uri": "ukpga/1990/43/section/3/8",
+   "context": "stale",
+   "from": "s. 164(4) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 3(5) to (8)",
+   "snippet": "section 3(5) to (8);",
+   "title": "",
+   "from_status": "live",
+   "target": "s3.ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s62.«ss(2)».«p(e)»` has been deprecated: s. 62(2)(e) — repealed (https://www.legislation.gov.uk/ukpga/1990/43/section/62/2/e)",
+   "hint": "s. 62(2)(e): repealed",
+   "target_uri": "ukpga/1990/43/section/62/2/e",
+   "context": "stale",
+   "from": "s. 164(4) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 62(2)(e)",
+   "snippet": "section 62(2)(e) in so far as it relates to importation;",
+   "title": "",
+   "from_status": "live",
+   "target": "s62.ss(2).p(e)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s148` has been deprecated: s. 148 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/148)",
+   "hint": "s. 148: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/148",
+   "context": "stale",
+   "from": "s. 164(4) [list item 10]",
+   "from_uri": "",
+   "phrase": "section 148",
+   "snippet": "section 148;",
+   "title": "",
+   "from_status": "live",
+   "target": "s148"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s153.«ss(1)».«p(k)»` has been deprecated: s. 153(1)(k) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1990/43/section/153/1/k)",
+   "hint": "s. 153(1)(k): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1990/43/section/153/1/k",
+   "context": "stale",
+   "from": "s. 164(4) [list item 11]",
+   "from_uri": "",
+   "phrase": "subsection (1)(k) and (m)",
+   "snippet": "section 153 except subsection (1)(k) and (m);",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(k)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s153.«ss(1)».«p(m)»` has been deprecated: s. 153(1)(m) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1990/43/section/153/1/m)",
+   "hint": "s. 153(1)(m): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1990/43/section/153/1/m",
+   "context": "stale",
+   "from": "s. 164(4) [list item 11]",
+   "from_uri": "",
+   "phrase": "subsection (1)(k) and (m)",
+   "snippet": "section 153 except subsection (1)(k) and (m);",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(m)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s45B` has been deprecated: s. 45B — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/45B)",
+   "hint": "s. 45B: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/45B",
+   "context": "stale",
+   "from": "s. 164(4A)",
+   "from_uri": "ukpga/1990/43/section/164/4A",
+   "phrase": "Sections 45A, 45B and 47A",
+   "snippet": "Sections 45A, 45B and 47A do not extend to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s45B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s161.«ss(3)»` has been deprecated: s. 161(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/161/3)",
+   "hint": "s. 161(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/161/3",
+   "context": "stale",
+   "from": "Sch. 2AA para. 16(2)",
+   "from_uri": "ukpga/1990/43/schedule/2AA/paragraph/16/2",
+   "phrase": "Section 161(3)",
+   "snippet": "Section 161(3) (negative resolution procedure: orders) applies in relation to an ord",
+   "title": "",
+   "from_status": "live",
+   "target": "s161.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_43.s161.«ss(2)»` has been deprecated: s. 161(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/43/section/161/2)",
+   "hint": "s. 161(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/43/section/161/2",
+   "context": "stale",
+   "from": "Sch. 2AA para. 16(4)",
+   "from_uri": "ukpga/1990/43/schedule/2AA/paragraph/16/4",
+   "phrase": "Section 161(2)",
+   "snippet": "Section 161(2) (negative resolution procedure: regulations) applies in relation to r",
+   "title": "",
+   "from_status": "live",
+   "target": "s161.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 6(6A)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(6A)(b)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 6(6A)(c)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(n)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(rr)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(uu)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(a)",
+   "detail": "repealed/S+N.I. and live/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(d)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(e)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(f)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(g)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(h)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(j)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(k)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(l)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(m)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(n)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(o)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(p)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(q)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(r)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(s)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(t)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(u)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(v)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(w)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(x)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(y)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(z)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(aa)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(bb)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(cc)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(dd)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(ee)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(ff)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(gg)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(hh)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(jj)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(kk)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(ll)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(mm)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(nn)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(oo)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 153(1)(pp)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

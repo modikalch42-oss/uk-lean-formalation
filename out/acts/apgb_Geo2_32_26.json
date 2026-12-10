@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/26",
+ "title": "An Act for applying a Sum of Money granted in this Session of Parliament towards carrying on the Works for fortifying and securing the Harbour of Milford in the County of Pembroke; and to amend and render more effectual an Act of last Session of Parliament, for applying a Sum of Money towards fortifying the said Harbour.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

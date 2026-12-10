@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/8",
+ "title": "British Overseas Territories Act 2002",
+ "valid": "2002-05-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 83,
+  "refs": 10,
+  "skipped_provisions": 46,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 83
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,5841 @@
+{
+ "act": "ukpga/1982/27",
+ "title": "Civil Jurisdiction and Judgments Act 1982",
+ "valid": "2025-04-06",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 1455,
+  "refs": 241,
+  "skipped_provisions": 714,
+  "relative_refs": 110,
+  "adjusted_levels": 0,
+  "live_provisions": 1234
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 39(2)(c)",
+   "from_uri": "ukpga/1982/27/part/IV/crossheading/jurisdiction-and-recognition-and-enforcement-of-judgments-as-between-united-kingdom-and-certain-territories/section/39/2/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.s39.«ss(2)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/1-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/1-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/2-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/2-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/3-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/3-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/3-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/3-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/4-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/4-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/4-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/4-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/4-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/5-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1) [list item 1]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».li1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1) [list item 2]",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».li2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/5-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/5-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/6-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/6-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/6-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/6-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/7-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/7-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/7-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/8-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/8-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/8-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/9-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/II/crossheading/9-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/1-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/1-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/1-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/2-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/2-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/2-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(4)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/2-paragraph-4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/5-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/5-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/7-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/III/crossheading/7-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/1-paragraph-2-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/2-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/4-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/4-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/IV/crossheading/4-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/2-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/2-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/3-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/3-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/3-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/3-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/5-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/5-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/6-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/6-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/7-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/7-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/7-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(4)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/7-paragraph-4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/10-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/V/crossheading/10-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/1-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/1-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/1-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/6-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/6-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/13-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/13-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/13-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(4)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/13-paragraph-4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/14-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/14-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/15-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/15-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/16-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/16-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/16-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VI/crossheading/16-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/1-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/1-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/2-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/2-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/2-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/3-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/3-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/3-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/4-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/4-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(3)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/4-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/5-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/5-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/5-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/5-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/5-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(1)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/6-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3D(2)",
+   "from_uri": "ukpga/1982/27/schedule/3D/part/chapter/VII/crossheading/6-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3D.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/I/crossheading/scoexclusions-from-scope-paragraph-1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/I/crossheading/scoexclusions-from-scope-paragraph-2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/I/crossheading/scoexclusions-from-scope-paragraph-3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2/d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(5)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/III/crossheading/preliminary-questions-paragraph-3-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/III/crossheading/preliminary-questions-paragraph-3-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/III/crossheading/documents-to-be-produced-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/III/crossheading/documents-to-be-produced-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/contracts-of-insurance-and-reinsurance-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/contracts-of-insurance-and-reinsurance-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/declarations-with-respect-to-specific-matters-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/declarations-with-respect-to-specific-matters-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/reciprocal-declarations-on-nonexclusive-choice-of-court-agreements-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/reciprocal-declarations-on-nonexclusive-choice-of-court-agreements-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/reciprocal-declarations-on-nonexclusive-choice-of-court-agreements-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/nonunified-legal-systems-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/nonunified-legal-systems-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/nonunified-legal-systems-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/IV/crossheading/nonunified-legal-systems-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(5)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(6)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(6)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/V",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/V/crossheading/entry-into-force-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3F/part/chapter/V/crossheading/entry-into-force-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(3)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(4)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(5)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(1)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3F(2)",
+   "from_uri": "ukpga/1982/27/schedule/3F/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3F.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/II/crossheading/specific-functions-of-central-authorities-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/II/crossheading/specific-functions-of-central-authorities-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/available-applications-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(f)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-1-f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/III/crossheading/application-contents-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IV",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IV/crossheading/limit-on-proceedings-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IV/crossheading/limit-on-proceedings-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IV/crossheading/limit-on-proceedings-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IV/crossheading/limit-on-proceedings-paragraph-2-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(f)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/bases-for-recognition-and-enforcement-paragraph-1-f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(6)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(6)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/procedure-on-an-application-for-recognition-and-enforcement-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/procedure-on-an-application-for-recognition-and-enforcement-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(6)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(6)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(7)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(7)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(8)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/8",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(8)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(9)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/9",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(9)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/alternative-procedure-on-an-application-for-recognition-and-enforcement-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/alternative-procedure-on-an-application-for-recognition-and-enforcement-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(6)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(6)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(7)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(7)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(f)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-1-f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-3-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/documents-paragraph-3-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/maintenance-arrangements-paragraph-3-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/maintenance-arrangements-paragraph-3-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/maintenance-arrangements-paragraph-5-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/V/crossheading/maintenance-arrangements-paragraph-5-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(6)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(6)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(7)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/7",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(7)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(8)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/8",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(8)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(f)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(g)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-g",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(g)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(h)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-h",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(h)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(i)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VI/crossheading/enforcement-measures-paragraph-2-i",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VII",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VII/crossheading/public-bodies-as-applicants-paragraph-3-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VII/crossheading/public-bodies-as-applicants-paragraph-3-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(f)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-f",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(f)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(g)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-g",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(g)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(h)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/nonunified-legal-systemsinterpretation-paragraph-1-h",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(h)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/most-effective-rule-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/most-effective-rule-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/most-effective-rule-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/most-effective-rule-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/transitional-provisions-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/transitional-provisions-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/provision-of-information-concerning-laws-procedures-and-services-paragraph-1-a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/provision-of-information-concerning-laws-procedures-and-services-paragraph-1-b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/provision-of-information-concerning-laws-procedures-and-services-paragraph-1-c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(d)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/provision-of-information-concerning-laws-procedures-and-services-paragraph-1-d",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)(e)",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/VIII/crossheading/provision-of-information-concerning-laws-procedures-and-services-paragraph-1-e",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)».«p(e)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G Pt. ",
+   "from_uri": "ukpga/1982/27/schedule/3G/part/chapter/IX",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.pt` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(5)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(5)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(a)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(b)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)(c)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2/c",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(3)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(4)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(1)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3G(2)",
+   "from_uri": "ukpga/1982/27/schedule/3G/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_27.sch3G.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(b)”, but the provision with that number is Sch. 8 para. 5(1)(b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 8 para. 5(2)",
+   "from_uri": "ukpga/1982/27/schedule/8/paragraph/5/2",
+   "phrase": "paragraph (1)(b)",
+   "snippet": "n in a case where immovable property, the seat of a body mentioned in paragraph (1)(b) above, a public register or the place where a judgment has been or is",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 5",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 3",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt.  Pt.  para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3B para. 1",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3B para. 2",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3B para. 1",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3B para. 2",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3BB para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3BB para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/E+W+S+N.I."
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3BB para. 1",
+   "detail": "repealed/E+W+S+N.I. and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3BB para. 2",
+   "detail": "repealed/E+W+S+N.I. and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 1]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 2]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 3]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 4]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 5]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 6]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 7]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 8]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 9]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 10]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 11]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 12]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 13]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 14]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 15]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 16]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 17]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 18]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 1]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 2]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 3]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 4]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 5]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 6]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 7]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 8]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 9]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 10]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 11]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 12]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 13]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 14]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 15]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 16]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 17]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 18]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 1 [list item 19](c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 7",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Protocol",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C Pt. TITLE Ch. Protocol",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 3C para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 4 Pt. TITLE Ch. Section",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 8 para. 2(e)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

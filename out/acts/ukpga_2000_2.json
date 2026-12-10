@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/2000/2",
+ "title": "Representation of the People Act 2000",
+ "valid": "2026-11-03",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 668,
+  "refs": 112,
+  "skipped_provisions": 218,
+  "relative_refs": 63,
+  "adjusted_levels": 0,
+  "live_provisions": 644
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 4 para. 6(5A)",
+   "from_uri": "ukpga/2000/2/schedule/4/paragraph/6/5An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_2.sch4.p6.«sp(5A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

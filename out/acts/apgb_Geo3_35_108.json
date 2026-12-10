@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/108",
+ "title": "An Act for amending an Act, passed in the thirteenth Year of the Reign of His present Majesty, intituled, An Act for building a Bridge across the River Severn, near Redstone in the County of Worcester, and for making proper Avenues and Roads to and from the same, and for making Satisfaction to the Proprietors of a Ferry across the said River at Redstone aforesaid, and for enabling the Trustees for executing the said Act to rebuild the said Bridge.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2021/22",
+ "title": "Financial Services Act 2021",
+ "valid": "2024-11-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 1241,
+  "refs": 56,
+  "skipped_provisions": 840,
+  "relative_refs": 45,
+  "adjusted_levels": 0,
+  "live_provisions": 1237
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2021_22.s48.«ss(3)»` has been deprecated: s. 48(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2021/22/section/48/3)",
+   "hint": "s. 48(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2021/22/section/48/3",
+   "context": "stale",
+   "from": "s. 48(2)(b)",
+   "from_uri": "ukpga/2021/22/section/48/2/b",
+   "phrase": "subsection (3)",
+   "snippet": "subsection (3) extends to England and Wales and Northern Ireland only.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

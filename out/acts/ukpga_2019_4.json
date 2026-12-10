@@ -1,0 +1,40 @@
+{
+ "act": "ukpga/2019/4",
+ "title": "Tenant Fees Act 2019",
+ "valid": "2026-06-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 749,
+  "refs": 264,
+  "skipped_provisions": 104,
+  "relative_refs": 91,
+  "adjusted_levels": 0,
+  "live_provisions": 724
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_4.s17` has been deprecated: s. 17 — repealed (https://www.legislation.gov.uk/ukpga/2019/4/section/17)",
+   "hint": "s. 17: repealed",
+   "target_uri": "ukpga/2019/4/section/17",
+   "context": "historic",
+   "from": "s. 32(1)",
+   "from_uri": "ukpga/2019/4/section/32/1",
+   "phrase": "Sections 1 to 11, 15 to 17 and 30",
+   "snippet": "Sections 1 to 11, 15 to 17 and 30, Schedules 1 to 3 and any regulations made under section 3 or 9 bind ",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 28(1) [list item 17](a)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

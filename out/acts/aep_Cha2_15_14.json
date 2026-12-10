@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/15/14",
+ "title": "Settlement on Duke of York Act 1663",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VIII",
+   "uri": "aep/Cha2/15/14/section/VIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Proviso for Grant to Daniel O'Neale Esquire of the Office of Post Master General."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

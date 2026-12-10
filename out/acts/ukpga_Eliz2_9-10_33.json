@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/9-10/33",
+ "title": "Land Compensation Act 1961",
+ "valid": "2026-10-31",
+ "unapplied_effects": 60,
+ "stats": {
+  "provisions": 523,
+  "refs": 120,
+  "skipped_provisions": 35,
+  "relative_refs": 73,
+  "adjusted_levels": 0,
+  "live_provisions": 472
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,143 @@
+{
+ "act": "ukpga/2011/20",
+ "title": "Localism Act 2011",
+ "valid": "2026-10-26",
+ "unapplied_effects": 52,
+ "stats": {
+  "provisions": 6064,
+  "refs": 989,
+  "skipped_provisions": 2864,
+  "relative_refs": 519,
+  "adjusted_levels": 0,
+  "live_provisions": 5994
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 200(4A)",
+   "from_uri": "ukpga/2011/20/section/200/4A",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s200.«ss(4A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 200(4A)(a)",
+   "from_uri": "ukpga/2011/20/section/200/4A/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s200.«ss(4A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 200(4A)(b)",
+   "from_uri": "ukpga/2011/20/section/200/4A/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s200.«ss(4A)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](c)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](c)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 216(4) [list item 3](d)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2011_20.s216.«ss(4)».li3.«p(d)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 200(4) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 200(9)",
+   "from_uri": "ukpga/2011/20/section/200/9",
+   "phrase": "subsection (4)(c) or (4A)(b)",
+   "snippet": "In subsection (4)(c) or (4A)(b)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

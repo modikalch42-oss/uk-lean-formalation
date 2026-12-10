@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/55-56/64",
+ "title": "Witnesses (Public Inquiries) Protection Act 1892",
+ "valid": "1993-11-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 11,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

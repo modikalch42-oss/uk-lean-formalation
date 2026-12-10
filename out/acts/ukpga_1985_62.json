@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1985/62",
+ "title": "Oil and Pipelines Act 1985",
+ "valid": "2015-04-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 191,
+  "refs": 49,
+  "skipped_provisions": 7,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 191
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 para. 3",
+   "uri": "ukpga/1985/62/schedule/2/paragraph/3",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Provisions Supplementary to Section 3"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 2 para. 4",
+   "uri": "ukpga/1985/62/schedule/2/paragraph/4",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Provisions Supplementary to Section 3"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 6",
+   "uri": "ukpga/1985/62/schedule/3/paragraph/6",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Financial and Other Provisions"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 3 para. 8",
+   "uri": "ukpga/1985/62/schedule/3/paragraph/8",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Financial and Other Provisions"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

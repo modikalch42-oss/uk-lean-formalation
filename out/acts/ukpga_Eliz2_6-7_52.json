@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/52",
+ "title": "Costs of Leases Act 1958",
+ "valid": "2011-12-23",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 5,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

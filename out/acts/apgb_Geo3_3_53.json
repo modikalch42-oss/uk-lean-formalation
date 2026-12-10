@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/53",
+ "title": "An Act for maintaining, regulating and employing the Poor within the Parish of Saint Mary Whitechapel, in the County of Middlesex; for cleansing and lighting the Squares, Streets, Lanes, Alleys, Courts, Yards and other open Passages and Places, and regulating and keeping a Nightly Watch, within such Parts of the said Parish as are not within the Liberties of the Tower of London, or City of London; and to enable the Parishioners to raise Money to defray the Expences of repairing the said Parish Church.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

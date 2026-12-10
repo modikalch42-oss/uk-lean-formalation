@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/8/59",
+ "title": "Prevention of Crime Act 1908",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 79,
+  "refs": 1,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 79
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

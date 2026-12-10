@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/65",
+ "title": "Insolvency Act 1985",
+ "valid": "2016-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 6,
+  "skipped_provisions": 66,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 114
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

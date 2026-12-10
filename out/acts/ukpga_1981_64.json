@@ -1,0 +1,141 @@
+{
+ "act": "ukpga/1981/64",
+ "title": "New Towns Act 1981",
+ "valid": "2026-06-17",
+ "unapplied_effects": 37,
+ "stats": {
+  "provisions": 1413,
+  "refs": 317,
+  "skipped_provisions": 224,
+  "relative_refs": 134,
+  "adjusted_levels": 1,
+  "live_provisions": 1342
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 12 para. 3(b)",
+   "from_uri": "ukpga/1981/64/schedule/12/paragraph/3/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_64.sch12.p3.«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 1 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(3ZD)`: The environment does not contain `UKLaw.Provision.«ss(3ZD)»`, so it is not possible to project the field `ss(3ZD)` from an expression\n  s1\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 9B(1)",
+   "from_uri": "ukpga/1981/64/section/9B/1",
+   "phrase": "section 1(3ZD) or 9A(7)",
+   "snippet": "In this section “transfer scheme” means a scheme under section 1(3ZD) or 9A(7).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(3ZD)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(ii)»`",
+   "confidence": "low",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/1981/64/section/11/2",
+   "phrase": "subsection (1)(i) or (ii)",
+   "snippet": "is satisfied that its acquisition by him in requisite as mentioned in subsection (1)(i) or (ii).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(ii)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 29(1)(b)",
+   "from_uri": "ukpga/1981/64/section/29/1/b",
+   "phrase": "subsection (3)",
+   "snippet": "the development corporation, in a case falling within subsection (3),",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_64.s60.«ss(4)»` has been deprecated: s. 60(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/64/section/60/4)",
+   "hint": "s. 60(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/64/section/60/4",
+   "context": "stale",
+   "from": "s. 60(2)",
+   "from_uri": "ukpga/1981/64/section/60/2",
+   "phrase": "subsection (4)",
+   "snippet": "The said limit, except during the period specified in subsection (4) below, is £4,600 million or such greater sum not exceeding £5,250 mil",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_64.s40` has been deprecated: s. 40 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/64/section/40)",
+   "hint": "s. 40: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/64/section/40",
+   "context": "historic",
+   "from": "s. 72(1)(a)",
+   "from_uri": "ukpga/1981/64/section/72/1/a",
+   "phrase": "section 40",
+   "snippet": "vested in any person by virtue of an order under section 40 or section 41 above transferring that property from a development cor",
+   "title": "",
+   "from_status": "live",
+   "target": "s40"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_64.s40` has been deprecated: s. 40 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/64/section/40)",
+   "hint": "s. 40: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/64/section/40",
+   "context": "stale",
+   "from": "s. 74(3)",
+   "from_uri": "ukpga/1981/64/section/74/3",
+   "phrase": "sections 40 and 41",
+   "snippet": "The provisions of this Act referred to in subsection (2) above are— sections 40 and 41 and Schedule 10",
+   "title": "",
+   "from_status": "live",
+   "target": "s40"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_64.s40` has been deprecated: s. 40 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/64/section/40)",
+   "hint": "s. 40: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/64/section/40",
+   "context": "historic",
+   "from": "s. 77(3A)",
+   "from_uri": "ukpga/1981/64/section/77/3A",
+   "phrase": "section 40",
+   "snippet": "rs (whether exercisable by statutory instrument or otherwise), except section 40, implies a power exercisable in the same manner and subject to the sa",
+   "title": "",
+   "from_status": "live",
+   "target": "s40"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 8",
+   "uri": "ukpga/1981/64/section/8",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Features of special architectural or historic interest."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 64",
+   "uri": "ukpga/1981/64/section/64",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Disposal of land to comply with direction under s. 63."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

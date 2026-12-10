@@ -1,0 +1,879 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19" NumberOfProvisions="602" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted</dc:identifier><dc:title>Immigration Act 2016</dc:title><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2016-05-17</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/2016/19/resources" title="More Resources"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/notes" href="http://www.legislation.gov.uk/ukpga/2016/19/notes" title="Explanatory Notes"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/notes/toc" href="http://www.legislation.gov.uk/ukpga/2016/19/notes/contents" title="Explanatory Notes Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/2016/19/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/2016/19/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/2016/19/body/enacted" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/2016/19/schedules/enacted" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/2016/19/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/2016-12-01" title="2016-12-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/ukpga/2016/19/enacted" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/7/enacted" title="Schedule; Schedule 7"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/7/enacted" title="Schedule; Schedule 7"/><atom:link rel="next" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/9/enacted" title="Schedule; Schedule 9"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/ukpga/2016/19/schedule/9/enacted" title="Schedule; Schedule 9"/>
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="2016"/><ukm:Number Value="19"/><ukm:EnactmentDate Date="2016-05-12"/><ukm:UnappliedEffects><ukm:UnappliedEffect AffectedURI="http://www.legislation.gov.uk/id/ukpga/2016/19" URI="http://www.legislation.gov.uk/id/effect/key-4ace46f42d695897b926e704222e08b5" AffectedEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectingNumber="31" AffectedProvisions="specified provision(s)" AffectingProvisions="reg. 2" AffectedNumber="19" Type="amendment to earlier commencing S.I. 2017/1241, Sch." AffectedClass="UnitedKingdomPublicGeneralAct" RequiresApplied="true" EffectId="key-4ace46f42d695897b926e704222e08b5" AffectingClass="UnitedKingdomStatutoryInstrument" Modified="2022-08-05T12:47:24Z" AffectedYear="2016" Row="436" AffectedExtent="E+W+S+N.I." AffectingURI="http://www.legislation.gov.uk/id/uksi/2018/31" AffectingYear="2018" TypeNotes="amendment to earlier commencing S.I. 2017/1241, Sch."><ukm:AffectedTitle>Immigration Act 2016</ukm:AffectedTitle><ukm:AffectedProvisions>specified provision(s)</ukm:AffectedProvisions><ukm:AffectingTitle>The Immigration Act 2016 (Commencement No. 7 and Transitional Provisions) (Amendment) Regulations 2018</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="regulation-2" URI="http://www.legislation.gov.uk/id/uksi/2018/31/regulation/2">reg. 2</ukm:Section></ukm:AffectingProvisions><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect URI="http://www.legislation.gov.uk/id/effect/key-5c526ccfc87212ebab2b131b92313b13" AffectedClass="UnitedKingdomPublicGeneralAct" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2023/37" AffectedProvisions="Sch. 10 para. 3(2)(eza)" AffectedYear="2016" AffectingNumber="37" AffectingProvisions="s. 13(3)(a)" Row="53" RequiresApplied="true" AffectingClass="UnitedKingdomPublicGeneralAct" Modified="2023-09-18T10:34:15Z" EffectId="key-5c526ccfc87212ebab2b131b92313b13" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectedNumber="19" AffectingYear="2023" Type="inserted" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2016/19"><ukm:AffectedTitle>Immigration Act 2016</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="schedule-10" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10">Sch. 10 </ukm:Section><ukm:Section Ref="schedule-10-paragraph-3-2-eza" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3/2/eza" FoundRef="schedule-10-paragraph-3">para. 3(2)(eza)</ukm:Section></ukm:AffectedProvisions><ukm:AffectingTitle>Illegal Migration Act 2023</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-13-3-a" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/13/3/a">s. 13(3)(a)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-55-9" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/55/9">s. 55(9)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-68-1" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1">s. 68(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect URI="http://www.legislation.gov.uk/id/effect/key-1c965f2bf1ba8017453b819a5d7b83ab" Modified="2023-09-18T10:34:15Z" AffectingProvisions="s. 13(3)(b)" AffectedNumber="19" AffectingNumber="37" EffectId="key-1c965f2bf1ba8017453b819a5d7b83ab" RequiresApplied="true" Row="54" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2023/37" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" AffectedProvisions="Sch. 10 para. 3(3A)-(3C)" AffectedClass="UnitedKingdomPublicGeneralAct" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2016/19" AffectingClass="UnitedKingdomPublicGeneralAct" AffectingYear="2023" AffectedYear="2016" Type="inserted"><ukm:AffectedTitle>Immigration Act 2016</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="schedule-10" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10">Sch. 10 </ukm:Section><ukm:SectionRange Start="schedule-10-paragraph-3-3A" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3/3A" FoundStart="schedule-10-paragraph-3" End="schedule-10-paragraph-3-3C" UpTo="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3/3C" FoundEnd="schedule-10-paragraph-3" MissingEnd="true"><ukm:Section Ref="schedule-10-paragraph-3-3A" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3/3A" FoundRef="schedule-10-paragraph-3">para. 3(3A)</ukm:Section>-<ukm:Section Ref="schedule-10-paragraph-3-3C" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3/3C" FoundRef="schedule-10-paragraph-3">(3C)</ukm:Section></ukm:SectionRange></ukm:AffectedProvisions><ukm:AffectingTitle>Illegal Migration Act 2023</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-13-3-b" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/13/3/b">s. 13(3)(b)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-55-9" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/55/9">s. 55(9)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-68-1" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1">s. 68(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect AffectedNumber="19" Row="55" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2023/37" AffectingClass="UnitedKingdomPublicGeneralAct" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2016/19" AffectedYear="2016" Modified="2023-09-18T10:34:15Z" URI="http://www.legislation.gov.uk/id/effect/key-c72a71428188f526b3e5a415ecbcdc4b" AffectedProvisions="Sch. 10 para. 3A and cross-heading" AffectingProvisions="s. 13(4)" AffectingNumber="37" AffectingYear="2023" Type="inserted" RequiresApplied="true" AffectedClass="UnitedKingdomPublicGeneralAct" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" EffectId="key-c72a71428188f526b3e5a415ecbcdc4b"><ukm:AffectedTitle>Immigration Act 2016</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="schedule-10" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10">Sch. 10 </ukm:Section><ukm:Section Ref="schedule-10-paragraph-3A" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/10/paragraph/3A" FoundRef="schedule-10">para. 3A</ukm:Section> and cross-heading</ukm:AffectedProvisions><ukm:AffectingTitle>Illegal Migration Act 2023</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-13-4" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/13/4">s. 13(4)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-55-9" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/55/9">s. 55(9)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-68-1" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1">s. 68(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect><ukm:UnappliedEffect AffectedNumber="19" AffectedProvisions="s. 69(9)(d) and word" AffectedURI="http://www.legislation.gov.uk/id/ukpga/2016/19" Modified="2023-09-18T10:34:15Z" AffectingYear="2023" URI="http://www.legislation.gov.uk/id/effect/key-ba24884e4b4e19700fa1b1fd4be69a85" AffectedYear="2016" AffectingClass="UnitedKingdomPublicGeneralAct" AffectingURI="http://www.legislation.gov.uk/id/ukpga/2023/37" AffectingNumber="37" AffectedClass="UnitedKingdomPublicGeneralAct" RequiresApplied="true" EffectId="key-ba24884e4b4e19700fa1b1fd4be69a85" AffectingEffectsExtent="S+A+M+E+A+S+A+F+F+E+C+T+E+D" Type="inserted" AffectingProvisions="s. 21(2)(b)" Row="59"><ukm:AffectedTitle>Immigration Act 2016</ukm:AffectedTitle><ukm:AffectedProvisions><ukm:Section Ref="section-69-9-d" URI="http://www.legislation.gov.uk/id/ukpga/2016/19/section/69/9/d" FoundRef="section-69">s. 69(9)(d)</ukm:Section> and word</ukm:AffectedProvisions><ukm:AffectingTitle>Illegal Migration Act 2023</ukm:AffectingTitle><ukm:AffectingProvisions><ukm:Section Ref="section-21-2-b" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/21/2/b">s. 21(2)(b)</ukm:Section></ukm:AffectingProvisions><ukm:Savings><ukm:Section Ref="section-55-9" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/55/9">s. 55(9)</ukm:Section></ukm:Savings><ukm:CommencementAuthority><ukm:Section Ref="section-68-1" URI="http://www.legislation.gov.uk/id/ukpga/2023/37/section/68/1">s. 68(1)</ukm:Section></ukm:CommencementAuthority><ukm:InForceDates><ukm:InForce Applied="false" Prospective="true" Qualification=""/></ukm:InForceDates></ukm:UnappliedEffect></ukm:UnappliedEffects></ukm:PrimaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2016/19/pdfs/ukpgaen_20160019_en.pdf" Date="2022-01-12" Title="Explanatory Note" Size="1234671"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2016/19/pdfs/ukpga_20160019_en.pdf" Date="2018-09-06" Size="1778178"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="614"/>
+									<ukm:BodyParagraphs Value="117"/>
+									<ukm:ScheduleParagraphs Value="497"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary><Schedules><Title>SCHEDULES</Title><Schedule DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8" NumberOfProvisions="7" id="schedule-8" NumberFormat="default">
+<Number>SCHEDULE 8</Number>
+<TitleBlock>
+<Title>Amendments to search warrant provisions</Title>
+</TitleBlock>
+<Reference>Section 54</Reference>
+<ScheduleBody>
+<P1group>
+<Title>Immigration Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/1971/77" id="c00053" Class="UnitedKingdomPublicGeneralAct" Year="1971" Number="0077">1971 (c. 77)</Citation></Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/1" id="schedule-8-paragraph-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>The Immigration Act 1971 is amended as follows.</Text>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2" id="schedule-8-paragraph-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/1" id="schedule-8-paragraph-2-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 28D (entry and search of premises) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/2" id="schedule-8-paragraph-2-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (1)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/2/a" id="schedule-8-paragraph-2-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph (b) for “specified in the application” substitute “mentioned in subsection (1A)”, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/2/b" id="schedule-8-paragraph-2-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>at the end of paragraph (e) insert “in relation to each set of premises specified in the application,”.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/3" id="schedule-8-paragraph-2-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>After subsection (1) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>1A</Pnumber>
+<P2para>
+<Text>The premises referred to in subsection (1)(b) above are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>one or more sets of premises specified in the application, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>subject to subsection <InternalLink Ref="p00587">(2A)</InternalLink>, any premises occupied or controlled by a person specified in the application, including such sets of premises as are so specified (in which case the application is for an “all premises warrant”).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>1B</Pnumber>
+<P2para>
+<Text>If the application is for an all premises warrant, the justice of the peace must also be satisfied—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that because of the particulars of the offence referred to in paragraph (a) of subsection (1), there are reasonable grounds for believing that it is necessary to search premises occupied or controlled by the person in question which are not specified in the application in order to find the material referred to in paragraph (b) of that subsection, and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that it is not reasonably practicable to specify in the application all the premises which the person occupies or controls and which might need to be searched.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>1C</Pnumber>
+<P2para>
+<Text>Subject to subsection <InternalLink Ref="p00587">(2A)</InternalLink>, the warrant may authorise entry to and search of premises on more than one occasion if, on the application, the justice of the peace is satisfied that it is necessary to authorise multiple entries in order to achieve the purpose for which the justice issues the warrant.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>1D</Pnumber>
+<P2para>
+<Text>If it authorises multiple entries, the number of entries authorised may be unlimited, or limited to a maximum.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/4" id="schedule-8-paragraph-2-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In subsection (2) after “conditions” insert “referred to in subsection (1)(e)”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/5" id="schedule-8-paragraph-2-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>After subsection (2) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2 id="p00587">
+<Pnumber>2A</Pnumber>
+<P2para>
+<Text>A justice of the peace in Scotland may not issue—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an all premises warrant under this section, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a warrant under this section authorising multiple entries.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/6" id="schedule-8-paragraph-2-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In subsection (7)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/6/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/6/a" id="schedule-8-paragraph-2-6-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for “subsection (1)” substitute “this section”,</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/6/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/6/b" id="schedule-8-paragraph-2-6-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in paragraph (a) for “the reference” substitute “references” and for “a reference” substitute “references”, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/2/6/c/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/2/6/c" id="schedule-8-paragraph-2-6-c">
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>in paragraph (b) for “paragraph (d)” substitute “subsection (1)(d)”.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3" id="schedule-8-paragraph-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/1" id="schedule-8-paragraph-3-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 28FB (search for personnel records with warrant) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/2" id="schedule-8-paragraph-3-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (1)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/2/a" id="schedule-8-paragraph-3-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>after “business premises” insert “mentioned in subsection (1A)”, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/2/b" id="schedule-8-paragraph-3-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>at the end of paragraph (c) insert “in relation to each set of premises specified in the application.”</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/3" id="schedule-8-paragraph-3-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>After subsection (1) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>1A</Pnumber>
+<P2para>
+<Text>The premises referred to in subsection (1) above are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>one or more sets of premises specified in the application, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>subject to subsection (3C), any premises occupied or controlled by a person specified in the application, including such sets of premises as are so specified (in which case the application is for an “all premises warrant”).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>1B</Pnumber>
+<P2para>
+<Text>If the application is for an all premises warrant, the justice of the peace must also be satisfied—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that there are reasonable grounds for believing that it is necessary to search premises occupied or controlled by the person in question which are not specified in the application in order to find the records referred to in subsection (1)(b), and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that it is not reasonably practicable to specify in the application all the premises which the person occupies or controls and which might need to be searched.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/4" id="schedule-8-paragraph-3-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In subsection (2) for “Those conditions are” substitute “The conditions referred to in subsection (1)(c) are”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/3/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/3/5" id="schedule-8-paragraph-3-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>After subsection (3) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>3A</Pnumber>
+<P2para>
+<Text>Subject to subsection <InternalLink Ref="p00588">(3C)</InternalLink>, the warrant may authorise entry to and search of premises on more than one occasion if, on the application, the justice of the peace is satisfied that it is necessary to authorise multiple entries in order to achieve the purpose for which the justice issues the warrant.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3B</Pnumber>
+<P2para>
+<Text>If it authorises multiple entries, the number of entries authorised may be unlimited, or limited to a maximum.</Text>
+</P2para>
+</P2>
+<P2 id="p00588">
+<Pnumber>3C</Pnumber>
+<P2para>
+<Text>A justice of the peace in Scotland may not issue—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an all premises warrant under this section, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a warrant under this section authorising multiple entries.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4" id="schedule-8-paragraph-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/1" id="schedule-8-paragraph-4-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 28J (search warrants: safeguards) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/2" id="schedule-8-paragraph-4-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (2)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/2/a" id="schedule-8-paragraph-4-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>after paragraph (a) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>aa</Pnumber>
+<P3para>
+<Text>if the application is for a warrant authorising entry and search on more than one occasion, state the ground on which the officer applies for such a warrant, and whether the officer seeks a warrant authorising an unlimited number of entries, or (if not) the maximum number of entries desired;</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>, and</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/2/b" id="schedule-8-paragraph-4-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>for paragraph (b) substitute—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>specify the matters set out in subsection (2A) below; and</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/3" id="schedule-8-paragraph-4-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>After subsection (2) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>2A</Pnumber>
+<P2para>
+<Text>The matters which must be specified pursuant to subsection (2)(b) above are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>if the application relates to one or more sets of premises specified in the application, each set of premises which it is desired to enter and search;</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>if the application relates to any premises occupied or controlled by a person specified in the application—</Text>
+<P4>
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>as many sets of premises which it is desired to enter and search as it is reasonably practicable to specify;</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>the person who is in occupation or control of those premises and any others which it is desired to enter and search;</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>why it is necessary to search more premises than those specified under sub-paragraph (i);</Text>
+</P4para>
+</P4>
+<P4>
+<Pnumber>iv</Pnumber>
+<P4para>
+<Text>why it is not reasonably practicable to specify all the premises which it is desired to enter and search.</Text>
+</P4para>
+</P4>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/4" id="schedule-8-paragraph-4-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In subsection (6) at the end insert “unless it specifies that it authorises multiple entries”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/5" id="schedule-8-paragraph-4-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>After subsection (6) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>6A</Pnumber>
+<P2para>
+<Text>If it specifies that it authorises multiple entries, it must also specify whether the number of entries authorised is unlimited, or limited to a specified maximum.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/6" id="schedule-8-paragraph-4-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In subsection (7) for paragraph (c) substitute—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P3>
+<Pnumber>c</Pnumber>
+<P3para>
+<Text>each set of premises to be searched, or (in the case of an all premises warrant) the person who is in occupation or control of premises to be searched, together with any premises under the person’s occupation or control which can be specified and which are to be searched; and</Text>
+</P3para>
+</P3>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/7" id="schedule-8-paragraph-4-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>For subsection (9) substitute—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>9</Pnumber>
+<P2para>
+<Text>Two copies must be made of a warrant which specifies only one set of premises and does not authorise multiple entries; and as many copies as are reasonably required may be made of any other kind of warrant.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/4/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/4/8" id="schedule-8-paragraph-4-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>After subsection (10) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>10A</Pnumber>
+<P2para>
+<Text>All premises warrant” means a warrant issued in response to an application of the kind mentioned in section 24E(6)(b), 28D(1A)(b) or 28FB(1A)(b) or paragraph 25A(6AA)(b) of Schedule 2.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>10B</Pnumber>
+<P2para>
+<Text>References in this section to a warrant authorising multiple entries is to a warrant of the kind mentioned in section 24E(8), 28D(1C) or 28FB(3A) or paragraph 25A(6AC) of Schedule 2.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5" id="schedule-8-paragraph-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/1" id="schedule-8-paragraph-5-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 28K (execution of warrants) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/2" id="schedule-8-paragraph-5-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>After subsection (2) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>2A</Pnumber>
+<P2para>
+<Text>A person so authorised has the same powers as the officer whom the person accompanies in respect of—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>the execution of the warrant, and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the seizure or detention of anything to which the warrant relates.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2B</Pnumber>
+<P2para>
+<Text>But the person may exercise those powers only in the company, and under the supervision, of an immigration officer.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/3" id="schedule-8-paragraph-5-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In subsection (3) for “one month” substitute “three months”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/4" id="schedule-8-paragraph-5-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>After subsection (3) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>3A</Pnumber>
+<P2para>
+<Text>If the warrant is an all premises warrant, no premises which are not specified in it may be entered or searched unless an immigration officer of at least the rank of chief immigration officer has in writing authorised them to be entered.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3B</Pnumber>
+<P2para>
+<Text>No premises may be entered or searched for the second or any subsequent time under a warrant which authorises multiple entries unless an immigration officer of at least the rank of chief immigration officer has in writing authorised that entry to those premises.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/5" id="schedule-8-paragraph-5-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In subsection (4)(a) after “and” insert “, if not in uniform,”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/6" id="schedule-8-paragraph-5-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>After subsection (8) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>8A</Pnumber>
+<P2para>
+<Text>Unless the warrant is a warrant specifying one set of premises only, the officer must comply with subsection (8) separately in respect of each set of premises entered and searched.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>8B</Pnumber>
+<P2para>
+<Text>Subject to subsection (8C), a warrant must be returned in accordance with subsection (9)—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>when it has been executed, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in the case of a specific premises warrant which has not been executed, an all premises warrant or any warrant authorising multiple entries, on the expiry of the period of three months referred to in subsection (3) or sooner.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>8C</Pnumber>
+<P2para>
+<Text>Subsection (8B) does not apply to a warrant issued by a justice of the peace in Scotland or by the sheriff if the warrant has been executed.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/7" id="schedule-8-paragraph-5-7">
+<Pnumber>7</Pnumber>
+<P2para>
+<Text>In subsection (9) for the words from “A warrant” to “its execution,” substitute “The warrant”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/5/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/5/8" id="schedule-8-paragraph-5-8">
+<Pnumber>8</Pnumber>
+<P2para>
+<Text>After subsection (13) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>13A</Pnumber>
+<P2para>
+<Text>In subsection (8B)—</Text>
+<UnorderedList Decoration="none" Class="Definition">
+<ListItem>
+<Para>
+<Text>“specific premises warrant” means a warrant which is not an all premises warrant;</Text>
+</Para>
+</ListItem>
+<ListItem>
+<Para>
+<Text>“all premises warrant” means a warrant issued in response to an application of the kind mentioned in section 24E(6)(b), 28D(1A)(b) or 28FB(1A)(b) or paragraph 25A(6AA)(b) of Schedule 2.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</P2para>
+</P2>
+<P2>
+<Pnumber>13B</Pnumber>
+<P2para>
+<Text>The reference in subsection (8B) to a warrant authorising multiple entries is to a warrant of the kind mentioned in section 24E(8), 28D(1C) or 28FB(3A) or paragraph 25A(6AC) of Schedule 2.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+</P1para>
+</P1>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6" id="schedule-8-paragraph-6">
+<Pnumber>6</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/1" id="schedule-8-paragraph-6-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Paragraph 25A of Schedule 2 (search of premises for nationality documents) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/2" id="schedule-8-paragraph-6-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In sub-paragraph (6A)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/2/a" id="schedule-8-paragraph-6-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>for “specified in the application” substitute “mentioned in sub-paragraph (6AA)”, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/2/b" id="schedule-8-paragraph-6-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>at the end of paragraph (b) insert “in relation to each set of premises specified in the application,”.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/3" id="schedule-8-paragraph-6-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>After sub-paragraph (6A) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>6AA</Pnumber>
+<P2para>
+<Text>The premises referred to in sub-paragraph (6A) above are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>one or more sets of premises specified in the application, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>subject to sub-paragraph <InternalLink Ref="p00589">(6BA)</InternalLink>, any premises occupied or controlled by a person specified in the application, including such sets of premises as are so specified (in which case the application is for an “all premises warrant”).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>6AB</Pnumber>
+<P2para>
+<Text>If the application is for an all premises warrant, the justice of the peace must also be satisfied—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that there are reasonable grounds for believing that it is necessary to search premises occupied or controlled by the person in question which are not specified in the application in order to find the relevant documents, and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that it is not reasonably practicable to specify in the application all the premises which the person occupies or controls and which might need to be searched.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>6AC</Pnumber>
+<P2para>
+<Text>Subject to sub-paragraph <InternalLink Ref="p00589">(6BA)</InternalLink>, the warrant may authorise entry to and search of premises on more than one occasion if, on the application, the justice of the peace is satisfied that it is necessary to authorise multiple entries in order to achieve the purpose for which the justice issues the warrant.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>6AD</Pnumber>
+<P2para>
+<Text>If it authorises multiple entries, the number of entries authorised may be unlimited, or limited to a maximum.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/4" id="schedule-8-paragraph-6-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In sub-paragraph (6B) after “conditions” insert “mentioned in sub-paragraph (6A)(b)”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/5" id="schedule-8-paragraph-6-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>After sub-paragraph (6B) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="schedule" TargetSubClass="unknown" Format="double">
+<P2 id="p00589">
+<Pnumber>6BA</Pnumber>
+<P2para>
+<Text>A justice of the peace in Scotland may not issue—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an all premises warrant under this paragraph, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a warrant under this paragraph authorising multiple entries.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/6/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/6/6" id="schedule-8-paragraph-6-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In sub-paragraph (6C) for “sub-paragraph (6A)” substitute “sub-paragraphs (6A) to <InternalLink id="i00486" Ref="p00589">(6BA)</InternalLink>”.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title><Acronym Expansion="United Kingdom">UK</Acronym> Borders Act <Citation URI="http://www.legislation.gov.uk/id/ukpga/2007/30" id="c00054" Class="UnitedKingdomPublicGeneralAct" Year="2007" Number="0030">2007 (c. 30)</Citation></Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7" id="schedule-8-paragraph-7">
+<Pnumber>7</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/1" id="schedule-8-paragraph-7-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Section 45 of the UK Borders Act 2007 (search of premises for nationality documents) is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/2" id="schedule-8-paragraph-7-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>In subsection (2)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/2/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/2/a" id="schedule-8-paragraph-7-2-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>in paragraph (b) for “specified in the application” substitute “mentioned in subsection (2A)”, and</Text>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/2/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/2/b" id="schedule-8-paragraph-7-2-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>at the end of paragraph (d) insert “in relation to each set of premises specified in the application,”.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/3" id="schedule-8-paragraph-7-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>After subsection (2) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>2A</Pnumber>
+<P2para>
+<Text>The premises referred to in subsection (2)(b) above are—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>one or more sets of premises specified in the application, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>subject to subsection <InternalLink Ref="p00590">(3A)</InternalLink>, any premises occupied or controlled by a person specified in the application, including such sets of premises as are so specified (in which case the application is for an “all premises warrant”).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2B</Pnumber>
+<P2para>
+<Text>If the application is for an all premises warrant, the justice of the peace must also be satisfied—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>that there are reasonable grounds for believing that it is necessary to search premises occupied or controlled by the person in question which are not specified in the application in order to find the nationality documents, and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>that it is not reasonably practicable to specify in the application all the premises which the person occupies or controls and which might need to be searched.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2C</Pnumber>
+<P2para>
+<Text>Subject to subsection <InternalLink Ref="p00590">(3A)</InternalLink>, the warrant may authorise entry to and search of premises on more than one occasion if, on the application, the justice of the peace is satisfied that it is necessary to authorise multiple entries in order to achieve the purpose for which the justice issues the warrant.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2D</Pnumber>
+<P2para>
+<Text>If it authorises multiple entries, the number of entries authorised may be unlimited, or limited to a maximum.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/4" id="schedule-8-paragraph-7-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In subsection (3) after “conditions” insert “mentioned in subsection (2)(d)”.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2016/19/schedule/8/paragraph/7/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2016/19/schedule/8/paragraph/7/5" id="schedule-8-paragraph-7-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>After subsection (3) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2 id="p00590">
+<Pnumber>3A</Pnumber>
+<P2para>
+<Text>A justice of the peace in Scotland may not issue—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>an all premises warrant under this section, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>a warrant under this section authorising multiple entries.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+</BlockAmendment>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</ScheduleBody>
+</Schedule></Schedules></Primary></Legislation>

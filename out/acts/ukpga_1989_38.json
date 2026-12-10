@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1989/38",
+ "title": "Employment Act 1989",
+ "valid": "2018-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 436,
+  "refs": 47,
+  "skipped_provisions": 162,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 365
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_38.sch3.pt1` has been deprecated: Sch. 3 Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/38/schedule/3/part/I)",
+   "hint": "Sch. 3 Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/38/schedule/3/part/I",
+   "context": "stale",
+   "from": "s. 10(1)(a)",
+   "from_uri": "ukpga/1989/38/section/10/1/a",
+   "phrase": "Part I of Schedule 3",
+   "snippet": "the enactments listed in Part I of Schedule 3 (which impose prohibitions or requirements with respect to the hours ",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_38.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/38/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/38/section/1",
+   "context": "stale",
+   "from": "s. 27(2)(a)",
+   "from_uri": "ukpga/1989/38/section/27/2/a",
+   "phrase": "section 1, 2, 6 or 10(3) to (6)",
+   "snippet": " 1974 which states that it is made only for purposes corresponding to section 1, 2, 6 or 10(3) to (6) of this Act, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_38.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/38/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/38/section/2",
+   "context": "stale",
+   "from": "s. 27(2)(a)",
+   "from_uri": "ukpga/1989/38/section/27/2/a",
+   "phrase": "section 1, 2, 6 or 10(3) to (6)",
+   "snippet": " 1974 which states that it is made only for purposes corresponding to section 1, 2, 6 or 10(3) to (6) of this Act, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_38.s6` has been deprecated: s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/38/section/6)",
+   "hint": "s. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/38/section/6",
+   "context": "stale",
+   "from": "s. 27(2)(a)",
+   "from_uri": "ukpga/1989/38/section/27/2/a",
+   "phrase": "section 1, 2, 6 or 10(3) to (6)",
+   "snippet": " 1974 which states that it is made only for purposes corresponding to section 1, 2, 6 or 10(3) to (6) of this Act, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

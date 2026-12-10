@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/45-46/61",
+ "title": "Bills of Exchange Act 1882",
+ "valid": "2023-09-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 542,
+  "refs": 31,
+  "skipped_provisions": 16,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 532
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

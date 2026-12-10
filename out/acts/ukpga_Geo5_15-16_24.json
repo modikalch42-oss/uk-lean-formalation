@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/24",
+ "title": "Universities and College Estates Act 1925",
+ "valid": "2025-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 71,
+  "refs": 1,
+  "skipped_provisions": 4,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

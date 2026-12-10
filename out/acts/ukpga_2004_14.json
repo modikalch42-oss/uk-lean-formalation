@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2004/14",
+ "title": "Statute Law (Repeals) Act 2004",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 3,
+  "skipped_provisions": 24,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 53
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

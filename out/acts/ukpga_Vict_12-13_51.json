@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/12-13/51",
+ "title": "Judicial Factors Act 1849",
+ "valid": "2006-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 50,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/19",
+ "title": "Non-Domestic Rating (Preparation for Digital Services) Act 2019",
+ "valid": "2019-07-04",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 9,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/19",
+ "title": "An Act for the more effectual securing the Payment of such Prize and Bounty Monies as were appropriated to the Use of Greenwich Hospital, by an Act made in the twenty ninth Year of the Reign of His present Majesty, intituled, An Act for the Encouragement of Seamen, and the more speedy and effectual Manning His Majesty's Navy.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

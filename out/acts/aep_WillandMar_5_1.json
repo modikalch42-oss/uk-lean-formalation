@@ -1,0 +1,69 @@
+{
+ "act": "aep/WillandMar/5/1",
+ "title": "Land Tax Act 1693",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 80,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 80
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/WillandMar/5/1/section/II/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Public Offices, (Exception of Military Officers, &c."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. VI",
+   "uri": "aep/WillandMar/5/1/section/VI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to meet in the several Counties, &c. upon the 20th Feb. 1693;"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. VIII",
+   "uri": "aep/WillandMar/5/1/section/VIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to direct Precepts to Inhabitants, &c. requiring them to appear; then to read the Rates, and charge them how to make Certificates, &c."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXVI",
+   "uri": "aep/WillandMar/5/1/section/XXVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Where Woodlands assessed, and no Distress, Wood may be cut and sold."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXXII",
+   "uri": "aep/WillandMar/5/1/section/XXXII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons in respect of several Places of Residence being doubly charged for Personal Estate, upon Certificate and Oath thereof to be discharged for so much."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XLVI",
+   "uri": "aep/WillandMar/5/1/section/XLVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons of 16 and upwards, who shall not have taken the Oaths before Execution of Act, and being summoned, shall refuse to take them, or neglect to appear before Commissioners, to pay double."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. LXV",
+   "uri": "aep/WillandMar/5/1/section/LXV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Repayment of such Monies how secured."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

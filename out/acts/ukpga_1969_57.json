@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1969/57",
+ "title": "Employers’ Liability (Compulsory Insurance) Act 1969",
+ "valid": "2026-10-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 43,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 43
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

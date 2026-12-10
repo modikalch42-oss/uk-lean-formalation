@@ -1,0 +1,89 @@
+{
+ "act": "ukpga/1994/29",
+ "title": "Police and Magistrates’ Courts Act 1994",
+ "valid": "2008-07-21",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 670,
+  "refs": 20,
+  "skipped_provisions": 249,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 325
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_29.s17` has been deprecated: s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/29/section/17)",
+   "hint": "s. 17: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/29/section/17",
+   "context": "stale",
+   "from": "s. 39(5)",
+   "from_uri": "ukpga/1994/29/section/39/5",
+   "phrase": "subsection (5) of section 17",
+   "snippet": "After subsection (5) of section 17 there shall be added—",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_29.s18` has been deprecated: s. 18 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/29/section/18)",
+   "hint": "s. 18: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/29/section/18",
+   "context": "stale",
+   "from": "s. 39(6)",
+   "from_uri": "ukpga/1994/29/section/39/6",
+   "phrase": "subsection (2)",
+   "snippet": "In section 18, subsection (2) and paragraph (a) of subsection (4) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "s18.ss(2)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 39(4) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 39(6)",
+   "from_uri": "ukpga/1994/29/section/39/6",
+   "phrase": "paragraph (a) of subsection (4)",
+   "snippet": "In section 18, subsection (2) and paragraph (a) of subsection (4) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_29.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/29/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/29/section/1",
+   "context": "stale",
+   "from": "s. 96(1) [list item 1]",
+   "from_uri": "",
+   "phrase": "sections 1 to 41",
+   "snippet": "sections 1 to 41 together with Schedules 1 to 3;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1994_29.s41` has been deprecated: s. 41 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1994/29/section/41)",
+   "hint": "s. 41: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1994/29/section/41",
+   "context": "stale",
+   "from": "s. 96(1) [list item 1]",
+   "from_uri": "",
+   "phrase": "sections 1 to 41",
+   "snippet": "sections 1 to 41 together with Schedules 1 to 3;",
+   "title": "",
+   "from_status": "live",
+   "target": "s41"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

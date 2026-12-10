@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1993/38",
+ "title": "Welsh Language Act 1993",
+ "valid": "2024-08-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 211,
+  "refs": 57,
+  "skipped_provisions": 22,
+  "relative_refs": 26,
+  "adjusted_levels": 0,
+  "live_provisions": 178
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

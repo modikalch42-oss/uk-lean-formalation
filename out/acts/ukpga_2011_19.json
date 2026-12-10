@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2011/19",
+ "title": "Pensions Act 2011",
+ "valid": "2023-12-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 489,
+  "refs": 17,
+  "skipped_provisions": 392,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 461
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

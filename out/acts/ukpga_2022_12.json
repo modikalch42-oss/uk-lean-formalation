@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/12",
+ "title": "Commercial Rent (Coronavirus) Act 2022",
+ "valid": "2022-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 561,
+  "refs": 192,
+  "skipped_provisions": 49,
+  "relative_refs": 99,
+  "adjusted_levels": 0,
+  "live_provisions": 561
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

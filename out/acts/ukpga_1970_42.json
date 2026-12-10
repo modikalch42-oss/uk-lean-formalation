@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1970/42",
+ "title": "Local Authority Social Services Act 1970",
+ "valid": "2025-09-01",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 90,
+  "refs": 20,
+  "skipped_provisions": 14,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_42.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/42/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/42/section/2",
+   "context": "stale",
+   "from": "s. 9(1)",
+   "from_uri": "ukpga/1970/42/section/9/1",
+   "phrase": "section 2 or 6",
+   "snippet": " of the interests of any existing staff affected by the provisions of section 2 or 6 of this Act, and that order may contain provisions applying, amending",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_42.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/42/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/42/section/2",
+   "context": "stale",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/1970/42/section/9/2",
+   "phrase": "section 2 or 6",
+   "snippet": "r diminution of emoluments which is attributable to the provisions of section 2 or 6 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_42.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/42/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/42/section/2",
+   "context": "historic",
+   "from": "s. 9(4)(a)",
+   "from_uri": "ukpga/1970/42/section/9/4/a",
+   "phrase": "section 2 or 6",
+   "snippet": "ately after the coming into force in the area of a local authority of section 2 or 6 of this Act are employed by the authority in connection with the disc",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_42.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/42/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/42/section/2",
+   "context": "stale",
+   "from": "s. 9(4)(b)(i)",
+   "from_uri": "ukpga/1970/42/section/9/4/b/i",
+   "phrase": "section 2(2)",
+   "snippet": "an order under section 2(2) of this Act, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_42.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/42/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/42/section/2",
+   "context": "commencement",
+   "from": "s. 9(4)(b)(ii)",
+   "from_uri": "ukpga/1970/42/section/9/4/b/ii",
+   "phrase": "section 2(4)",
+   "snippet": "a direction under section 2(4) thereof, not being a direction which comes into force in that area on",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

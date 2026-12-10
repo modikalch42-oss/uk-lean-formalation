@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/10-11/27",
+ "title": "Recorded Delivery Service Act 1962",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 36,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

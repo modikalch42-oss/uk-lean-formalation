@@ -1,0 +1,113 @@
+{
+ "act": "ukpga/2009/7",
+ "title": "Business Rate Supplements Act 2009",
+ "valid": "2025-02-05",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 608,
+  "refs": 168,
+  "skipped_provisions": 79,
+  "relative_refs": 82,
+  "adjusted_levels": 0,
+  "live_provisions": 598
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s45`",
+   "confidence": "low",
+   "from": "s. 11(9)",
+   "from_uri": "ukpga/2009/7/section/11/9",
+   "phrase": "section 45",
+   "snippet": "Subsection (3)(b) does not apply if, by virtue of section 10, section 45 ratepayers become subject to the BRS.",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s45`",
+   "confidence": "low",
+   "from": "s. 12(2)(b)",
+   "from_uri": "ukpga/2009/7/section/12/2/b",
+   "phrase": "section 45",
+   "snippet": "section 45 ratepayers are not subject to the BRS.",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s45`",
+   "confidence": "low",
+   "from": "s. 14(9)",
+   "from_uri": "ukpga/2009/7/section/14/9",
+   "phrase": "section 45",
+   "snippet": "If section 45 ratepayers are subject to the BRS, subsection (10) applies in a case ",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s45`",
+   "confidence": "low",
+   "from": "s. 18(2)(c)",
+   "from_uri": "ukpga/2009/7/section/18/2/c",
+   "phrase": "section 45",
+   "snippet": "ns who, as regards hereditaments in the billing authority's area, are section 45 ratepayers are to be subject to the BRS,",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_7.s7.«ss(1)»` has been deprecated: s. 7(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/7/section/7/1)",
+   "hint": "s. 7(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/7/section/7/1",
+   "context": "stale",
+   "from": "s. 27(6)",
+   "from_uri": "ukpga/2009/7/section/27/6",
+   "phrase": "Sections 3(1)(b), 7(1) and 10(7)",
+   "snippet": "Sections 3(1)(b), 7(1) and 10(7) do not apply to a BRS that the Greater London Authority proposes to i",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_7.s10.«ss(7)»` has been deprecated: s. 10(7) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/7/section/10/7)",
+   "hint": "s. 10(7): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/7/section/10/7",
+   "context": "stale",
+   "from": "s. 27(6)",
+   "from_uri": "ukpga/2009/7/section/27/6",
+   "phrase": "Sections 3(1)(b), 7(1) and 10(7)",
+   "snippet": "Sections 3(1)(b), 7(1) and 10(7) do not apply to a BRS that the Greater London Authority proposes to i",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(7)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s45`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 14",
+   "from_uri": "ukpga/2009/7/schedule/1/paragraph/14",
+   "phrase": "section 45",
+   "snippet": "The authority's policy on whether section 45 ratepayers are to be liable to the BRS.",
+   "title": "Information to be included in a prospectus for a BRS",
+   "from_status": "live",
+   "target": "s45"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

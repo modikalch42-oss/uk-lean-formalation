@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39-40/60",
+ "title": "An Act to lessen the Duties on Wine and Spirits the Produce of the British Settlement of the Cape of Good Hope; and to empower the Importers to land the same before Payment of the Duties of Excise, and to lodge the same in Warehouses; and to allow the same to be shipped free of Duty as Stores, to be consumed on board Merchants' Ships on their Voyages.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

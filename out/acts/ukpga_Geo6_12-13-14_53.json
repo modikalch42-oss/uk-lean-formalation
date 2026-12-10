@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/53",
+ "title": "Coal Industry Act 1949",
+ "valid": "2004-03-27",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 31,
+  "refs": 0,
+  "skipped_provisions": 19,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

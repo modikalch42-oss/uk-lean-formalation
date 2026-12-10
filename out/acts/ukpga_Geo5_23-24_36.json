@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/23-24/36",
+ "title": "Administration of Justice (Miscellaneous Provisions) Act 1933",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 49,
+  "refs": 4,
+  "skipped_provisions": 6,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

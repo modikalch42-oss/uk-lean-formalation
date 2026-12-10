@@ -1,0 +1,87 @@
+{
+ "act": "ukpga/2007/17",
+ "title": "Consumers, Estate Agents and Redress Act 2007",
+ "valid": "2026-01-27",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 996,
+  "refs": 205,
+  "skipped_provisions": 182,
+  "relative_refs": 105,
+  "adjusted_levels": 0,
+  "live_provisions": 911
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)”, but the provision with that number is s. 40A(1)",
+   "lean": "Unknown identifier `«p(1)»`",
+   "confidence": "high",
+   "from": "s. 40A(2)",
+   "from_uri": "ukpga/2007/17/section/40A/2",
+   "phrase": "paragraph (1)",
+   "snippet": "In the case of the GCCNI, grants under paragraph (1) may only be made in relation to consumer matters that relate to posta",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (2)”, but the provision with that number is s. 40B(2)",
+   "lean": "Unknown identifier `«p(2)»`",
+   "confidence": "high",
+   "from": "s. 40B(1)",
+   "from_uri": "ukpga/2007/17/section/40B/1",
+   "phrase": "paragraph (2)",
+   "snippet": "A person listed in paragraph (2) is not liable in damages for anything done or omitted to be done in t",
+   "title": "",
+   "from_status": "live",
+   "target": "p(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)”, but the provision with that number is s. 40B(1)",
+   "lean": "Unknown identifier `«p(1)»`",
+   "confidence": "high",
+   "from": "s. 40B(2)",
+   "from_uri": "ukpga/2007/17/section/40B/2",
+   "phrase": "paragraph (1)",
+   "snippet": "The persons referred to in paragraph (1) are—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “Paragraph (1)”, but the provision with that number is s. 40B(1)",
+   "lean": "Unknown identifier `«p(1)»`",
+   "confidence": "high",
+   "from": "s. 40B(3)",
+   "from_uri": "ukpga/2007/17/section/40B/3",
+   "phrase": "Paragraph (1)",
+   "snippet": "Paragraph (1) does not apply—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 19A",
+   "uri": "ukpga/2007/17/section/19A",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Guidance for energy consumers"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 27",
+   "uri": "ukpga/2007/17/section/27",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Provision of information by a consumer advocacy body"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

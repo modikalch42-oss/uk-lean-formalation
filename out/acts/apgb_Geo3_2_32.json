@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/32",
+ "title": "An Act for draining and preserving certain low Lands called The Fens, lying on both Sides of the River Witham, in the County of Lincoln; and for restoring and maintaining the Navigation of the said River from the High Bridge in the City of Lincoln, through the Borough of Boston, to the Sea.",
+ "valid": "",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

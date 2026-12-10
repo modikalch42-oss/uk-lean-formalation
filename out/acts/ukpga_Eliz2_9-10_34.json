@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/Eliz2/9-10/34",
+ "title": "Factories Act 1961",
+ "valid": "2016-07-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 533,
+  "refs": 67,
+  "skipped_provisions": 33,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 384
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_9_10_34.pt11` has been deprecated: Pt. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/9-10/34/part/XI)",
+   "hint": "Pt. 11: text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/9-10/34/part/XI",
+   "context": "stale",
+   "from": "s. 127(2)(k)",
+   "from_uri": "ukpga/Eliz2/9-10/34/section/127/2/k",
+   "phrase": "Part XI",
+   "snippet": "the provisions of Part XI with respect to  duties of  district councils;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_9_10_34.s119` has been deprecated: s. 119 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/9-10/34/section/119)",
+   "hint": "s. 119: text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/9-10/34/section/119",
+   "context": "stale",
+   "from": "s. 176(5)",
+   "from_uri": "ukpga/Eliz2/9-10/34/section/176/5",
+   "phrase": "section 119",
+   "snippet": "ry for the purposes of this Act or of any proceedings thereunder, but section 119 of this Act shall not apply to any such young person who is employed ",
+   "title": "",
+   "from_status": "live",
+   "target": "s119"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

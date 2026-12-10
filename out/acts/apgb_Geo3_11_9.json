@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/9",
+ "title": "An Act for the better paving, repairing, cleansing, lighting and watching the Streets and other public Passages within the City of Winchester; and also within the several Parishes of Saint Bartholomew Hide, Saint John's in the Soke, Saint Peter's Cheesehill, Saint Swithin and Saint Michael in the West Soke, in the Suburbs of the said City; and for preventing Nuisances and Annoyances therein; and for widening and rendering the same more commodious.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

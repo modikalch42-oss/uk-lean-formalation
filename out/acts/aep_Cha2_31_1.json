@@ -1,0 +1,19 @@
+{
+ "act": "aep/Cha2/31/1",
+ "title": "Billeting Act 1679",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

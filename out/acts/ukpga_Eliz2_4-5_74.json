@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/74",
+ "title": "Copyright Act 1956",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 981,
+  "refs": 61,
+  "skipped_provisions": 183,
+  "relative_refs": 45,
+  "adjusted_levels": 0,
+  "live_provisions": 981
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

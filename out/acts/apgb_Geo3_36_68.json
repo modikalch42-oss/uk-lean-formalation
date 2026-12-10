@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/68",
+ "title": "An Act for making and maintaining a Navigable Canal from the Harbour of Aberdeen, in the Parish of Aberdeen, or Saint Nicholas, into the River Don, at or near the South End of the Bridge over the same (adjacent to the Royal Burgh of Inverurie) in the Parish of Kinsore, all within the County of Aberdeen, North Britain.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

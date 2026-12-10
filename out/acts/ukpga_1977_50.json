@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1977/50",
+ "title": "Unfair Contract Terms Act 1977",
+ "valid": "2016-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 245,
+  "refs": 20,
+  "skipped_provisions": 166,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 221
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt11`",
+   "confidence": "low",
+   "from": "s. 26(2)",
+   "from_uri": "ukpga/1977/50/section/26/2",
+   "phrase": "Part 11",
+   "snippet": "any requirement of reasonableness under section 3 ...: and nothing in Part 11 of this Act shall require the incorporation of the terms of such a co",
+   "title": "",
+   "from_status": "live",
+   "target": "pt11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

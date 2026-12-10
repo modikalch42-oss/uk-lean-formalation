@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2005/12",
+ "title": "Inquiries Act 2005",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 575,
+  "refs": 136,
+  "skipped_provisions": 78,
+  "relative_refs": 62,
+  "adjusted_levels": 0,
+  "live_provisions": 566
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2005_12.s46` has been deprecated: s. 46 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2005/12/section/46)",
+   "hint": "s. 46: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2005/12/section/46",
+   "context": "stale",
+   "from": "s. 43(1)",
+   "from_uri": "ukpga/2005/12/section/43/1",
+   "phrase": "sections 13 and 46",
+   "snippet": "s are to be read in accordance with subsection (2);“event”, except in sections 13 and 46, includes any conduct or omission;“inquiry”, except where the context",
+   "title": "",
+   "from_status": "live",
+   "target": "s46"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 41",
+   "uri": "ukpga/2005/12/section/41",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Rules"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/4/1",
+ "title": "Land Tax Act 1692",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 68,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/WillandMar/4/1/section/II/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons having any Office or Employment of Profit (except Military Officers in Muster and Pay in the Army or Navy) to pay 4s. in the Pound for Salaries or Profits."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

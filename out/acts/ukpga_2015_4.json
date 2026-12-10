@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/4",
+ "title": "Insurance Act 2015",
+ "valid": "2017-05-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 304,
+  "refs": 89,
+  "skipped_provisions": 48,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 304
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+ "act": "aep/Cha2/15/17",
+ "title": "Bedford Level Act 1663",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 51,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/Cha2/15/17/section/II/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Recital that 12,000 Acres had been set forth to the King, who had allotted 2,000 Acres to Earl of Portland, 500 of which the Earl had conveyed to Benjamin Weston and the Remainder to several Persons; The said 2,000 Acres vested in the said Persons to be enjoyed by them in severalty."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXXVI",
+   "uri": "aep/Cha2/15/17/section/XXXVI/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Owners of 175 Acres of Land in Sutton and North and South Meadland may sue the Owners of other Lands for Contribution."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

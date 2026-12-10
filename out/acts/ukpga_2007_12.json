@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/12",
+ "title": "Mental Health Act 2007",
+ "valid": "2019-05-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 961,
+  "refs": 27,
+  "skipped_provisions": 807,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 926
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

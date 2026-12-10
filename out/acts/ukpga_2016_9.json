@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2016/9",
+ "title": "Access to Medical Treatments (Innovation) Act 2016",
+ "valid": "2020-12-31",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 45,
+  "refs": 14,
+  "skipped_provisions": 0,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

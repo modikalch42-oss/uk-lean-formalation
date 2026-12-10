@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2024/12",
+ "title": "Finance (No. 2) Act 2024",
+ "valid": "2025-03-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 264,
+  "refs": 10,
+  "skipped_provisions": 164,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 256
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2011/18",
+ "title": "Armed Forces Act 2011",
+ "valid": "2019-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 255,
+  "refs": 5,
+  "skipped_provisions": 203,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 249
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_18.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/18/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/18/section/1",
+   "context": "commencement",
+   "from": "s. 32(1)",
+   "from_uri": "ukpga/2011/18/section/32/1",
+   "phrase": "sections 1, 31, 33 and 34",
+   "snippet": "This section and sections 1, 31, 33 and 34 come into force on the day on which this Act is passed.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_18.s28` has been deprecated: s. 28 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/18/section/28)",
+   "hint": "s. 28: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/18/section/28",
+   "context": "commencement",
+   "from": "s. 32(2)",
+   "from_uri": "ukpga/2011/18/section/32/2",
+   "phrase": "Section 28",
+   "snippet": "Section 28 comes into force at the end of the period of two months beginning wit",
+   "title": "",
+   "from_status": "live",
+   "target": "s28"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

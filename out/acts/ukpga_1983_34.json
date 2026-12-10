@@ -1,0 +1,152 @@
+{
+ "act": "ukpga/1983/34",
+ "title": "Mobile Homes Act 1983",
+ "valid": "2026-04-01",
+ "unapplied_effects": 27,
+ "stats": {
+  "provisions": 947,
+  "refs": 275,
+  "skipped_provisions": 10,
+  "relative_refs": 135,
+  "adjusted_levels": 0,
+  "live_provisions": 894
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/1983/34/section/2/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3)(a)",
+   "from_uri": "ukpga/1983/34/section/2/3/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3)(b)",
+   "from_uri": "ukpga/1983/34/section/2/3/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 2(3A)",
+   "from_uri": "ukpga/1983/34/section/2/3An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3A)(a)",
+   "from_uri": "ukpga/1983/34/section/2/3A/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(3A)(b)",
+   "from_uri": "ukpga/1983/34/section/2/3A/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1983_34.s2.«ss(3A)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4.p5`",
+   "confidence": "low",
+   "from": "s. 3(4)(b)",
+   "from_uri": "ukpga/1983/34/section/3/4/b",
+   "phrase": "paragraph 5 of Chapter 4",
+   "snippet": " terms implied by virtue of paragraph 5, 8A, 8B or 9 of Chapter 2, or paragraph 5 of Chapter 4, of Part I of Schedule 1 to this Act ",
+   "title": "",
+   "from_status": "live",
+   "target": "ch4.p5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4.p4`",
+   "confidence": "low",
+   "from": "s. 4(3)(a)",
+   "from_uri": "ukpga/1983/34/section/4/3/a/england+wales",
+   "phrase": "paragraph 4, 5 or 6(1)(b) of Chapter 4",
+   "snippet": "tion arising by virtue of paragraph 4, 5 or 5A(2)(b) of Chapter 2, or paragraph 4, 5 or 6(1)(b) of Chapter 4, of Part 1 of Schedule 1 (termination by owner) under this Act or any",
+   "title": "",
+   "from_status": "live",
+   "target": "ch4.p4"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4.p5`",
+   "confidence": "low",
+   "from": "s. 4(3)(a)",
+   "from_uri": "ukpga/1983/34/section/4/3/a/england+wales",
+   "phrase": "paragraph 4, 5 or 6(1)(b) of Chapter 4",
+   "snippet": "tion arising by virtue of paragraph 4, 5 or 5A(2)(b) of Chapter 2, or paragraph 4, 5 or 6(1)(b) of Chapter 4, of Part 1 of Schedule 1 (termination by owner) under this Act or any",
+   "title": "",
+   "from_status": "live",
+   "target": "ch4.p5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch4.p6.«sp(1)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 4(3)(a)",
+   "from_uri": "ukpga/1983/34/section/4/3/a/england+wales",
+   "phrase": "paragraph 4, 5 or 6(1)(b) of Chapter 4",
+   "snippet": "tion arising by virtue of paragraph 4, 5 or 5A(2)(b) of Chapter 2, or paragraph 4, 5 or 6(1)(b) of Chapter 4, of Part 1 of Schedule 1 (termination by owner) under this Act or any",
+   "title": "",
+   "from_status": "live",
+   "target": "ch4.p6.sp(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_34.sch1.pt1.ch2.p18.«sp(1)».«p(b)»` has been deprecated: Sch. 1 Pt. 1 Ch. 2 para. 18(1)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/34/schedule/1/paragraph/18/1/b/england+wales)",
+   "hint": "Sch. 1 Pt. 1 Ch. 2 para. 18(1)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/34/schedule/1/paragraph/18/1/b/england+wales",
+   "context": "stale",
+   "from": "Sch. 1 Pt. 1 Ch. 2 para. 18(2)",
+   "from_uri": "ukpga/1983/34/schedule/1/paragraph/18/2/england+wales",
+   "phrase": "sub-paragraph (1)(b)(iii)",
+   "snippet": "ting what constitutes a majority of the occupiers for the purposes of sub-paragraph (1)(b)(iii) each mobile home is to be taken to have only one occupier and, in the",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).p(b).sp(iii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

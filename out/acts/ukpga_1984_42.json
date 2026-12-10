@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1984/42",
+ "title": "Matrimonial and Family Proceedings Act 1984",
+ "valid": "2026-10-01",
+ "unapplied_effects": 26,
+ "stats": {
+  "provisions": 707,
+  "refs": 148,
+  "skipped_provisions": 98,
+  "relative_refs": 77,
+  "adjusted_levels": 0,
+  "live_provisions": 670
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_42.sch1.p28` has been deprecated: Sch. 1 para. 28 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/42/schedule/1/paragraph/28)",
+   "hint": "Sch. 1 para. 28: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/42/schedule/1/paragraph/28",
+   "context": "commencement",
+   "from": "s. 47(1)(d)",
+   "from_uri": "ukpga/1984/42/section/47/1/d",
+   "phrase": "paragraphs 1(b), 6, 7 and 28 of Schedule 1",
+   "snippet": "Part IV and paragraphs 1(b), 6, 7 and 28 of Schedule 1 shall come into force on such day as the Lord Advocate appoints; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p28"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_42.s45` has been deprecated: s. 45 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1984/42/section/45)",
+   "hint": "s. 45: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1984/42/section/45",
+   "context": "commencement",
+   "from": "s. 47(1)(e)",
+   "from_uri": "ukpga/1984/42/section/47/1/e",
+   "phrase": "section 45",
+   "snippet": "Part V, section 45 above and paragraph 3 of Schedule 2 and the repeals specified in Sche",
+   "title": "",
+   "from_status": "live",
+   "target": "s45"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/16",
+ "title": "Regency Act 1937",
+ "valid": "2022-12-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

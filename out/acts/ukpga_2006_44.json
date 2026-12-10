@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2006/44",
+ "title": "NHS Redress Act 2006",
+ "valid": "2022-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 35,
+  "skipped_provisions": 14,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 202
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

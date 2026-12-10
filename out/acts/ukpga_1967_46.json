@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/46",
+ "title": "Protection of Birds Act 1967",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 8,
+  "skipped_provisions": 10,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

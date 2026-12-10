@@ -1,0 +1,34 @@
+{
+ "act": "aep/WillandMar/6-7/3",
+ "title": "Taxation (No. 3) Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 84,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 84
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XLIV",
+   "uri": "aep/WillandMar/6-7/3/section/XLIV/enacted",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Commissioners to take the Oaths of 1 W. & M. Sess. 1. c. 8. which Commissioners may administer."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XLVII",
+   "uri": "aep/WillandMar/6-7/3/section/XLVII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Gentlemen, who by 3 W. & M. c.6. paid double, or have been returned into Exchequer for Non-payment, not appearing before the Commissioners to take the Oaths, to pay double."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

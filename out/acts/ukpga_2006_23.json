@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2006/23",
+ "title": "National Lottery Act 2006",
+ "valid": "2013-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 182,
+  "refs": 23,
+  "skipped_provisions": 105,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 182
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 7(2)(a)",
+   "from_uri": "ukpga/2006/23/section/7/2/a",
+   "phrase": "paragraph (c)",
+   "snippet": "at the end of paragraph (c) add “ and ”, and",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

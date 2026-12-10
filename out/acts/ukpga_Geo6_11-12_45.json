@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/11-12/45",
+ "title": "Agriculture (Scotland) Act 1948",
+ "valid": "2025-06-16",
+ "unapplied_effects": 13,
+ "stats": {
+  "provisions": 251,
+  "refs": 6,
+  "skipped_provisions": 39,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 180
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

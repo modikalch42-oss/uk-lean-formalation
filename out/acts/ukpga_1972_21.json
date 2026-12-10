@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1972/21",
+ "title": "Deposit of Poisonous Waste Act 1972",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 87,
+  "refs": 35,
+  "skipped_provisions": 1,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 87
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

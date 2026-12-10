@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/66",
+ "title": "An Act to prevent in Great Britain the illegally carrying away Burk; and for amending Two Acts, passed in the sixth and Ninth Years of His present Majesty's Reign, for the Preservation of Timber Trees, Underwoods, Roots, Shrubs, Plants, Hollies, Thorns and Quicksets.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

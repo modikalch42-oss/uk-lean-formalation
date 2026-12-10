@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2023/36",
+ "title": "Social Housing (Regulation) Act 2023",
+ "valid": "2024-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 646,
+  "refs": 14,
+  "skipped_provisions": 501,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 646
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

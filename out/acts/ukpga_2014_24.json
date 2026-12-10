@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2014/24",
+ "title": "House of Lords Reform Act 2014",
+ "valid": "2026-04-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 66,
+  "refs": 16,
+  "skipped_provisions": 0,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

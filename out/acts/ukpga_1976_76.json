@@ -1,0 +1,172 @@
+{
+ "act": "ukpga/1976/76",
+ "title": "Energy Act 1976",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 298,
+  "refs": 102,
+  "skipped_provisions": 18,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 286
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1(1)",
+   "from_uri": "ukpga/1976/76/schedule/1/paragraph/1/1n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_76.sch1.p1.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1(1)(a)",
+   "from_uri": "ukpga/1976/76/schedule/1/paragraph/1/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_76.sch1.p1.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1(1)(b)",
+   "from_uri": "ukpga/1976/76/schedule/1/paragraph/1/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_76.sch1.p1.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1(2)",
+   "from_uri": "ukpga/1976/76/schedule/1/paragraph/1/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_76.sch1.p1.«sp(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/9",
+   "context": "stale",
+   "from": "s. 17(1)",
+   "from_uri": "ukpga/1976/76/section/17/1",
+   "phrase": "section 9 or 23(2)",
+   "snippet": "ept in the case of Orders in council under section 3 and orders under section 9 or 23(2)) be subject to annulment in pursuance of a resolution of either House",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/9",
+   "context": "historic",
+   "from": "s. 18(2)(a)",
+   "from_uri": "ukpga/1976/76/section/18/2/a",
+   "phrase": "sections  9, 12 and 12A",
+   "snippet": "tion or otherwise (but subject to subsection (3) below in the case of sections  9, 12 and 12A); or",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/9",
+   "context": "stale",
+   "from": "s. 18(3)(a)",
+   "from_uri": "ukpga/1976/76/section/18/3/a",
+   "phrase": "section  9, 12 or 12A",
+   "snippet": "any provision made by section  9, 12 or 12A of this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s7` has been deprecated: s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/7)",
+   "hint": "s. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/7",
+   "context": "stale",
+   "from": "s. 23(3)",
+   "from_uri": "ukpga/1976/76/section/23/3",
+   "phrase": "sections 7 to 11, 13 and 14",
+   "snippet": "This Act, except sections 7 to 11, 13 and 14 and paragraph 5 of Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s11`",
+   "confidence": "high",
+   "from": "s. 23(3)",
+   "from_uri": "ukpga/1976/76/section/23/3",
+   "phrase": "sections 7 to 11, 13 and 14",
+   "snippet": "This Act, except sections 7 to 11, 13 and 14 and paragraph 5 of Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s13` has been deprecated: s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/13)",
+   "hint": "s. 13: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/13",
+   "context": "stale",
+   "from": "s. 23(3)",
+   "from_uri": "ukpga/1976/76/section/23/3",
+   "phrase": "sections 7 to 11, 13 and 14",
+   "snippet": "This Act, except sections 7 to 11, 13 and 14 and paragraph 5 of Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1976_76.s14` has been deprecated: s. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/76/section/14)",
+   "hint": "s. 14: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1976/76/section/14",
+   "context": "stale",
+   "from": "s. 23(3)",
+   "from_uri": "ukpga/1976/76/section/23/3",
+   "phrase": "sections 7 to 11, 13 and 14",
+   "snippet": "This Act, except sections 7 to 11, 13 and 14 and paragraph 5 of Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s14"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 5",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "live/N.I. and live/E+W+S"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

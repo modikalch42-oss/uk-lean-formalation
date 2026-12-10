@@ -1,0 +1,340 @@
+{
+ "act": "ukpga/1992/40",
+ "title": "Friendly Societies Act 1992",
+ "valid": "2020-12-31",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 4146,
+  "refs": 818,
+  "skipped_provisions": 414,
+  "relative_refs": 407,
+  "adjusted_levels": 0,
+  "live_provisions": 3513
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/1992/40/part/II/crossheading/constitution-and-purposes-of-incorporated-friendly-societies/section/11/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1992_40.s11.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 10 para. 6A(b)",
+   "from_uri": "ukpga/1992/40/schedule/10/paragraph/6A/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1992_40.sch10.p6A.«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 90(4) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 90(5)",
+   "from_uri": "ukpga/1992/40/section/90/5",
+   "phrase": "subsection (4)(b)",
+   "snippet": "A notice published in pursuance of subsection (4)(b) above shall—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(b)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (2A)”, but the provision with that number is s. 104(2A)",
+   "lean": "Unknown identifier `«p(2A)»`",
+   "confidence": "high",
+   "from": "s. 104(1)(b)",
+   "from_uri": "ukpga/1992/40/section/104/1/b",
+   "phrase": "paragraph (2A)",
+   "snippet": "r inspection on reasonable notice by members of the public subject to paragraph (2A) below below.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(2A)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (2A)”, but the provision with that number is s. 104(2A)",
+   "lean": "Unknown identifier `«p(2A)»`",
+   "confidence": "high",
+   "from": "s. 104(2)",
+   "from_uri": "ukpga/1992/40/section/104/2",
+   "phrase": "paragraph (2A)",
+   "snippet": "Any member of the public shall be entitled, subject to paragraph (2A) below, to be furnished with a copy of all or any of the documents or ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(2A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/32",
+   "context": "historic",
+   "from": "s. 117(4)",
+   "from_uri": "ukpga/1992/40/section/117/4",
+   "phrase": "section 32",
+   "snippet": "l business class 1 or 2, if the society concerned is authorised under section 32 above to carry on long term business class I.",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (3)(b)”, but the provision with that number is Sch. 13D para. 2(3)(b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «p(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 13D para. 2(4)",
+   "from_uri": "ukpga/1992/40/schedule/13D/paragraph/2/4",
+   "phrase": "paragraph (3)(b)",
+   "snippet": "e than one person has been chairman during the year, the reference in paragraph (3)(b) to the emoluments of the chairman is to the aggregate of the emolumen",
+   "title": "",
+   "from_status": "live",
+   "target": "p(3).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(5)»`",
+   "confidence": "low",
+   "from": "Sch. 13D para. 11(1)",
+   "from_uri": "ukpga/1992/40/schedule/13D/paragraph/11/1",
+   "phrase": "sub-paragraph (5)",
+   "snippet": "This paragraph applies, subject to sub-paragraph (5), in relation to—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(5)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(a)”, but the provision with that number is Sch. 13D para. 13(1)(a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 13D para. 13(4)",
+   "from_uri": "ukpga/1992/40/schedule/13D/paragraph/13/4",
+   "phrase": "paragraph (1)(a)",
+   "snippet": "account in determining the relevant annual number for the purposes of paragraph (1)(a) there must also be stated the aggregate amounts respectively of—This ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s69` has been deprecated: s. 69 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/69)",
+   "hint": "s. 69: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/69",
+   "context": "stale",
+   "from": "Sch. 13E para. 14(4)(a)",
+   "from_uri": "ukpga/1992/40/schedule/13E/paragraph/14/4/a",
+   "phrase": "section 69(F)(2)",
+   "snippet": "and its subsidiary undertakings as a whole, of the matters set out in section 69(F)(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s69.ssp(F).sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s69` has been deprecated: s. 69 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/69)",
+   "hint": "s. 69: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/69",
+   "context": "stale",
+   "from": "Sch. 13E para. 15(3)(a)",
+   "from_uri": "ukpga/1992/40/schedule/13E/paragraph/15/3/a",
+   "phrase": "section 69(F)(2)",
+   "snippet": "and its subsidiary undertakings as a whole, of the matters set out in section 69(F)(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s69.ssp(F).sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s69` has been deprecated: s. 69 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/69)",
+   "hint": "s. 69: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/69",
+   "context": "stale",
+   "from": "Sch. 13E para. 18(3)(a)",
+   "from_uri": "ukpga/1992/40/schedule/13E/paragraph/18/3/a",
+   "phrase": "section 69(F)(2)",
+   "snippet": "and its subsidiary undertakings as a whole, of the matters set out in section 69(F)(2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s69.ssp(F).sp(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.sch14.p7.«sp(2)»` has been deprecated: Sch. 14 para. 7(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/schedule/14/paragraph/7/2)",
+   "hint": "Sch. 14 para. 7(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/schedule/14/paragraph/7/2",
+   "context": "stale",
+   "from": "Sch. 14 para. 7(3)(a)",
+   "from_uri": "ukpga/1992/40/schedule/14/paragraph/7/3/a",
+   "phrase": "sub-paragraph (2)(b)",
+   "snippet": "the conditions mentioned in sub-paragraph (1)(a) and (b) and sub-paragraph (2)(b) above are satisfied; and",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/32",
+   "context": "stale",
+   "from": "Sch. 15 para. 14(a)",
+   "from_uri": "ukpga/1992/40/schedule/15/paragraph/14/a",
+   "phrase": "section 32",
+   "snippet": "out authorisation under Part I of the Insurance Companies Act 1982 or section 32 of this Act; or",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(c)(v)”, but the provision with that number is Sch. 15 para. 15(1)(c)(v)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 15 para. 15(6)(b)",
+   "from_uri": "ukpga/1992/40/schedule/15/paragraph/15/6/b",
+   "phrase": "paragraph (1)(c)(v)",
+   "snippet": "if the transferee falls within paragraph (1)(c)(v), the supervisory authority in Switzerland;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(c).sp(v)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(c)(vi)”, but the provision with that number is Sch. 15 para. 15(1)(c)(vi)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 15 para. 15(6)(c)",
+   "from_uri": "ukpga/1992/40/schedule/15/paragraph/15/6/c",
+   "phrase": "paragraph (1)(c)(vi)",
+   "snippet": "if the transferee falls within paragraph (1)(c)(vi), the appropriate authority or other supervisory body responsible for ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(c).sp(vi)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)(c)(v)”, but the provision with that number is Sch. 15 para. 15A(1)(c)(v)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «p(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 15 para. 15A(6)(b)",
+   "from_uri": "ukpga/1992/40/schedule/15/paragraph/15A/6/b",
+   "phrase": "paragraph (1)(c)(v)",
+   "snippet": "if the transferee falls within paragraph (1)(c)(v), the appropriate authority or other supervisory body responsible for ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1).p(c).sp(v)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_40.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/40/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/40/section/32",
+   "context": "historic",
+   "from": "Sch. 15 para. 16",
+   "from_uri": "ukpga/1992/40/schedule/15/paragraph/16",
+   "phrase": "section 32",
+   "snippet": " is no substantial risk that the society will not be authorised under section 32 above to carry on non-insurance business of that description.",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 68",
+   "uri": "ukpga/1992/40/section/68",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Accounting records ..."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 73",
+   "uri": "ukpga/1992/40/section/73",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Auditor’s report."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 78A",
+   "uri": "ukpga/1992/40/section/78A",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation of Part 6"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 59(9)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(1)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(1)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(2) [list item 1]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(2) [list item 2]",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(4)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(4)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 63(4)(b)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

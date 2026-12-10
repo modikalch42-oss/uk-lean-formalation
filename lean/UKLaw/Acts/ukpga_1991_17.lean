@@ -1,0 +1,154 @@
+import UKLaw.Core
+/-!
+# Maintenance Enforcement Act 1991
+Generated from https://www.legislation.gov.uk/ukpga/1991/17/data.xml (revised text as at 2014-04-22; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_1991_17
+
+def «s1» : Provision := live "ukpga/1991/17/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/1991/17/section/1/1"
+def «s1».«ss(1A)» : Provision := live "ukpga/1991/17/section/1/1A"
+def «s1».«ss(2)» : Provision := live "ukpga/1991/17/section/1/2"
+def «s1».«ss(2)».«p(a)» : Provision := live "ukpga/1991/17/section/1/2/a"
+def «s1».«ss(2)».«p(b)» : Provision := live "ukpga/1991/17/section/1/2/b"
+def «s1».«ss(3)» : Provision := live "ukpga/1991/17/section/1/3"
+def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/1991/17/section/1/3/a"
+def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/1991/17/section/1/3/b"
+def «s1».«ss(3A)» : Provision := live "ukpga/1991/17/section/1/3A"
+def «s1».«ss(3A)».«p(a)» : Provision := live "ukpga/1991/17/section/1/3A/a"
+def «s1».«ss(3A)».«p(b)» : Provision := live "ukpga/1991/17/section/1/3A/b"
+def «s1».«ss(4)» : Provision := live "ukpga/1991/17/section/1/4"
+def «s1».«ss(4)».«p(a)» : Provision := live "ukpga/1991/17/section/1/4/a"
+def «s1».«ss(4)».«p(b)» : Provision := live "ukpga/1991/17/section/1/4/b"
+def «s1».«ss(4A)» : Provision := live "ukpga/1991/17/section/1/4A"
+def «s1».«ss(4A)».«p(a)» : Provision := live "ukpga/1991/17/section/1/4A/a"
+def «s1».«ss(4A)».«p(b)» : Provision := live "ukpga/1991/17/section/1/4A/b"
+def «s1».«ss(4A)».«p(c)» : Provision := live "ukpga/1991/17/section/1/4A/c"
+def «s1».«ss(5)» : Provision := live "ukpga/1991/17/section/1/5"
+def «s1».«ss(5)».«p(a)» : Provision := live "ukpga/1991/17/section/1/5/a"
+def «s1».«ss(5)».«p(b)» : Provision := live "ukpga/1991/17/section/1/5/b"
+def «s1».«ss(5)».«p(c)» : Provision := live "ukpga/1991/17/section/1/5/c"
+def «s1».«ss(6)» : Provision := live "ukpga/1991/17/section/1/6"
+def «s1».«ss(6)».«p(a)» : Provision := live "ukpga/1991/17/section/1/6/a"
+def «s1».«ss(6)».«p(b)» : Provision := live "ukpga/1991/17/section/1/6/b"
+def «s1».«ss(7)» : Provision := live "ukpga/1991/17/section/1/7"
+def «s1».«ss(7)».«p(a)» : Provision := live "ukpga/1991/17/section/1/7/a"
+def «s1».«ss(7)».«p(b)» : Provision := live "ukpga/1991/17/section/1/7/b"
+def «s1».«ss(8)» : Provision := live "ukpga/1991/17/section/1/8"
+def «s1».«ss(8A)» : Provision := live "ukpga/1991/17/section/1/8A"
+def «s1».«ss(9)» : Provision := live "ukpga/1991/17/section/1/9"
+def «s1».«ss(9)».«p(a)» : Provision := live "ukpga/1991/17/section/1/9/a"
+def «s1».«ss(9)».«p(b)» : Provision := live "ukpga/1991/17/section/1/9/b"
+def «s1».«ss(10)» : Provision := live "ukpga/1991/17/section/1/10"
+def «s1».«ss(10)».«li1» : Provision := live ""
+def «s1».«ss(10)».«li2» : Provision := live ""
+def «s1».«ss(10)».«p(a)» : Provision := live "ukpga/1991/17/section/1/10/a"
+def «s1».«ss(10)».«p(b)» : Provision := live "ukpga/1991/17/section/1/10/b"
+def «s1».«ss(10)».«p(c)» : Provision := live "ukpga/1991/17/section/1/10/c"
+def «s1».«ss(10)».«p(c)».«li1» : Provision := live ""
+def «s1».«ss(10)».«p(c)».«li2» : Provision := live ""
+def «s1».«ss(11)» : Provision := live "ukpga/1991/17/section/1/11"
+def «s2» : Provision := live "ukpga/1991/17/section/2"
+def «s3» : Provision := live "ukpga/1991/17/section/3"
+def «s4» : Provision := live "ukpga/1991/17/section/4"
+def «s5» : Provision := live "ukpga/1991/17/section/5"
+def «s6» : Provision := live "ukpga/1991/17/section/6"
+@[deprecated "s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/section/7)" (since := "revised text 2014-04-22")]
+def «s7» : Provision := repealed "ukpga/1991/17/section/7"
+@[deprecated "s. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/section/8)" (since := "revised text 2014-04-22")]
+def «s8» : Provision := repealed "ukpga/1991/17/section/8"
+@[deprecated "s. 9 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/section/9)" (since := "revised text 2014-04-22")]
+def «s9» : Provision := repealed "ukpga/1991/17/section/9"
+def «s10» : Provision := live "ukpga/1991/17/section/10"
+def «s11» : Provision := live "ukpga/1991/17/section/11"
+def «s11».«ss(1)» : Provision := live "ukpga/1991/17/section/11/1"
+def «s11».«ss(2)» : Provision := live "ukpga/1991/17/section/11/2"
+def «s12» : Provision := live "ukpga/1991/17/section/12"
+def «s12».«ss(1)» : Provision := live "ukpga/1991/17/section/12/1"
+def «s12».«ss(2)» : Provision := live "ukpga/1991/17/section/12/2"
+def «s12».«ss(3)» : Provision := live "ukpga/1991/17/section/12/3"
+def «s12».«ss(4)» : Provision := live "ukpga/1991/17/section/12/4"
+def «sch1» : Provision := live "ukpga/1991/17/schedule/1"
+def «sch1».«p1» : Provision := live "ukpga/1991/17/schedule/1/paragraph/1"
+def «sch1».«p1».«sp(1)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/1/1"
+def «sch1».«p1».«sp(2)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/1/2"
+def «sch1».«p1».«sp(2)».«p(f)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/1/2/f"
+def «sch1».«p2» : Provision := live "ukpga/1991/17/schedule/1/paragraph/2"
+@[deprecated "Sch. 1 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/3)" (since := "revised text 2014-04-22")]
+def «sch1».«p3» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/3"
+def «sch1».«p4» : Provision := live "ukpga/1991/17/schedule/1/paragraph/4"
+def «sch1».«p4».«sp(1)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/4/1"
+def «sch1».«p4».«sp(2)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/4/2"
+def «sch1».«p5» : Provision := live "ukpga/1991/17/schedule/1/paragraph/5"
+def «sch1».«p6» : Provision := live "ukpga/1991/17/schedule/1/paragraph/6"
+def «sch1».«p7» : Provision := live "ukpga/1991/17/schedule/1/paragraph/7"
+@[deprecated "Sch. 1 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/8)" (since := "revised text 2014-04-22")]
+def «sch1».«p8» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/8"
+@[deprecated "Sch. 1 para. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/9)" (since := "revised text 2014-04-22")]
+def «sch1».«p9» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/9"
+def «sch1».«p10» : Provision := live "ukpga/1991/17/schedule/1/paragraph/10"
+def «sch1».«p11» : Provision := live "ukpga/1991/17/schedule/1/paragraph/11"
+def «sch1».«p12» : Provision := live "ukpga/1991/17/schedule/1/paragraph/12"
+@[deprecated "Sch. 1 para. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/13)" (since := "revised text 2014-04-22")]
+def «sch1».«p13» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/13"
+@[deprecated "Sch. 1 para. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/14)" (since := "revised text 2014-04-22")]
+def «sch1».«p14» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/14"
+@[deprecated "Sch. 1 para. 15 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/15)" (since := "revised text 2014-04-22")]
+def «sch1».«p15» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/15"
+@[deprecated "Sch. 1 para. 16 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/16)" (since := "revised text 2014-04-22")]
+def «sch1».«p16» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/16"
+@[deprecated "Sch. 1 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/17)" (since := "revised text 2014-04-22")]
+def «sch1».«p17» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/17"
+@[deprecated "Sch. 1 para. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/18)" (since := "revised text 2014-04-22")]
+def «sch1».«p18» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/18"
+def «sch1».«p19» : Provision := live "ukpga/1991/17/schedule/1/paragraph/19"
+def «sch1».«p19».«sp(1)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/19/1"
+def «sch1».«p19».«sp(2)» : Provision := live "ukpga/1991/17/schedule/1/paragraph/19/2"
+@[deprecated "Sch. 1 para. 20 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/20)" (since := "revised text 2014-04-22")]
+def «sch1».«p20» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/20"
+@[deprecated "Sch. 1 para. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/1/paragraph/21)" (since := "revised text 2014-04-22")]
+def «sch1».«p21» : Provision := repealed "ukpga/1991/17/schedule/1/paragraph/21"
+def «sch2» : Provision := live "ukpga/1991/17/schedule/2"
+def «sch2».«p1» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1"
+def «sch2».«p1».«sp(1)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/1"
+def «sch2».«p1».«sp(2)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/2"
+def «sch2».«p1».«sp(3)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/3"
+def «sch2».«p1».«sp(4)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/4"
+def «sch2».«p1».«sp(5)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/5"
+def «sch2».«p1».«sp(6)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/1/6"
+def «sch2».«p2» : Provision := live "ukpga/1991/17/schedule/2/paragraph/2"
+def «sch2».«p2».«p(a)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/2/a"
+def «sch2».«p2».«sp(a)» : Provision := «sch2».«p2».«p(a)»
+def «sch2».«p2».«p(b)» : Provision := live "ukpga/1991/17/schedule/2/paragraph/2/b"
+def «sch2».«p2».«sp(b)» : Provision := «sch2».«p2».«p(b)»
+@[deprecated "Sch. 2 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/3)" (since := "revised text 2014-04-22")]
+def «sch2».«p3» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/3"
+@[deprecated "Sch. 2 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/4)" (since := "revised text 2014-04-22")]
+def «sch2».«p4» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/4"
+def «sch2».«p5» : Provision := live "ukpga/1991/17/schedule/2/paragraph/5"
+@[deprecated "Sch. 2 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/6)" (since := "revised text 2014-04-22")]
+def «sch2».«p6» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/6"
+@[deprecated "Sch. 2 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/7)" (since := "revised text 2014-04-22")]
+def «sch2».«p7» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/7"
+@[deprecated "Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/8)" (since := "revised text 2014-04-22")]
+def «sch2».«p8» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/8"
+def «sch2».«p9» : Provision := live "ukpga/1991/17/schedule/2/paragraph/9"
+@[deprecated "Sch. 2 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/10)" (since := "revised text 2014-04-22")]
+def «sch2».«p10» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/10"
+@[deprecated "Sch. 2 para. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/11)" (since := "revised text 2014-04-22")]
+def «sch2».«p11» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/11"
+@[deprecated "Sch. 2 para. 11(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/11/1)" (since := "revised text 2014-04-22")]
+def «sch2».«p11».«sp(1)» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/11/1"
+@[deprecated "Sch. 2 para. 11(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/17/schedule/2/paragraph/11/2)" (since := "revised text 2014-04-22")]
+def «sch2».«p11».«sp(2)» : Provision := repealed "ukpga/1991/17/schedule/2/paragraph/11/2"
+def «sch3» : Provision := live "ukpga/1991/17/schedule/3"
+end UKLaw.ukpga_1991_17
+
+namespace UKLaw.ukpga_1991_17.«s12».«ss(4)»
+example := cite «sch1».«p3»
+example := cite «sch1».«p6»
+example := cite «s10»
+end UKLaw.ukpga_1991_17.«s12».«ss(4)»

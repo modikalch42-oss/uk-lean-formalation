@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/100",
+ "title": "An Act to explain and amend an Act made in the sixth Year of the Reign of His late Majesty King George the Second, intituled, An Act for erecting Piers in, and for repairing and keeping in Repair the Harbour of Little Hampton, called Arundel Port, in the County of Sussex; and for impowering the Commissioners acting under the said Act to improve the Navigation of the River Arun, from the said Harbour to the Town of Arundel, in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

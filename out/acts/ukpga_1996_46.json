@@ -1,0 +1,74 @@
+{
+ "act": "ukpga/1996/46",
+ "title": "Armed Forces Act 1996",
+ "valid": "2014-03-10",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 321,
+  "refs": 11,
+  "skipped_provisions": 65,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 142
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (6)”, but the provision with that number is s. 14(6)",
+   "lean": "Unknown identifier `«p(6)»`",
+   "confidence": "high",
+   "from": "s. 14(3)(a)",
+   "from_uri": "ukpga/1996/46/section/14/3/a",
+   "phrase": "paragraph (6)",
+   "snippet": "in paragraph (6) the words “Subject to paragraph (7)\" shall cease to have effect; and",
+   "title": "",
+   "from_status": "live",
+   "target": "p(6)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (7)”, but the provision with that number is s. 14(7)",
+   "lean": "Unknown identifier `«p(7)»`",
+   "confidence": "high",
+   "from": "s. 14(3)(a)",
+   "from_uri": "ukpga/1996/46/section/14/3/a",
+   "phrase": "paragraph (7)",
+   "snippet": "in paragraph (6) the words “Subject to paragraph (7)\" shall cease to have effect; and",
+   "title": "",
+   "from_status": "live",
+   "target": "p(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_46.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/46/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/46/section/1",
+   "context": "commencement",
+   "from": "s. 36(3)",
+   "from_uri": "ukpga/1996/46/section/36/3",
+   "phrase": "Sections 1 and 34",
+   "snippet": "Sections 1 and 34 shall come into force on the passing of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_46.s34` has been deprecated: s. 34 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/46/section/34)",
+   "hint": "s. 34: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/46/section/34",
+   "context": "commencement",
+   "from": "s. 36(3)",
+   "from_uri": "ukpga/1996/46/section/36/3",
+   "phrase": "Sections 1 and 34",
+   "snippet": "Sections 1 and 34 shall come into force on the passing of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s34"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

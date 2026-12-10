@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/32-33/42",
+ "title": "Irish Church Act 1869",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 127,
+  "refs": 0,
+  "skipped_provisions": 18,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 127
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

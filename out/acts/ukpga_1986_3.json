@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/3",
+ "title": "Atomic Energy Authority Act 1986",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 76,
+  "refs": 10,
+  "skipped_provisions": 4,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

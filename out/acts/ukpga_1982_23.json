@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1982/23",
+ "title": "Oil and Gas (Enterprise) Act 1982",
+ "valid": "2017-06-15",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 351,
+  "refs": 3,
+  "skipped_provisions": 25,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1982_23.pt2` has been deprecated: Pt. 2 — version ended 1999-02-15 (https://www.legislation.gov.uk/ukpga/1982/23/part/II)",
+   "hint": "Pt. 2: version ended 1999-02-15",
+   "target_uri": "ukpga/1982/23/part/II",
+   "context": "stale",
+   "from": "s. 38(3)",
+   "from_uri": "ukpga/1982/23/section/38/3",
+   "phrase": "Parts II and III",
+   "snippet": "This Act, except Parts II and III and Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1982_23.pt3` has been deprecated: Pt. 3 — version ended 1999-02-15 (https://www.legislation.gov.uk/ukpga/1982/23/part/III)",
+   "hint": "Pt. 3: version ended 1999-02-15",
+   "target_uri": "ukpga/1982/23/part/III",
+   "context": "stale",
+   "from": "s. 38(3)",
+   "from_uri": "ukpga/1982/23/section/38/3",
+   "phrase": "Parts II and III",
+   "snippet": "This Act, except Parts II and III and Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1982_23.sch2` has been deprecated: Sch. 2 — version ended 1999-02-15 (https://www.legislation.gov.uk/ukpga/1982/23/schedule/2)",
+   "hint": "Sch. 2: version ended 1999-02-15",
+   "target_uri": "ukpga/1982/23/schedule/2",
+   "context": "stale",
+   "from": "s. 38(3)",
+   "from_uri": "ukpga/1982/23/section/38/3",
+   "phrase": "Schedule 2",
+   "snippet": "This Act, except Parts II and III and Schedule 2, extends to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

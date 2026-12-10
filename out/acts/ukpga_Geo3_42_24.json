@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/24",
+ "title": "An Act to repeal the Duties on Cinnamon imported by the East India Company, and on Cassia Lignea of all Sorts, and for granting new Duties in lieu thereof; and to repeal the Custom Duties on certain Hides and Skins; and to repeal certain Duties granted by an Act of the last Session of Parliament upon Box Wood imported, and granting new Duties in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

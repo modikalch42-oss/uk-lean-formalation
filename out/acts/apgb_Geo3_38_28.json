@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/28",
+ "title": "An Act to prevent, during the War, Persons residing or being in Great Britain, from advancing Money or Effects for the Purchase or on the Credit of Debts owing to the Government of the United Provinces, or any Bodies Politic or Corporate, or any Persons within the said Provinces, without Licence for that Purpose; and for extending the Provisions of an Act made in the thirty third Year of the Reign of His present Majesty, more effectually to prevent, during the present War between Great Britain and France, all Traitorous Correspondence with, or Aid or Assistance being given to His Majesty's Enemies, to the said United Provinces, and to the Persons exercising the Powers of Government therein, and also to the Persons, Territories and Places under their Government.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

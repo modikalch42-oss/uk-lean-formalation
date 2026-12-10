@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1963/54",
+ "title": "Kenya Independence Act 1963",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 48,
+  "refs": 3,
+  "skipped_provisions": 17,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

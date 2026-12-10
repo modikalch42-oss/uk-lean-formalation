@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1975/45",
+ "title": "Finance (No. 2) Act 1975",
+ "valid": "2004-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 117,
+  "refs": 10,
+  "skipped_provisions": 27,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 72
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 4",
+   "from_uri": "ukpga/1975/45/part/IV",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1975_45.pt4` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1963/38",
+ "title": "Water Resources Act 1963",
+ "valid": "1991-06-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 139,
+  "refs": 3,
+  "skipped_provisions": 9,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 49
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s68.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 79(2)(b)",
+   "from_uri": "ukpga/1963/38/section/79/2/b",
+   "phrase": "section 68(1)",
+   "snippet": "hall be construed as a reference to any such water as is mentioned in section 68(1) of this Act; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s68.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1963_38.s126.«ss(1)»` has been deprecated: s. 126(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1963/38/section/126/12)",
+   "hint": "s. 126(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1963/38/section/126/12",
+   "context": "stale",
+   "from": "s. 137(2)(b)",
+   "from_uri": "ukpga/1963/38/section/137/2/b",
+   "phrase": "section 126 (1)",
+   "snippet": " in so far as it affects the operation of the enactments mentioned in section 126 (1) of this Act in accordance with that subsection or in so far as it aff",
+   "title": "",
+   "from_status": "live",
+   "target": "s126.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

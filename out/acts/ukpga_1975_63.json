@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/63",
+ "title": "Inheritance (Provision for Family and Dependants) Act 1975",
+ "valid": "2022-04-06",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 280,
+  "refs": 160,
+  "skipped_provisions": 9,
+  "relative_refs": 56,
+  "adjusted_levels": 0,
+  "live_provisions": 276
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

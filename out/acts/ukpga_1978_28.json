@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1978/28",
+ "title": "Adoption (Scotland) Act 1978",
+ "valid": "2018-12-21",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 158,
+  "refs": 10,
+  "skipped_provisions": 2,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_28.s65` has been deprecated: s. 65 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/65)",
+   "hint": "s. 65: marked as repealed",
+   "target_uri": "ukpga/1978/28/section/65",
+   "context": "stale",
+   "from": "s. 38(1)(a)",
+   "from_uri": "ukpga/1978/28/section/38/1/a",
+   "phrase": "section 65(1)",
+   "snippet": "an adoption order within the meaning of section 65(1);",
+   "title": "",
+   "from_status": "live",
+   "target": "s65.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_28.s65` has been deprecated: s. 65 — marked as repealed (https://www.legislation.gov.uk/ukpga/1978/28/section/65)",
+   "hint": "s. 65: marked as repealed",
+   "target_uri": "ukpga/1978/28/section/65",
+   "context": "stale",
+   "from": "s. 38(1)(d)",
+   "from_uri": "ukpga/1978/28/section/38/1/d",
+   "phrase": "section 65(2)",
+   "snippet": "an “overseas adoption”: within the meaning of section 65(2); or",
+   "title": "",
+   "from_status": "live",
+   "target": "s65.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

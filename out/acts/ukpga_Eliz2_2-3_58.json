@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/2-3/58",
+ "title": "Charitable Trusts (Validation) Act 1954",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 16,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1972/65",
+ "title": "National Debt Act 1972",
+ "valid": "2008-07-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 99,
+  "refs": 8,
+  "skipped_provisions": 62,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 16(2)",
+   "from_uri": "ukpga/1972/65/section/16/2",
+   "phrase": "paragraph (b)",
+   "snippet": "of the foregoing subsection and containing an order made by virtue of paragraph (b) in section 15(1) of this Act shall be subject to annulment in pursuan",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Invalid field `s11`: The environment does not contain `UKLaw.Provision.s11`, so it is not possible to project the field `s11` from an expression\n  «ss(1)».«p(b)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 19",
+   "from_uri": "ukpga/1972/65/section/19",
+   "phrase": "section 11 of subsection (1)(b)",
+   "snippet": "ose provisions shall extend to the Isle of Man with the omission from section 11 of subsection (1)(b) and so much of subsection (2) as follows paragraph (b) of that subsec",
+   "title": "Application of certain provisions of Act to Channel Islands and Isle of Man.",
+   "from_status": "live",
+   "target": "ss(1).p(b).s11"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

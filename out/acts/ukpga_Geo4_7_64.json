@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/7/64",
+ "title": "Criminal Law Act 1826",
+ "valid": "2006-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 2
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

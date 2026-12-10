@@ -1,0 +1,133 @@
+{
+ "act": "ukpga/1995/7",
+ "title": "Requirements of Writing (Scotland) Act 1995",
+ "valid": "2025-04-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 645,
+  "refs": 144,
+  "skipped_provisions": 194,
+  "relative_refs": 97,
+  "adjusted_levels": 0,
+  "live_provisions": 617
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1n3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)(a)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)(b)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)(c)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)(c)(i)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1/c/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)».«p(c)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1)(c)(ii)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1/c/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1)».«p(c)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1A)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1An2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1A)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 2 para. 3A(1B)",
+   "from_uri": "ukpga/1995/7/schedule/2/crossheading/limited-liability-partnerships/paragraph/3A/1Bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_7.sch2.p3A.«sp(1B)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_7.s13.«ss(2)»` has been deprecated: s. 13(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/13/2)",
+   "hint": "s. 13(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/7/section/13/2",
+   "context": "stale",
+   "from": "s. 13(3)",
+   "from_uri": "ukpga/1995/7/section/13/3",
+   "phrase": "subsections (1) and (2)",
+   "snippet": "Subject to subsections (1) and (2) above, this Act binds the Crown.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

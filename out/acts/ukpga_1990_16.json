@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1990/16",
+ "title": "Food Safety Act 1990",
+ "valid": "2026-10-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 894,
+  "refs": 182,
+  "skipped_provisions": 132,
+  "relative_refs": 115,
+  "adjusted_levels": 0,
+  "live_provisions": 875
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_16.sch2.p12` has been deprecated: Sch. 2 para. 12 — repealed (https://www.legislation.gov.uk/ukpga/1990/16/schedule/2/paragraph/12)",
+   "hint": "Sch. 2 para. 12: repealed",
+   "target_uri": "ukpga/1990/16/schedule/2/paragraph/12",
+   "context": "stale",
+   "from": "s. 60(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "paragraphs 12 to 15 of Schedule 2",
+   "snippet": "paragraphs 12 to 15 of Schedule 2 and, so far as relating to those paragraphs, section 52.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p12"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_16.sch2.p15` has been deprecated: Sch. 2 para. 15 — repealed (https://www.legislation.gov.uk/ukpga/1990/16/schedule/2/paragraph/15)",
+   "hint": "Sch. 2 para. 15: repealed",
+   "target_uri": "ukpga/1990/16/schedule/2/paragraph/15",
+   "context": "stale",
+   "from": "s. 60(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "paragraphs 12 to 15 of Schedule 2",
+   "snippet": "paragraphs 12 to 15 of Schedule 2 and, so far as relating to those paragraphs, section 52.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p15"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

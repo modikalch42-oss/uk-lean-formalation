@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/2",
+ "title": "German Conventions Act 1955",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 5,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

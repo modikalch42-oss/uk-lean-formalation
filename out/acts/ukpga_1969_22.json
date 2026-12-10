@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1969/22",
+ "title": "Redundant Churches and Other Religious Buildings Act 1969",
+ "valid": "2024-11-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 69,
+  "refs": 18,
+  "skipped_provisions": 6,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

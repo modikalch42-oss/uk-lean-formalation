@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2009/3",
+ "title": "Northern Ireland Act 2009",
+ "valid": "2010-04-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 531,
+  "refs": 7,
+  "skipped_provisions": 347,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 519
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

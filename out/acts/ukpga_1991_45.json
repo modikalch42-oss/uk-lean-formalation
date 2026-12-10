@@ -1,0 +1,145 @@
+{
+ "act": "ukpga/1991/45",
+ "title": "Coal Mining Subsidence Act 1991",
+ "valid": "2024-11-04",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 891,
+  "refs": 274,
+  "skipped_provisions": 140,
+  "relative_refs": 134,
+  "adjusted_levels": 0,
+  "live_provisions": 880
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(b)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(b)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/an4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(a)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/an5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 52(1)(b)",
+   "from_uri": "ukpga/1991/45/part/V/crossheading/general/section/52/1/bn5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1991_45.s52.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_45.s46.«ss(2)»` has been deprecated: s. 46(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/45/section/46/2)",
+   "hint": "s. 46(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/45/section/46/2",
+   "context": "stale",
+   "from": "s. 46(1)",
+   "from_uri": "ukpga/1991/45/section/46/1",
+   "phrase": "subsection (2)",
+   "snippet": "Subject to subsection (2) below, where it is proposed to carry on any underground coal-mining o",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_45.s47.«ss(3)»` has been deprecated: s. 47(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/45/section/47/3)",
+   "hint": "s. 47(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/45/section/47/3",
+   "context": "stale",
+   "from": "s. 47(1)",
+   "from_uri": "ukpga/1991/45/section/47/1",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3) below, where it is proposed to carry on any underground coal-mining o",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_45.s47.«ss(3)»` has been deprecated: s. 47(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/45/section/47/3)",
+   "hint": "s. 47(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/45/section/47/3",
+   "context": "stale",
+   "from": "s. 47(2)",
+   "from_uri": "ukpga/1991/45/section/47/2",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3) below, where any underground coal-mining operations are being carried",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 52(1)(b)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

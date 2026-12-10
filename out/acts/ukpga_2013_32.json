@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/2013/32",
+ "title": "Energy Act 2013",
+ "valid": "2024-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 4177,
+  "refs": 767,
+  "skipped_provisions": 712,
+  "relative_refs": 369,
+  "adjusted_levels": 0,
+  "live_provisions": 4156
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 7 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt7\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 155(2)(b)(i)",
+   "from_uri": "ukpga/2013/32/section/155/2/b/i",
+   "phrase": "Chapter 1",
+   "snippet": "Chapter 1 (general considerations),",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7.ch1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 7 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt7\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 155(2)(b)(ii)",
+   "from_uri": "ukpga/2013/32/section/155/2/b/ii",
+   "phrase": "Chapter 2",
+   "snippet": "Chapter 2 (contracts for difference),",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 7 exists but has no Ch. 4",
+   "lean": "Invalid field `ch4`: The environment does not contain `UKLaw.Provision.ch4`, so it is not possible to project the field `ch4` from an expression\n  pt7\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 155(2)(b)(iii)",
+   "from_uri": "ukpga/2013/32/section/155/2/b/iii",
+   "phrase": "Chapter 4",
+   "snippet": "Chapter 4 (investment contracts),",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7.ch4"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 7 exists but has no Ch. 8",
+   "lean": "Invalid field `ch8`: The environment does not contain `UKLaw.Provision.ch8`, so it is not possible to project the field `ch8` from an expression\n  pt7\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 155(2)(b)(v)",
+   "from_uri": "ukpga/2013/32/section/155/2/b/v",
+   "phrase": "Chapter 8",
+   "snippet": "Chapter 8 (emissions performance standard), and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7.ch8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

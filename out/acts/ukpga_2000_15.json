@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/15",
+ "title": "Television Licences (Disclosure of Information) Act 2000",
+ "valid": "2004-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 46,
+  "refs": 7,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 46
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

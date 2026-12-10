@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/15-16/76",
+ "title": "Common Law Procedure Act 1852",
+ "valid": "2014-04-06",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 35,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

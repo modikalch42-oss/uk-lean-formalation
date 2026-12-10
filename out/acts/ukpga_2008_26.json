@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2008/26",
+ "title": "Local Transport Act 2008",
+ "valid": "2026-04-29",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 1887,
+  "refs": 248,
+  "skipped_provisions": 992,
+  "relative_refs": 123,
+  "adjusted_levels": 0,
+  "live_provisions": 1873
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s23A`",
+   "confidence": "high",
+   "from": "s. 60(3)",
+   "from_uri": "ukpga/2008/26/section/60/3",
+   "phrase": "section 23A",
+   "snippet": "date in the case of any permit must be no more than 5 years after the section 23A start date.",
+   "title": "",
+   "from_status": "live",
+   "target": "s23A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

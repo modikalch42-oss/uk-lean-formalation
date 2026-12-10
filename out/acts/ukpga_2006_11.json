@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/2006/11",
+ "title": "Terrorism Act 2006",
+ "valid": "2023-02-07",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 726,
+  "refs": 118,
+  "skipped_provisions": 160,
+  "relative_refs": 72,
+  "adjusted_levels": 0,
+  "live_provisions": 720
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 36(2)(a) is in the text, but legislation.gov.uk tags it as s. 36(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 36(4)",
+   "from_uri": "ukpga/2006/11/section/36/4",
+   "phrase": "subsection (2)(a)",
+   "snippet": "That person must carry out and report on a review under subsection (2)(a) at least once in every twelve month period ending with an anniversary",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(a)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 36(2)(b) is in the text, but legislation.gov.uk tags it as s. 36(b) (nested at the wrong level)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 36(4C)",
+   "from_uri": "ukpga/2006/11/section/36/4C",
+   "phrase": "subsection (2)(b)",
+   "snippet": "31 January, inform the Secretary of State what (if any) reviews under subsection (2)(b) the person intends to carry out in that year.Those reviews must be co",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

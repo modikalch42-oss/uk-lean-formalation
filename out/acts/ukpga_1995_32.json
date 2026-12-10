@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1995/32",
+ "title": "Olympic Symbol etc. (Protection) Act 1995",
+ "valid": "2018-01-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 303,
+  "refs": 63,
+  "skipped_provisions": 23,
+  "relative_refs": 32,
+  "adjusted_levels": 0,
+  "live_provisions": 298
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s89.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 12B(1)",
+   "from_uri": "ukpga/1995/32/section/12B/1",
+   "phrase": "section 89(1)",
+   "snippet": "er subsection 12A(1) or (8)(a) above as in relation to a notice under section 89(1).",
+   "title": "",
+   "from_status": "live",
+   "target": "s89.ss(1)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 4 exists but has no (6)",
+   "lean": "Invalid field `ss(6)`: The environment does not contain `UKLaw.Provision.«ss(6)»`, so it is not possible to project the field `ss(6)` from an expression\n  s4\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 17(2)",
+   "from_uri": "ukpga/1995/32/section/17/2",
+   "phrase": "subsections (1), (2) and (6) to (15) of section 4",
+   "snippet": "ings under this Act a question arises as to the application of any of subsections (1), (2) and (6) to (15) of section 4 above or any case specified under section 5 above, it shall be for th",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/17",
+ "title": "An Act for Relief of the Vassals of the several Estates which are or may be annexed to the Crown, by virtue of an Act passed in the twenty fifth Year of the Reign of His late Majesty, and for carrying the Purposes of the said Act more effectually into Execution; and for enforcing and carrying into Execution so much of an Act, passed in the first Year of the Reign of His present Majesty, as relates to the paying and discharging the Wadsetts affecting the Estate of Lovat.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

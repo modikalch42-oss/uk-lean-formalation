@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/30",
+ "title": "An Act for applying the Money granted by Parliament towards defraying the Charge of Pay and Clothing for the Militia, for the Year one thousand seven hundred and fifty eight; and for defraying the Expences incurred on Account of the Militia, in the Year one thousand seven hundred and fifty seven.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

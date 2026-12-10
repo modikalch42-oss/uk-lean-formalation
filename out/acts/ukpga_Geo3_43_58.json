@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/43/58",
+ "title": "An Act for the further Prevention of malicious shooting, and attempting to discharge loaded Fire Arms, stabbing, cutting, wounding, poisoning, and the malicious using of Means to procure the Miscarriage of Women; and also the malicious setting Fire to Buildings; and also for repealing a certain Act, made in England in the Twenty first Year of the late King James the First, intituled An Act to prevent the destroying and murthering of Bastard Children; and also an Act made in Ireland in the Sixth Year of the Reign of the late Queen Anne, also intituled An Act to prevent the destroying and murthering of Bastard Children; and for making other Provisions in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/69",
+ "title": "Opencast Coal Act 1958",
+ "valid": "2025-05-01",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 1726,
+  "refs": 256,
+  "skipped_provisions": 345,
+  "relative_refs": 123,
+  "adjusted_levels": 0,
+  "live_provisions": 1682
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

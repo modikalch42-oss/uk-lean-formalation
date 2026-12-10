@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/3/21",
+ "title": "An Act to amend an Act passed in the Fifty-eighth Year of the Reign of His late Majesty King George the Third, for establishing Fever Hospitals, and for making other Regulations for Relief of the suffering Poor, and for preventing the Increase of infectious Fevers in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

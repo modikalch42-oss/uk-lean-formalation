@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1998/20",
+ "title": "Late Payment of Commercial Debts (Interest) Act 1998",
+ "valid": "2025-02-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 191,
+  "refs": 49,
+  "skipped_provisions": 6,
+  "relative_refs": 28,
+  "adjusted_levels": 0,
+  "live_provisions": 181
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5A(4)",
+   "from_uri": "ukpga/1998/20/section/5A/4n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_20.s5A.«ss(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5A(5)",
+   "from_uri": "ukpga/1998/20/section/5A/5n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1998_20.s5A.«ss(5)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

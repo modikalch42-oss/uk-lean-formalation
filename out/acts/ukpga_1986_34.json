@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1986/34",
+ "title": "Protection of Children (Tobacco) Act 1986",
+ "valid": "1991-02-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 13,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

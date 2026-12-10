@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1979/54",
+ "title": "Sale of Goods Act 1979",
+ "valid": "2015-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 483,
+  "refs": 57,
+  "skipped_provisions": 78,
+  "relative_refs": 38,
+  "adjusted_levels": 0,
+  "live_provisions": 458
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

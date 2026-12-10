@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/49/65",
+ "title": "An Act for giving Jurisdiction to Justices of the Peace to hear and determine Prosecutions for Penalties incurred by any Offence against the Laws relating to the Revenue of Customs; and also requiring all Goods, customable and not exciseable, seised by any Police or Peace Officer, to be brought to the Custom House Warehouse in London, within a certain Period.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

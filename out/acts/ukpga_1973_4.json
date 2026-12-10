@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1973/4",
+ "title": "Atomic Energy Authority (Weapons Group) Act 1973",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 71,
+  "refs": 10,
+  "skipped_provisions": 9,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

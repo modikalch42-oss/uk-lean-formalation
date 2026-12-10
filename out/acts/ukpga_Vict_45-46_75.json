@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/45-46/75",
+ "title": "Married Women’s Property Act 1882",
+ "valid": "2016-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 18,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

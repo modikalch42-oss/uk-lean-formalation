@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo5/9-10/35",
+ "title": "Housing, Town Planning, &c. Act 1919",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 213,
+  "refs": 2,
+  "skipped_provisions": 69,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 213
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 49(a)",
+   "from_uri": "ukpga/Geo5/9-10/35/part/III/section/49/an2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_9_10_35.s49.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 49(b)",
+   "from_uri": "ukpga/Geo5/9-10/35/part/III/section/49/bn2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_9_10_35.s49.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

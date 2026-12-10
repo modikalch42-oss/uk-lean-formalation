@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/2020/26",
+ "title": "Taxation (Post-transition Period) Act 2020",
+ "valid": "2025-03-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 376,
+  "refs": 21,
+  "skipped_provisions": 224,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 376
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 3(3)",
+   "from_uri": "ukpga/2020/26/section/3/3",
+   "phrase": "Part 1",
+   "snippet": "dments to other legislation in connection with the amendments made by Part 1.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(h)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2020/26/section/4/3",
+   "phrase": "paragraph (h), (j), (l) or (m)",
+   "snippet": "moval of goods to which a relevant excise duty provision mentioned in paragraph (h), (j), (l) or (m) applies unless, prior to their removal, the goods were set aside for,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(h)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(j)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2020/26/section/4/3",
+   "phrase": "paragraph (h), (j), (l) or (m)",
+   "snippet": "moval of goods to which a relevant excise duty provision mentioned in paragraph (h), (j), (l) or (m) applies unless, prior to their removal, the goods were set aside for,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(j)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(l)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2020/26/section/4/3",
+   "phrase": "paragraph (h), (j), (l) or (m)",
+   "snippet": "moval of goods to which a relevant excise duty provision mentioned in paragraph (h), (j), (l) or (m) applies unless, prior to their removal, the goods were set aside for,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(l)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(m)»`",
+   "confidence": "low",
+   "from": "s. 4(3)",
+   "from_uri": "ukpga/2020/26/section/4/3",
+   "phrase": "paragraph (h), (j), (l) or (m)",
+   "snippet": "moval of goods to which a relevant excise duty provision mentioned in paragraph (h), (j), (l) or (m) applies unless, prior to their removal, the goods were set aside for,",
+   "title": "",
+   "from_status": "live",
+   "target": "p(m)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/46/44",
+ "title": "An Act for carrying to the Consolidated Fund of Great Britain the Duties on Wine granted by Two Acts of the Forty third and Forty fourth Years of His present Majesty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

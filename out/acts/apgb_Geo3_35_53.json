@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/53",
+ "title": "An Act for further regulating the sending and receiving Letters free from the Duty of Postage; for allowing Non-commissioned Officers, Seamen and Private Men, in the Navy and Army, whilst on Service, to send and receive Letters at a low Rate of Postage; and for permitting Patterns and Samples of Goods to be transmitted by the Post at an easier Rate than is now allowed by Law.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/4-5/41",
+ "title": "Landlord and Tenant (War Damage) (Amendment) Act 1941",
+ "valid": "1995-11-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 88,
+  "refs": 0,
+  "skipped_provisions": 20,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

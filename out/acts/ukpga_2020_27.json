@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2020/27",
+ "title": "United Kingdom Internal Market Act 2020",
+ "valid": "2026-02-19",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 1167,
+  "refs": 389,
+  "skipped_provisions": 99,
+  "relative_refs": 206,
+  "adjusted_levels": 0,
+  "live_provisions": 1167
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/6",
+ "title": "Social Security (Consequential Provisions) Act 1992",
+ "valid": "2016-11-30",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 399,
+  "refs": 5,
+  "skipped_provisions": 278,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 347
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

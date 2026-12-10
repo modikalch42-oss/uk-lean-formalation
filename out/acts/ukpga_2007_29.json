@@ -1,0 +1,39 @@
+{
+ "act": "ukpga/2007/29",
+ "title": "Legal Services Act 2007",
+ "valid": "2025-01-01",
+ "unapplied_effects": 47,
+ "stats": {
+  "provisions": 7062,
+  "refs": 1539,
+  "skipped_provisions": 2076,
+  "relative_refs": 609,
+  "adjusted_levels": 0,
+  "live_provisions": 7017
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 13 Pt. 3 Ch. ",
+   "from_uri": "ukpga/2007/29/schedule/13/part/3/chaptern2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2007_29.sch13.pt3.ch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 21",
+   "uri": "ukpga/2007/29/section/21",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Regulatory arrangements"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

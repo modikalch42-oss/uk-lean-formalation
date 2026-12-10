@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1983/35",
+ "title": "Litter Act 1983",
+ "valid": "2015-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 124,
+  "refs": 39,
+  "skipped_provisions": 9,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_35.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/35/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/35/section/1",
+   "context": "stale",
+   "from": "s. 13(4)",
+   "from_uri": "ukpga/1983/35/section/13/4",
+   "phrase": "Sections 1(5) and (6), 4(1) to (3), 5 and 6",
+   "snippet": "Sections 1(5) and (6), 4(1) to (3), 5 and 6 above and Schedule 1 to this Act extend only to England and Wales, an",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_35.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/35/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/35/section/1",
+   "context": "stale",
+   "from": "s. 13(4)",
+   "from_uri": "ukpga/1983/35/section/13/4",
+   "phrase": "Sections 1(5) and (6), 4(1) to (3), 5 and 6",
+   "snippet": "Sections 1(5) and (6), 4(1) to (3), 5 and 6 above and Schedule 1 to this Act extend only to England and Wales, an",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1983_35.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1983/35/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1983/35/section/1",
+   "context": "stale",
+   "from": "s. 13(4)",
+   "from_uri": "ukpga/1983/35/section/13/4",
+   "phrase": "sections 1(7),  7 and 8",
+   "snippet": "bove and Schedule 1 to this Act extend only to England and Wales, and sections 1(7),  7 and 8 above extend only to Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

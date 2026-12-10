@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1983/47",
+ "title": "National Heritage Act 1983",
+ "valid": "2024-11-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1018,
+  "refs": 177,
+  "skipped_provisions": 303,
+  "relative_refs": 103,
+  "adjusted_levels": 0,
+  "live_provisions": 984
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

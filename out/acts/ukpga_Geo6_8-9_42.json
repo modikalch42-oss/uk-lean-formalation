@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/8-9/42",
+ "title": "Water Act 1945",
+ "valid": "2017-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 129,
+  "refs": 1,
+  "skipped_provisions": 10,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

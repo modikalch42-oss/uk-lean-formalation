@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/23",
+ "title": "Lieutenancies Act 1997",
+ "valid": "2022-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 89,
+  "refs": 9,
+  "skipped_provisions": 21,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 89
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

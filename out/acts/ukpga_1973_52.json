@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1973/52",
+ "title": "Prescription and Limitation (Scotland) Act 1973",
+ "valid": "2026-04-06",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 685,
+  "refs": 232,
+  "skipped_provisions": 83,
+  "relative_refs": 93,
+  "adjusted_levels": 0,
+  "live_provisions": 648
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(aa)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

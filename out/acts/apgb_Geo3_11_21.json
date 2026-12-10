@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/21",
+ "title": "An Act for paving Wapping Street, in the County of Middlesex, and the several Streets and Passages leading into the same; and for removing all Encroachments and Obstructions therefrom, and preventing the like for the future; and for opening a Passage from Hermitage Street into Nightingale Lane; and for paving such Passage, and the East Side of Nightingale Lane.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

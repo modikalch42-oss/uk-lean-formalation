@@ -1,0 +1,131 @@
+import UKLaw.Core
+/-!
+# Merchant Shipping Act 1906
+Generated from https://www.legislation.gov.uk/ukpga/Edw7/6/48/data.xml (revised text as at 1996-01-01; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_Edw7_6_48
+
+def «pt1» : Provision := live "ukpga/Edw7/6/48/part/I"
+@[deprecated "s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/1)" (since := "revised text 1996-01-01")]
+def «s1» : Provision := repealed "ukpga/Edw7/6/48/section/1"
+@[deprecated "s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/2)" (since := "revised text 1996-01-01")]
+def «s2» : Provision := repealed "ukpga/Edw7/6/48/section/2"
+@[deprecated "s. 3 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/34.)" (since := "revised text 1996-01-01")]
+def «s3» : Provision := repealed "ukpga/Edw7/6/48/section/34."
+@[deprecated "s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/5)" (since := "revised text 1996-01-01")]
+def «s5» : Provision := repealed "ukpga/Edw7/6/48/section/5"
+@[deprecated "s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/6)" (since := "revised text 1996-01-01")]
+def «s6» : Provision := repealed "ukpga/Edw7/6/48/section/6"
+@[deprecated "s. 7 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/78.)" (since := "revised text 1996-01-01")]
+def «s7» : Provision := repealed "ukpga/Edw7/6/48/section/78."
+@[deprecated "s. 9 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/9)" (since := "revised text 1996-01-01")]
+def «s9» : Provision := repealed "ukpga/Edw7/6/48/section/9"
+@[deprecated "s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/10)" (since := "revised text 1996-01-01")]
+def «s10» : Provision := repealed "ukpga/Edw7/6/48/section/10"
+@[deprecated "s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/11)" (since := "revised text 1996-01-01")]
+def «s11» : Provision := repealed "ukpga/Edw7/6/48/section/11"
+@[deprecated "s. 12 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/12)" (since := "revised text 1996-01-01")]
+def «s12» : Provision := repealed "ukpga/Edw7/6/48/section/12"
+def «pt2» : Provision := live "ukpga/Edw7/6/48/part/II"
+@[deprecated "s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/13)" (since := "revised text 1996-01-01")]
+def «s13» : Provision := repealed "ukpga/Edw7/6/48/section/13"
+@[deprecated "s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/14)" (since := "revised text 1996-01-01")]
+def «s14» : Provision := repealed "ukpga/Edw7/6/48/section/14"
+@[deprecated "s. 15 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/15)" (since := "revised text 1996-01-01")]
+def «s15» : Provision := repealed "ukpga/Edw7/6/48/section/15"
+@[deprecated "s. 16 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/16)" (since := "revised text 1996-01-01")]
+def «s16» : Provision := repealed "ukpga/Edw7/6/48/section/16"
+@[deprecated "s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/1720.)" (since := "revised text 1996-01-01")]
+def «s17» : Provision := repealed "ukpga/Edw7/6/48/section/1720."
+@[deprecated "s. 21 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/21)" (since := "revised text 1996-01-01")]
+def «s21» : Provision := repealed "ukpga/Edw7/6/48/section/21"
+@[deprecated "s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/22)" (since := "revised text 1996-01-01")]
+def «s22» : Provision := repealed "ukpga/Edw7/6/48/section/22"
+@[deprecated "s. 23 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/2324.)" (since := "revised text 1996-01-01")]
+def «s23» : Provision := repealed "ukpga/Edw7/6/48/section/2324."
+def «pt3» : Provision := live "ukpga/Edw7/6/48/part/III"
+@[deprecated "s. 25 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/2526.)" (since := "revised text 1996-01-01")]
+def «s25» : Provision := repealed "ukpga/Edw7/6/48/section/2526."
+@[deprecated "s. 27 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/27)" (since := "revised text 1996-01-01")]
+def «s27» : Provision := repealed "ukpga/Edw7/6/48/section/27"
+def «pt4» : Provision := live "ukpga/Edw7/6/48/part/IV"
+@[deprecated "s. 28 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/2843.)" (since := "revised text 1996-01-01")]
+def «s28» : Provision := repealed "ukpga/Edw7/6/48/section/2843."
+@[deprecated "s. 44 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/44)" (since := "revised text 1996-01-01")]
+def «s44» : Provision := repealed "ukpga/Edw7/6/48/section/44"
+@[deprecated "s. 45 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/4548.)" (since := "revised text 1996-01-01")]
+def «s45» : Provision := repealed "ukpga/Edw7/6/48/section/4548."
+@[deprecated "s. 49 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/49)" (since := "revised text 1996-01-01")]
+def «s49» : Provision := repealed "ukpga/Edw7/6/48/section/49"
+def «pt5» : Provision := live "ukpga/Edw7/6/48/part/V"
+@[deprecated "s. 50 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/50)" (since := "revised text 1996-01-01")]
+def «s50» : Provision := repealed "ukpga/Edw7/6/48/section/50"
+@[deprecated "s. 51 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/51)" (since := "revised text 1996-01-01")]
+def «s51» : Provision := repealed "ukpga/Edw7/6/48/section/51"
+@[deprecated "s. 52 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/52)" (since := "revised text 1996-01-01")]
+def «s52» : Provision := repealed "ukpga/Edw7/6/48/section/52"
+@[deprecated "s. 53 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/53)" (since := "revised text 1996-01-01")]
+def «s53» : Provision := repealed "ukpga/Edw7/6/48/section/53"
+@[deprecated "s. 54 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/5455.)" (since := "revised text 1996-01-01")]
+def «s54» : Provision := repealed "ukpga/Edw7/6/48/section/5455."
+def «s56» : Provision := live "ukpga/Edw7/6/48/section/56"
+@[deprecated "s. 57 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/57)" (since := "revised text 1996-01-01")]
+def «s57» : Provision := repealed "ukpga/Edw7/6/48/section/57"
+@[deprecated "s. 58 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/58)" (since := "revised text 1996-01-01")]
+def «s58» : Provision := repealed "ukpga/Edw7/6/48/section/58"
+@[deprecated "s. 59 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/5963.)" (since := "revised text 1996-01-01")]
+def «s59» : Provision := repealed "ukpga/Edw7/6/48/section/5963."
+@[deprecated "s. 64 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/64)" (since := "revised text 1996-01-01")]
+def «s64» : Provision := repealed "ukpga/Edw7/6/48/section/64"
+@[deprecated "s. 65 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/65)" (since := "revised text 1996-01-01")]
+def «s65» : Provision := repealed "ukpga/Edw7/6/48/section/65"
+@[deprecated "s. 66–68 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/6668)" (since := "revised text 1996-01-01")]
+def «s66–68» : Provision := repealed "ukpga/Edw7/6/48/section/6668"
+@[deprecated "s. 69 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/69)" (since := "revised text 1996-01-01")]
+def «s69» : Provision := repealed "ukpga/Edw7/6/48/section/69"
+@[deprecated "s. 70 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/7071.)" (since := "revised text 1996-01-01")]
+def «s70» : Provision := repealed "ukpga/Edw7/6/48/section/7071."
+@[deprecated "s. 72 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/72)" (since := "revised text 1996-01-01")]
+def «s72» : Provision := repealed "ukpga/Edw7/6/48/section/72"
+@[deprecated "s. 73 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/73)" (since := "revised text 1996-01-01")]
+def «s73» : Provision := repealed "ukpga/Edw7/6/48/section/73"
+@[deprecated "s. 74 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/74)" (since := "revised text 1996-01-01")]
+def «s74» : Provision := repealed "ukpga/Edw7/6/48/section/74"
+@[deprecated "s. 75 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/75)" (since := "revised text 1996-01-01")]
+def «s75» : Provision := repealed "ukpga/Edw7/6/48/section/75"
+@[deprecated "s. 76 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/76)" (since := "revised text 1996-01-01")]
+def «s76» : Provision := repealed "ukpga/Edw7/6/48/section/76"
+@[deprecated "s. 77 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/77)" (since := "revised text 1996-01-01")]
+def «s77» : Provision := repealed "ukpga/Edw7/6/48/section/77"
+@[deprecated "s. 78 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/78)" (since := "revised text 1996-01-01")]
+def «s78» : Provision := repealed "ukpga/Edw7/6/48/section/78"
+@[deprecated "s. 79 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/79)" (since := "revised text 1996-01-01")]
+def «s79» : Provision := repealed "ukpga/Edw7/6/48/section/79"
+@[deprecated "s. 80 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/80)" (since := "revised text 1996-01-01")]
+def «s80» : Provision := repealed "ukpga/Edw7/6/48/section/80"
+@[deprecated "s. 81 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/81)" (since := "revised text 1996-01-01")]
+def «s81» : Provision := repealed "ukpga/Edw7/6/48/section/81"
+def «s82» : Provision := live "ukpga/Edw7/6/48/section/82"
+@[deprecated "s. 82(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/82/1)" (since := "revised text 1996-01-01")]
+def «s82».«ss(1)» : Provision := repealed "ukpga/Edw7/6/48/section/82/1"
+def «s82».«ss(2)» : Provision := live "ukpga/Edw7/6/48/section/82/2"
+@[deprecated "s. 82(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/82/4)" (since := "revised text 1996-01-01")]
+def «s82».«ss(4)» : Provision := repealed "ukpga/Edw7/6/48/section/82/4"
+@[deprecated "s. 83 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/83)" (since := "revised text 1996-01-01")]
+def «s83» : Provision := repealed "ukpga/Edw7/6/48/section/83"
+def «pt6» : Provision := live "ukpga/Edw7/6/48/part/VI"
+@[deprecated "s. 84 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/84)" (since := "revised text 1996-01-01")]
+def «s84» : Provision := repealed "ukpga/Edw7/6/48/section/84"
+@[deprecated "s. 85 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/85)" (since := "revised text 1996-01-01")]
+def «s85» : Provision := repealed "ukpga/Edw7/6/48/section/85"
+@[deprecated "s. 86 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/section/86)" (since := "revised text 1996-01-01")]
+def «s86» : Provision := repealed "ukpga/Edw7/6/48/section/86"
+@[deprecated "Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/schedule/1)" (since := "revised text 1996-01-01")]
+def «sch1» : Provision := repealed "ukpga/Edw7/6/48/schedule/1"
+@[deprecated "Sch. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Edw7/6/48/schedule/2)" (since := "revised text 1996-01-01")]
+def «sch2» : Provision := repealed "ukpga/Edw7/6/48/schedule/2"
+end UKLaw.ukpga_Edw7_6_48
+

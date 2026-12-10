@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/48/108",
+ "title": "An Act for carrying into complete Execution and Effect certain Provisions contained in an Act passed in the Forty-third Year of His present Majesty, for making Compensation to the Patentee Officers of the Plea Side of the Court of Exchequer in Ireland, as far as respects the Compensation to John M`Clintock, and William Foster M`Clintock, Esquires, Patentee Officers of the Office of Serjeant at Arms of the said Court of Exchequer.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

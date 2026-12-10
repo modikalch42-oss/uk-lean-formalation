@@ -1,0 +1,67 @@
+{
+ "act": "ukpga/2023/32",
+ "title": "National Security Act 2023",
+ "valid": "2026-07-17",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 4184,
+  "refs": 1295,
+  "skipped_provisions": 299,
+  "relative_refs": 483,
+  "adjusted_levels": 0,
+  "live_provisions": 4183
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)».«sp(i)»`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 28(2)",
+   "from_uri": "ukpga/2023/32/schedule/6/paragraph/28/2",
+   "phrase": "paragraph (d)(i)",
+   "snippet": "ion of “responsible chief officer of police” in sub-paragraph (1), in paragraph (d)(i), “relevant police area” means the police area—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d).sp(i)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 12 para. 5 exists but has no (k)",
+   "lean": "Invalid field `p(k)`: The environment does not contain `UKLaw.Provision.«p(k)»`, so it is not possible to project the field `p(k)` from an expression\n  p5\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 12 para. 15(1) [list item 9]",
+   "from_uri": "",
+   "phrase": "paragraph 5(a) to (k)",
+   "snippet": "st any of the fingerprints, samples, data or information mentioned in paragraph 5(a) to (k);",
+   "title": "",
+   "from_status": "live",
+   "target": "p5.p(k)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)».«sp(i)»`",
+   "confidence": "low",
+   "from": "Sch. 12 para. 15(2)",
+   "from_uri": "ukpga/2023/32/schedule/12/paragraph/15/2",
+   "phrase": "paragraph (d)(i)",
+   "snippet": "ion of “responsible chief officer of police” in sub-paragraph (1), in paragraph (d)(i), “relevant police area” means the police area—",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d).sp(i)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 6 para. 26",
+   "uri": "ukpga/2023/32/schedule/6/paragraph/26",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Restrictions on use of retained material"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

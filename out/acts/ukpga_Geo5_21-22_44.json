@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/21-22/44",
+ "title": "Small Landholders And Agricultural Holdings (Scotland) Act 1931",
+ "valid": "1991-09-25",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 61,
+  "refs": 0,
+  "skipped_provisions": 52,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 57
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

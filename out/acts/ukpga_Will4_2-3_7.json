@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Will4/2-3/7",
+ "title": "An Act for the Relief of His Majesty's Subjects in Ireland being Protestants of the Established Church, and to repeal an Act passed in the Parliament of Ireland in the Thirty-third Year of the Reign of His Majesty King George the Third, intituled An Act to remove some Doubts respecting Persons in Office taking the Sacramental Test.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

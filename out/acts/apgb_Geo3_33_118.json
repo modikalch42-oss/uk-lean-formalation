@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/33/118",
+ "title": "An Act for making effectual the Statute Labour in the Shire of Inverness; and for levying Conversion Money in lieu of Labour; and for otherwise regulating, making and repairing Highways and Bridges in the said Shire; and for improving, widening and lighting the Streets within the Royal Burgh of Inverness.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

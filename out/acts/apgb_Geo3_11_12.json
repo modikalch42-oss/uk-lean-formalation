@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/12",
+ "title": "An Act for better paving the Streets, Squares, Lanes, Courts, Alleys, Ways and other public Passages in that Part of Goodman's Fields, which lies in the Parish of Saint Mary Matsellon otherwise Whitechapel, in the County of Middlesex, and also Red Lion Street and White Lion Street, lying contiguous to the said Fields, and for removing and preventing Nuisances, Annoyances and Obstructions therein.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

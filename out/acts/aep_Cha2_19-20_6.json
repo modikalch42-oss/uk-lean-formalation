@@ -1,0 +1,34 @@
+{
+ "act": "aep/Cha2/19-20/6",
+ "title": "Taxation Act 1667",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XX",
+   "uri": "aep/Cha2/19-20/6/section/XX/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to deliver Quarterly Accounts upon Oath to Persons herein named, appointed under c. I. ante."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XXI",
+   "uri": "aep/Cha2/19-20/6/section/XXI/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "The additional Duty to be accounted for once a Month upon Oath."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

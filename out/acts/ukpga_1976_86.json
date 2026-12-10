@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1976/86",
+ "title": "Fishery Limits Act 1976",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 148,
+  "refs": 9,
+  "skipped_provisions": 78,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 123
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 4(2)",
+   "from_uri": "ukpga/1976/86/crossheading/regulation-of-sea-fishing-etc/section/4/2n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_86.s4.«ss(2)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

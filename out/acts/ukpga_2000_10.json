@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2000/10",
+ "title": "Crown Prosecution Service Inspectorate Act 2000",
+ "valid": "2025-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 123,
+  "refs": 20,
+  "skipped_provisions": 0,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

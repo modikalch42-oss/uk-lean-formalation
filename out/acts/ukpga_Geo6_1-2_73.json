@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo6/1-2/73",
+ "title": "Nursing Homes Registration (Scotland) Act 1938 (Repealed)",
+ "valid": "2002-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 113,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

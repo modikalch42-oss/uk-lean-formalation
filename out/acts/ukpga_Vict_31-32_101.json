@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Vict/31-32/101",
+ "title": "Titles to Land Consolidation (Scotland) Act 1868",
+ "valid": "2018-11-12",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 277,
+  "refs": 10,
+  "skipped_provisions": 1,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 82
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 100",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

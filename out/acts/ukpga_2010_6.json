@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/6",
+ "title": "Marriage (Wales) Act 2010",
+ "valid": "2010-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 46,
+  "refs": 17,
+  "skipped_provisions": 2,
+  "relative_refs": 10,
+  "adjusted_levels": 0,
+  "live_provisions": 46
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

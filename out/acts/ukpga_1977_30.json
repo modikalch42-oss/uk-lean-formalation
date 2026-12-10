@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1977/30",
+ "title": "Rentcharges Act 1977",
+ "valid": "2016-05-12",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 187,
+  "refs": 60,
+  "skipped_provisions": 26,
+  "relative_refs": 27,
+  "adjusted_levels": 0,
+  "live_provisions": 183
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

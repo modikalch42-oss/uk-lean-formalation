@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/42",
+ "title": "Acquisition of Land (Authorisation Procedure) (Scotland) Act 1947",
+ "valid": "2025-10-04",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 219,
+  "refs": 19,
+  "skipped_provisions": 45,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 200
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

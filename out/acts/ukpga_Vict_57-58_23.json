@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Vict/57-58/23",
+ "title": "Commissioners of Works Act 1894",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/Vict/57-58/23/section/1/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_57_58_23.s1.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/Vict/57-58/23/section/1/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_57_58_23.s1.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

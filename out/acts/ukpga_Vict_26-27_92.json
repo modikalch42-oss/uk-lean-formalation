@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/26-27/92",
+ "title": "Railways Clauses Act 1863",
+ "valid": "2024-12-18",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 45,
+  "refs": 5,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

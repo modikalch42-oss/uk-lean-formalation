@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1979/8",
+ "title": "Excise Duties (Surcharges or Rebates) Act 1979",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 5,
+  "skipped_provisions": 7,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 48
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9.«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 1(7)(a)",
+   "from_uri": "ukpga/1979/8/section/1/7/a",
+   "phrase": "section 9(4)",
+   "snippet": "section 9(4) (repayment of duty on oil put to an industrial use which would have q",
+   "title": "",
+   "from_status": "live",
+   "target": "s9.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s17`",
+   "confidence": "low",
+   "from": "s. 1(7)(b)",
+   "from_uri": "ukpga/1979/8/section/1/7/b",
+   "phrase": "section 17",
+   "snippet": "section 17 (relief for heavy oil used by horticultural producers);",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s19`",
+   "confidence": "low",
+   "from": "s. 1(7)(d)",
+   "from_uri": "ukpga/1979/8/section/1/7/d",
+   "phrase": "section 19",
+   "snippet": "section 19 (relief for oil etc. used in, lifeboats and lifeboat launching gear),",
+   "title": "",
+   "from_status": "live",
+   "target": "s19"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

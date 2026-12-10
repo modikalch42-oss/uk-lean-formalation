@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1997/7",
+ "title": "Northern Ireland Arms Decommissioning Act 1997",
+ "valid": "2019-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 145,
+  "refs": 21,
+  "skipped_provisions": 31,
+  "relative_refs": 15,
+  "adjusted_levels": 0,
+  "live_provisions": 129
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_7.s7` has been deprecated: s. 7 — repealed (https://www.legislation.gov.uk/ukpga/1997/7/section/7)",
+   "hint": "s. 7: repealed",
+   "target_uri": "ukpga/1997/7/section/7",
+   "context": "stale",
+   "from": "s. 3(1)(a)",
+   "from_uri": "ukpga/1997/7/section/3/1/a",
+   "phrase": "section 7",
+   "snippet": "transfer to the Commission mentioned in section 7, or to a designated person, for destruction;",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_7.s7.«ss(4)»` has been deprecated: s. 7(4) — repealed (https://www.legislation.gov.uk/ukpga/1997/7/section/7/4)",
+   "hint": "s. 7(4): repealed",
+   "target_uri": "ukpga/1997/7/section/7/4",
+   "context": "stale",
+   "from": "s. 9",
+   "from_uri": "ukpga/1997/7/section/9",
+   "phrase": "section 7(4)",
+   "snippet": "cretary of State in connection with a decommissioning scheme or under section 7(4) shall be paid out of money provided by Parliament.",
+   "title": "Expenses.",
+   "from_status": "live",
+   "target": "s7.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/10/83",
+ "title": "An Act to continue and render more effectual several Acts for repairing and amending the Road from Biggleswade, in the County of Bedford, through Bugden and Alconbury to the Top of Alconbury Hill, and from Bugden to Huntingdon, and from Cross Hall to Great Stoughton Common, in the County of Huntingdon, and for repairing, widening, turning and altering the Road leading out of the aforesaid Road at or near the Ferry House, in the Parish of Tempsford, to and through Little Barford, Eynesbury, and Saint Neots, to the Turnpike Road at the End of Cross Hall Lane.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

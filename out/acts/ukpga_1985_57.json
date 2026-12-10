@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1985/57",
+ "title": "Sporting Events (Control of Alcohol etc.) Act 1985",
+ "valid": "2006-10-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 99,
+  "refs": 16,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 82
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_57.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/57/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/57/section/3",
+   "context": "stale",
+   "from": "s. 5A",
+   "from_uri": "ukpga/1985/57/section/5A",
+   "phrase": "sections 2(1)(a) and 3(1)(a)",
+   "snippet": "sections 2(1)(a) and 3(1)(a) of this Act have effect with the substitution for the reference to th",
+   "title": "Private facilities for viewing events.",
+   "from_status": "live",
+   "target": "s3.ss(1).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

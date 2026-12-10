@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/29",
+ "title": "Finance Act 2013",
+ "valid": "2026-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 7060,
+  "refs": 1211,
+  "skipped_provisions": 3202,
+  "relative_refs": 440,
+  "adjusted_levels": 0,
+  "live_provisions": 7008
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

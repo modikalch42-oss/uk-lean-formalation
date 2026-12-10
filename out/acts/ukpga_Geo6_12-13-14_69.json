@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/12-13-14/69",
+ "title": "New Forest Act 1949",
+ "valid": "2002-11-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 134,
+  "refs": 8,
+  "skipped_provisions": 23,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 134
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

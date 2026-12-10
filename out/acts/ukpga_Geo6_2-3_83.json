@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/2-3/83",
+ "title": "Pensions (Navy, Army, Air Force and Mercantile Marine) Act 1939",
+ "valid": "1996-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 76,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 70
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1989/3",
+ "title": "Elected Authorities (Northern Ireland) Act 1989",
+ "valid": "2024-05-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 193,
+  "refs": 19,
+  "skipped_provisions": 86,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 186
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 6(5)(a)",
+   "from_uri": "ukpga/1989/3/crossheading/disqualification-for-breach-of-declaration-against-terrorism-or-in-consequence-of-imprisonment-or-detention/section/6/5/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_3.s6.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 6(5)(b)",
+   "from_uri": "ukpga/1989/3/crossheading/disqualification-for-breach-of-declaration-against-terrorism-or-in-consequence-of-imprisonment-or-detention/section/6/5/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1989_3.s6.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

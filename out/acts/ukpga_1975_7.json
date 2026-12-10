@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/7",
+ "title": "Finance Act 1975",
+ "valid": "2009-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 178,
+  "refs": 6,
+  "skipped_provisions": 85,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 138
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

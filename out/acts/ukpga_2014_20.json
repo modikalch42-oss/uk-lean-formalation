@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2014/20",
+ "title": "Defence Reform Act 2014",
+ "valid": "2024-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 1099,
+  "refs": 301,
+  "skipped_provisions": 182,
+  "relative_refs": 141,
+  "adjusted_levels": 0,
+  "live_provisions": 1094
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 5 para. 5 exists but has no para. 5(1)(g)",
+   "lean": "Invalid field `p5`: The environment does not contain `UKLaw.Provision.p5`, so it is not possible to project the field `p5` from an expression\n  p5\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 5 para. 6(1)(b)",
+   "from_uri": "ukpga/2014/20/schedule/5/paragraph/6/1/b",
+   "phrase": "paragraph 5(1)(g)",
+   "snippet": "tions corresponding to those set out in paragraphs 3 to 5 (other than paragraph 5(1)(g));",
+   "title": "",
+   "from_status": "live",
+   "target": "p5.p5.sp(1).p(g)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

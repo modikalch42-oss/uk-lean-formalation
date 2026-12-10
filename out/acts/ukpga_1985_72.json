@@ -1,0 +1,159 @@
+{
+ "act": "ukpga/1985/72",
+ "title": "Weights and Measures Act 1985",
+ "valid": "2023-05-03",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 1508,
+  "refs": 548,
+  "skipped_provisions": 156,
+  "relative_refs": 231,
+  "adjusted_levels": 0,
+  "live_provisions": 1449
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.pt5` has been deprecated: Pt. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/part/V)",
+   "hint": "Pt. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/part/V",
+   "context": "stale",
+   "from": "s. 83(3)",
+   "from_uri": "ukpga/1985/72/section/83/3",
+   "phrase": "Part IV or V",
+   "snippet": "ence under any provision contained in, or having effect by virtue of, Part IV or V of this Act, other than proceedings for an offence under section 33(6",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.s57` has been deprecated: s. 57 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/section/57)",
+   "hint": "s. 57: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/section/57",
+   "context": "stale",
+   "from": "s. 83(3)",
+   "from_uri": "ukpga/1985/72/section/83/3",
+   "phrase": "section 33(6), 57(2) or 64",
+   "snippet": "Part IV or V of this Act, other than proceedings for an offence under section 33(6), 57(2) or 64 or proceedings by virtue of section 32, shall not be instituted—which",
+   "title": "",
+   "from_status": "live",
+   "target": "s57.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.s64` has been deprecated: s. 64 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/section/64)",
+   "hint": "s. 64: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/section/64",
+   "context": "stale",
+   "from": "s. 83(3)",
+   "from_uri": "ukpga/1985/72/section/83/3",
+   "phrase": "section 33(6), 57(2) or 64",
+   "snippet": "Part IV or V of this Act, other than proceedings for an offence under section 33(6), 57(2) or 64 or proceedings by virtue of section 32, shall not be instituted—which",
+   "title": "",
+   "from_status": "live",
+   "target": "s64"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.s84.«ss(5)»` has been deprecated: s. 84(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/section/84/5)",
+   "hint": "s. 84(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/section/84/5",
+   "context": "stale",
+   "from": "s. 84(6)",
+   "from_uri": "ukpga/1985/72/section/84/6",
+   "phrase": "subsections (1) to (5)",
+   "snippet": "offence under any provision of this Act other than those mentioned in subsections (1) to (5) above shall be liable on summary conviction to a fine not exceeding l",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.sch5.p5` has been deprecated: Sch. 5 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/schedule/5/paragraph/5)",
+   "hint": "Sch. 5 para. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/schedule/5/paragraph/5",
+   "context": "stale",
+   "from": "Sch. 5 para. 3(4)",
+   "from_uri": "ukpga/1985/72/schedule/5/paragraph/3/4",
+   "phrase": "paragraphs 4, 5 and 6",
+   "snippet": "This paragraph and paragraphs 4, 5 and 6 below have effect subject to the exemptions in paragraph 7.",
+   "title": "",
+   "from_status": "live",
+   "target": "p5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_72.sch5.p5` has been deprecated: Sch. 5 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/72/schedule/5/paragraph/5)",
+   "hint": "Sch. 5 para. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/72/schedule/5/paragraph/5",
+   "context": "stale",
+   "from": "Sch. 5 para. 7",
+   "from_uri": "ukpga/1985/72/schedule/5/paragraph/7",
+   "phrase": "paragraphs 3, 4, 5 and 6",
+   "snippet": "There shall be exempted from all the requirements of paragraphs 3, 4, 5 and 6 above—",
+   "title": "General",
+   "from_status": "live",
+   "target": "p5"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subparagraphs (a) to (f) of subparagraph (1)”, but the provision with that number is Sch. 5 para. 23(1)(a)",
+   "lean": "Invalid field `sp(a)`: The environment does not contain `UKLaw.Provision.«sp(a)»`, so it is not possible to project the field `sp(a)` from an expression\n  «sp(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 5 para. 23(2)",
+   "from_uri": "ukpga/1985/72/schedule/5/paragraph/23/2",
+   "phrase": "subparagraphs (a) to (f) of subparagraph (1)",
+   "snippet": "l of the vehicle at the buyer’s premises, the information required by subparagraphs (a) to (f) of subparagraph (1) above:Provided that where such information is transmitted otherwise t",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).sp(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subparagraphs (a) to (f) of subparagraph (1)”, but the provision with that number is Sch. 5 para. 23(1)(f)",
+   "lean": "Invalid field `sp(f)`: The environment does not contain `UKLaw.Provision.«sp(f)»`, so it is not possible to project the field `sp(f)` from an expression\n  «sp(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 5 para. 23(2)",
+   "from_uri": "ukpga/1985/72/schedule/5/paragraph/23/2",
+   "phrase": "subparagraphs (a) to (f) of subparagraph (1)",
+   "snippet": "l of the vehicle at the buyer’s premises, the information required by subparagraphs (a) to (f) of subparagraph (1) above:Provided that where such information is transmitted otherwise t",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).sp(f)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 81",
+   "uri": "ukpga/1985/72/section/81",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Failure to provide assistance or information."
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 6 para. 9",
+   "uri": "ukpga/1985/72/schedule/6/paragraph/9",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Agricultural Liming Materials, Agricultural Salt and Inorganic Fertilisers"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 6 para. 12",
+   "uri": "ukpga/1985/72/schedule/6/paragraph/12",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Wood Fuel"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. 10 para. 2",
+   "uri": "ukpga/1985/72/schedule/10/paragraph/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Standards in Northern Ireland"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

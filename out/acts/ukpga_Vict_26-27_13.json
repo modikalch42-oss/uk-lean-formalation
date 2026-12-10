@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/26-27/13",
+ "title": "Town Gardens Protection Act 1863",
+ "valid": "1993-11-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

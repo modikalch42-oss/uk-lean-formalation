@@ -1,0 +1,154 @@
+{
+ "act": "ukpga/1998/38",
+ "title": "Government of Wales Act 1998",
+ "valid": "2026-04-01",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 1704,
+  "refs": 94,
+  "skipped_provisions": 284,
+  "relative_refs": 48,
+  "adjusted_levels": 0,
+  "live_provisions": 644
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.s129.«ss(1)»` has been deprecated: s. 129(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/section/129/1)",
+   "hint": "s. 129(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/section/129/1",
+   "context": "stale",
+   "from": "s. 129(2)",
+   "from_uri": "ukpga/1998/38/section/129/2",
+   "phrase": "subsection (1)",
+   "snippet": "15 (amendments of enactments relating to that Board in consequence of subsection (1)) has effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.s130.«ss(1)»` has been deprecated: s. 130(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/section/130/1)",
+   "hint": "s. 130(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/section/130/1",
+   "context": "stale",
+   "from": "s. 130(2)",
+   "from_uri": "ukpga/1998/38/section/130/2",
+   "phrase": "subsection (1)",
+   "snippet": "d by the Secretary of State that any property has been transferred by subsection (1) shall be conclusive evidence of the transfer.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.s136.«ss(1)»` has been deprecated: s. 136(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/section/136/1)",
+   "hint": "s. 136(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/section/136/1",
+   "context": "stale",
+   "from": "s. 136(2)",
+   "from_uri": "ukpga/1998/38/section/136/2",
+   "phrase": "subsection (1)",
+   "snippet": "d by the Secretary of State that any property has been transferred by subsection (1) shall be conclusive evidence of the transfer.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/part/I)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/part/I",
+   "context": "commencement",
+   "from": "s. 158(1)",
+   "from_uri": "ukpga/1998/38/section/158/1",
+   "phrase": "Parts I and II",
+   "snippet": "Parts I and II, the provisions of Part III other than sections 50 and 51, Parts IV t",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.pt3` has been deprecated: Pt. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/part/III)",
+   "hint": "Pt. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/part/III",
+   "context": "commencement",
+   "from": "s. 158(1)",
+   "from_uri": "ukpga/1998/38/section/158/1",
+   "phrase": "Part III",
+   "snippet": "Parts I and II, the provisions of Part III other than sections 50 and 51, Parts IV to VI and section 152 (and Sc",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.s50` has been deprecated: s. 50 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/section/50)",
+   "hint": "s. 50: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/section/50",
+   "context": "commencement",
+   "from": "s. 158(1)",
+   "from_uri": "ukpga/1998/38/section/158/1",
+   "phrase": "sections 50 and 51",
+   "snippet": "Parts I and II, the provisions of Part III other than sections 50 and 51, Parts IV to VI and section 152 (and Schedule 18) shall not come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s50"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1998_38.s51` has been deprecated: s. 51 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1998/38/section/51)",
+   "hint": "s. 51: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1998/38/section/51",
+   "context": "commencement",
+   "from": "s. 158(1)",
+   "from_uri": "ukpga/1998/38/section/158/1",
+   "phrase": "sections 50 and 51",
+   "snippet": "Parts I and II, the provisions of Part III other than sections 50 and 51, Parts IV to VI and section 152 (and Schedule 18) shall not come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s51"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(4)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(4)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 8(4)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 9 para. 27(1)(d)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/33",
+ "title": "An Act to make valid certain Licences granted by virtue of an Order in Council for allowing the Importation and Exportation of certain Goods and Merchandize from and to Spain in Neutral Vessels; and for indemnifying all Persons concerned in advising such Order, or granting or acting under such Licences.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

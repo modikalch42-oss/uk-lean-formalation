@@ -1,0 +1,113 @@
+{
+ "act": "ukpga/1996/31",
+ "title": "Defamation Act 1996",
+ "valid": "2022-08-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 301,
+  "refs": 63,
+  "skipped_provisions": 19,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 171
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 14(3)",
+   "from_uri": "ukpga/1996/31/section/14/3n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1996_31.s14.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_31.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/31/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/31/section/13",
+   "context": "stale",
+   "from": "s. 18(1) [list item 7]",
+   "from_uri": "",
+   "phrase": "section 13",
+   "snippet": "section 13 (evidence concerning proceedings in Parliament),",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_31.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/31/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/31/section/13",
+   "context": "stale",
+   "from": "s. 18(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 13",
+   "snippet": "section 13 (evidence concerning proceedings in Parliament),",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_31.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/31/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/31/section/13",
+   "context": "stale",
+   "from": "s. 18(3) [list item 7]",
+   "from_uri": "",
+   "phrase": "section 13",
+   "snippet": "section 13 (evidence concerning proceedings in Parliament),",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_31.s13` has been deprecated: s. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/31/section/13)",
+   "hint": "s. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/31/section/13",
+   "context": "stale",
+   "from": "s. 19(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "section 13",
+   "snippet": "section 13 (evidence concerning proceedings in Parliament),",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 14(3)(a)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 14(3)(b)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 14(3)(c)",
+   "detail": "repealed/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 15(1)",
+   "detail": "live/S+N.I. and repealed/E+W"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 15(2)",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

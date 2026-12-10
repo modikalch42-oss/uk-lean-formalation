@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Vict/31-32/119",
+ "title": "Regulation of Railways Act 1868",
+ "valid": "2018-01-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 2",
+   "uri": "ukpga/Vict/31-32/119/section/2",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation of terms."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1991/28",
+ "title": "Natural Heritage (Scotland) Act 1991",
+ "valid": "2025-11-01",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 513,
+  "refs": 53,
+  "skipped_provisions": 226,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 450
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

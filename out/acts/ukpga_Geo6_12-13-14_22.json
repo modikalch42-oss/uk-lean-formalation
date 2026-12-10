@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo6/12-13-14/22",
+ "title": "British North America Act 1949",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 213,
+  "refs": 0,
+  "skipped_provisions": 7,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 212
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo6/12-13-14/22/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_22.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Geo6/12-13-14/22/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_22.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

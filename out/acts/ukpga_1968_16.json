@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1968/16",
+ "title": "New Towns (Scotland) Act 1968",
+ "valid": "2011-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 769,
+  "refs": 215,
+  "skipped_provisions": 106,
+  "relative_refs": 83,
+  "adjusted_levels": 0,
+  "live_provisions": 749
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 29(1)(b)",
+   "from_uri": "ukpga/1968/16/section/29/1/b",
+   "phrase": "subsection (3)",
+   "snippet": "the development corporation, in a case falling within subsection (3) thereof,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

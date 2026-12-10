@@ -1,0 +1,191 @@
+{
+ "act": "ukpga/2000/11",
+ "title": "Terrorism Act 2000",
+ "valid": "2026-07-08",
+ "unapplied_effects": 51,
+ "stats": {
+  "provisions": 5766,
+  "refs": 1763,
+  "skipped_provisions": 453,
+  "relative_refs": 653,
+  "adjusted_levels": 0,
+  "live_provisions": 5675
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 9 para. 1",
+   "from_uri": "ukpga/2000/11/schedule/9/part/I/crossheading/notes/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_11.sch9.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 9 para. 2",
+   "from_uri": "ukpga/2000/11/schedule/9/part/I/crossheading/notes/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_11.sch9.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 9 para. 3",
+   "from_uri": "ukpga/2000/11/schedule/9/part/I/crossheading/notes/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_11.sch9.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 9 para. 4",
+   "from_uri": "ukpga/2000/11/schedule/9/part/I/crossheading/notes/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_11.sch9.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 9 para. 5",
+   "from_uri": "ukpga/2000/11/schedule/9/part/I/crossheading/notes/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2000_11.sch9.p5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 8(1)(c)",
+   "from_uri": "ukpga/2000/11/section/8/1/c",
+   "phrase": "subsection (4)",
+   "snippet": "in subsection (4)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 8(1)(d)",
+   "from_uri": "ukpga/2000/11/section/8/1/d",
+   "phrase": "subsection (5)",
+   "snippet": "in subsection (5)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 8(1)(f)",
+   "from_uri": "ukpga/2000/11/section/8/1/f",
+   "phrase": "subsection (7)",
+   "snippet": "in subsection (7)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 8(2)(b)",
+   "from_uri": "ukpga/2000/11/section/8/2/b",
+   "phrase": "subsection (5)",
+   "snippet": "references in subsection (5) to the Crown Court shall be taken as references to the county court,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_11.s24` has been deprecated: s. 24 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/11/section/24)",
+   "hint": "s. 24: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/11/section/24",
+   "context": "stale",
+   "from": "s. 123(2)(b)",
+   "from_uri": "ukpga/2000/11/section/123/2/b",
+   "phrase": "section 24(2)(e)",
+   "snippet": "section 24(2)(e);",
+   "title": "",
+   "from_status": "live",
+   "target": "s24.ss(2).p(e)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_11.s97` has been deprecated: s. 97 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/11/section/97)",
+   "hint": "s. 97: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/11/section/97",
+   "context": "stale",
+   "from": "s. 123(2)(f)",
+   "from_uri": "ukpga/2000/11/section/123/2/f",
+   "phrase": "section 97(1) or (3)",
+   "snippet": "section 97(1) or (3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s97.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_11.s97` has been deprecated: s. 97 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/11/section/97)",
+   "hint": "s. 97: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/11/section/97",
+   "context": "stale",
+   "from": "s. 123(2)(f)",
+   "from_uri": "ukpga/2000/11/section/123/2/f",
+   "phrase": "section 97(1) or (3)",
+   "snippet": "section 97(1) or (3);",
+   "title": "",
+   "from_status": "live",
+   "target": "s97.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2000_11.s100` has been deprecated: s. 100 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/11/section/100)",
+   "hint": "s. 100: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2000/11/section/100",
+   "context": "stale",
+   "from": "s. 123(2)(g)",
+   "from_uri": "ukpga/2000/11/section/123/2/g",
+   "phrase": "section 100(1)(b)",
+   "snippet": "section 100(1)(b);",
+   "title": "",
+   "from_status": "live",
+   "target": "s100.ss(1).p(b)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 66",
+   "uri": "ukpga/2000/11/section/66",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Preliminary inquiry."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

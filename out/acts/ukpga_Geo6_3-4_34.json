@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/3-4/34",
+ "title": "Middlesex Deeds Act 1940",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

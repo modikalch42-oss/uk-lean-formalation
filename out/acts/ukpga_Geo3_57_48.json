@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/48",
+ "title": "An Act to make further Provision for the Adjustment of the Accounts of the Consolidated Fund of the United Kingdom, and for making good any occasional Deficiency which may arise in the said Fund in Great Britain or Ireland respectively; and to direct the Application of Monies by the Commissioners for the Reduction of the National Debt.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

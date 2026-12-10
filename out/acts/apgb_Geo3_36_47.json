@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/47",
+ "title": "An Act for making a Navigable Canal from or near Gain's Cross, in the Parish of Shillingston Okeford, in the County of Dorset, to communicate with the Kennet and Avon Canal, at or near Widbrook, in the County of Wilts, and also a certain Navigable Branch from the intended Canal.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

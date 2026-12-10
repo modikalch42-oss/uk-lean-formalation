@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/1973/62",
+ "title": "Powers of Criminal Courts Act 1973 (repealed)",
+ "valid": "2000-08-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 786,
+  "refs": 14,
+  "skipped_provisions": 29,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 93
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 43(1B)(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 43(1B)(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 43(1B)(c)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

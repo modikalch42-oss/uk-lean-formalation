@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/7",
+ "title": "Co-operative and Community Benefit Societies and Credit Unions Act 2010",
+ "valid": "2014-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 8,
+  "skipped_provisions": 14,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/69",
+ "title": "Sexual Offences Act 1956",
+ "valid": "2022-12-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 98,
+  "refs": 3,
+  "skipped_provisions": 14,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

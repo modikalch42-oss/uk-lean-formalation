@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1968/19",
+ "title": "Criminal Appeal Act 1968",
+ "valid": "2026-06-29",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 538,
+  "refs": 137,
+  "skipped_provisions": 29,
+  "relative_refs": 60,
+  "adjusted_levels": 0,
+  "live_provisions": 497
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 10(3) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(3)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/1968/19/section/10/4",
+   "phrase": "subsection (3)(a)",
+   "snippet": "For purposes of subsection (3)(a) of this section and section 11 of this Act, any two or more sentences",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

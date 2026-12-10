@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1986/46",
+ "title": "Company Directors Disqualification Act 1986",
+ "valid": "2025-11-18",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 791,
+  "refs": 269,
+  "skipped_provisions": 128,
+  "relative_refs": 61,
+  "adjusted_levels": 0,
+  "live_provisions": 777
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s429.«ss(2)».«p(b)»`",
+   "confidence": "low",
+   "from": "s. 12(2)",
+   "from_uri": "ukpga/1986/46/section/12/2",
+   "phrase": "section 429(2)(b)",
+   "snippet": "A person to whom that section applies by virtue of the order under section 429(2)(b) shall not, except with the leave of the court which made the order, a",
+   "title": "",
+   "from_status": "live",
+   "target": "s429.ss(2).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s411`",
+   "confidence": "low",
+   "from": "s. 21(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 411",
+   "snippet": "section 411 (power to make insolvency rules);",
+   "title": "",
+   "from_status": "live",
+   "target": "s411"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s414`",
+   "confidence": "low",
+   "from": "s. 21(2) [list item 2]",
+   "from_uri": "",
+   "phrase": "section 414",
+   "snippet": "section 414 (fees orders);",
+   "title": "",
+   "from_status": "live",
+   "target": "s414"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s420`",
+   "confidence": "low",
+   "from": "s. 21(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "section 420",
+   "snippet": "section 420 (orders extending provisions about insolvent companies to insolvent p",
+   "title": "",
+   "from_status": "live",
+   "target": "s420"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

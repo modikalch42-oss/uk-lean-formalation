@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/2",
+ "title": "An Act for continuing and granting to His Majesty a Duty on Pensions, Offices, and Personal Estates, in England, Wales, and the Town of Berwick upon Tweed; and certain Duties on Sugar, Malt, Tobacco, and Snuff, for the Service of the Year One thousand eight hundred and two.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

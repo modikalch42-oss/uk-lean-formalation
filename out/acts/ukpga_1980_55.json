@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/55",
+ "title": "Law Reform (Miscellaneous Provisions) (Scotland) Act 1980",
+ "valid": "2024-08-28",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 175,
+  "refs": 19,
+  "skipped_provisions": 79,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 149
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

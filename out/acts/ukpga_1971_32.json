@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1971/32",
+ "title": "Attachment of Earnings Act 1971",
+ "valid": "2020-12-31",
+ "unapplied_effects": 34,
+ "stats": {
+  "provisions": 377,
+  "refs": 105,
+  "skipped_provisions": 24,
+  "relative_refs": 50,
+  "adjusted_levels": 0,
+  "live_provisions": 351
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_32.sch1.p13` has been deprecated: Sch. 1 para. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/32/schedule/1/paragraph/13)",
+   "hint": "Sch. 1 para. 13: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/32/schedule/1/paragraph/13",
+   "context": "stale",
+   "from": "s. 3(1)(ca)",
+   "from_uri": "ukpga/1971/32/section/3/1/ca",
+   "phrase": "paragraphs 13, 14, 14A or 14B of Schedule 1",
+   "snippet": "amily court to secure payments under a maintenance order described in paragraphs 13, 14, 14A or 14B of Schedule 1 and those payments are to be made to the court;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_32.sch1.p14` has been deprecated: Sch. 1 para. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/32/schedule/1/paragraph/14)",
+   "hint": "Sch. 1 para. 14: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/32/schedule/1/paragraph/14",
+   "context": "stale",
+   "from": "s. 3(1)(ca)",
+   "from_uri": "ukpga/1971/32/section/3/1/ca",
+   "phrase": "paragraphs 13, 14, 14A or 14B of Schedule 1",
+   "snippet": "amily court to secure payments under a maintenance order described in paragraphs 13, 14, 14A or 14B of Schedule 1 and those payments are to be made to the court;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p14"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_32.sch1.p14A` has been deprecated: Sch. 1 para. 14A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/32/schedule/1/paragraph/14A)",
+   "hint": "Sch. 1 para. 14A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/32/schedule/1/paragraph/14A",
+   "context": "stale",
+   "from": "s. 3(1)(ca)",
+   "from_uri": "ukpga/1971/32/section/3/1/ca",
+   "phrase": "paragraphs 13, 14, 14A or 14B of Schedule 1",
+   "snippet": "amily court to secure payments under a maintenance order described in paragraphs 13, 14, 14A or 14B of Schedule 1 and those payments are to be made to the court;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p14A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_32.s10.«ss(3)»` has been deprecated: s. 10(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/32/section/10/3)",
+   "hint": "s. 10(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/32/section/10/3",
+   "context": "stale",
+   "from": "s. 18(1)(b)",
+   "from_uri": "ukpga/1971/32/section/18/1/b",
+   "phrase": "section 10(3)",
+   "snippet": "except as provided by section 10(3) of this Act, apply for an order discharging or varying such an attach",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

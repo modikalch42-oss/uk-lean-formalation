@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/7",
+ "title": "Infrastructure Act 2015",
+ "valid": "2025-12-15",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 2071,
+  "refs": 198,
+  "skipped_provisions": 1119,
+  "relative_refs": 78,
+  "adjusted_levels": 0,
+  "live_provisions": 2054
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

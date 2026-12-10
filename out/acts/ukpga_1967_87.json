@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/87",
+ "title": "Abortion Act 1967",
+ "valid": "2022-08-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 53,
+  "refs": 19,
+  "skipped_provisions": 10,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/23-24/13",
+ "title": "Foreign Judgments (Reciprocal Enforcement) Act 1933",
+ "valid": "2005-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 118,
+  "refs": 16,
+  "skipped_provisions": 8,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 114
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

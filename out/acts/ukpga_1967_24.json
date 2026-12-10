@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1967/24",
+ "title": "Slaughter of Poultry Act 1967",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 63,
+  "refs": 14,
+  "skipped_provisions": 4,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

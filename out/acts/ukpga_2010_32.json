@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/2010/32",
+ "title": "Academies Act 2010",
+ "valid": "2026-09-01",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 693,
+  "refs": 159,
+  "skipped_provisions": 69,
+  "relative_refs": 89,
+  "adjusted_levels": 0,
+  "live_provisions": 685
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 4(c)",
+   "from_uri": "ukpga/2010/32/section/4/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_32.s4.«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(c)(i)",
+   "from_uri": "ukpga/2010/32/section/4/c/in1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_32.s4.«p(c)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(c)(ii)",
+   "from_uri": "ukpga/2010/32/section/4/c/iin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_32.s4.«p(c)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(c)(iii)",
+   "from_uri": "ukpga/2010/32/section/4/c/iiin1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_32.s4.«p(c)».«sp(iii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

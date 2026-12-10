@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/2017/7",
+ "title": "High Speed Rail (London - West Midlands) Act 2017",
+ "valid": "2024-10-30",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 3070,
+  "refs": 889,
+  "skipped_provisions": 422,
+  "relative_refs": 466,
+  "adjusted_levels": 0,
+  "live_provisions": 3054
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt8`",
+   "confidence": "low",
+   "from": "Sch. 32 para. 1(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "Part 8",
+   "snippet": "in Part 8, classes A, B, C, D and E;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt8"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt9`",
+   "confidence": "low",
+   "from": "Sch. 32 para. 1(2) [list item 2]",
+   "from_uri": "",
+   "phrase": "Part 9",
+   "snippet": "in Part 9, class C;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt13`",
+   "confidence": "low",
+   "from": "Sch. 32 para. 1(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "Part 13",
+   "snippet": "in Part 13, classes A, B and D;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt13"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt15`",
+   "confidence": "low",
+   "from": "Sch. 32 para. 1(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "Part 15",
+   "snippet": "Part 15;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt15"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt16`",
+   "confidence": "low",
+   "from": "Sch. 32 para. 1(2) [list item 5]",
+   "from_uri": "",
+   "phrase": "Part 16",
+   "snippet": "in Part 16, classes A, B, C and E.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt16"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1980/23",
+ "title": "Consular Fees Act 1980",
+ "valid": "2011-01-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 4,
+  "skipped_provisions": 4,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

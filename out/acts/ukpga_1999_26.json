@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1999/26",
+ "title": "Employment Relations Act 1999",
+ "valid": "2026-10-30",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 571,
+  "refs": 56,
+  "skipped_provisions": 234,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 510
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

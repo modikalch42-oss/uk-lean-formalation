@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/31",
+ "title": "Historical Institutional Abuse (Northern Ireland) Act 2019",
+ "valid": "2020-11-02",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 445,
+  "refs": 120,
+  "skipped_provisions": 13,
+  "relative_refs": 64,
+  "adjusted_levels": 0,
+  "live_provisions": 445
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

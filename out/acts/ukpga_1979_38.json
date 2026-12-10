@@ -1,0 +1,54 @@
+{
+ "act": "ukpga/1979/38",
+ "title": "Estate Agents Act 1979",
+ "valid": "2025-04-06",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 686,
+  "refs": 239,
+  "skipped_provisions": 26,
+  "relative_refs": 106,
+  "adjusted_levels": 0,
+  "live_provisions": 651
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_38.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/38/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/38/section/10",
+   "context": "stale",
+   "from": "s. 3(1)(a)(ii)",
+   "from_uri": "ukpga/1979/38/section/3/1/a/ii",
+   "phrase": "section 10(6)",
+   "snippet": "an offence under any provision of this Act, other than section 10(6), section 22(3) or section 23(4), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s10.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1979_38.s7.«ss(6)»` has been deprecated: s. 7(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1979/38/section/7/6)",
+   "hint": "s. 7(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1979/38/section/7/6",
+   "context": "stale",
+   "from": "s. 17(6)",
+   "from_uri": "ukpga/1979/38/section/17/6",
+   "phrase": "subsections (2) to (6) of section 7",
+   "snippet": "ity—he may appeal against the decision to the Secretary of State; and subsections (2) to (6) of section 7 above shall apply to such an appeal as they apply to an appeal under ",
+   "title": "",
+   "from_status": "prospective",
+   "target": "s7.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 9(6)(a)",
+   "detail": "repealed/E+W+S+N.I. and live/E+W+S"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

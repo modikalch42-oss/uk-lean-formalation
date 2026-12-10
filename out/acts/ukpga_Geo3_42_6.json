@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/6",
+ "title": "An Act to rectify a Mistake in an Act made in the last Session of Parliament, intituled, An Act for granting to His Majesty a certain Sum of Money for the Service of Great Britain, to be raised by a Lottery, and to amend so much of the said Act as relates to the Commencement of the Drawing of the said Lottery.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

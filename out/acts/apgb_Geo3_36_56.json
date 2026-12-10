@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/56",
+ "title": "An Act for amending an Act, made in this present Session of Parliament, intituled, An Act for allowing Bounties, for a limited Time, on the Importation into Great Britain, of any Wheat, Wheat Flour, Indian Corn, Indian Meal, or Rye, in British Ships, or other Ships, the Property of Persons of any Kingdom or State in Amity with His Majesty, or on the Delivery of the same out of Warehouse for Home Consumption.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

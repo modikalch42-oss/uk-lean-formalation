@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2019/27",
+ "title": "Parliamentary Buildings (Restoration and Renewal) Act 2019",
+ "valid": "2023-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 643,
+  "refs": 141,
+  "skipped_provisions": 2,
+  "relative_refs": 82,
+  "adjusted_levels": 0,
+  "live_provisions": 402
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_27.s2.«ss(1)»` has been deprecated: s. 2(1) — repealed (https://www.legislation.gov.uk/ukpga/2019/27/section/2/1)",
+   "hint": "s. 2(1): repealed",
+   "target_uri": "ukpga/2019/27/section/2/1",
+   "context": "stale",
+   "from": "s. 2(1A)",
+   "from_uri": "ukpga/2019/27/section/2/1A",
+   "phrase": "subsection (1)",
+   "snippet": "(Abolition) Regulations 2022 abolish the Sponsor Body (established by subsection (1) of this section, which was repealed by those Regulations) and transfe",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2019_27.sch1.p28.«sp(3)»` has been deprecated: Sch. 1 para. 28(3) — repealed (https://www.legislation.gov.uk/ukpga/2019/27/schedule/1/paragraph/28/3)",
+   "hint": "Sch. 1 para. 28(3): repealed",
+   "target_uri": "ukpga/2019/27/schedule/1/paragraph/28/3",
+   "context": "stale",
+   "from": "s. 13(2)",
+   "from_uri": "ukpga/2019/27/section/13/2",
+   "phrase": "paragraph 28(3) of Schedule 1",
+   "snippet": "This is subject to paragraph 28(3) of Schedule 1.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.p28.sp(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

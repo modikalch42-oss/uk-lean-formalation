@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/2003/17",
+ "title": "Licensing Act 2003",
+ "valid": "2026-06-29",
+ "unapplied_effects": 51,
+ "stats": {
+  "provisions": 4618,
+  "refs": 1315,
+  "skipped_provisions": 730,
+  "relative_refs": 634,
+  "adjusted_levels": 2,
+  "live_provisions": 4512
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 72(4)(a)(4)(a) is in the text, but legislation.gov.uk tags it as s. 72(4)(a) (nested at the wrong level)",
+   "lean": "Invalid field `sp(4)`: The environment does not contain `UKLaw.Provision.«sp(4)»`, so it is not possible to project the field `sp(4)` from an expression\n  «ss(4)».«p(a)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 72(6)",
+   "from_uri": "ukpga/2003/17/section/72/6",
+   "phrase": "subsection (4)(a)(4)(a)",
+   "snippet": "For the purposes of subsection (4)(a)(4)(a) the conditions mentioned in subsection (2)(a) are modified if any of ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(a).sp(4).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_17.s117.«ss(1)»` has been deprecated: s. 117(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/17/section/117/1)",
+   "hint": "s. 117(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/17/section/117/1",
+   "context": "stale",
+   "from": "s. 117(5)",
+   "from_uri": "ukpga/2003/17/section/117/5",
+   "phrase": "Subsection (1)",
+   "snippet": "Subsection (1) is subject to regulations under section 133 (form etc. of application",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_17.s5.«ss(2)»` has been deprecated: s. 5(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/17/section/5/2)",
+   "hint": "s. 5(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/17/section/5/2",
+   "context": "stale",
+   "from": "s. 197(3)(a)",
+   "from_uri": "ukpga/2003/17/section/197/3/a",
+   "phrase": "section 5(2)",
+   "snippet": "an order under section 5(2) (order appointing start of first period for which statement of licens",
+   "title": "",
+   "from_status": "live",
+   "target": "s5.ss(2)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 13",
+   "uri": "ukpga/2003/17/section/13",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Authorised persons... and responsible authorities"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 184",
+   "uri": "ukpga/2003/17/section/184",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Giving of notices, etc."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

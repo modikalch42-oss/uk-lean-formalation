@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/1976/31",
+ "title": "Legitimacy Act 1976",
+ "valid": "2022-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 107,
+  "refs": 9,
+  "skipped_provisions": 21,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 105
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(1)",
+   "from_uri": "ukpga/1976/31/section/5/1.",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_31.s5.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/1976/31/section/5/2.",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_31.s5.«ss(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(3)",
+   "from_uri": "ukpga/1976/31/section/5/3.",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_31.s5.«ss(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(4)",
+   "from_uri": "ukpga/1976/31/section/5/4.",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1976_31.s5.«ss(4)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

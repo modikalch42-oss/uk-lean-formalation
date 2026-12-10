@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/1-2/10",
+ "title": "Agricultural Land (Removal of Surface Soil) Act 1953",
+ "valid": "2025-09-10",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 21,
+  "refs": 3,
+  "skipped_provisions": 1,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

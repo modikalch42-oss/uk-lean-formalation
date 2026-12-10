@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/42-43/11",
+ "title": "Bankers’ Books Evidence Act 1879",
+ "valid": "2017-07-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 31,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 28
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

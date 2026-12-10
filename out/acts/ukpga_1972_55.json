@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1972/55",
+ "title": "Sri Lanka Republic Act 1972",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 2,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_55.s1.«ss(3)»` has been deprecated: s. 1(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/55/section/1/3)",
+   "hint": "s. 1(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/55/section/1/3",
+   "context": "commencement",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/1972/55/section/1/1",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3) of this section, all law to which this subsection applies, whether be",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

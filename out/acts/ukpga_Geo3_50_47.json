@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/47",
+ "title": "An Act to extend and amend the Provisions of an Act made in the Thirty seventh Year of His present Majesty, for the Relief and Maintenance of Insolvent Debtors detained in Prison in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

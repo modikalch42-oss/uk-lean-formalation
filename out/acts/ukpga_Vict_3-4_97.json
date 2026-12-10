@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/3-4/97",
+ "title": "Railway Regulation Act 1840",
+ "valid": "2021-02-11",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

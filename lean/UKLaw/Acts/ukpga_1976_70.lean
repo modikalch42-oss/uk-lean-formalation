@@ -1,0 +1,233 @@
+import UKLaw.Core
+/-!
+# Land Drainage Act 1976
+Generated from https://www.legislation.gov.uk/ukpga/1976/70/data.xml (revised text as at 2002-03-27; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_1976_70
+
+def «pt1» : Provision := live "ukpga/1976/70/part/I"
+@[deprecated "s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/1)" (since := "revised text 2002-03-27")]
+def «s1» : Provision := repealed "ukpga/1976/70/section/1"
+@[deprecated "s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/4)" (since := "revised text 2002-03-27")]
+def «s4» : Provision := repealed "ukpga/1976/70/section/4"
+@[deprecated "s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/6)" (since := "revised text 2002-03-27")]
+def «s6» : Provision := repealed "ukpga/1976/70/section/6"
+@[deprecated "s. 8 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/8)" (since := "revised text 2002-03-27")]
+def «s8» : Provision := repealed "ukpga/1976/70/section/8"
+@[deprecated "s. 10 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/10)" (since := "revised text 2002-03-27")]
+def «s10» : Provision := repealed "ukpga/1976/70/section/10"
+@[deprecated "s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/14)" (since := "revised text 2002-03-27")]
+def «s14» : Provision := repealed "ukpga/1976/70/section/14"
+def «pt2» : Provision := live "ukpga/1976/70/part/II"
+@[deprecated "s. 17 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/17)" (since := "revised text 2002-03-27")]
+def «s17» : Provision := repealed "ukpga/1976/70/section/17"
+@[deprecated "s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/20)" (since := "revised text 2002-03-27")]
+def «s20» : Provision := repealed "ukpga/1976/70/section/20"
+@[deprecated "s. 21 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/21)" (since := "revised text 2002-03-27")]
+def «s21» : Provision := repealed "ukpga/1976/70/section/21"
+@[deprecated "s. 22 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/22)" (since := "revised text 2002-03-27")]
+def «s22» : Provision := repealed "ukpga/1976/70/section/22"
+@[deprecated "s. 28 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/28)" (since := "revised text 2002-03-27")]
+def «s28» : Provision := repealed "ukpga/1976/70/section/28"
+@[deprecated "s. 30 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/30)" (since := "revised text 2002-03-27")]
+def «s30» : Provision := repealed "ukpga/1976/70/section/30"
+@[deprecated "s. 32 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/32)" (since := "revised text 2002-03-27")]
+def «s32» : Provision := repealed "ukpga/1976/70/section/32"
+@[deprecated "s. 33 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/33)" (since := "revised text 2002-03-27")]
+def «s33» : Provision := repealed "ukpga/1976/70/section/33"
+def «pt3» : Provision := live "ukpga/1976/70/part/III"
+@[deprecated "s. 40 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/40)" (since := "revised text 2002-03-27")]
+def «s40» : Provision := repealed "ukpga/1976/70/section/40"
+@[deprecated "Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/part/IV)" (since := "revised text 2002-03-27")]
+def «pt4» : Provision := repealed "ukpga/1976/70/part/IV"
+@[deprecated "s. 45 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/45)" (since := "revised text 2002-03-27")]
+def «s45» : Provision := repealed "ukpga/1976/70/section/45"
+@[deprecated "s. 48 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/48)" (since := "revised text 2002-03-27")]
+def «s48» : Provision := repealed "ukpga/1976/70/section/48"
+@[deprecated "s. 52 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/52)" (since := "revised text 2002-03-27")]
+def «s52» : Provision := repealed "ukpga/1976/70/section/52"
+@[deprecated "s. 62 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/62)" (since := "revised text 2002-03-27")]
+def «s62» : Provision := repealed "ukpga/1976/70/section/62"
+@[deprecated "s. 63 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/63)" (since := "revised text 2002-03-27")]
+def «s63» : Provision := repealed "ukpga/1976/70/section/63"
+@[deprecated "s. 65 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/65)" (since := "revised text 2002-03-27")]
+def «s65» : Provision := repealed "ukpga/1976/70/section/65"
+@[deprecated "s. 67 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/67)" (since := "revised text 2002-03-27")]
+def «s67» : Provision := repealed "ukpga/1976/70/section/67"
+@[deprecated "s. 70 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/70)" (since := "revised text 2002-03-27")]
+def «s70» : Provision := repealed "ukpga/1976/70/section/70"
+@[deprecated "s. 71 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/71)" (since := "revised text 2002-03-27")]
+def «s71» : Provision := repealed "ukpga/1976/70/section/71"
+@[deprecated "s. 73 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/73)" (since := "revised text 2002-03-27")]
+def «s73» : Provision := repealed "ukpga/1976/70/section/73"
+@[deprecated "s. 74 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/74)" (since := "revised text 2002-03-27")]
+def «s74» : Provision := repealed "ukpga/1976/70/section/74"
+@[deprecated "s. 80 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/80)" (since := "revised text 2002-03-27")]
+def «s80» : Provision := repealed "ukpga/1976/70/section/80"
+@[deprecated "s. 80(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/80/1)" (since := "revised text 2002-03-27")]
+def «s80».«ss(1)» : Provision := repealed "ukpga/1976/70/section/80/1"
+@[deprecated "s. 80(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/80/2)" (since := "revised text 2002-03-27")]
+def «s80».«ss(2)» : Provision := repealed "ukpga/1976/70/section/80/2"
+@[deprecated "s. 81 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/81)" (since := "revised text 2002-03-27")]
+def «s81» : Provision := repealed "ukpga/1976/70/section/81"
+@[deprecated "s. 82 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/82)" (since := "revised text 2002-03-27")]
+def «s82» : Provision := repealed "ukpga/1976/70/section/82"
+@[deprecated "s. 84 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/84)" (since := "revised text 2002-03-27")]
+def «s84» : Provision := repealed "ukpga/1976/70/section/84"
+@[deprecated "s. 89 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/89)" (since := "revised text 2002-03-27")]
+def «s89» : Provision := repealed "ukpga/1976/70/section/89"
+def «pt5» : Provision := live "ukpga/1976/70/part/V"
+@[deprecated "s. 90 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/90)" (since := "revised text 2002-03-27")]
+def «s90» : Provision := repealed "ukpga/1976/70/section/90"
+@[deprecated "s. 97 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/97)" (since := "revised text 2002-03-27")]
+def «s97» : Provision := repealed "ukpga/1976/70/section/97"
+@[deprecated "s. 101 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/101)" (since := "revised text 2002-03-27")]
+def «s101» : Provision := repealed "ukpga/1976/70/section/101"
+@[deprecated "s. 102 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/102)" (since := "revised text 2002-03-27")]
+def «s102» : Provision := repealed "ukpga/1976/70/section/102"
+def «pt6» : Provision := live "ukpga/1976/70/part/VI"
+def «s105» : Provision := live "ukpga/1976/70/section/105"
+@[deprecated "s. 106 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/106)" (since := "revised text 2002-03-27")]
+def «s106» : Provision := repealed "ukpga/1976/70/section/106"
+def «s116» : Provision := live "ukpga/1976/70/section/116"
+def «s116».«ss(1)» : Provision := live "ukpga/1976/70/section/116/1"
+@[deprecated "s. 116(1) [list item 1] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li1» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 2] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li2» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 3] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li3» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 4] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li4» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 5] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li5» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 6] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li6» : Provision := repealed ""
+def «s116».«ss(1)».«li7» : Provision := live ""
+@[deprecated "s. 116(1) [list item 8] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li8» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 9] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li9» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 10] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li10» : Provision := repealed ""
+def «s116».«ss(1)».«li11» : Provision := live ""
+def «s116».«ss(1)».«li12» : Provision := live ""
+@[deprecated "s. 116(1) [list item 13] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li13» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 14] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li14» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 15] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li15» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 16] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li16» : Provision := repealed ""
+def «s116».«ss(1)».«li17» : Provision := live ""
+@[deprecated "s. 116(1) [list item 18] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li18» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 19] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li19» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 20] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li20» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 21] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li21» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 22] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li22» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 23] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li23» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 24] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li24» : Provision := repealed ""
+@[deprecated "s. 116(1) [list item 25] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2002-03-27")]
+def «s116».«ss(1)».«li25» : Provision := repealed ""
+@[deprecated "s. 116(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/116/2)" (since := "revised text 2002-03-27")]
+def «s116».«ss(2)» : Provision := repealed "ukpga/1976/70/section/116/2"
+def «s117» : Provision := live "ukpga/1976/70/section/117"
+@[deprecated "s. 117(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/117/1)" (since := "revised text 2002-03-27")]
+def «s117».«ss(1)» : Provision := repealed "ukpga/1976/70/section/117/1"
+def «s117».«ss(2)» : Provision := live "ukpga/1976/70/section/117/2"
+@[deprecated "s. 117(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/117/3)" (since := "revised text 2002-03-27")]
+def «s117».«ss(3)» : Provision := repealed "ukpga/1976/70/section/117/3"
+@[deprecated "s. 117(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/section/117/4)" (since := "revised text 2002-03-27")]
+def «s117».«ss(4)» : Provision := repealed "ukpga/1976/70/section/117/4"
+def «s118» : Provision := live "ukpga/1976/70/section/118"
+def «s118».«ss(1)» : Provision := live "ukpga/1976/70/section/118/1"
+def «s118».«ss(2)» : Provision := live "ukpga/1976/70/section/118/2"
+def «s118».«ss(3)» : Provision := live "ukpga/1976/70/section/118/3"
+def «sch1» : Provision := live "ukpga/1976/70/schedule/1"
+def «sch5» : Provision := live "ukpga/1976/70/schedule/5"
+def «sch5».«p1» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1"
+def «sch5».«p1».«sp(1)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1"
+def «sch5».«p1».«sp(1)».«p(a)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/a"
+def «sch5».«p1».«sp(1)».«p(b)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/b"
+def «sch5».«p1».«sp(1)».«p(c)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/c"
+def «sch5».«p1».«sp(1)».«p(d)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/d"
+def «sch5».«p1».«sp(1)».«p(e)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/e"
+def «sch5».«p1».«sp(1)».«p(f)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/f"
+def «sch5».«p1».«sp(1)».«p(a)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/a"
+def «sch5».«p1».«sp(1)».«p(b)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/b"
+def «sch5».«p1».«sp(1)».«p(c)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/1/1/c"
+def «sch5».«p2» : Provision := live "ukpga/1976/70/schedule/5/paragraph/2"
+def «sch5».«p2».«li1» : Provision := live ""
+def «sch5».«p2».«li2» : Provision := live ""
+def «sch5».«p2».«li3» : Provision := live ""
+def «sch5».«p2».«li4» : Provision := live ""
+def «sch5».«p2».«li5» : Provision := live ""
+def «sch5».«p2».«p(a)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/2/a"
+def «sch5».«p2».«sp(a)» : Provision := «sch5».«p2».«p(a)»
+@[deprecated "Sch. 5 para. 2(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/5/paragraph/2/b)" (since := "revised text 2002-03-27")]
+def «sch5».«p2».«p(b)» : Provision := repealed "ukpga/1976/70/schedule/5/paragraph/2/b"
+def «sch5».«p2».«li6» : Provision := live ""
+def «sch5».«p2».«li7» : Provision := live ""
+def «sch5».«p2».«li8» : Provision := live ""
+def «sch5».«p3» : Provision := live "ukpga/1976/70/schedule/5/paragraph/3"
+def «sch5».«p3».«sp(1)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/3/1"
+def «sch5».«p4» : Provision := live "ukpga/1976/70/schedule/5/paragraph/4"
+def «sch5».«p4».«sp(1)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/4/1"
+@[deprecated "Sch. 5 para. 4(1)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/5/paragraph/4/1/a)" (since := "revised text 2002-03-27")]
+def «sch5».«p4».«sp(1)».«p(a)» : Provision := repealed "ukpga/1976/70/schedule/5/paragraph/4/1/a"
+def «sch5».«p4».«sp(1)».«p(b)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/4/1/b"
+def «sch5».«p4».«sp(1)».«p(c)» : Provision := live "ukpga/1976/70/schedule/5/paragraph/4/1/c"
+def «sch5».«p5» : Provision := live "ukpga/1976/70/schedule/5/paragraph/5"
+def «sch5».«p6» : Provision := live "ukpga/1976/70/schedule/5/paragraph/6"
+@[deprecated "Sch. 5 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/5/paragraph/7)" (since := "revised text 2002-03-27")]
+def «sch5».«p7» : Provision := repealed "ukpga/1976/70/schedule/5/paragraph/7"
+@[deprecated "Sch. 5 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/5/paragraph/8)" (since := "revised text 2002-03-27")]
+def «sch5».«p8» : Provision := repealed "ukpga/1976/70/schedule/5/paragraph/8"
+def «sch6» : Provision := live "ukpga/1976/70/schedule/6"
+def «sch7» : Provision := live "ukpga/1976/70/schedule/7"
+@[deprecated "Sch. 7 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/1)" (since := "revised text 2002-03-27")]
+def «sch7».«p1» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/1"
+@[deprecated "Sch. 7 para. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/2)" (since := "revised text 2002-03-27")]
+def «sch7».«p2» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/2"
+def «sch7».«p3» : Provision := live "ukpga/1976/70/schedule/7/paragraph/3"
+@[deprecated "Sch. 7 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/4)" (since := "revised text 2002-03-27")]
+def «sch7».«p4» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/4"
+def «sch7».«p5» : Provision := live "ukpga/1976/70/schedule/7/paragraph/5"
+@[deprecated "Sch. 7 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/6)" (since := "revised text 2002-03-27")]
+def «sch7».«p6» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/6"
+@[deprecated "Sch. 7 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/7)" (since := "revised text 2002-03-27")]
+def «sch7».«p7» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/7"
+@[deprecated "Sch. 7 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1976/70/schedule/7/paragraph/8)" (since := "revised text 2002-03-27")]
+def «sch7».«p8» : Provision := repealed "ukpga/1976/70/schedule/7/paragraph/8"
+def «sch8» : Provision := live "ukpga/1976/70/schedule/8"
+end UKLaw.ukpga_1976_70
+
+namespace UKLaw.ukpga_1976_70.«s105»
+example := cite «sch5»
+end UKLaw.ukpga_1976_70.«s105»
+namespace UKLaw.ukpga_1976_70.«sch5».«p1».«sp(1)»
+example := cite «sp(2)»
+end UKLaw.ukpga_1976_70.«sch5».«p1».«sp(1)»
+namespace UKLaw.ukpga_1976_70.«sch5».«p2».«li6»
+example := cite «p1».«sp(1)».«p(a)»
+end UKLaw.ukpga_1976_70.«sch5».«p2».«li6»
+namespace UKLaw.ukpga_1976_70.«sch5».«p4».«sp(1)».«p(c)»
+example := cite «p6»
+example := cite «sp(b)»
+end UKLaw.ukpga_1976_70.«sch5».«p4».«sp(1)».«p(c)»
+namespace UKLaw.ukpga_1976_70.«sch5».«p6»
+example := cite «p4»
+example := cite «p2»
+example := cite «p4»
+end UKLaw.ukpga_1976_70.«sch5».«p6»

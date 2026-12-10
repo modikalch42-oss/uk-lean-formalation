@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/73",
+ "title": "An Act for paving, repairing and cleansing the Streets, Lanes, Alleys and public Passages, within the Town of Whitby, in the County of York; and for preventing Incroachments and Annoyances therein; and for regulating the Carriages, Cartmen and Porters there.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

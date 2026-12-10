@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/35/129",
+ "title": "An Act for enabling His Majesty to settle an Annuity on His Royal Highness the Prince of Wales, during the joint Lives of His Majesty and of His said Royal Highness; for making Provision, out of his Revenues, for the Payment of any Debts that may be due from His Royal Highness; for preventing the Accumulation of Debts in future; and for regulating the Mode of Expenditure of the said Revenues.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

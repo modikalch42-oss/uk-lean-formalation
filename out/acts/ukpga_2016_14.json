@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/2016/14",
+ "title": "Bank of England and Financial Services Act 2016",
+ "valid": "2021-12-07",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 727,
+  "refs": 7,
+  "skipped_provisions": 676,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 726
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_14.s32` has been deprecated: s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/14/section/32)",
+   "hint": "s. 32: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/14/section/32",
+   "context": "commencement",
+   "from": "s. 41(2)",
+   "from_uri": "ukpga/2016/14/section/41/2",
+   "phrase": "Section 32",
+   "snippet": "Section 32 comes into force on such day as the Secretary of State may by regulat",
+   "title": "",
+   "from_status": "live",
+   "target": "s32"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/Geo6/11-12/22",
+ "title": "Water Act 1948 (repealed 1.12.1991)",
+ "valid": "1991-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 92,
+  "refs": 5,
+  "skipped_provisions": 29,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p16`",
+   "confidence": "low",
+   "from": "Sch. para. 3(a)",
+   "from_uri": "ukpga/Geo6/11-12/22/schedule/paragraph/3/a",
+   "phrase": "paragraph 16",
+   "snippet": "y disregard the objection for the purposes of the said paragraph 7 or paragraph 16, as the case may be; and",
+   "title": "",
+   "from_status": "live",
+   "target": "p16"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/35",
+ "title": "An Act to enable the Trustees for executing an Act passed in the thirty second Year of the Reign of His present Majesty, for repairing, altering and improving the Parish Church of Saint Bridget otherwise Saint Bride in the City of London; and for providing a Workhouse for the same; to raise a further Sum of Money for completing the Purposes of the said Act.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

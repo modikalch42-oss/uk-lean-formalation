@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1916/50",
+ "title": "Larceny Act 1916",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 256,
+  "refs": 3,
+  "skipped_provisions": 6,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 256
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (iv) of subsection (1)”, but the provision with that number is s. 20(1)(iv)",
+   "lean": "Invalid field `p(iv)`: The environment does not contain `UKLaw.Provision.«p(iv)»`, so it is not possible to project the field `p(iv)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 20(2)",
+   "from_uri": "ukpga/1916/50/section/20/2/enacted",
+   "phrase": "paragraph (iv) of subsection (1)",
+   "snippet": "Nothing in paragraph (iv) of subsection (1) of this section shall apply to or affect any trustee under any expres",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(iv)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

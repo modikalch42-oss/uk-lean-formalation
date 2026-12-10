@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/7-8/7",
+ "title": "Prize Salvage Act 1944",
+ "valid": "1995-11-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

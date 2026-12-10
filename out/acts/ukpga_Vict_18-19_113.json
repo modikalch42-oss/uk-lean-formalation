@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/18-19/113",
+ "title": "An Act to extend the Provisions of an Act of the Fourteenth and Fifteenth Years of Her present Majesty, for rebuilding the Bridge over the River Ness at Inverness.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

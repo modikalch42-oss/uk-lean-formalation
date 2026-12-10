@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/32/38",
+ "title": "An Act for repairing and widening the Roads from Chappel Bar, near the West End of the Town of Nottingham, to Newhaven; and from The Four Lane Ends near Oakerthorpe, to Asbborne; and from the Cross Poston on Wirksworth Moor, to join the Road leading from Chesterfield, to Chappel en le Frith, at or near Longston in the County of Derby; and from Selston, to Annesley Woodhouse, in the County of Nottingham.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

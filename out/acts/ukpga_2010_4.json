@@ -1,0 +1,253 @@
+{
+ "act": "ukpga/2010/4",
+ "title": "Corporation Tax Act 2010",
+ "valid": "2026-03-18",
+ "unapplied_effects": 23,
+ "stats": {
+  "provisions": 23435,
+  "refs": 7710,
+  "skipped_provisions": 3075,
+  "relative_refs": 2860,
+  "adjusted_levels": 0,
+  "live_provisions": 22934
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 269ZY(9)(a)",
+   "from_uri": "ukpga/2010/4/section/269ZY/9/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s269ZY.«ss(9)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 356JK(8)(a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s356JK.«ss(8)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 356JK(8)(b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s356JK.«ss(8)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 552(2)(a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s552.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 552(2)(b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s552.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 552(3)(a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s552.«ss(3)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 552(3)(b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s552.«ss(3)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 937I(2)(a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s937I.«ss(2)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 937I(2)(b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2010_4.s937I.«ss(2)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(1)(a)",
+   "from_uri": "ukpga/2010/4/section/1/1/a",
+   "phrase": "Chapter 2",
+   "snippet": "the rates at which corporation tax on profits is charged (see Chapter 2),",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 3",
+   "lean": "Invalid field `ch3`: The environment does not contain `UKLaw.Provision.ch3`, so it is not possible to project the field `ch3` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(1)(b)",
+   "from_uri": "ukpga/2010/4/section/1/1/b",
+   "phrase": "Chapter 3",
+   "snippet": "ning the amount of profits to which the rates of tax are applied (see Chapter 3), and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch3"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 4",
+   "lean": "Invalid field `ch4`: The environment does not contain `UKLaw.Provision.ch4`, so it is not possible to project the field `ch4` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 1(1)(c)",
+   "from_uri": "ukpga/2010/4/section/1/1/c",
+   "phrase": "Chapter 4",
+   "snippet": "the currency in which profits are to be calculated and expressed (see Chapter 4).",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1.ch4"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 36",
+   "uri": "ukpga/2010/4/section/36",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Introduction to Chapter"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 188",
+   "uri": "ukpga/2010/4/section/188",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Other definitions"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 269ZD",
+   "uri": "ukpga/2010/4/section/269ZD",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Restriction on deductions from total profits"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 269ZH",
+   "uri": "ukpga/2010/4/section/269ZH",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "“Insolvency procedures”"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 269ZWA",
+   "uri": "ukpga/2010/4/section/269ZWA",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Increase of deductions allowance for insolvent companies"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 356OP",
+   "uri": "ukpga/2010/4/section/356OP",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "“Arrangement”"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 548",
+   "uri": "ukpga/2010/4/section/548",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Distributions: liability to tax"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 730F",
+   "uri": "ukpga/2010/4/section/730F",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Meaning of “relevant carried-forward loss”"
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 921",
+   "uri": "ukpga/2010/4/section/921",
+   "detail": "2 opening bracket(s) “(” never closed",
+   "title": "Capital allowances deductions: films"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 534(3)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 535(6)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 543(5)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 551(6)",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 564(4)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

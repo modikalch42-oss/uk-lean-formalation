@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/5",
+ "title": "Community Care (Delayed Discharges etc.) Act 2003 (repealed)",
+ "valid": "2022-07-01",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 23,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1981/29",
+ "title": "Fisheries Act 1981",
+ "valid": "2024-01-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 439,
+  "refs": 57,
+  "skipped_provisions": 138,
+  "relative_refs": 32,
+  "adjusted_levels": 0,
+  "live_provisions": 396
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_29.s3.«ss(6)»` has been deprecated: s. 3(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/29/section/3/6)",
+   "hint": "s. 3(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/29/section/3/6",
+   "context": "stale",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1981/29/schedule/1/paragraph/2",
+   "phrase": "sections 2(5), 3(6) and 16(1)",
+   "snippet": "Except as provided in sections 2(5), 3(6) and 16(1) of this Act the Authority shall not be regarded as acting on behalf o",
+   "title": "The Sea Fish Industry Authority",
+   "from_status": "live",
+   "target": "s3.ss(6)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_29.s16` has been deprecated: s. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/1981/29/section/16)",
+   "hint": "s. 16: marked as repealed",
+   "target_uri": "ukpga/1981/29/section/16",
+   "context": "stale",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1981/29/schedule/1/paragraph/2",
+   "phrase": "sections 2(5), 3(6) and 16(1)",
+   "snippet": "Except as provided in sections 2(5), 3(6) and 16(1) of this Act the Authority shall not be regarded as acting on behalf o",
+   "title": "The Sea Fish Industry Authority",
+   "from_status": "live",
+   "target": "s16.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_29.s16` has been deprecated: s. 16 — marked as repealed (https://www.legislation.gov.uk/ukpga/1981/29/section/16)",
+   "hint": "s. 16: marked as repealed",
+   "target_uri": "ukpga/1981/29/section/16",
+   "context": "stale",
+   "from": "Sch. 1 para. 17",
+   "from_uri": "ukpga/1981/29/schedule/1/paragraph/17",
+   "phrase": "section 16(2)",
+   "snippet": "Subject to paragraphs 12 to 16 above and section 16(2) of this Act, the Authority may regulate its own procedure.",
+   "title": "The Sea Fish Industry Authority",
+   "from_status": "live",
+   "target": "s16.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

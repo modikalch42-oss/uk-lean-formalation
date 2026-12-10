@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1995/23",
+ "title": "Goods Vehicles (Licensing of Operators) Act 1995",
+ "valid": "2025-11-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 1426,
+  "refs": 639,
+  "skipped_provisions": 186,
+  "relative_refs": 255,
+  "adjusted_levels": 0,
+  "live_provisions": 1392
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_23.s58.«ss(4)»` has been deprecated: s. 58(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/23/section/58/4)",
+   "hint": "s. 58(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/23/section/58/4",
+   "context": "stale",
+   "from": "s. 46(3)(b)",
+   "from_uri": "ukpga/1995/23/section/46/3/b",
+   "phrase": "subsection (4)",
+   "snippet": "tions”, “national transport operations”  and “transport manager”, and subsection (4); and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

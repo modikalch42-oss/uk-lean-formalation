@@ -1,0 +1,96 @@
+{
+ "act": "ukpga/1995/36",
+ "title": "Children (Scotland) Act 1995",
+ "valid": "2025-09-21",
+ "unapplied_effects": 52,
+ "stats": {
+  "provisions": 1568,
+  "refs": 340,
+  "skipped_provisions": 472,
+  "relative_refs": 235,
+  "adjusted_levels": 0,
+  "live_provisions": 1331
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 93(2) [list item 1](i)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_36.s93.«ss(2)».li1.«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 93(2) [list item 1](ii)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1995_36.s93.«ss(2)».li1.«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_36.s86` has been deprecated: s. 86 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/36/section/86)",
+   "hint": "s. 86: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/36/section/86",
+   "context": "stale",
+   "from": "s. 7(5)",
+   "from_uri": "ukpga/1995/36/section/7/5",
+   "phrase": "section 11 or 86",
+   "snippet": "Subject to any order under section 11 or 86 of this Act, a person appointed as a child’s guardian under this sect",
+   "title": "",
+   "from_status": "live",
+   "target": "s86"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_36.s89` has been deprecated: s. 89 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/36/section/89)",
+   "hint": "s. 89: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/36/section/89",
+   "context": "stale",
+   "from": "s. 38(4)(a)",
+   "from_uri": "ukpga/1995/36/section/38/4/a",
+   "phrase": "section 89",
+   "snippet": "section 89 of this Act and, so far as it applies in relation to anything done in",
+   "title": "",
+   "from_status": "live",
+   "target": "s89"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 11D is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s11D`",
+   "confidence": "high",
+   "from": "s. 101B(1)",
+   "from_uri": "ukpga/1995/36/section/101B/1",
+   "phrase": "section 11D",
+   "snippet": " who may be appointed to act as a curator ad litem in accordance with section 11D.",
+   "title": "",
+   "from_status": "live",
+   "target": "s11D"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 11D is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s11D`",
+   "confidence": "high",
+   "from": "s. 101B(2)(d)",
+   "from_uri": "ukpga/1995/36/section/101B/2/d",
+   "phrase": "section 11D",
+   "snippet": " Scottish Ministers of curators ad litem appointed in accordance with section 11D, including expenses and outlays (such as counsel's fees),",
+   "title": "",
+   "from_status": "live",
+   "target": "s11D"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/48",
+ "title": "Finance (No. 2) Act 1992",
+ "valid": "2026-04-01",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1067,
+  "refs": 28,
+  "skipped_provisions": 324,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 576
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

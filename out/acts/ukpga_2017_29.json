@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/2017/29",
+ "title": "Higher Education and Research Act 2017",
+ "valid": "2026-09-01",
+ "unapplied_effects": 19,
+ "stats": {
+  "provisions": 3325,
+  "refs": 736,
+  "skipped_provisions": 723,
+  "relative_refs": 301,
+  "adjusted_levels": 0,
+  "live_provisions": 3308
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 69D(4)(a) is in the text, but legislation.gov.uk tags it as s. 69D(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(4)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 69D(10)",
+   "from_uri": "ukpga/2017/29/section/69D/10",
+   "phrase": "subsection (4)(a)",
+   "snippet": "For the purposes of subsection (4)(a), “the threshold” means an amount specified in regulations made by the",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4B)».«p(f)»`",
+   "confidence": "low",
+   "from": "s. 123(5)(b)",
+   "from_uri": "ukpga/2017/29/section/123/5/b",
+   "phrase": "subsection (4B)(f), (g) and (h)",
+   "snippet": "so far as it inserts subsection (4B)(f), (g) and (h) into that section, extends to England and Wales and Northern Ireland,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4B).p(f)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4B)».«p(g)»`",
+   "confidence": "low",
+   "from": "s. 123(5)(b)",
+   "from_uri": "ukpga/2017/29/section/123/5/b",
+   "phrase": "subsection (4B)(f), (g) and (h)",
+   "snippet": "so far as it inserts subsection (4B)(f), (g) and (h) into that section, extends to England and Wales and Northern Ireland,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4B).p(g)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4B)».«p(h)»`",
+   "confidence": "low",
+   "from": "s. 123(5)(b)",
+   "from_uri": "ukpga/2017/29/section/123/5/b",
+   "phrase": "subsection (4B)(f), (g) and (h)",
+   "snippet": "so far as it inserts subsection (4B)(f), (g) and (h) into that section, extends to England and Wales and Northern Ireland,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4B).p(h)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 8A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s8A`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 3A(2)(a)",
+   "from_uri": "ukpga/2017/29/schedule/1/paragraph/3A/2/a",
+   "phrase": "section 8A",
+   "snippet": "egistration conditions of registered higher education providers under section 8A, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s8A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

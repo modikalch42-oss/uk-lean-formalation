@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/39-40/4",
+ "title": "An Act for raising a certain Sum of Money, by Loans or Excinquer Bills, for the Service of the Year One thousand eight hundred; and for permitting Exchequer Bills, issued under an Act of the last Session of Parliament, for granting to His Majesty a certain Sum of Money out of the Consolidated Fund, and for other Purposes, if not paid by a certain Day, to be received in Payment of any of the Branches of the Public Revenue.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

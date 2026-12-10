@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2011/2",
+ "title": "Appropriation Act 2011",
+ "valid": "2011-03-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 6,
+  "skipped_provisions": 4,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

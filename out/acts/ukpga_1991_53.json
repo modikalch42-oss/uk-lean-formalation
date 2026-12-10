@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1991/53",
+ "title": "Criminal Justice Act 1991",
+ "valid": "2026-06-29",
+ "unapplied_effects": 34,
+ "stats": {
+  "provisions": 1371,
+  "refs": 81,
+  "skipped_provisions": 209,
+  "relative_refs": 37,
+  "adjusted_levels": 0,
+  "live_provisions": 580
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_53.s13` has been deprecated: s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/53/section/13)",
+   "hint": "s. 13: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/53/section/13",
+   "context": "stale",
+   "from": "s. 98(a)",
+   "from_uri": "ukpga/1991/53/section/98/a",
+   "phrase": "section 13, 80 or 84",
+   "snippet": "etary of State for making payments under contracts entered into under section 13, 80 or 84 above . . .;",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_53.s17.«ss(1)»` has been deprecated: s. 17(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1991/53/section/17/1)",
+   "hint": "s. 17(1): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1991/53/section/17/1",
+   "context": "stale",
+   "from": "s. 102(5)(b)",
+   "from_uri": "ukpga/1991/53/section/102/5/b",
+   "phrase": "sections 16, 17(1) and (2), 24 and 26(3) and (4)",
+   "snippet": "sections 16, 17(1) and (2), 24 and 26(3) and (4); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s17.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_53.s26.«ss(3)»` has been deprecated: s. 26(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/53/section/26/3)",
+   "hint": "s. 26(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/53/section/26/3",
+   "context": "stale",
+   "from": "s. 102(5)(b)",
+   "from_uri": "ukpga/1991/53/section/102/5/b",
+   "phrase": "sections 16, 17(1) and (2), 24 and 26(3) and (4)",
+   "snippet": "sections 16, 17(1) and (2), 24 and 26(3) and (4); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

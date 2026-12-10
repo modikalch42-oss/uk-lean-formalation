@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1981/35",
+ "title": "Finance Act 1981",
+ "valid": "2019-01-26",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 809,
+  "refs": 106,
+  "skipped_provisions": 339,
+  "relative_refs": 59,
+  "adjusted_levels": 0,
+  "live_provisions": 717
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (5)”, but the provision with that number is Sch. 17 para. 12(5)",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "high",
+   "from": "Sch. 17 para. 12(6)",
+   "from_uri": "ukpga/1981/35/schedule/17/paragraph/12/6",
+   "phrase": "subsection (5)",
+   "snippet": "An assessment which by virtue of subsection (5) above is made after 30th September 1987 shall require the leave of a ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

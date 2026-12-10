@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/11",
+ "title": "Planning (Consequential Provisions) (Scotland) Act 1997",
+ "valid": "2024-11-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 434,
+  "refs": 5,
+  "skipped_provisions": 393,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 422
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

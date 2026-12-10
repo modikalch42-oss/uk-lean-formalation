@@ -1,0 +1,83 @@
+{
+ "act": "ukpga/1985/58",
+ "title": "Trustee Savings Banks Act 1985",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 177,
+  "refs": 43,
+  "skipped_provisions": 34,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 167
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 6(6)(a)",
+   "from_uri": "ukpga/1985/58/schedule/1/part/III/crossheading/accounting-provisions/paragraph/6/6/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_58.sch1.p6.«sp(6)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 6(6)(b)",
+   "from_uri": "ukpga/1985/58/schedule/1/part/III/crossheading/accounting-provisions/paragraph/6/6/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1985_58.sch1.p6.«sp(6)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_58.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/58/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/58/section/6",
+   "context": "stale",
+   "from": "s. 1(5)",
+   "from_uri": "ukpga/1985/58/section/1/5",
+   "phrase": "section 6",
+   "snippet": "This Act, except section 6, has effect for the purpose of enabling the existing TSB group to be ",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_58.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/58/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/58/section/2",
+   "context": "historic",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1985/58/section/3/2",
+   "phrase": "section 2",
+   "snippet": " shall be for the consideration determined by the Central Board under section 2 above and the consideration for the transfer of the shares specified ",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1985/58/section/3/2",
+   "phrase": "paragraph (b)",
+   "snippet": "ove and the consideration for the transfer of the shares specified in paragraph (b) shall be treated for the purposes of this section as having accrued t",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/4/45",
+ "title": "An Act to amend and render more effectual several Acts of Parliament, for repairing the Roads from Sherbrooke Hill, near Buxton and Chapel in the Frith, in the County of Derby, through the Town of Stockport, in the County of Chester, to Manchester, in the County of Lancaster, and other Roads in the said Acts mentioned, and for turning and diverting the Roads from Whaley Bridge, to Chapel in the Frith, and to Sparrow Pit Gate, and from Whaley Bridge, to the Western End of Longside Common, in the County of Chester.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/10-11/39",
+ "title": "Statistics of Trade Act 1947",
+ "valid": "2013-04-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 100,
+  "refs": 1,
+  "skipped_provisions": 5,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 91
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1988/36",
+ "title": "Court of Session Act 1988",
+ "valid": "2026-11-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 296,
+  "refs": 78,
+  "skipped_provisions": 11,
+  "relative_refs": 44,
+  "adjusted_levels": 0,
+  "live_provisions": 287
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

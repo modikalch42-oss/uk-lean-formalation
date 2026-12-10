@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/Eliz2/7-8/7",
+ "title": "Manoeuvres Act 1958",
+ "valid": "2006-10-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 104,
+  "refs": 3,
+  "skipped_provisions": 25,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 101
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(3)(a)(i)",
+   "from_uri": "ukpga/Eliz2/7-8/7/section/1/3/a/i",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_7.s1.«ss(3)».«p(a)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

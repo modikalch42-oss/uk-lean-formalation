@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/27",
+ "title": "Guardianship (Missing Persons) Act 2017",
+ "valid": "2019-07-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 344,
+  "refs": 87,
+  "skipped_provisions": 52,
+  "relative_refs": 35,
+  "adjusted_levels": 0,
+  "live_provisions": 344
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

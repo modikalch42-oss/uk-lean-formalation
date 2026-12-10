@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/18-19/81",
+ "title": "Places of Worship Registration Act 1855",
+ "valid": "2016-07-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 32,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

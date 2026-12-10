@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1992/42",
+ "title": "Transport and Works Act 1992",
+ "valid": "2026-11-20",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 929,
+  "refs": 281,
+  "skipped_provisions": 161,
+  "relative_refs": 90,
+  "adjusted_levels": 0,
+  "live_provisions": 906
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_42.s30.«ss(3)»` has been deprecated: s. 30(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/42/section/30/3)",
+   "hint": "s. 30(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/42/section/30/3",
+   "context": "stale",
+   "from": "s. 37(1)",
+   "from_uri": "ukpga/1992/42/section/37/1",
+   "phrase": "Section 30(3) and (4)",
+   "snippet": "Section 30(3) and (4) above shall not extend to Scotland, and nothing in those subsections ",
+   "title": "",
+   "from_status": "live",
+   "target": "s30.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1992_42.s43` has been deprecated: s. 43 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1992/42/section/43)",
+   "hint": "s. 43: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1992/42/section/43",
+   "context": "stale",
+   "from": "s. 57",
+   "from_uri": "ukpga/1992/42/section/57",
+   "phrase": "section 32, 38(2), 41 or 43",
+   "snippet": "the duty of the Secretary of State, before he makes regulations under section 32, 38(2), 41 or 43 above, to consult such organisations as he considers to be representa",
+   "title": "Duty to consult.",
+   "from_status": "live",
+   "target": "s43"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 64(2) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 64(3)",
+   "from_uri": "ukpga/1992/42/section/64/3",
+   "phrase": "paragraph (d) of subsection (2)",
+   "snippet": "After paragraph (d) of subsection (2), there shall be added—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

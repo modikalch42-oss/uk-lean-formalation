@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/57/115",
+ "title": "An Act to extend the Provisions of an Act of the Twelfth Year of His late Majesty King George the First, and an Act of the Twenty-second Year of His late Majesty King George the Second, against Payment of Labourers in Goods or by Truck, and to secure their Payment in the lawful Money of this Realm, to Labourers employed in the Manufacture of Articles made of Steel, or of Steel and Iron combined, and of Plated Articles, or of other Articles of Cutlery.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

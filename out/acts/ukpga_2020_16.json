@@ -1,0 +1,99 @@
+{
+ "act": "ukpga/2020/16",
+ "title": "Business and Planning Act 2020",
+ "valid": "2024-03-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 384,
+  "refs": 99,
+  "skipped_provisions": 103,
+  "relative_refs": 49,
+  "adjusted_levels": 0,
+  "live_provisions": 373
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2020_16.s10` has been deprecated: s. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2020/16/section/10)",
+   "hint": "s. 10: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2020/16/section/10",
+   "context": "stale",
+   "from": "s. 9(1) [list item 12]",
+   "from_uri": "",
+   "phrase": "sections 1 to 10",
+   "snippet": "“this group of sections” means sections 1 to 10.",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93A.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 17(9)",
+   "from_uri": "ukpga/2020/16/section/17/9",
+   "phrase": "section 93A(2) or 93B(2)(a)",
+   "snippet": "er subsection (7) substitute the date for the time being specified in section 93A(2) or 93B(2)(a) with a later date, the Secretary of State may by regulations make pro",
+   "title": "",
+   "from_status": "live",
+   "target": "s93A.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93B.«ss(2)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 17(9)",
+   "from_uri": "ukpga/2020/16/section/17/9",
+   "phrase": "section 93A(2) or 93B(2)(a)",
+   "snippet": "er subsection (7) substitute the date for the time being specified in section 93A(2) or 93B(2)(a) with a later date, the Secretary of State may by regulations make pro",
+   "title": "",
+   "from_status": "live",
+   "target": "s93B.ss(2).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93D.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 18(9)",
+   "from_uri": "ukpga/2020/16/section/18/9",
+   "phrase": "section 93D(2), 93E(2) or 93F(2)(a)",
+   "snippet": "er subsection (7) substitute the date for the time being specified in section 93D(2), 93E(2) or 93F(2)(a) with a later date, the Secretary of State may by regulations make pro",
+   "title": "",
+   "from_status": "live",
+   "target": "s93D.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93E.«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 18(9)",
+   "from_uri": "ukpga/2020/16/section/18/9",
+   "phrase": "section 93D(2), 93E(2) or 93F(2)(a)",
+   "snippet": "er subsection (7) substitute the date for the time being specified in section 93D(2), 93E(2) or 93F(2)(a) with a later date, the Secretary of State may by regulations make pro",
+   "title": "",
+   "from_status": "live",
+   "target": "s93E.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93F.«ss(2)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 18(9)",
+   "from_uri": "ukpga/2020/16/section/18/9",
+   "phrase": "section 93D(2), 93E(2) or 93F(2)(a)",
+   "snippet": "er subsection (7) substitute the date for the time being specified in section 93D(2), 93E(2) or 93F(2)(a) with a later date, the Secretary of State may by regulations make pro",
+   "title": "",
+   "from_status": "live",
+   "target": "s93F.ss(2).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

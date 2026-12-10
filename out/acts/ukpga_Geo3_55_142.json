@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/55/142",
+ "title": "An Act to reduce the Duties on all Sheep Wool the Growth of the United Kingdom, which shall be sold by Auction for the Growers or first Purchasers.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

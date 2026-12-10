@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/46",
+ "title": "An Act to require Overseers and Guardians of the Poor, to keep a Register of the several Children who shall be bound or assigned by them as Apprentices; and to extend the Provisions of an Act, passed in the Twentieth Year of the Reign of His present Majesty, to the binding of Apprentices by Houses of Industry, or Establishments for the Poor, which have been authorized so to do by subsequent Acts.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

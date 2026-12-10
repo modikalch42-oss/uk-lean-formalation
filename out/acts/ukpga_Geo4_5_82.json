@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo4/5/82",
+ "title": "Clerk of the Parliaments Act 1824",
+ "valid": "2005-03-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

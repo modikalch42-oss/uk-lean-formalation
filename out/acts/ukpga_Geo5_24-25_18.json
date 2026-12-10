@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/24-25/18",
+ "title": "Illegal Trawling (Scotland) Act 1934",
+ "valid": "1994-03-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 14,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,170 @@
+{
+ "act": "ukpga/2007/5",
+ "title": "Welfare Reform Act 2007",
+ "valid": "2026-07-01",
+ "unapplied_effects": 62,
+ "stats": {
+  "provisions": 1433,
+  "refs": 192,
+  "skipped_provisions": 368,
+  "relative_refs": 56,
+  "adjusted_levels": 0,
+  "live_provisions": 942
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.s2.«ss(3)»` has been deprecated: s. 2(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/5/section/2/3)",
+   "hint": "s. 2(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/5/section/2/3",
+   "context": "stale",
+   "from": "s. 26(1)(a)",
+   "from_uri": "ukpga/2007/5/section/26/1/a",
+   "phrase": "section 2(2)(c) or (3)(c)",
+   "snippet": "regulations under section 2(2)(c) or (3)(c) ;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(3).p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 59(3)",
+   "from_uri": "ukpga/2007/5/section/59/3",
+   "phrase": "paragraph (c)",
+   "snippet": "t section (application of subsection (1) to Scotland: substitution of paragraph (c)) ceases to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.s33.«ss(7)»` has been deprecated: s. 33(7) — repealed (https://www.legislation.gov.uk/ukpga/2007/5/section/33/7)",
+   "hint": "s. 33(7): repealed",
+   "target_uri": "ukpga/2007/5/section/33/7",
+   "context": "stale",
+   "from": "s. 69(4)(a)",
+   "from_uri": "ukpga/2007/5/section/69/4/a",
+   "phrase": "sections 33(7), 49, 56, 57, 61, 64, 65, 68",
+   "snippet": "sections 33(7), 49, 56, 57, 61, 64, 65, 68, this section and sections 70 and 71,",
+   "title": "",
+   "from_status": "live",
+   "target": "s33.ss(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.sch3.p23.«sp(3)»` has been deprecated: Sch. 3 para. 23(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2007/5/schedule/3/paragraph/23/3)",
+   "hint": "Sch. 3 para. 23(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2007/5/schedule/3/paragraph/23/3",
+   "context": "stale",
+   "from": "s. 69(4)(c)",
+   "from_uri": "ukpga/2007/5/section/69/4/c",
+   "phrase": "paragraphs 5, 10(1) and (28), 17(1) and (2), 19, 23(1) to (3) and (6) to (8) and 24 of Schedule 3",
+   "snippet": "paragraphs 5, 10(1) and (28), 17(1) and (2), 19, 23(1) to (3) and (6) to (8) and 24 of Schedule 3, and section 28 so far as relating thereto,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p23.sp(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.s41.«ss(3)»` has been deprecated: s. 41(3) — repealed (https://www.legislation.gov.uk/ukpga/2007/5/section/41/3)",
+   "hint": "s. 41(3): repealed",
+   "target_uri": "ukpga/2007/5/section/41/3",
+   "context": "stale",
+   "from": "s. 70(1)(a)",
+   "from_uri": "ukpga/2007/5/section/70/1/a",
+   "phrase": "sections 41(2) and (3), 44, 45, 54, 55, 59, 61(1)(b) and (2) to (6) and 62",
+   "snippet": "sections 41(2) and (3), 44, 45, 54, 55, 59, 61(1)(b) and (2) to (6) and 62,",
+   "title": "",
+   "from_status": "live",
+   "target": "s41.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.sch5.p1` has been deprecated: Sch. 5 para. 1 — repealed (https://www.legislation.gov.uk/ukpga/2007/5/schedule/5/paragraph/1)",
+   "hint": "Sch. 5 para. 1: repealed",
+   "target_uri": "ukpga/2007/5/schedule/5/paragraph/1",
+   "context": "stale",
+   "from": "s. 70(1)(b)",
+   "from_uri": "ukpga/2007/5/section/70/1/b",
+   "phrase": "paragraphs 1 to 4, 10, 11 and 14 of Schedule 5",
+   "snippet": "paragraphs 1 to 4, 10, 11 and 14 of Schedule 5, and section 40 so far as relating thereto,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.sch5.p4` has been deprecated: Sch. 5 para. 4 — repealed (https://www.legislation.gov.uk/ukpga/2007/5/schedule/5/paragraph/4)",
+   "hint": "Sch. 5 para. 4: repealed",
+   "target_uri": "ukpga/2007/5/schedule/5/paragraph/4",
+   "context": "stale",
+   "from": "s. 70(1)(b)",
+   "from_uri": "ukpga/2007/5/section/70/1/b",
+   "phrase": "paragraphs 1 to 4, 10, 11 and 14 of Schedule 5",
+   "snippet": "paragraphs 1 to 4, 10, 11 and 14 of Schedule 5, and section 40 so far as relating thereto,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2007_5.sch5.p8` has been deprecated: Sch. 5 para. 8 — repealed (https://www.legislation.gov.uk/ukpga/2007/5/schedule/5/paragraph/8)",
+   "hint": "Sch. 5 para. 8: repealed",
+   "target_uri": "ukpga/2007/5/schedule/5/paragraph/8",
+   "context": "stale",
+   "from": "s. 70(2)(c)",
+   "from_uri": "ukpga/2007/5/section/70/2/c",
+   "phrase": "paragraph 8 of Schedule 5",
+   "snippet": "paragraph 8 of Schedule 5, and section 40 so far as relating thereto,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch5.p8"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 4 para. 4(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 4(b)",
+   "from_uri": "ukpga/2007/5/schedule/4/paragraph/4/b",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "th respect to conditions of entitlement in relation to an award under sub-paragraph (a) and the amount payable by way of an allowance under such an award.",
+   "title": "",
+   "from_status": "prospective",
+   "target": "sp(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 11(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 11(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 11(2)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 11(2)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 11(3)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

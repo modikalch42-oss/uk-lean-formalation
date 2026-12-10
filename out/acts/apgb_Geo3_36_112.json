@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/112",
+ "title": "An Act for authorizing His Majesty to order the registering and the granting Certificates of Registry, to certain Ships and Vessels, the Property of His Majesty's Subjects, which had belonged to or been in Possession of the Enemy, and concerning which Doubts have arisen whether they are entitled to be registered according to the existing Laws in that behalf.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

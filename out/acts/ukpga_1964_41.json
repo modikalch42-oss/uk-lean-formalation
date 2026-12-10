@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1964/41",
+ "title": "Succession (Scotland) Act 1964",
+ "valid": "2024-04-30",
+ "unapplied_effects": 18,
+ "stats": {
+  "provisions": 299,
+  "refs": 62,
+  "skipped_provisions": 36,
+  "relative_refs": 40,
+  "adjusted_levels": 0,
+  "live_provisions": 275
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1964_41.s17` has been deprecated: s. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1964/41/section/17)",
+   "hint": "s. 17: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1964/41/section/17",
+   "context": "stale",
+   "from": "s. 18(4)",
+   "from_uri": "ukpga/1964/41/section/18/4",
+   "phrase": "Sections 15 and 17",
+   "snippet": "Sections 15 and 17 of this Act shall apply to property which has vested in an executor b",
+   "title": "",
+   "from_status": "live",
+   "target": "s17"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s26`",
+   "confidence": "high",
+   "from": "s. 33(2)",
+   "from_uri": "ukpga/1964/41/section/33/2",
+   "phrase": "section 26",
+   "snippet": "h the husband or the wife might obtain by virtue of the provisions of section 26 of this Act or section 5 of the Divorce (Scotland) Act 1976or section",
+   "title": "",
+   "from_status": "live",
+   "target": "s26"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

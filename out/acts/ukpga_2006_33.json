@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/2006/33",
+ "title": "Northern Ireland (Miscellaneous Provisions) Act 2006",
+ "valid": "2020-12-31",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 375,
+  "refs": 39,
+  "skipped_provisions": 139,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 369
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 22(3)",
+   "from_uri": "ukpga/2006/33/section/22/3",
+   "phrase": "subsection (5)",
+   "snippet": "In subsection (5) (power to increase the limit by order)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_33.s28` has been deprecated: s. 28 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/33/section/28)",
+   "hint": "s. 28: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/33/section/28",
+   "context": "stale",
+   "from": "s. 31(1)(g)",
+   "from_uri": "ukpga/2006/33/section/31/1/g",
+   "phrase": "section 28",
+   "snippet": "section 28;",
+   "title": "",
+   "from_status": "live",
+   "target": "s28"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/42",
+ "title": "An Act for repairing and widening the Roads from Haleworthy, in the Parish of Davidstow, in the County of Cornwall, to the East End of Wadebridge in the said County; and from the West End of Wadebridge aforesaid, into and through the Borough of Mitchell, in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

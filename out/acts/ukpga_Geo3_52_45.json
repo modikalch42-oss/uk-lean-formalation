@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/52/45",
+ "title": "An Act to suspend the Exportation from Ireland to Parts beyond the Seas of Spirits made or distilled in Ireland from Corn or Grain, until the Thirty-first Day of December One thousand eight hundred and twelve.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

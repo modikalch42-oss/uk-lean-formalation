@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1997/12",
+ "title": "Civil Procedure Act 1997",
+ "valid": "2026-09-07",
+ "unapplied_effects": 7,
+ "stats": {
+  "provisions": 212,
+  "refs": 29,
+  "skipped_provisions": 53,
+  "relative_refs": 20,
+  "adjusted_levels": 0,
+  "live_provisions": 208
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 2(9)",
+   "from_uri": "ukpga/1997/12/crossheading/rules-and-directions/section/2/9n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_12.s2.«ss(9)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

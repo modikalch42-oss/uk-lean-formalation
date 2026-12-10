@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1990/5",
+ "title": "Criminal Justice (International Co-operation) Act 1990",
+ "valid": "2026-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 257,
+  "refs": 34,
+  "skipped_provisions": 28,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 223
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_5.sch1` has been deprecated: Sch. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1990/5/schedule/1)",
+   "hint": "Sch. 1: marked as repealed",
+   "target_uri": "ukpga/1990/5/schedule/1",
+   "context": "stale",
+   "from": "s. 10(2)",
+   "from_uri": "ukpga/1990/5/section/10/2",
+   "phrase": "Schedule 1",
+   "snippet": "Rules made for the purposes of Schedule 1 to this Act may, in particular, make provision with respect to the pe",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1990_5.s14` has been deprecated: s. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1990/5/section/14)",
+   "hint": "s. 14: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1990/5/section/14",
+   "context": "stale",
+   "from": "s. 23A(1)",
+   "from_uri": "ukpga/1990/5/section/23A/1",
+   "phrase": "section 14(2)",
+   "snippet": "regulations provide that, in such circumstances as may be prescribed, section 14(2) above shall apply to such persons in the public service of the Crown,",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

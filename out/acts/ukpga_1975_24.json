@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1975/24",
+ "title": "House of Commons Disqualification Act 1975",
+ "valid": "2026-09-30",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 65,
+  "refs": 14,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 63
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt4`",
+   "confidence": "low",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/1975/24/section/1/2",
+   "phrase": "Part IV",
+   "snippet": "tituency specified in relation to that office in the second column of Part IV.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

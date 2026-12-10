@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/3/37",
+ "title": "An Act to continue and render more effectual several Acts of Parliament for repairing the Road from Highgate Gatchous, in the County of Middlesex, to Barnet Blockhouse, in the County of Hertford; and the Road from the Bear Inn in Hadley, to the Angel in Enfield Chace; and also Canewood Lane, leading from Highgate to Hampstead, in the said County of Middlesex; and for repairing and widening the Road, being Part of the great North Road from London, beginning at Barnet Blockhouse, and ending at the Bear Inn in Hadley aforesaid.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

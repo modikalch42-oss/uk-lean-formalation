@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/14",
+ "title": "Taxis and Private Hire Vehicles (Safeguarding and Road Safety) Act 2022",
+ "valid": "2023-04-27",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 156,
+  "refs": 33,
+  "skipped_provisions": 2,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 156
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

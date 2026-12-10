@@ -1,0 +1,106 @@
+{
+ "act": "ukpga/2009/11",
+ "title": "Borders, Citizenship and Immigration Act 2009",
+ "valid": "2026-04-01",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 689,
+  "refs": 145,
+  "skipped_provisions": 104,
+  "relative_refs": 56,
+  "adjusted_levels": 0,
+  "live_provisions": 674
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2009/11/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2009_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2009/11/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2009_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2009/11/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2009_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2009/11/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2009_11.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_11.s54` has been deprecated: s. 54 — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2009/11/section/54)",
+   "hint": "s. 54: no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/2009/11/section/54",
+   "context": "stale",
+   "from": "s. 57(4)(b)",
+   "from_uri": "ukpga/2009/11/section/57/4/b",
+   "phrase": "section 54",
+   "snippet": "the amendment made by section 54 (trafficking people for exploitation), which extends to England and W",
+   "title": "",
+   "from_status": "live",
+   "target": "s54"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_11.s53` has been deprecated: s. 53 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2009/11/section/53)",
+   "hint": "s. 53: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2009/11/section/53",
+   "context": "commencement",
+   "from": "s. 58(4)(a)",
+   "from_uri": "ukpga/2009/11/section/58/4/a",
+   "phrase": "section 53",
+   "snippet": "section 53 (transfer of certain immigration judicial review applications) comes ",
+   "title": "",
+   "from_status": "live",
+   "target": "s53"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2009_11.s54` has been deprecated: s. 54 — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2009/11/section/54)",
+   "hint": "s. 54: no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/2009/11/section/54",
+   "context": "commencement",
+   "from": "s. 58(4)(b)",
+   "from_uri": "ukpga/2009/11/section/58/4/b",
+   "phrase": "sections 54",
+   "snippet": "sections 54 (trafficking people for exploitation) and 55 (duty regarding the welf",
+   "title": "",
+   "from_status": "live",
+   "target": "s54"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

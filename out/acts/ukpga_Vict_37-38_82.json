@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/37-38/82",
+ "title": "Church Patronage (Scotland) Act 1874",
+ "valid": "2004-11-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 9,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

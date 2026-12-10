@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2023/41",
+ "title": "Northern Ireland Troubles (Legacy and Reconciliation) Act 2023",
+ "valid": "2024-05-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2011,
+  "refs": 423,
+  "skipped_provisions": 253,
+  "relative_refs": 121,
+  "adjusted_levels": 0,
+  "live_provisions": 2011
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 1 para. 17",
+   "uri": "ukpga/2023/41/schedule/1/paragraph/17",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Seconded ICRIR officers"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

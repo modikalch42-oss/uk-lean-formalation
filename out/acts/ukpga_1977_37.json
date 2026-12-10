@@ -1,0 +1,71 @@
+{
+ "act": "ukpga/1977/37",
+ "title": "Patents Act 1977",
+ "valid": "2025-01-01",
+ "unapplied_effects": 16,
+ "stats": {
+  "provisions": 2109,
+  "refs": 864,
+  "skipped_provisions": 277,
+  "relative_refs": 287,
+  "adjusted_levels": 1,
+  "live_provisions": 2060
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 97(4)",
+   "from_uri": "ukpga/1977/37/section/97/4n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1977_37.s97.«ss(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 87 exists but has no (2)",
+   "lean": "Invalid field `ss(2)`: The environment does not contain `UKLaw.Provision.«ss(2)»`, so it is not possible to project the field `ss(2)` from an expression\n  s87\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 1(2)",
+   "from_uri": "ukpga/1977/37/schedule/1/paragraph/1/2",
+   "phrase": "sections 1 to 10, 11(1) and (2), 12, 13, 15 to 17, 19 to 21, 22(1) to (3), 23 to 26, 28 to 33, 46 to 53, 55, 56, 59 to 67, 69, 76, 80, 87(2), 92(1), 96, 101, 102(1) and 103 to 107",
+   "snippet": "The provisions are sections 1 to 10, 11(1) and (2), 12, 13, 15 to 17, 19 to 21, 22(1) to (3), 23 to 26, 28 to 33, 46 to 53, 55, 56, 59 to 67, 69, 76, 80, 87(2), 92(1), 96, 101, 102(1) and 103 to 107.",
+   "title": "",
+   "from_status": "live",
+   "target": "s87.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(4)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 4B(5)",
+   "from_uri": "ukpga/1977/37/schedule/1/paragraph/4B/5",
+   "phrase": "sub-paragraph (4)",
+   "snippet": "No order shall be made on an application under sub-paragraph (4) above which has the effect of imposing a liability on any person othe",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1977_37.s44` has been deprecated: s. 44 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1977/37/section/44)",
+   "hint": "s. 44: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1977/37/section/44",
+   "context": "stale",
+   "from": "Sch. 2 para. 1(2)",
+   "from_uri": "ukpga/1977/37/schedule/2/paragraph/1/2",
+   "phrase": "sections 22, 23, 25(3) to (5), 28 to 36, 44 to 54, 86, 96, 98, 99, 101 to 105, 107 to 111, 113 to 116, 118(1) to (3), 119 to 124, 130 and 132(2), (3) and (4)",
+   "snippet": "The provisions are sections 22, 23, 25(3) to (5), 28 to 36, 44 to 54, 86, 96, 98, 99, 101 to 105, 107 to 111, 113 to 116, 118(1) to (3), 119 to 124, 130 and 132(2), (3) and (4).",
+   "title": "",
+   "from_status": "live",
+   "target": "s44"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

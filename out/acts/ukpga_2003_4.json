@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2003/4",
+ "title": "Health (Wales) Act 2003",
+ "valid": "2012-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 204,
+  "refs": 25,
+  "skipped_provisions": 19,
+  "relative_refs": 13,
+  "adjusted_levels": 0,
+  "live_provisions": 192
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_4.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/4/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/4/section/1",
+   "context": "stale",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/2003/4/section/10/4",
+   "phrase": "Sections 1 to 5",
+   "snippet": "Sections 1 to 5 (including Schedules 1 and 2) extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_4.sch1` has been deprecated: Sch. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/4/schedule/1)",
+   "hint": "Sch. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/4/schedule/1",
+   "context": "stale",
+   "from": "s. 10(4)",
+   "from_uri": "ukpga/2003/4/section/10/4",
+   "phrase": "Schedules 1 and 2",
+   "snippet": "Sections 1 to 5 (including Schedules 1 and 2) extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

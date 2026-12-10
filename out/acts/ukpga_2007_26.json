@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2007/26",
+ "title": "Building Societies (Funding) and Mutual Societies (Transfers) Act 2007",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 63,
+  "refs": 10,
+  "skipped_provisions": 10,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 62
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

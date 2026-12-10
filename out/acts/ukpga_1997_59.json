@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1997/59",
+ "title": "Education (Schools) Act 1997",
+ "valid": "2007-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 94,
+  "refs": 17,
+  "skipped_provisions": 64,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 93
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/8",
+ "title": "Mental Health (Discrimination) Act 2013",
+ "valid": "2013-07-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 49,
+  "refs": 4,
+  "skipped_provisions": 37,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 49
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Vict/53-54/39",
+ "title": "Partnership Act 1890",
+ "valid": "2023-10-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 132,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 128
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 35(a)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

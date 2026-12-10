@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/1",
+ "title": "An Act to continue the Prohibition of the Exportation of Corn, Grain, Meal, Flour, Bread, Biscuit and Starch; and also the Extraction of Low Wines and Spirits from Wheat and Wheat Flour, for a further Time; and also to prohibit the Exportation of Malt for a limited Time.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

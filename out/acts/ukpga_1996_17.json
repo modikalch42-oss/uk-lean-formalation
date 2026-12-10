@@ -1,0 +1,112 @@
+{
+ "act": "ukpga/1996/17",
+ "title": "Employment Tribunals Act 1996",
+ "valid": "2026-10-30",
+ "unapplied_effects": 35,
+ "stats": {
+  "provisions": 1415,
+  "refs": 396,
+  "skipped_provisions": 134,
+  "relative_refs": 232,
+  "adjusted_levels": 0,
+  "live_provisions": 1379
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5`",
+   "confidence": "low",
+   "from": "s. 16(1)(c)(i)",
+   "from_uri": "ukpga/1996/17/section/16/1/c/i",
+   "phrase": "Part III, V, VI or VII",
+   "snippet": "Part III, V, VI or VII,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "low",
+   "from": "s. 16(1)(c)(i)",
+   "from_uri": "ukpga/1996/17/section/16/1/c/i",
+   "phrase": "Part III, V, VI or VII",
+   "snippet": "Part III, V, VI or VII,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt7`",
+   "confidence": "low",
+   "from": "s. 16(1)(c)(i)",
+   "from_uri": "ukpga/1996/17/section/16/1/c/i",
+   "phrase": "Part III, V, VI or VII",
+   "snippet": "Part III, V, VI or VII,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s93`",
+   "confidence": "low",
+   "from": "s. 16(1)(c)(ii)",
+   "from_uri": "ukpga/1996/17/section/16/1/c/ii",
+   "phrase": "section 93",
+   "snippet": "section 93, or",
+   "title": "",
+   "from_status": "live",
+   "target": "s93"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt10`",
+   "confidence": "low",
+   "from": "s. 16(1)(c)(iii)",
+   "from_uri": "ukpga/1996/17/section/16/1/c/iii",
+   "phrase": "Part X",
+   "snippet": "Part X,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt10"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 18A(7) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(7)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 18A(12)(d)",
+   "from_uri": "ukpga/1996/17/section/18A/12/d",
+   "phrase": "subsection (7)(a)",
+   "snippet": "eedings, by a person who is relieved of that requirement by virtue of subsection (7)(a).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_17.s10A` has been deprecated: s. 10A — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/17/section/10A)",
+   "hint": "s. 10A: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/17/section/10A",
+   "context": "stale",
+   "from": "s. 30(2)(d)",
+   "from_uri": "ukpga/1996/17/section/30/2/d",
+   "phrase": "section 10A",
+   "snippet": "ment tribunal is required or empowered to sit in private by virtue of section 10A of this Act,",
+   "title": "",
+   "from_status": "live",
+   "target": "s10A"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

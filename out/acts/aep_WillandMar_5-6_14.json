@@ -1,0 +1,48 @@
+{
+ "act": "aep/WillandMar/5-6/14",
+ "title": "Poll Tax Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. V",
+   "uri": "aep/WillandMar/5-6/14/section/V/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons not chargeable as above, but keeping a Coach, &c."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. VI",
+   "uri": "aep/WillandMar/5-6/14/section/VI/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Lords Spiritual and Temporal to pay over and above charge by this Act."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XII",
+   "uri": "aep/WillandMar/5-6/14/section/XII/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Persons assessed refusing to pay on Demand, Officer may distrain."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. XII",
+   "uri": "aep/WillandMar/5-6/14/section/XII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Persons assessed refusing to pay on Demand, Officer may distrain."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

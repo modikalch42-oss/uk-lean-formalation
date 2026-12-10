@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1978/36",
+ "title": "House of Commons (Administration) Act 1978",
+ "valid": "2015-07-10",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 108,
+  "refs": 23,
+  "skipped_provisions": 5,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 105
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1978_36.sch2.p5` has been deprecated: Sch. 2 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1978/36/schedule/2/paragraph/5)",
+   "hint": "Sch. 2 para. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1978/36/schedule/2/paragraph/5",
+   "context": "stale",
+   "from": "s. 5(5) [list item 2]",
+   "from_uri": "",
+   "phrase": "paragraphs 3 to 5 of Schedule 2",
+   "snippet": "paragraphs 3 to 5 of Schedule 2, and",
+   "title": "",
+   "from_status": "live",
+   "target": "sch2.p5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "aep/Cha2/16/5",
+ "title": "Navy Act 1664",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 4,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 4
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

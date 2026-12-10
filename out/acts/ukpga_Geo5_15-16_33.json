@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/15-16/33",
+ "title": "Church of Scotland (Property And Endowments) Act 1925",
+ "valid": "2016-12-28",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 189,
+  "refs": 6,
+  "skipped_provisions": 24,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 145
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

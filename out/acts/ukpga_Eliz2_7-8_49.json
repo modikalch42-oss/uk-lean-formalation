@@ -1,0 +1,164 @@
+{
+ "act": "ukpga/Eliz2/7-8/49",
+ "title": "Chevening Estate Act 1959",
+ "valid": "2014-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 186,
+  "refs": 7,
+  "skipped_provisions": 7,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 170
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/4",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/5",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/6",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/7",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/9",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/10",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/Eliz2/7-8/49/schedule/part/11",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s571.«ss(1)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 2(1A)(d)",
+   "from_uri": "ukpga/Eliz2/7-8/49/section/2/1A/d",
+   "phrase": "section 571(1)(a)",
+   "snippet": "end coupons) so far as the income arises from foreign holdings within section 571(1)(a) (meaning of “foreign holdings” in that Chapter),",
+   "title": "",
+   "from_status": "live",
+   "target": "s571.ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5.ch2`",
+   "confidence": "low",
+   "from": "s. 2(1A)(e)",
+   "from_uri": "ukpga/Eliz2/7-8/49/section/2/1A/e",
+   "phrase": "Chapter 2 of Part 5",
+   "snippet": "Chapter 2 of Part 5, so far as it relates to annual payments (receipts from intellectual ",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5.ch2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Eliz2_7_8_49.s2.«ss(1)».«p(a)»` has been deprecated: s. 2(1)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Eliz2/7-8/49/section/2/1/a)",
+   "hint": "s. 2(1)(a): text shown as repealed (. . .)",
+   "target_uri": "ukpga/Eliz2/7-8/49/section/2/1/a",
+   "context": "stale",
+   "from": "s. 2(3)",
+   "from_uri": "ukpga/Eliz2/7-8/49/section/2/3",
+   "phrase": "paragraph (a) of subsection (1)",
+   "snippet": "The exemption granted by paragraph (a) of subsection (1) of this section shall not extend to tax in respect of any rent payabl",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

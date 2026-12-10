@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Eliz2/5-6/58",
+ "title": "Registration of Births, Deaths and Marriages (Special Provisions) Act 1957",
+ "valid": "2020-01-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 66,
+  "refs": 5,
+  "skipped_provisions": 6,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1(6)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

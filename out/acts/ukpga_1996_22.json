@@ -1,0 +1,35 @@
+{
+ "act": "ukpga/1996/22",
+ "title": "Northern Ireland (Emergency Provisions) Act 1996 (repealed)",
+ "valid": "2001-02-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 991,
+  "refs": 0,
+  "skipped_provisions": 10,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 11
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

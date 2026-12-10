@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1981/66",
+ "title": "Compulsory Purchase (Vesting Declarations) Act 1981",
+ "valid": "2026-10-31",
+ "unapplied_effects": 14,
+ "stats": {
+  "provisions": 263,
+  "refs": 60,
+  "skipped_provisions": 58,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 249
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

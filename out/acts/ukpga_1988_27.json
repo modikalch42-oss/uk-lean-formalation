@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1988/27",
+ "title": "Malicious Communications Act 1988",
+ "valid": "2024-01-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 24,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 1",
+   "uri": "ukpga/1988/27/section/1",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Offence of sending letters etc. with intent to cause distress or anxiety."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

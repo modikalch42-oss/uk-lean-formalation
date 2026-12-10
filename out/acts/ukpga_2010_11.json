@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/11",
+ "title": "Cluster Munitions (Prohibitions) Act 2010",
+ "valid": "2011-11-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 486,
+  "refs": 213,
+  "skipped_provisions": 11,
+  "relative_refs": 95,
+  "adjusted_levels": 0,
+  "live_provisions": 486
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

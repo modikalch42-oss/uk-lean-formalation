@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/27",
+ "title": "Ministerial and other Salaries Act 1975",
+ "valid": "2026-06-04",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 82,
+  "refs": 19,
+  "skipped_provisions": 6,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 81
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

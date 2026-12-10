@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/34",
+ "title": "Law of Property (Miscellaneous Provisions) Act 1989",
+ "valid": "2010-06-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 78,
+  "refs": 18,
+  "skipped_provisions": 14,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 76
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

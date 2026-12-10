@@ -1,0 +1,216 @@
+{
+ "act": "ukpga/1980/45",
+ "title": "Water (Scotland) Act 1980",
+ "valid": "2018-09-01",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 1395,
+  "refs": 345,
+  "skipped_provisions": 77,
+  "relative_refs": 204,
+  "adjusted_levels": 0,
+  "live_provisions": 1182
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 4 para. 37(a)",
+   "from_uri": "ukpga/1980/45/schedule/4/part/VIII/paragraph/37/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_45.sch4.p37.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 4 para. 37(b)",
+   "from_uri": "ukpga/1980/45/schedule/4/part/VIII/paragraph/37/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1980_45.sch4.p37.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (ii)”, but the provision with that number is s. 11(1)(a)(ii)",
+   "lean": "Unknown identifier `«p(ii)»`",
+   "confidence": "low",
+   "from": "s. 11(1)(a)(iii)",
+   "from_uri": "ukpga/1980/45/section/11/1/a/iii",
+   "phrase": "paragraph (ii)",
+   "snippet": "wers for the purpose of remedying any such failure as is mentioned in paragraph (ii), or",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ii)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (b)”, but the provision with that number is s. 76H(5)(a)(b)",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 76H(5)(a)",
+   "from_uri": "ukpga/1980/45/section/76H/5/a",
+   "phrase": "paragraph (b)",
+   "snippet": "may, except where the case is one to which paragraph (b) below applies, take that step themselves in accordance with any appli",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 76H(5) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(5)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 76H(5A)",
+   "from_uri": "ukpga/1980/45/section/76H/5A",
+   "phrase": "Paragraph (b) of subsection (5)",
+   "snippet": "Paragraph (b) of subsection (5) above applies to any case where the local authority are satisfied tha",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 76HA(2)(e)",
+   "from_uri": "ukpga/1980/45/section/76HA/2/e",
+   "phrase": "subsection (7)",
+   "snippet": "for subsection (7), substitute–; and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 76H(5) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  s76H.«ss(5)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 76I(6)",
+   "from_uri": "ukpga/1980/45/section/76I/6",
+   "phrase": "section 76H(5)(b)",
+   "snippet": "s, but are without prejudice to the exercise of, a power conferred by section 76H(5)(b) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s76H.ss(5).p(b)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1980_45.s82.«ss(1)».«p(a)»` has been deprecated: s. 82(1)(a) — version ended 1996-04-01 (https://www.legislation.gov.uk/ukpga/1980/45/section/82/1/a)",
+   "hint": "s. 82(1)(a): version ended 1996-04-01",
+   "target_uri": "ukpga/1980/45/section/82/1/a",
+   "context": "stale",
+   "from": "s. 109(1) [list item 52]",
+   "from_uri": "",
+   "phrase": "section 82(1)(a)",
+   "snippet": "“water development board” means a board established by virute of section 82(1)(a) and includes the Central Board;",
+   "title": "",
+   "from_status": "live",
+   "target": "s82.ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (1)”, but the provision with that number is Sch. 4 para. 10(1)",
+   "lean": "Unknown identifier `«ss(1)»`",
+   "confidence": "high",
+   "from": "Sch. 4 para. 10(3)(b)",
+   "from_uri": "ukpga/1980/45/schedule/4/paragraph/10/3/b",
+   "phrase": "subsection (1)",
+   "snippet": "take any water from the stream contrary to the provisions of subsection (1) of this section, or fail to comply with the requirements of subsectio",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (2)”, but the provision with that number is Sch. 4 para. 10(2)",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "Sch. 4 para. 10(3)(b)",
+   "from_uri": "ukpga/1980/45/schedule/4/paragraph/10/3/b",
+   "phrase": "subsection (2)",
+   "snippet": "ction (1) of this section, or fail to comply with the requirements of subsection (2) of this section with respect to the discharge of water into the strea",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (2)”, but the provision with that number is Sch. 4 para. 10(2)",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "high",
+   "from": "Sch. 4 para. 10(5)",
+   "from_uri": "ukpga/1980/45/schedule/4/paragraph/10/5",
+   "phrase": "subsection (2)",
+   "snippet": "the reservoir and the point of discharge approved for the purposes of subsection (2) of this section.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_45.s12` has been deprecated: s. 12 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/45/section/12)",
+   "hint": "s. 12: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/45/section/12",
+   "context": "stale",
+   "from": "Sch. 4 para. 15",
+   "from_uri": "ukpga/1980/45/schedule/4/paragraph/15",
+   "phrase": "section 12",
+   "snippet": "r other conduits or underground works shown on the map referred to in section 12 of this Schedule or lying within the abovementioned distance therefro",
+   "title": "Power to make mining communication where continuous working is prevented.",
+   "from_status": "live",
+   "target": "s12"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1980_45.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1980/45/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1980/45/section/20",
+   "context": "stale",
+   "from": "Sch. 4 para. 22",
+   "from_uri": "ukpga/1980/45/schedule/4/paragraph/22",
+   "phrase": "section 20",
+   "snippet": "expense comply as respects each such hydrant with the requirements of section 20 of this Schedule.",
+   "title": "Hydrants to be placed near factories, etc., at request of owners or occupiers.",
+   "from_status": "live",
+   "target": "s20"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 9",
+   "uri": "ukpga/1980/45/section/9",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Supply of water for non-domestic purposes."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 50",
+   "uri": "ukpga/1980/45/section/50",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Power to require supply by meter."
+  },
+  {
+   "kind": "brackets",
+   "at": "s. 58",
+   "uri": "ukpga/1980/45/section/58",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Termination of right to supply of water on special terms."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 33(3)(a)(ii)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

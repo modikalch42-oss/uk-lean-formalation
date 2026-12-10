@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/46/52",
+ "title": "An Act to prevent the Importation of Slaves, by any of His Majesty's Subjects, into any Islands, Colonies, Plantations or Territories belonging to any Foreign Sovereign, State or Power; and also to render more effectual a certain Order, made by His Majesty in Council on the Fifteenth Day of August One thousand eight hundred and five, for prohibiting the Importation of Slaves (except in certain Cases) into any of the Settlements, Islands, Colonies or Plantations on the Continent of America, or in the West Indies, which have been surrendered to His Majesty's Arms during the present War; and to prevent the fitting out of Foreign Slave Ships from British Ports.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

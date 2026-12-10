@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1994/37",
+ "title": "Drug Trafficking Act 1994",
+ "valid": "2016-11-30",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 369,
+  "refs": 42,
+  "skipped_provisions": 103,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 255
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

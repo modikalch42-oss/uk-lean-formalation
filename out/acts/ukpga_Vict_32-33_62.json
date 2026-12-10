@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/Vict/32-33/62",
+ "title": "Debtors Act 1869",
+ "valid": "2014-04-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 37,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Pt. 1",
+   "from_uri": "ukpga/Vict/32-33/62/part/I",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_32_33_62.pt1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

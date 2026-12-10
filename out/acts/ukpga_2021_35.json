@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2021/35",
+ "title": "Armed Forces Act 2021",
+ "valid": "2023-11-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 622,
+  "refs": 50,
+  "skipped_provisions": 457,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 619
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 25",
+   "uri": "ukpga/2021/35/section/25",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Extent in the United Kingdom"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1976/55",
+ "title": "Agriculture (Miscellaneous Provisions) Act 1976",
+ "valid": "2025-06-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 116,
+  "refs": 14,
+  "skipped_provisions": 26,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 95
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

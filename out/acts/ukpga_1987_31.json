@@ -1,0 +1,79 @@
+{
+ "act": "ukpga/1987/31",
+ "title": "Landlord and Tenant Act 1987",
+ "valid": "2026-06-29",
+ "unapplied_effects": 41,
+ "stats": {
+  "provisions": 1300,
+  "refs": 412,
+  "skipped_provisions": 129,
+  "relative_refs": 170,
+  "adjusted_levels": 0,
+  "live_provisions": 1209
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 35 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `p(g)`: The environment does not contain `UKLaw.Provision.«p(g)»`, so it is not possible to project the field `p(g)` from an expression\n  s35.«ss(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 53(2)(b)",
+   "from_uri": "ukpga/1987/31/section/53/2/b",
+   "phrase": "section 20(4) or 35(2)(g) or 49A",
+   "snippet": "any regulations made  under section 20(4) or 35(2)(g) or 49A,",
+   "title": "",
+   "from_status": "live",
+   "target": "s35.ss(2).p(g)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 59 exists but has no (1)",
+   "lean": "Invalid field `ss(1)`: The environment does not contain `UKLaw.Provision.«ss(1)»`, so it is not possible to project the field `ss(1)` from an expression\n  s59\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 60(1) [list item 10]",
+   "from_uri": "",
+   "phrase": "section 59(1) and (2)",
+   "snippet": "“lease” and related expressions shall be construed in accordance with section 59(1) and (2);",
+   "title": "",
+   "from_status": "live",
+   "target": "s59.ss(1)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1987_31.s12` has been deprecated: s. 12 — not current at the revised-version date (https://www.legislation.gov.uk/ukpga/1987/31/section/12)",
+   "hint": "s. 12: not current at the revised-version date",
+   "target_uri": "ukpga/1987/31/section/12",
+   "context": "stale",
+   "from": "Sch. 1 para. 1 [list item 2]",
+   "from_uri": "",
+   "phrase": "section 12",
+   "snippet": "“ the purchaser” has the same meaning as in section 12, and accordingly includes any person to whom that section applies by ",
+   "title": "",
+   "from_status": "live",
+   "target": "s12"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 22 exists but has no (6)",
+   "lean": "Invalid field `ss(6)`: The environment does not contain `UKLaw.Provision.«ss(6)»`, so it is not possible to project the field `ss(6)` from an expression\n  s22\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 3(4)",
+   "from_uri": "ukpga/1987/31/schedule/3/paragraph/3/4",
+   "phrase": "Subsections (3) to (6) of section 22",
+   "snippet": "Subsections (3) to (6) of section 22 shall have effect in relation to a request made under this paragraph ",
+   "title": "",
+   "from_status": "live",
+   "target": "s22.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 42A(2)(b)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

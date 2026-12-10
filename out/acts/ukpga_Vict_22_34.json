@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/22/34",
+ "title": "An Act to amend and explain an Act of the Sixth Year of the Reign of King George the Fourth, to repeal the Laws relating to the Combination of Workmen, and to make other Provisions in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

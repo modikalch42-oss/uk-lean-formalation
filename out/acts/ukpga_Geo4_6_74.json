@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/6/74",
+ "title": "An Act for consolidating and amending the Laws relating to Conveyances and Transfers of Estates and Funds vested in Trustees, who are Infants, Idiots, Lunatics or Trustees of unsound Mind, or who cannot be compelled or refuse to act; and also the Laws relating to Stocks and Securities belonging to Infants, Idiots, Lunatics and Persons of unsound Mind.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

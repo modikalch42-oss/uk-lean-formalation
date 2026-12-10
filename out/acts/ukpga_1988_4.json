@@ -1,0 +1,78 @@
+{
+ "act": "ukpga/1988/4",
+ "title": "Norfolk and Suffolk Broads Act 1988",
+ "valid": "2023-12-26",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 932,
+  "refs": 176,
+  "skipped_provisions": 109,
+  "relative_refs": 93,
+  "adjusted_levels": 0,
+  "live_provisions": 880
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 17(11)",
+   "from_uri": "ukpga/1988/4/section/17/11n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_4.s17.«ss(11)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 25(1)(a)",
+   "from_uri": "ukpga/1988/4/section/25/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_4.s25.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 25(1)(b)",
+   "from_uri": "ukpga/1988/4/section/25/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_4.s25.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 25(1)(c)",
+   "from_uri": "ukpga/1988/4/section/25/1/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1988_4.s25.«ss(1)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 9",
+   "uri": "ukpga/1988/4/section/9",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "The Navigation Committee."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 17(10)",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

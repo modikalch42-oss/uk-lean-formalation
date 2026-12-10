@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/57",
+ "title": "An Act to amend so much of an Act, made in the Parliament of Ireland, in the Thirty-seventh Year of the Reign of His present Majesty, intituled, An Act for vesting a certain Fund of Commissioners at the End of every Quarter of a Year, to be by them applied to the Reduction of the National Debt; and to direct the Application of additional Funds, in case of future Loans to the like Purpose, as relates to the Commissioners for carrying the same into Execution.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

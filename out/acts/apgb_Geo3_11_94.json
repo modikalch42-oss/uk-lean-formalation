@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/11/94",
+ "title": "An Act for repairing and widening the Road from the Turnpike Road at Vineball in the Parish of Mountfield, in the County of Sussex, to Cripp's Corner, and from thence to Staple Cross, and to the Turnpike Road near the Windmill in the Parish of Beckley, and from Staple Cross to Longley's Water Corn Mill at Kent Ditch, and from Cripp's Corner to the Town of Rye, in the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

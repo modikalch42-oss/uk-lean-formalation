@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/8/57",
+ "title": "Coal Mines Regulation Act 1908",
+ "valid": "1993-11-20",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

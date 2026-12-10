@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/24-25/56",
+ "title": "Incitement to Disaffection Act 1934",
+ "valid": "2006-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

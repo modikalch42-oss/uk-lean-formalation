@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1/66",
+ "title": "An Act to continue, until the End of the next Session of Parliament, Two Acts of the Fifty-fourth Year of His late Majesty, for the more effectual Administration of the Office of a Justice of the Peace in and near the Metropolis, and for the Prevention of Depredations on the River Thames.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

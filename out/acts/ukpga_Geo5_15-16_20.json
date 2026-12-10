@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/Geo5/15-16/20",
+ "title": "Law of Property Act 1925",
+ "valid": "2026-10-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1389,
+  "refs": 61,
+  "skipped_provisions": 153,
+  "relative_refs": 45,
+  "adjusted_levels": 0,
+  "live_provisions": 1318
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 136(1)(a)",
+   "from_uri": "ukpga/Geo5/15-16/20/part/IV/section/136/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_20.s136.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 136(1)(b)",
+   "from_uri": "ukpga/Geo5/15-16/20/part/IV/section/136/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_15_16_20.s136.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/11",
+ "title": "Prisons (Property) Act 2013",
+ "valid": "2015-03-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

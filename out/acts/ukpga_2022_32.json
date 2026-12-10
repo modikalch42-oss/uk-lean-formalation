@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/32",
+ "title": "Police, Crime, Sentencing and Courts Act 2022",
+ "valid": "2026-10-01",
+ "unapplied_effects": 71,
+ "stats": {
+  "provisions": 4147,
+  "refs": 690,
+  "skipped_provisions": 2236,
+  "relative_refs": 302,
+  "adjusted_levels": 0,
+  "live_provisions": 4141
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

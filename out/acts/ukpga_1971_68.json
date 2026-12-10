@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1971/68",
+ "title": "Finance Act 1971",
+ "valid": "2007-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 130,
+  "refs": 3,
+  "skipped_provisions": 33,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 79
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 5",
+   "from_uri": "ukpga/1971/68/part/V",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1971_68.pt5` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Pt. 3",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Pt. 4",
+   "detail": "repealed/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

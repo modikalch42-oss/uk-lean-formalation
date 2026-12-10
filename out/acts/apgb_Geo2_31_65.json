@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/65",
+ "title": "An Act for repairing and widening the Roads from Tetbury, to the Gates on the West of Simonds Hall Down; and from the Turnpike Gate at the Top of Frocester Hill, to the Turnpike Road from Cirencester towards Bath; and from the Field called Bouldown Sleight, to the End of a Lane adjoining to the Road from Horsley to Tetbury, near Tiltup's Inn; and from the Market House in Tetbury, to the Turnpike Road on Minchin Hampton Common; and from the said Road in Minchin Hampton Field, unto the Turnpike Road from Cirencester to Stroud, near Burnt Asb; and from the said Turnpike Road, to Taylor's Mill Pond in Chalford Bottom, and through Hide, to to the Bottom of the Bourn Hill in the County of Gloucester.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

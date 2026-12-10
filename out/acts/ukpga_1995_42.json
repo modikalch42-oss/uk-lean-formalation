@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/42",
+ "title": "Private International Law (Miscellaneous Provisions) Act 1995",
+ "valid": "2024-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 119,
+  "refs": 26,
+  "skipped_provisions": 32,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 115
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

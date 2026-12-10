@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/65",
+ "title": "An Act for rebuilding the Parish Church of Saint Paul, Covent Garden, within the Liberty of Wesminster, in the County of Middlesex, and the Vestry Rooms belonging thereto; for repairing and reinstating the Iron Rails inclosing the Scite of the said Church, and the Gates leading thereto; and for making several Regulations relating to the said Parish.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

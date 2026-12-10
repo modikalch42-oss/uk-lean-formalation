@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/45/124",
+ "title": "An Act to amend an Act, passed in the Fourth Year of His present Majesty, intituled An Act for preventing Inconveniences arising in Cases of Merchants, and such other Persons as are within the Description of the Statutes relating to Bankrupts, being entitled to Privilege of Parliament, and becoming Insolvent; and to prevent Delay in the entering Appearances in Actions brought against Persons having Privilege of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

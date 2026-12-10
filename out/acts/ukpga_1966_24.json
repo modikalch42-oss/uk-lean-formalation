@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1966/24",
+ "title": "Lesotho Independence Act 1966",
+ "valid": "2009-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 1,
+  "skipped_provisions": 8,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 18
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/24/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1966/24/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1966_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/16",
+ "title": "An Act to enforce and render more effectual an Act made in the twenty fifth Year of His present Majesty's Reign, intituled, An Act for annexing certain forfeited Estates in Scotland to the Crown unalienably; and for making Satisfaction to the lawful Creditors thereupon; and to establish a Method of managing the same, and applying the Rents and Profits thereof, for the better civilizing and improving the Highlands of Scotland, and preventing Disorders there for the future.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

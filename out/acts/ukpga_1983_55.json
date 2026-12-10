@@ -1,0 +1,410 @@
+{
+ "act": "ukpga/1983/55",
+ "title": "Value Added Tax Act 1983 (repealed 1.9.1994)",
+ "valid": "1994-09-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1891,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 2
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 5 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(d)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(e)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 6",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 8",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(d)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(2)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(3)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(4)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1(5)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2(1)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. Group para. 2(2)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

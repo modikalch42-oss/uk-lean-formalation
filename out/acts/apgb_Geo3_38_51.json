@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/51",
+ "title": "An Act for authorizing the billetting such Troops of Yeomanry Cavalry as may be desirous of assembling for the Purpose of being trained together, and for exempting from the Payment of certain Duties Persons providing Horses for the said Yeomanry Cavalry.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

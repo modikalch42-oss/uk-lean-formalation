@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1986/61",
+ "title": "Education (No. 2) Act 1986",
+ "valid": "2026-07-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1087,
+  "refs": 13,
+  "skipped_provisions": 2,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 65
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1986_61.s49` has been deprecated: s. 49 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/61/section/49)",
+   "hint": "s. 49: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1986/61/section/49",
+   "context": "commencement",
+   "from": "s. 66(2)",
+   "from_uri": "ukpga/1986/61/section/66/2",
+   "phrase": "Section 49",
+   "snippet": "Section 49  of this Act shall come into force at the end of the period of two mo",
+   "title": "",
+   "from_status": "live",
+   "target": "s49"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 63",
+   "uri": "ukpga/1986/61/section/63",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Orders and regulations."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 30(2)(h)(i)",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

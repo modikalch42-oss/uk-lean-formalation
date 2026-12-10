@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/8",
+ "title": "Supply and Appropriation (Anticipation and Adjustments) Act 2017",
+ "valid": "2017-03-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 84,
+  "refs": 17,
+  "skipped_provisions": 0,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 84
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/71",
+ "title": "Race Relations Act 1968",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 385,
+  "refs": 189,
+  "skipped_provisions": 6,
+  "relative_refs": 38,
+  "adjusted_levels": 0,
+  "live_provisions": 385
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

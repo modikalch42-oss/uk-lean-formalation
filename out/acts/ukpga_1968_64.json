@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1968/64",
+ "title": "Civil Evidence Act 1968",
+ "valid": "2025-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 199,
+  "refs": 13,
+  "skipped_provisions": 25,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 85
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

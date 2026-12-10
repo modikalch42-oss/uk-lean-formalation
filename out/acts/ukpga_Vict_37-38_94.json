@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/37-38/94",
+ "title": "Conveyancing (Scotland) Act 1874",
+ "valid": "2014-12-08",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 87,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

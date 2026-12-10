@@ -1,0 +1,99 @@
+{
+ "act": "ukpga/2011/11",
+ "title": "Finance Act 2011",
+ "valid": "2026-04-01",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 4516,
+  "refs": 633,
+  "skipped_provisions": 2275,
+  "relative_refs": 251,
+  "adjusted_levels": 0,
+  "live_provisions": 4374
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_11.sch14` has been deprecated: Sch. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/11/schedule/14)",
+   "hint": "Sch. 14: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/11/schedule/14",
+   "context": "stale",
+   "from": "s. 52",
+   "from_uri": "ukpga/2011/11/section/52",
+   "phrase": "Schedule 14",
+   "snippet": "Schedule 14 contains provisions about furnished holiday lettings.",
+   "title": "Furnished holiday lettings",
+   "from_status": "live",
+   "target": "sch14"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s312.«ss(3)».«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 13(3)(a)",
+   "from_uri": "ukpga/2011/11/schedule/4/paragraph/13/3/a",
+   "phrase": "section 312(3)(a)",
+   "snippet": "section 312(3)(a) (as inserted by paragraph 3(4) of this Schedule);",
+   "title": "",
+   "from_status": "live",
+   "target": "s312.ss(3).p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s599B.«ss(2A)»`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 13(3)(b)",
+   "from_uri": "ukpga/2011/11/schedule/4/paragraph/13/3/b",
+   "phrase": "section 599B(2A)",
+   "snippet": "section 599B(2A) (as inserted by paragraph 9(2) of this Schedule);",
+   "title": "",
+   "from_status": "live",
+   "target": "s599B.ss(2A)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s599B.«ss(4)»`",
+   "confidence": "low",
+   "from": "Sch. 4 para. 13(3)(c)",
+   "from_uri": "ukpga/2011/11/schedule/4/paragraph/13/3/c",
+   "phrase": "section 599B(4)",
+   "snippet": "section 599B(4) (as inserted by paragraph 9(3) of this Schedule).",
+   "title": "",
+   "from_status": "live",
+   "target": "s599B.ss(4)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 23 para. 36 has no (a) directly; the provision is now Sch. 23 para. 36(1)(a) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  p36\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 23 para. 37(3)",
+   "from_uri": "ukpga/2011/11/schedule/23/paragraph/37/3",
+   "phrase": "paragraph 36(a)",
+   "snippet": "On an appeal under paragraph 36(a) that is notified to the tribunal, the tribunal may confirm or cancel ",
+   "title": "",
+   "from_status": "live",
+   "target": "p36.p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 23 para. 36 has no (b) directly; the provision is now Sch. 23 para. 36(1)(b) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  p36\nof type `Provision`",
+   "confidence": "high",
+   "from": "Sch. 23 para. 37(4)",
+   "from_uri": "ukpga/2011/11/schedule/23/paragraph/37/4",
+   "phrase": "paragraph 36(b)",
+   "snippet": "On an appeal under paragraph 36(b) that is notified to the tribunal, the tribunal may—",
+   "title": "",
+   "from_status": "live",
+   "target": "p36.p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

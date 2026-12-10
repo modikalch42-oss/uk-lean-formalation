@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/36",
+ "title": "Nationality and Borders Act 2022",
+ "valid": "2026-03-20",
+ "unapplied_effects": 21,
+ "stats": {
+  "provisions": 1386,
+  "refs": 217,
+  "skipped_provisions": 635,
+  "relative_refs": 103,
+  "adjusted_levels": 0,
+  "live_provisions": 1383
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

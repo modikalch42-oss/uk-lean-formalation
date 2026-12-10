@@ -1,0 +1,48 @@
+import UKLaw.Core
+/-!
+# Sheriff Courts (Scotland) Extracts Act 1892
+Generated from https://www.legislation.gov.uk/ukpga/Vict/55-56/17/data.xml (revised text as at 2011-04-04; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_Vict_55_56_17
+
+def «s1» : Provision := live "ukpga/Vict/55-56/17/section/1"
+def «s2» : Provision := live "ukpga/Vict/55-56/17/section/2"
+def «s3» : Provision := live "ukpga/Vict/55-56/17/section/3"
+def «s3».«li1» : Provision := live ""
+def «s3».«li2» : Provision := live ""
+@[deprecated "s. 4 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/55-56/17/section/4)" (since := "revised text 2011-04-04")]
+def «s4» : Provision := repealed "ukpga/Vict/55-56/17/section/4"
+@[deprecated "s. 5 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/55-56/17/section/5)" (since := "revised text 2011-04-04")]
+def «s5» : Provision := repealed "ukpga/Vict/55-56/17/section/5"
+@[deprecated "s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/55-56/17/section/6)" (since := "revised text 2011-04-04")]
+def «s6» : Provision := repealed "ukpga/Vict/55-56/17/section/6"
+def «s7» : Provision := live "ukpga/Vict/55-56/17/section/7"
+def «s7».«ss(1)» : Provision := live "ukpga/Vict/55-56/17/section/7/1"
+def «s7».«ss(1)».«p(a)» : Provision := live "ukpga/Vict/55-56/17/section/7/1/a"
+def «s7».«ss(1)».«p(b)» : Provision := live "ukpga/Vict/55-56/17/section/7/1/b"
+def «s7».«ss(1)».«p(ba)» : Provision := live "ukpga/Vict/55-56/17/section/7/1/ba"
+def «s7».«ss(1)».«p(c)» : Provision := live "ukpga/Vict/55-56/17/section/7/1/c"
+def «s7».«ss(2)» : Provision := live "ukpga/Vict/55-56/17/section/7/2"
+def «s7».«ss(3)» : Provision := live "ukpga/Vict/55-56/17/section/7/3"
+def «s7».«ss(4)» : Provision := live "ukpga/Vict/55-56/17/section/7/4"
+def «s7».«ss(5)» : Provision := live "ukpga/Vict/55-56/17/section/7/5"
+@[deprecated "s. 7(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/55-56/17/section/7/6)" (since := "revised text 2011-04-04")]
+def «s7».«ss(6)» : Provision := repealed "ukpga/Vict/55-56/17/section/7/6"
+def «s8» : Provision := live "ukpga/Vict/55-56/17/section/8"
+def «s9» : Provision := live "ukpga/Vict/55-56/17/section/9"
+def «s10» : Provision := live "ukpga/Vict/55-56/17/section/10"
+@[deprecated "s. 11 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Vict/55-56/17/section/11)" (since := "revised text 2011-04-04")]
+def «s11» : Provision := repealed "ukpga/Vict/55-56/17/section/11"
+def «s12» : Provision := live "ukpga/Vict/55-56/17/section/12"
+def «s13» : Provision := live "ukpga/Vict/55-56/17/section/13"
+def «sch» : Provision := live "ukpga/Vict/55-56/17/schedule"
+end UKLaw.ukpga_Vict_55_56_17
+
+namespace UKLaw.ukpga_Vict_55_56_17.«s7».«ss(5)»
+example := cite «ss(4)»
+example := cite «ss(1)»
+open UKLaw.ukpga_Vict_55_56_17.«s7».«ss(1)» in example := cite «ss(2)»
+end UKLaw.ukpga_Vict_55_56_17.«s7».«ss(5)»

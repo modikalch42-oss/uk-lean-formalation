@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/31",
+ "title": "High Speed Rail (Preparation) Act 2013",
+ "valid": "2013-11-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 38,
+  "refs": 14,
+  "skipped_provisions": 0,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

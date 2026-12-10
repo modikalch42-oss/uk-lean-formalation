@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1966/13",
+ "title": "Universities (Scotland) Act 1966",
+ "valid": "2021-04-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 224,
+  "refs": 16,
+  "skipped_provisions": 105,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 216
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1966_13.s14` has been deprecated: s. 14 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1966/13/section/14)",
+   "hint": "s. 14: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1966/13/section/14",
+   "context": "stale",
+   "from": "s. 17(2)(c)",
+   "from_uri": "ukpga/1966/13/section/17/2/c",
+   "phrase": "section 14(b)",
+   "snippet": "section 14(b) and Part II of Schedule 7,",
+   "title": "",
+   "from_status": "live",
+   "target": "s14.p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1966_13.sch7` has been deprecated: Sch. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1966/13/schedule/7)",
+   "hint": "Sch. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1966/13/schedule/7",
+   "context": "stale",
+   "from": "s. 17(2)(c)",
+   "from_uri": "ukpga/1966/13/section/17/2/c",
+   "phrase": "Part II of Schedule 7",
+   "snippet": "section 14(b) and Part II of Schedule 7,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7.pt2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 3 exists but has no para. 8",
+   "lean": "Invalid field `p8`: The environment does not contain `UKLaw.Provision.p8`, so it is not possible to project the field `p8` from an expression\n  sch3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 2 Pt. 2 para. 3",
+   "from_uri": "ukpga/1966/13/schedule/2/part/II/crossheading/powers-exerciseable-by-resolution/paragraph/3",
+   "phrase": "paragraph 8 of Schedule 3",
+   "snippet": "urt of any of the older Universities until the ordinance mentioned in paragraph 8 of Schedule 3 to this Act has been revoked in relation to that University.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p8"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

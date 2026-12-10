@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/15",
+ "title": "An Act to grant to His Majesty Duties upon Spirits made or distilled in Ireland from Corn; to allow certain Drawbacks on the Exportation thereof; to make further Regulations for the Encouragement of Licensed Distillers; and for amending the Laws relating to the Distillery in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

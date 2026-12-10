@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/8",
+ "title": "Offshore Petroleum Development (Scotland) Act 1975",
+ "valid": "2004-11-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 245,
+  "refs": 56,
+  "skipped_provisions": 66,
+  "relative_refs": 23,
+  "adjusted_levels": 0,
+  "live_provisions": 243
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

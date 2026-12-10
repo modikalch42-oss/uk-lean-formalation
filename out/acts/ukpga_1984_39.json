@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1984/39",
+ "title": "Video Recordings Act 1984",
+ "valid": "2024-12-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 420,
+  "refs": 11,
+  "skipped_provisions": 0,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1984_39.s2.«ss(1A)».«p(c)»` has been deprecated: s. 2(1A)(c) — repealed (https://www.legislation.gov.uk/ukpga/1984/39/section/2/1A/c)",
+   "hint": "s. 2(1A)(c): repealed",
+   "target_uri": "ukpga/1984/39/section/2/1A/c",
+   "context": "stale",
+   "from": "s. 2A(1)",
+   "from_uri": "ukpga/1984/39/section/2A/1",
+   "phrase": "section 2(1A)(c)",
+   "snippet": "The conditions referred to in section 2(1A)(c) are as follows.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2.ss(1A).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

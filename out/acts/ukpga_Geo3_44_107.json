@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/44/107",
+ "title": "An Act for making Compensation to the Proprietors of certain Lands and Hereditaments, situate at Woolwich and Charlton in the County of Kent, purchased in pursuance of Three several Acts of Parliament, made in the Forty second and Forty third Years of the Reign of His present Majesty, for promoting the Service of His Majesty's Ordnance.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

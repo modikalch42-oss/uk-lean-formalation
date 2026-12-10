@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo5/24-25/22",
+ "title": "Assessor of Public Undertakings (Scotland) Act 1934 (repealed 19.5.1997)",
+ "valid": "1997-05-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 4,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

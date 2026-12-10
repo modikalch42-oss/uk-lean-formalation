@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1976/71",
+ "title": "Supplementary Benefits Act 1976",
+ "valid": "2009-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 184,
+  "refs": 1,
+  "skipped_provisions": 97,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 150
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

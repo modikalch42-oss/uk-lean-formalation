@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1988/28",
+ "title": "Access to Medical Reports Act 1988",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 75,
+  "refs": 29,
+  "skipped_provisions": 0,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 74
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

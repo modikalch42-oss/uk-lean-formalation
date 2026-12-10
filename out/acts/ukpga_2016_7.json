@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/2016/7",
+ "title": "Welfare Reform and Work Act 2016",
+ "valid": "2026-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 762,
+  "refs": 247,
+  "skipped_provisions": 196,
+  "relative_refs": 106,
+  "adjusted_levels": 0,
+  "live_provisions": 754
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_7.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/7/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/7/section/1",
+   "context": "stale",
+   "from": "s. 35(1)(a)",
+   "from_uri": "ukpga/2016/7/section/35/1/a",
+   "phrase": "section 1",
+   "snippet": "section 1 (full employment: reporting obligation);",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_7.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/7/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/7/section/2",
+   "context": "stale",
+   "from": "s. 35(2)(a)",
+   "from_uri": "ukpga/2016/7/section/35/2/a",
+   "phrase": "section 2",
+   "snippet": "section 2 (apprenticeships reporting obligation);",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_7.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/7/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/7/section/1",
+   "context": "stale",
+   "from": "s. 36(2)(a)",
+   "from_uri": "ukpga/2016/7/section/36/2/a",
+   "phrase": "section 1",
+   "snippet": "section 1;",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2016_7.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2016/7/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2016/7/section/2",
+   "context": "stale",
+   "from": "s. 36(2)(b)",
+   "from_uri": "ukpga/2016/7/section/36/2/b",
+   "phrase": "section 2",
+   "snippet": "section 2;",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

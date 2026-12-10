@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/31/53",
+ "title": "An Act to explain, amend and render more effectual an Act passed in the ninth and tenth Years of the Reign of His late Majesty King WILLIAM the Third, intituled, An Act for erecting Hospitals and Workhouses within the City and County of the City of Exon, for the better employing and maintaining the Poor there.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

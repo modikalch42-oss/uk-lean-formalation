@@ -1,0 +1,39 @@
+{
+ "act": "ukpga/Eliz2/4-5/46",
+ "title": "Administration of Justice Act 1956",
+ "valid": "2016-11-30",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 264,
+  "refs": 40,
+  "skipped_provisions": 15,
+  "relative_refs": 31,
+  "adjusted_levels": 0,
+  "live_provisions": 230
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 45(2)",
+   "from_uri": "ukpga/Eliz2/4-5/46/section/45/2",
+   "phrase": "paragraph (d)",
+   "snippet": " one or more of the provisions of the preceding subsection other than paragraph (d) thereof, and it appears to the court that cognate proceedings are dep",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 47(8)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

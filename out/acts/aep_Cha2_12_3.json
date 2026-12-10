@@ -1,0 +1,39 @@
+{
+ "act": "aep/Cha2/12/3",
+ "title": "Continuance of Process, etc. Act 1660",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 6
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. IV",
+   "from_uri": "",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha2_12_3.sIV` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Writs, Process, Pleas, &c. returnable at a certain Day continued adjourned.; Parties in Pleas, &c. having Day as herein mentioned, to have the Return."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

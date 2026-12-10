@@ -1,0 +1,374 @@
+{
+ "act": "ukpga/2008/25",
+ "title": "Education and Skills Act 2008",
+ "valid": "2026-11-18",
+ "unapplied_effects": 56,
+ "stats": {
+  "provisions": 2113,
+  "refs": 577,
+  "skipped_provisions": 474,
+  "relative_refs": 198,
+  "adjusted_levels": 0,
+  "live_provisions": 2057
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(1)».«p(b)»` has been deprecated: s. 92(1)(b) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/1/b)",
+   "hint": "s. 92(1)(b): repealed",
+   "target_uri": "ukpga/2008/25/section/92/1/b",
+   "context": "stale",
+   "from": "s. 92(2)",
+   "from_uri": "ukpga/2008/25/section/92/2n1",
+   "phrase": "subsection (1)(b)",
+   "snippet": "The following subsections apply for the purposes of subsection (1)(b) (and see section 138(1A) for provision about the meaning of an instit",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 138 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Invalid field `ss(1A)`: The environment does not contain `UKLaw.Provision.«ss(1A)»`, so it is not possible to project the field `ss(1A)` from an expression\n  s138\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 92(2)",
+   "from_uri": "ukpga/2008/25/section/92/2n1",
+   "phrase": "section 138(1A)",
+   "snippet": "wing subsections apply for the purposes of subsection (1)(b) (and see section 138(1A) for provision about the meaning of an institution providing education",
+   "title": "",
+   "from_status": "live",
+   "target": "s138.ss(1A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(4)»` has been deprecated: s. 92(4) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/4)",
+   "hint": "s. 92(4): repealed",
+   "target_uri": "ukpga/2008/25/section/92/4",
+   "context": "stale",
+   "from": "s. 92(3)(c)",
+   "from_uri": "ukpga/2008/25/section/92/3/cn1",
+   "phrase": "subsection (4)",
+   "snippet": "amend subsection (4) so as to add, remove or amend factors;",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(4)»` has been deprecated: s. 92(4) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/4)",
+   "hint": "s. 92(4): repealed",
+   "target_uri": "ukpga/2008/25/section/92/4",
+   "context": "stale",
+   "from": "s. 92(3)(d)",
+   "from_uri": "ukpga/2008/25/section/92/3/d",
+   "phrase": "subsection (4)",
+   "snippet": " remove or amend provision about the interpretation of the factors in subsection (4).",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(3)».«p(a)»` has been deprecated: s. 92(3)(a) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/3/a)",
+   "hint": "s. 92(3)(a): repealed",
+   "target_uri": "ukpga/2008/25/section/92/3/a",
+   "context": "stale",
+   "from": "s. 92(4)",
+   "from_uri": "ukpga/2008/25/section/92/4n1",
+   "phrase": "subsection (3)(a) or (b)",
+   "snippet": "ull-time education for a child is not determined by regulations under subsection (3)(a) or (b), the factors relevant to determining that question include—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(3)».«p(b)»` has been deprecated: s. 92(3)(b) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/3/b)",
+   "hint": "s. 92(3)(b): repealed",
+   "target_uri": "ukpga/2008/25/section/92/3/b",
+   "context": "stale",
+   "from": "s. 92(4)",
+   "from_uri": "ukpga/2008/25/section/92/4n1",
+   "phrase": "subsection (3)(a) or (b)",
+   "snippet": "ull-time education for a child is not determined by regulations under subsection (3)(a) or (b), the factors relevant to determining that question include—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(1)».«p(b)»` has been deprecated: s. 92(1)(b) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/1/b)",
+   "hint": "s. 92(1)(b): repealed",
+   "target_uri": "ukpga/2008/25/section/92/1/b",
+   "context": "stale",
+   "from": "s. 98(3)(a)(ii)",
+   "from_uri": "ukpga/2008/25/section/98/3/a/ii",
+   "phrase": "section 92(1)(b)",
+   "snippet": "an institution within section 92(1)(b);",
+   "title": "",
+   "from_status": "live",
+   "target": "s92.ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 125(1) exists but has no (e)",
+   "lean": "Invalid field `p(e)`: The environment does not contain `UKLaw.Provision.«p(e)»`, so it is not possible to project the field `p(e)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 125(8)",
+   "from_uri": "ukpga/2008/25/section/125/8",
+   "phrase": "subsection (1)(e) or (f)",
+   "snippet": "On an appeal under subsection (1)(e) or (f), the Tribunal may—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(e)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 125(1) exists but has no (f)",
+   "lean": "Invalid field `p(f)`: The environment does not contain `UKLaw.Provision.«p(f)»`, so it is not possible to project the field `p(f)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 125(8)",
+   "from_uri": "ukpga/2008/25/section/125/8",
+   "phrase": "subsection (1)(e) or (f)",
+   "snippet": "On an appeal under subsection (1)(e) or (f), the Tribunal may—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(f)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 125(1) exists but has no (g)",
+   "lean": "Invalid field `p(g)`: The environment does not contain `UKLaw.Provision.«p(g)»`, so it is not possible to project the field `p(g)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 125(9)",
+   "from_uri": "ukpga/2008/25/section/125/9",
+   "phrase": "subsection (1)(g) or (h)",
+   "snippet": "On an appeal under subsection (1)(g) or (h), the Tribunal may—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(g)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 125(1) exists but has no (h)",
+   "lean": "Invalid field `p(h)`: The environment does not contain `UKLaw.Provision.«p(h)»`, so it is not possible to project the field `p(h)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 125(9)",
+   "from_uri": "ukpga/2008/25/section/125/9",
+   "phrase": "subsection (1)(g) or (h)",
+   "snippet": "On an appeal under subsection (1)(g) or (h), the Tribunal may—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(h)"
+  },
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 118A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s118A.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 125(10)(a)",
+   "from_uri": "ukpga/2008/25/section/125/10/a",
+   "phrase": "section 118A(1)",
+   "snippet": "section 118A(1) (suspension of registration),",
+   "title": "",
+   "from_status": "live",
+   "target": "s118A.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s118B.«ss(4)»`",
+   "confidence": "high",
+   "from": "s. 125(10)(b)",
+   "from_uri": "ukpga/2008/25/section/125/10/b",
+   "phrase": "section 118B(4)",
+   "snippet": "section 118B(4) (extension of suspension),",
+   "title": "",
+   "from_status": "live",
+   "target": "s118B.ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s118D.«ss(1)»`",
+   "confidence": "high",
+   "from": "s. 125(10)(c)",
+   "from_uri": "ukpga/2008/25/section/125/10/c",
+   "phrase": "section 118D(1) or 118E(4)(b)",
+   "snippet": "section 118D(1) or 118E(4)(b) (imposition of stop boarding requirement), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s118D.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s118E.«ss(4)».«p(b)»`",
+   "confidence": "high",
+   "from": "s. 125(10)(c)",
+   "from_uri": "ukpga/2008/25/section/125/10/c",
+   "phrase": "section 118D(1) or 118E(4)(b)",
+   "snippet": "section 118D(1) or 118E(4)(b) (imposition of stop boarding requirement), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s118E.ss(4).p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s118E.«ss(4)».«p(a)»`",
+   "confidence": "high",
+   "from": "s. 125(10)(d)",
+   "from_uri": "ukpga/2008/25/section/125/10/d",
+   "phrase": "section 118E(4)(a)",
+   "snippet": "section 118E(4)(a) (extension of stop boarding requirement).",
+   "title": "",
+   "from_status": "live",
+   "target": "s118E.ss(4).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s92.«ss(1)».«p(b)»` has been deprecated: s. 92(1)(b) — repealed (https://www.legislation.gov.uk/ukpga/2008/25/section/92/1/b)",
+   "hint": "s. 92(1)(b): repealed",
+   "target_uri": "ukpga/2008/25/section/92/1/b",
+   "context": "stale",
+   "from": "s. 138(1) [list item 11](b)",
+   "from_uri": "",
+   "phrase": "section 92(1)(b)",
+   "snippet": "in relation to an institution within section 92(1)(b), a person for whom the institution provides part-time education withi",
+   "title": "",
+   "from_status": "live",
+   "target": "s92.ss(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s148` has been deprecated: s. 148 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/25/section/148)",
+   "hint": "s. 148: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/25/section/148",
+   "context": "stale",
+   "from": "s. 168(3)(c)",
+   "from_uri": "ukpga/2008/25/section/168/3/c",
+   "phrase": "section 148",
+   "snippet": "section 148;",
+   "title": "",
+   "from_status": "live",
+   "target": "s148"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s80` has been deprecated: s. 80 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/25/section/80)",
+   "hint": "s. 80: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/25/section/80",
+   "context": "stale",
+   "from": "s. 173(1)(a)",
+   "from_uri": "ukpga/2008/25/section/173/1/a",
+   "phrase": "section 80",
+   "snippet": "section 80;",
+   "title": "",
+   "from_status": "live",
+   "target": "s80"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s162` has been deprecated: s. 162 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/25/section/162)",
+   "hint": "s. 162: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/25/section/162",
+   "context": "stale",
+   "from": "s. 173(3)(c)",
+   "from_uri": "ukpga/2008/25/section/173/3/c",
+   "phrase": "sections 160 and 162",
+   "snippet": "sections 160 and 162;",
+   "title": "",
+   "from_status": "live",
+   "target": "s162"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s161` has been deprecated: s. 161 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/25/section/161)",
+   "hint": "s. 161: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/25/section/161",
+   "context": "stale",
+   "from": "s. 173(7)",
+   "from_uri": "ukpga/2008/25/section/173/7",
+   "phrase": "section 161(4) or 163",
+   "snippet": "nder subsection (4) containing provision for the coming into force of section 161(4) or 163, the Secretary of State must consult the Department for Employment an",
+   "title": "",
+   "from_status": "live",
+   "target": "s161.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_25.s163` has been deprecated: s. 163 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/25/section/163)",
+   "hint": "s. 163: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/25/section/163",
+   "context": "stale",
+   "from": "s. 173(7)",
+   "from_uri": "ukpga/2008/25/section/173/7",
+   "phrase": "section 161(4) or 163",
+   "snippet": "nder subsection (4) containing provision for the coming into force of section 161(4) or 163, the Secretary of State must consult the Department for Employment an",
+   "title": "",
+   "from_status": "live",
+   "target": "s163"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 92(1)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(1)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(1)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(1)(b)(i)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(1)(b)(ii)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(2)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(3)(a)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(3)(b)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(3)(c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 92(4)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/7/64",
+ "title": "An Act for enlarging the Term and Powers granted by an Act passed in the twenty second Year of His late Majesty King George the Second, for opening and making a new Road from the East End of New Street, in the Parish of Saint John Southwark, to and through the several Places therein mentioned; and for keeping the said Road in Repair for the future; and for repairing several other Roads adjoining thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/56/101",
+ "title": "An Act for enabling the Officers in His Majesty's Navy, and their Representatives, to draw for and receive their Half Pay; and for transferring the Duty of making certain Payments from the Clerks of the Cheque at His Majesty's Dock Yards to the Clerks of the Treasurer of the Navy at the same Yards.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

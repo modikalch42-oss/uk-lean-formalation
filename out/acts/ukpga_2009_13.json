@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2009/13",
+ "title": "Parliamentary Standards Act 2009",
+ "valid": "2023-02-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 660,
+  "refs": 155,
+  "skipped_provisions": 56,
+  "relative_refs": 45,
+  "adjusted_levels": 0,
+  "live_provisions": 649
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

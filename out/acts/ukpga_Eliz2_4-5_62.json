@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/62",
+ "title": "Hotel Proprietors Act 1956",
+ "valid": "2004-07-13",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 14,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

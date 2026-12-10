@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/1965/32",
+ "title": "Administration of Estates (Small Payments) Act 1965",
+ "valid": "2014-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 46,
+  "refs": 9,
+  "skipped_provisions": 18,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(1)(a)",
+   "from_uri": "ukpga/1965/32/section/1/1/a",
+   "phrase": "Part I",
+   "snippet": "those listed in Part I are enactments authorising the disposal of property on death, without",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1(1)(b)",
+   "from_uri": "ukpga/1965/32/section/1/1/b",
+   "phrase": "Part II",
+   "snippet": "those listed in Part II are enactments giving power to make rules or regulations containing c",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 1(1)(c)",
+   "from_uri": "ukpga/1965/32/section/1/1/c",
+   "phrase": "Part III",
+   "snippet": "those listed in Part III are such rules and regulations as aforesaid and instruments containin",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

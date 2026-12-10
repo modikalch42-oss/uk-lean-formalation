@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/2/83",
+ "title": "An Act for repairing and widening the Roads from Kirkby Steven High Lane Head, in the County of Westmorland, through Sedburgh, to Greeta Bridge, in the County Palatine of Lancaster; and from Bracken Bar Gate, near Askrigg, in the County of York, through Sedbergh, to Kirkly Kendal; and also the Road from the four Lane Ends in Marthwaite, to the Turnpike Road on Grayrigg House, leading from Appleby, to Kirkby Kendal, in the said County of Westmorland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

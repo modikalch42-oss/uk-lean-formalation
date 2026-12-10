@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/2003/30",
+ "title": "Sustainable Energy Act 2003",
+ "valid": "2015-05-26",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 127,
+  "refs": 24,
+  "skipped_provisions": 2,
+  "relative_refs": 14,
+  "adjusted_levels": 0,
+  "live_provisions": 118
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_30.s1.«ss(1AA)»` has been deprecated: s. 1(1AA) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/30/section/1/1AA)",
+   "hint": "s. 1(1AA): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/30/section/1/1AA",
+   "context": "stale",
+   "from": "s. 1(2)",
+   "from_uri": "ukpga/2003/30/section/1/2",
+   "phrase": "subsections (1) to (1AA)",
+   "snippet": "“ Reporting period ”, for the purposes of subsections (1) to (1AA), means—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1AA)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2003_30.s7` has been deprecated: s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2003/30/section/7)",
+   "hint": "s. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2003/30/section/7",
+   "context": "stale",
+   "from": "s. 9(3)",
+   "from_uri": "ukpga/2003/30/section/9/3",
+   "phrase": "Sections 2, 3, 4, 5 and 7",
+   "snippet": "Sections 2, 3, 4, 5 and 7 extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

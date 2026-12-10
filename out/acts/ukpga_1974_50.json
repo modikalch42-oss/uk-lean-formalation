@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1974/50",
+ "title": "Road Traffic Act 1974",
+ "valid": "2004-07-22",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 71,
+  "refs": 7,
+  "skipped_provisions": 4,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

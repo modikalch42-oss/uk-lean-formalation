@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/37",
+ "title": "Restriction of Offensive Weapons Act 1959",
+ "valid": "2023-03-27",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 26,
+  "refs": 12,
+  "skipped_provisions": 1,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

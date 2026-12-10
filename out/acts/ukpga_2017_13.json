@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/13",
+ "title": "Homelessness Reduction Act 2017",
+ "valid": "2026-05-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 81,
+  "refs": 1,
+  "skipped_provisions": 69,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

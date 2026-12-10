@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1986/68",
+ "title": "Advance Petroleum Revenue Tax Act 1986",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 41,
+  "refs": 9,
+  "skipped_provisions": 6,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s111`",
+   "confidence": "low",
+   "from": "Sch. para. 2",
+   "from_uri": "ukpga/1986/68/schedule/paragraph/2",
+   "phrase": "section 111",
+   "snippet": "able period is a participator’s net profit period for the purposes of section 111, that period is also his net profit period for the purposes of this A",
+   "title": "Net Profit Period",
+   "from_status": "live",
+   "target": "s111"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s111`",
+   "confidence": "low",
+   "from": "Sch. para. 4(1)(a)",
+   "from_uri": "ukpga/1986/68/schedule/paragraph/4/1/a",
+   "phrase": "section 111",
+   "snippet": "July 1986 is the participator’s net profit period for the purposes of section 111, and",
+   "title": "",
+   "from_status": "live",
+   "target": "s111"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

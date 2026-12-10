@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/51",
+ "title": "Medical (Professional Performance) Act 1995",
+ "valid": "2004-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 153,
+  "refs": 1,
+  "skipped_provisions": 92,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 152
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

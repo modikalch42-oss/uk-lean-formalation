@@ -1,0 +1,31 @@
+{
+ "act": "ukpga/1997/13",
+ "title": "United Nations Personnel Act 1997",
+ "valid": "2010-07-28",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 83,
+  "refs": 15,
+  "skipped_provisions": 13,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 82
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1997/13/schedule/part",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1997_13.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

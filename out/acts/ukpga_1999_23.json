@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1999/23",
+ "title": "Youth Justice and Criminal Evidence Act 1999",
+ "valid": "2026-10-26",
+ "unapplied_effects": 15,
+ "stats": {
+  "provisions": 1352,
+  "refs": 356,
+  "skipped_provisions": 266,
+  "relative_refs": 176,
+  "adjusted_levels": 0,
+  "live_provisions": 1164
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1999_23.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1999/23/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1999/23/section/6",
+   "context": "stale",
+   "from": "s. 68(4)(a)",
+   "from_uri": "ukpga/1999/23/section/68/4/a",
+   "phrase": "section 6(4)",
+   "snippet": "section 6(4);",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

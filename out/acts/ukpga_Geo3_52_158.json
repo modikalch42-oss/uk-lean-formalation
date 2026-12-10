@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/52/158",
+ "title": "An Act to extend the Provisions of an Act passed in the Thirty-sixth Year of the Reign of His present Majesty, for the Relief of Persons equitably entitled to Stocks and Annuities transferrable at the Bank of England, and of an Act passed in this present Session for the Relief of Infant Suitors entitled to the like Stocks and Annuities, to all other transferrable Stocks and Funds.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

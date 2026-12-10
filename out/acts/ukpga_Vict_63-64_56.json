@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/63-64/56",
+ "title": "Military Lands Act 1900",
+ "valid": "2012-03-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 23,
+  "refs": 0,
+  "skipped_provisions": 3,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

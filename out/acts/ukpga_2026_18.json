@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2026/18",
+ "title": "Tobacco and Vapes Act 2026",
+ "valid": "2026-10-29",
+ "unapplied_effects": 41,
+ "stats": {
+  "provisions": 2479,
+  "refs": 327,
+  "skipped_provisions": 927,
+  "relative_refs": 116,
+  "adjusted_levels": 0,
+  "live_provisions": 2479
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

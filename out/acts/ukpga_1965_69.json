@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/69",
+ "title": "Criminal Procedure (Attendance of Witnesses) Act 1965",
+ "valid": "2022-06-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 102,
+  "refs": 16,
+  "skipped_provisions": 7,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

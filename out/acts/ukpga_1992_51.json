@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/1992/51",
+ "title": "Protection of Badgers Act 1992",
+ "valid": "2026-02-18",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 249,
+  "refs": 99,
+  "skipped_provisions": 14,
+  "relative_refs": 42,
+  "adjusted_levels": 0,
+  "live_provisions": 230
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 10(4)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

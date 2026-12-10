@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2010/34",
+ "title": "Equitable Life (Payments) Act 2010",
+ "valid": "2010-12-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 4,
+  "skipped_provisions": 3,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

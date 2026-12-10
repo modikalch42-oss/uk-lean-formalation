@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/41/62",
+ "title": "An Act to exempt from the Payment of certain Duties, such Members of both Houses of Parliament serving for that Part of the United Kingdom called Ireland, and such other Persons herein described, as may have only an occasional Residence in Great Britain.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

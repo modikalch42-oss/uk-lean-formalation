@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1997/17",
+ "title": "Criminal Evidence (Amendment) Act 1997",
+ "valid": "2011-03-07",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 178,
+  "refs": 7,
+  "skipped_provisions": 96,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 177
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s9`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 12(a)",
+   "from_uri": "ukpga/1997/17/schedule/1/paragraph/12/a",
+   "phrase": "section 9",
+   "snippet": "section 9 (burglary); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s10`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 12(b)",
+   "from_uri": "ukpga/1997/17/schedule/1/paragraph/12/b",
+   "phrase": "section 10",
+   "snippet": "section 10 (aggravated burglary);",
+   "title": "",
+   "from_status": "live",
+   "target": "s10"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

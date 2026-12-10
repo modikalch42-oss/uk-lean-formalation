@@ -1,0 +1,61 @@
+{
+ "act": "ukpga/1997/5",
+ "title": "Firearms (Amendment) Act 1997",
+ "valid": "2017-05-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 284,
+  "refs": 56,
+  "skipped_provisions": 70,
+  "relative_refs": 32,
+  "adjusted_levels": 0,
+  "live_provisions": 264
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 10(2)",
+   "from_uri": "ukpga/1997/5/section/10/2",
+   "phrase": "subsection (4)",
+   "snippet": "In subsection (4) (shooting of animals)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_5.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/5/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/5/section/9",
+   "context": "stale",
+   "from": "s. 15(1)",
+   "from_uri": "ukpga/1997/5/section/15/1",
+   "phrase": "section 1 or 9",
+   "snippet": "e possession of which will become or has become unlawful by virtue of section 1 or 9 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_5.s9` has been deprecated: s. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/5/section/9)",
+   "hint": "s. 9: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/5/section/9",
+   "context": "stale",
+   "from": "s. 16(2)",
+   "from_uri": "ukpga/1997/5/section/16/2",
+   "phrase": "section 1(2) or 9",
+   "snippet": "possession of which will become, or has become, unlawful by virtue of section 1(2) or 9 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s9"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2021/14",
+ "title": "Forensic Science Regulator Act 2021",
+ "valid": "2023-10-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 199,
+  "refs": 50,
+  "skipped_provisions": 4,
+  "relative_refs": 36,
+  "adjusted_levels": 0,
+  "live_provisions": 199
+ },
+ "findings": [
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 11(2)(c) is in the text, but legislation.gov.uk tags it as s. 11(c) (nested at the wrong level)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 11(3)",
+   "from_uri": "ukpga/2021/14/section/11/3",
+   "phrase": "subsection (2)(c)",
+   "snippet": "Regulations under subsection (2)(c)—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

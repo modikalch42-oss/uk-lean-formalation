@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/28",
+ "title": "Marriage and Civil Partnership (Minimum Age) Act 2022",
+ "valid": "2023-02-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 113,
+  "refs": 5,
+  "skipped_provisions": 102,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 113
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

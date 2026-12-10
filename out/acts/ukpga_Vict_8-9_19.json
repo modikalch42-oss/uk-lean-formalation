@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/8-9/19",
+ "title": "Lands Clauses Consolidation (Scotland) Act 1845",
+ "valid": "2017-04-11",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 157,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 140
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/1965/57",
+ "title": "Nuclear Installations Act 1965",
+ "valid": "2026-01-01",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 1355,
+  "refs": 1016,
+  "skipped_provisions": 176,
+  "relative_refs": 315,
+  "adjusted_levels": 0,
+  "live_provisions": 1325
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 2(1A)",
+   "from_uri": "ukpga/1965/57/section/2/1A",
+   "phrase": "paragraph (a)",
+   "snippet": "y the Minister, shall not authorise the use of a site as mentioned in paragraph (a) or paragraph (b) of the foregoing subsection otherwise than for purpo",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s47`",
+   "confidence": "low",
+   "from": "s. 14(1)(b)",
+   "from_uri": "ukpga/1965/57/section/14/1/b",
+   "phrase": "section 47",
+   "snippet": "section 47; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s47"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 exists but has no Pt. 1 para. 3(3)",
+   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(1)(c)",
+   "from_uri": "ukpga/1965/57/section/14/1/c",
+   "phrase": "paragraph 3(3) and (4) of Part I of Schedule 1",
+   "snippet": "paragraph 3(3) and (4) of Part I of Schedule 1,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.pt1.p3.sp(3)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 exists but has no Pt. 1 para. 3(4)",
+   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 14(1)(c)",
+   "from_uri": "ukpga/1965/57/section/14/1/c",
+   "phrase": "paragraph 3(3) and (4) of Part I of Schedule 1",
+   "snippet": "paragraph 3(3) and (4) of Part I of Schedule 1,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1.pt1.p3.sp(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

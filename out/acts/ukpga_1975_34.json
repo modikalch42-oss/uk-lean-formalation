@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/34",
+ "title": "Evidence (Proceedings in Other Jurisdictions) Act 1975",
+ "valid": "2011-03-28",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 61,
+  "refs": 13,
+  "skipped_provisions": 12,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 60
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

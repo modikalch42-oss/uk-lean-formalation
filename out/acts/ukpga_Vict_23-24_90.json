@@ -1,0 +1,53 @@
+{
+ "act": "ukpga/Vict/23-24/90",
+ "title": "Game Licences Act 1860",
+ "valid": "2011-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 25,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(1)",
+   "from_uri": "ukpga/Vict/23-24/90/section/5/1n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_23_24_90.s5.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(2)",
+   "from_uri": "ukpga/Vict/23-24/90/section/5/2n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_23_24_90.s5.«ss(2)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 5(3)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 5(4)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

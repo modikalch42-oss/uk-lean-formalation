@@ -1,0 +1,25 @@
+{
+ "act": "ukpga/Eliz2/4-5/6",
+ "title": "Miscellaneous Financial Provisions Act 1955",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 33,
+  "refs": 3,
+  "skipped_provisions": 1,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 Pt. ",
+   "detail": "expired/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

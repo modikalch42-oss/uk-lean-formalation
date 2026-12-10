@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1990/33",
+ "title": "Marriage (Registration of Buildings) Act 1990",
+ "valid": "1991-02-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 8,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

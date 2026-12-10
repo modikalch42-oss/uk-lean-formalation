@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1971/69",
+ "title": "Medicines Act 1971",
+ "valid": "2012-08-14",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 36,
+  "refs": 5,
+  "skipped_provisions": 4,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

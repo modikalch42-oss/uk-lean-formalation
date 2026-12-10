@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/43/80",
+ "title": "An Act for granting to His Majesty the Sum of Twenty thousand Pounds, to be issued and applied towards making Roads and building Bridges in the Highlands of Scotland; and for enabling the Proprietors of Land in Scotland, to charge their Estates with a Proportion of the Expence of making and keeping in Repair Roads and Bridges in the Highlands of Scotland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

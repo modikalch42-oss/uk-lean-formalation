@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2015/15",
+ "title": "Consumer Rights Act 2015",
+ "valid": "2026-10-29",
+ "unapplied_effects": 31,
+ "stats": {
+  "provisions": 2987,
+  "refs": 823,
+  "skipped_provisions": 653,
+  "relative_refs": 339,
+  "adjusted_levels": 0,
+  "live_provisions": 2963
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 5 para. 10",
+   "uri": "ukpga/2015/15/schedule/5/paragraph/10",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "The enforcer's legislation"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

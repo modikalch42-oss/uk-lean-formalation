@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/Eliz2/7-8/70",
+ "title": "Town and Country Planning (Scotland) Act 1959",
+ "valid": "2019-04-04",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 156,
+  "refs": 6,
+  "skipped_provisions": 19,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 118
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 54",
+   "uri": "ukpga/Eliz2/7-8/70/section/54",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Interpretation."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

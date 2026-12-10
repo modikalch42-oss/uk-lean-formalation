@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/57-58/28",
+ "title": "Notice of Accidents Act 1894",
+ "valid": "2009-10-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 34,
+  "refs": 0,
+  "skipped_provisions": 5,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

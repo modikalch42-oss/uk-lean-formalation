@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/41/12",
+ "title": "An Act for making better Provision for the Maintenance of the Poor, and for diminishing the Consumption of Bread Corn, by directing the Manner of applying Parish Relief, until the Sixth Day of November One thousand eight hundred and one, and from thence until the End of Six Weeks after the Meeting of the then next Session of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

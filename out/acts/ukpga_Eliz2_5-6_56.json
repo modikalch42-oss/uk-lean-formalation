@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/Eliz2/5-6/56",
+ "title": "Housing Act 1957",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1177,
+  "refs": 107,
+  "skipped_provisions": 114,
+  "relative_refs": 41,
+  "adjusted_levels": 0,
+  "live_provisions": 1177
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. TENTH para. 1",
+   "from_uri": "ukpga/Eliz2/5-6/56/schedule/TENTH/crossheading/the-london-government-act-1939/paragraph/1/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_5_6_56.schTENTH.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. TENTH para. 2",
+   "from_uri": "ukpga/Eliz2/5-6/56/schedule/TENTH/crossheading/the-london-government-act-1939/paragraph/2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_5_6_56.schTENTH.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. TENTH para. 1",
+   "from_uri": "ukpga/Eliz2/5-6/56/schedule/TENTH/crossheading/the-town-and-country-planning-act-1944/paragraph/1/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_5_6_56.schTENTH.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. TENTH para. 2",
+   "from_uri": "ukpga/Eliz2/5-6/56/schedule/TENTH/crossheading/the-town-and-country-planning-act-1944/paragraph/2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_5_6_56.schTENTH.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 11(2)",
+   "from_uri": "ukpga/Eliz2/5-6/56/section/11/2/enacted",
+   "phrase": "paragraph (b)",
+   "snippet": "On an appeal under paragraph (b) or paragraph (c) of the foregoing subsection no question shall be rai",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(1)».«p(a)»`",
+   "confidence": "low",
+   "from": "s. 96(e)",
+   "from_uri": "ukpga/Eliz2/5-6/56/section/96/e/enacted",
+   "phrase": "paragraph (a) of subsection (1)",
+   "snippet": "urpose of the sale or lease of the land under the powers conferred by paragraph (a) of subsection (1) and by subsection (2) of section one hundred and five of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. THIRD Pt. 1 para. 2",
+   "uri": "ukpga/Eliz2/5-6/56/schedule/THIRD/part/I/crossheading/general/paragraph/2/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Procedure for Authorising Compulsory Purchases"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

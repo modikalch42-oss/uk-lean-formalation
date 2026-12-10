@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1994/18",
+ "title": "Social Security (Incapacity for Work) Act 1994",
+ "valid": "2012-04-06",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 246,
+  "refs": 8,
+  "skipped_provisions": 135,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 215
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

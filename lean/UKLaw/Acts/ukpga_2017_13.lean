@@ -1,0 +1,100 @@
+import UKLaw.Core
+/-!
+# Homelessness Reduction Act 2017
+Generated from https://www.legislation.gov.uk/ukpga/2017/13/data.xml (revised text as at 2026-05-01; 0 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_2017_13
+
+def «s1» : Provision := live "ukpga/2017/13/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/2017/13/section/1/1"
+def «s1».«ss(2)» : Provision := live "ukpga/2017/13/section/1/2"
+def «s1».«ss(3)» : Provision := live "ukpga/2017/13/section/1/3"
+def «s2» : Provision := live "ukpga/2017/13/section/2"
+def «s3» : Provision := live "ukpga/2017/13/section/3"
+def «s3».«ss(1)» : Provision := live "ukpga/2017/13/section/3/1"
+def «s3».«ss(2)» : Provision := live "ukpga/2017/13/section/3/2"
+def «s4» : Provision := live "ukpga/2017/13/section/4"
+def «s4».«ss(1)» : Provision := live "ukpga/2017/13/section/4/1"
+def «s4».«ss(2)» : Provision := live "ukpga/2017/13/section/4/2"
+def «s4».«ss(3)» : Provision := live "ukpga/2017/13/section/4/3"
+def «s4».«ss(3)».«p(a)» : Provision := live "ukpga/2017/13/section/4/3/a"
+def «s4».«ss(3)».«p(b)» : Provision := live "ukpga/2017/13/section/4/3/b"
+@[deprecated "s. 4(4) — repealed (https://www.legislation.gov.uk/ukpga/2017/13/section/4/4)" (since := "revised text 2026-05-01")]
+def «s4».«ss(4)» : Provision := repealed "ukpga/2017/13/section/4/4"
+@[deprecated "s. 4(4)(a) — repealed (https://www.legislation.gov.uk/ukpga/2017/13/section/4/4/a)" (since := "revised text 2026-05-01")]
+def «s4».«ss(4)».«p(a)» : Provision := repealed "ukpga/2017/13/section/4/4/a"
+@[deprecated "s. 4(4)(b) — repealed (https://www.legislation.gov.uk/ukpga/2017/13/section/4/4/b)" (since := "revised text 2026-05-01")]
+def «s4».«ss(4)».«p(b)» : Provision := repealed "ukpga/2017/13/section/4/4/b"
+@[deprecated "s. 4(4)(c) — repealed (https://www.legislation.gov.uk/ukpga/2017/13/section/4/4/c)" (since := "revised text 2026-05-01")]
+def «s4».«ss(4)».«p(c)» : Provision := repealed "ukpga/2017/13/section/4/4/c"
+def «s4».«ss(5)» : Provision := live "ukpga/2017/13/section/4/5"
+def «s4».«ss(6)» : Provision := live "ukpga/2017/13/section/4/6"
+def «s4».«ss(7)» : Provision := live "ukpga/2017/13/section/4/7"
+def «s4».«ss(7)».«p(a)» : Provision := live "ukpga/2017/13/section/4/7/a"
+def «s4».«ss(7)».«p(a)».«sp(i)» : Provision := live "ukpga/2017/13/section/4/7/a/i"
+def «s4».«ss(7)».«p(a)».«sp(ii)» : Provision := live "ukpga/2017/13/section/4/7/a/ii"
+def «s4».«ss(7)».«p(b)» : Provision := live "ukpga/2017/13/section/4/7/b"
+def «s4».«ss(8)» : Provision := live "ukpga/2017/13/section/4/8"
+def «s5» : Provision := live "ukpga/2017/13/section/5"
+def «s5».«ss(1)» : Provision := live "ukpga/2017/13/section/5/1"
+def «s5».«ss(2)» : Provision := live "ukpga/2017/13/section/5/2"
+def «s5».«ss(3)» : Provision := live "ukpga/2017/13/section/5/3"
+def «s5».«ss(3)».«p(a)» : Provision := live "ukpga/2017/13/section/5/3/a"
+def «s5».«ss(3)».«p(b)» : Provision := live "ukpga/2017/13/section/5/3/b"
+def «s5».«ss(4)» : Provision := live "ukpga/2017/13/section/5/4"
+def «s5».«ss(4)».«p(a)» : Provision := live "ukpga/2017/13/section/5/4/a"
+def «s5».«ss(4)».«p(b)» : Provision := live "ukpga/2017/13/section/5/4/b"
+def «s5».«ss(4)».«p(c)» : Provision := live "ukpga/2017/13/section/5/4/c"
+def «s5».«ss(5)» : Provision := live "ukpga/2017/13/section/5/5"
+def «s5».«ss(5)».«p(a)» : Provision := live "ukpga/2017/13/section/5/5/a"
+def «s5».«ss(5)».«p(b)» : Provision := live "ukpga/2017/13/section/5/5/b"
+def «s5».«ss(5)».«p(c)» : Provision := live "ukpga/2017/13/section/5/5/c"
+def «s5».«ss(5)».«p(d)» : Provision := live "ukpga/2017/13/section/5/5/d"
+def «s5».«ss(6)» : Provision := live "ukpga/2017/13/section/5/6"
+def «s5».«ss(7)» : Provision := live "ukpga/2017/13/section/5/7"
+def «s5».«ss(8)» : Provision := live "ukpga/2017/13/section/5/8"
+def «s5».«ss(9)» : Provision := live "ukpga/2017/13/section/5/9"
+def «s5».«ss(10)» : Provision := live "ukpga/2017/13/section/5/10"
+def «s5».«ss(10)».«p(a)» : Provision := live "ukpga/2017/13/section/5/10/a"
+def «s5».«ss(10)».«p(b)» : Provision := live "ukpga/2017/13/section/5/10/b"
+def «s5».«ss(10)».«p(c)» : Provision := live "ukpga/2017/13/section/5/10/c"
+def «s5».«ss(10)».«p(d)» : Provision := live "ukpga/2017/13/section/5/10/d"
+def «s5».«ss(11)» : Provision := live "ukpga/2017/13/section/5/11"
+def «s5».«ss(12)» : Provision := live "ukpga/2017/13/section/5/12"
+def «s6» : Provision := live "ukpga/2017/13/section/6"
+def «s7» : Provision := live "ukpga/2017/13/section/7"
+def «s7».«ss(1)» : Provision := live "ukpga/2017/13/section/7/1"
+def «s7».«ss(2)» : Provision := live "ukpga/2017/13/section/7/2"
+def «s8» : Provision := live "ukpga/2017/13/section/8"
+def «s9» : Provision := live "ukpga/2017/13/section/9"
+def «s9».«ss(1)» : Provision := live "ukpga/2017/13/section/9/1"
+def «s9».«ss(2)» : Provision := live "ukpga/2017/13/section/9/2"
+def «s9».«ss(2)».«p(a)» : Provision := live "ukpga/2017/13/section/9/2/a"
+def «s9».«ss(2)».«p(a)».«sp(i)» : Provision := live "ukpga/2017/13/section/9/2/a/i"
+def «s9».«ss(2)».«p(a)».«sp(ii)» : Provision := live "ukpga/2017/13/section/9/2/a/ii"
+def «s9».«ss(2)».«p(b)» : Provision := live "ukpga/2017/13/section/9/2/b"
+def «s9».«ss(2)».«p(c)» : Provision := live "ukpga/2017/13/section/9/2/c"
+def «s9».«ss(2)».«p(d)» : Provision := live "ukpga/2017/13/section/9/2/d"
+def «s9».«ss(3)» : Provision := live "ukpga/2017/13/section/9/3"
+def «s10» : Provision := live "ukpga/2017/13/section/10"
+def «s11» : Provision := live "ukpga/2017/13/section/11"
+def «s12» : Provision := live "ukpga/2017/13/section/12"
+def «s12».«ss(1)» : Provision := live "ukpga/2017/13/section/12/1"
+def «s12».«ss(2)» : Provision := live "ukpga/2017/13/section/12/2"
+def «s12».«ss(3)» : Provision := live "ukpga/2017/13/section/12/3"
+def «s12».«ss(4)» : Provision := live "ukpga/2017/13/section/12/4"
+def «s12».«ss(5)» : Provision := live "ukpga/2017/13/section/12/5"
+def «s13» : Provision := live "ukpga/2017/13/section/13"
+def «s13».«ss(1)» : Provision := live "ukpga/2017/13/section/13/1"
+def «s13».«ss(2)» : Provision := live "ukpga/2017/13/section/13/2"
+def «s13».«ss(3)» : Provision := live "ukpga/2017/13/section/13/3"
+def «s13».«ss(4)» : Provision := live "ukpga/2017/13/section/13/4"
+def «s13».«ss(5)» : Provision := live "ukpga/2017/13/section/13/5"
+end UKLaw.ukpga_2017_13
+
+namespace UKLaw.ukpga_2017_13.«s13».«ss(4)»
+example := cite «ss(3)»
+end UKLaw.ukpga_2017_13.«s13».«ss(4)»

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/73",
+ "title": "An Act for laying an additional Tax upon the Lands within the North Level, part of the Great Level of the Fens, called Bedford Level, and on Portsand otherwise Great Porsand in the County of Lincoln, for the further Support and Preservation of the principal Banks and Works of the said North Level.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

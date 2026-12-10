@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1970/28",
+ "title": "Local Government (Footpaths and Open Spaces) (Scotland) Act 1970",
+ "valid": "1996-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 12,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1970/28/section/5",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Interpretation."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

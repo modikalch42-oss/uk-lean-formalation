@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/11",
+ "title": "National Insurance Contributions (Secondary Class 1 Contributions) Act 2025",
+ "valid": "2025-04-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 16,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 19
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

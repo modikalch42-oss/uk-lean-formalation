@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/2024/22",
+ "title": "Leasehold and Freehold Reform Act 2024",
+ "valid": "2026-11-06",
+ "unapplied_effects": 87,
+ "stats": {
+  "provisions": 3017,
+  "refs": 501,
+  "skipped_provisions": 945,
+  "relative_refs": 178,
+  "adjusted_levels": 0,
+  "live_provisions": 3017
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 1",
+   "lean": "Invalid field `ch1`: The environment does not contain `UKLaw.Provision.ch1`, so it is not possible to project the field `ch1` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 44(3)(a)",
+   "from_uri": "ukpga/2024/22/section/44/3/a",
+   "phrase": "Chapters 1, 2, 4 and 7 of Part 1",
+   "snippet": "Chapters 1, 2, 4 and 7 of Part 1;",
+   "title": "",
+   "from_status": "prospective",
+   "target": "pt1.ch1"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 2",
+   "lean": "Invalid field `ch2`: The environment does not contain `UKLaw.Provision.ch2`, so it is not possible to project the field `ch2` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 44(3)(a)",
+   "from_uri": "ukpga/2024/22/section/44/3/a",
+   "phrase": "Chapters 1, 2, 4 and 7 of Part 1",
+   "snippet": "Chapters 1, 2, 4 and 7 of Part 1;",
+   "title": "",
+   "from_status": "prospective",
+   "target": "pt1.ch2"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 4",
+   "lean": "Invalid field `ch4`: The environment does not contain `UKLaw.Provision.ch4`, so it is not possible to project the field `ch4` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 44(3)(a)",
+   "from_uri": "ukpga/2024/22/section/44/3/a",
+   "phrase": "Chapters 1, 2, 4 and 7 of Part 1",
+   "snippet": "Chapters 1, 2, 4 and 7 of Part 1;",
+   "title": "",
+   "from_status": "prospective",
+   "target": "pt1.ch4"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 1 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt1\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 44(3)(a)",
+   "from_uri": "ukpga/2024/22/section/44/3/a",
+   "phrase": "Chapters 1, 2, 4 and 7 of Part 1",
+   "snippet": "Chapters 1, 2, 4 and 7 of Part 1;",
+   "title": "",
+   "from_status": "prospective",
+   "target": "pt1.ch7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p27`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 2(1) [list item 12]",
+   "from_uri": "",
+   "phrase": "paragraph 27",
+   "snippet": "“reversion value” has the meaning given in paragraph 27 (in relation to a freehold enfranchisement) or paragraph 28 (in relat",
+   "title": "",
+   "from_status": "prospective",
+   "target": "p27"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p28`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 2(1) [list item 12]",
+   "from_uri": "",
+   "phrase": "paragraph 28",
+   "snippet": " given in paragraph 27 (in relation to a freehold enfranchisement) or paragraph 28 (in relation to a lease extension);",
+   "title": "",
+   "from_status": "prospective",
+   "target": "p28"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,405 @@
+{
+ "act": "ukpga/1990/36",
+ "title": "Contracts (Applicable Law) Act 1990",
+ "valid": "2024-01-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 99,
+  "refs": 9,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 72
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/freedom-of-choice/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/freedom-of-choice/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/freedom-of-choice/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/freedom-of-choice/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/applicable-law-in-the-absence-of-choice/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/applicable-law-in-the-absence-of-choice/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/applicable-law-in-the-absence-of-choice/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/applicable-law-in-the-absence-of-choice/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/certain-consumer-contracts/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/certain-consumer-contracts/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/certain-consumer-contracts/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/certain-consumer-contracts/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 5",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/certain-consumer-contracts/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/individual-employment-contracts/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/individual-employment-contracts/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2(a)",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/individual-employment-contracts/paragraph/2/a",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2(b)",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/individual-employment-contracts/paragraph/2/b",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/mandatory-rules/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/material-validity/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/material-validity/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/formal-validity/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/formal-validity/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 3",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/formal-validity/paragraph/3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p3` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 4",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/formal-validity/paragraph/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p4` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 5",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/formal-validity/paragraph/5",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p5` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/scope-of-the-applicable-law/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/scope-of-the-applicable-law/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/voluntary-assignment/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/voluntary-assignment/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/subrogation/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/subrogation/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/burden-of-proof-etc/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 2",
+   "from_uri": "ukpga/1990/36/schedule/1/part/2/crossheading/burden-of-proof-etc/paragraph/2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p2` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 1 para. 1",
+   "from_uri": "ukpga/1990/36/schedule/1/crossheading/states-with-more-than-one-legal-system/paragraph/1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_36.sch1.p1` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "live/- and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "live/- and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

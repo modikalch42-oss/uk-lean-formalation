@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/12/15",
+ "title": "Disbanding of the Army Act 1660",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 2,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 2
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. III",
+   "uri": "aep/Cha2/12/15/section/III/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "The present Treasurers at War, and the Treasurers under c. 9. ante, to issue Money for the above Purpose."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

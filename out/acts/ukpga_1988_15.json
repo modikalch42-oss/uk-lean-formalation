@@ -1,0 +1,76 @@
+{
+ "act": "ukpga/1988/15",
+ "title": "Public Utility Transfers and Water Charges Act 1988",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 4,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 32
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_15.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/15/section/25.)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/15/section/25.",
+   "context": "commencement",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/1988/15/section/8/2",
+   "phrase": "Sections 2 to 6",
+   "snippet": "Sections 2 to 6 above and the Schedules to this Act shall not come into force until s",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_15.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/15/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/15/section/6",
+   "context": "commencement",
+   "from": "s. 8(2)",
+   "from_uri": "ukpga/1988/15/section/8/2",
+   "phrase": "Sections 2 to 6",
+   "snippet": "Sections 2 to 6 above and the Schedules to this Act shall not come into force until s",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_15.s2` has been deprecated: s. 2 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/15/section/25.)",
+   "hint": "s. 2: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/15/section/25.",
+   "context": "stale",
+   "from": "s. 8(3)",
+   "from_uri": "ukpga/1988/15/section/8/3",
+   "phrase": "sections 2 to 6",
+   "snippet": "This Act does not extend to Northern Ireland and sections 2 to 6 above and the Schedules to this Act extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1988_15.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1988/15/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1988/15/section/6",
+   "context": "stale",
+   "from": "s. 8(3)",
+   "from_uri": "ukpga/1988/15/section/8/3",
+   "phrase": "sections 2 to 6",
+   "snippet": "This Act does not extend to Northern Ireland and sections 2 to 6 above and the Schedules to this Act extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

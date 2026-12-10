@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/20",
+ "title": "Finance Act 1992",
+ "valid": "2007-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 33,
+  "refs": 0,
+  "skipped_provisions": 10,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 22
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,85 @@
+{
+ "act": "ukpga/Geo5/1-2/49",
+ "title": "Small Landholders (Scotland) Act 1911",
+ "valid": "2018-04-01",
+ "unapplied_effects": 35,
+ "stats": {
+  "provisions": 187,
+  "refs": 9,
+  "skipped_provisions": 33,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 175
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 26(4)",
+   "from_uri": "ukpga/Geo5/1-2/49/section/26/4",
+   "phrase": "paragraphs (a), (b), (c), (d), or (e)",
+   "snippet": " as a new holder under this Act in respect of any land referred to in paragraphs (a), (b), (c), (d), or (e), or, except by agreement, in respect of any land referred to in parag",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 26(4)",
+   "from_uri": "ukpga/Geo5/1-2/49/section/26/4",
+   "phrase": "paragraphs (a), (b), (c), (d), or (e)",
+   "snippet": " as a new holder under this Act in respect of any land referred to in paragraphs (a), (b), (c), (d), or (e), or, except by agreement, in respect of any land referred to in parag",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 26(4)",
+   "from_uri": "ukpga/Geo5/1-2/49/section/26/4",
+   "phrase": "paragraphs (a), (b), (c), (d), or (e)",
+   "snippet": " as a new holder under this Act in respect of any land referred to in paragraphs (a), (b), (c), (d), or (e), or, except by agreement, in respect of any land referred to in parag",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 26(4)",
+   "from_uri": "ukpga/Geo5/1-2/49/section/26/4",
+   "phrase": "paragraphs (a), (b), (c), (d), or (e)",
+   "snippet": " as a new holder under this Act in respect of any land referred to in paragraphs (a), (b), (c), (d), or (e), or, except by agreement, in respect of any land referred to in parag",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(e)»`",
+   "confidence": "low",
+   "from": "s. 26(4)",
+   "from_uri": "ukpga/Geo5/1-2/49/section/26/4",
+   "phrase": "paragraphs (a), (b), (c), (d), or (e)",
+   "snippet": " as a new holder under this Act in respect of any land referred to in paragraphs (a), (b), (c), (d), or (e), or, except by agreement, in respect of any land referred to in parag",
+   "title": "",
+   "from_status": "live",
+   "target": "p(e)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

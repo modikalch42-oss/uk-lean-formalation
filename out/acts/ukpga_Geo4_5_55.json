@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/55",
+ "title": "An Act to assimilate the Duties and Drawbacks on Hides, Skins, Leather, Parchment, Paper and Paper Hangings, manufactured in Ireland, to the Duties and Drawbacks payable on the like Articles in Great Britain; and to equalize the Measures and Weights whereby the Duties of Excise and Customs shall be payable throughout the United Kingdom.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

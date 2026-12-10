@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/2006/4",
+ "title": "Terrorism (Northern Ireland) Act 2006",
+ "valid": "2006-02-19",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 67,
+  "refs": 5,
+  "skipped_provisions": 48,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 67
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s78`",
+   "confidence": "low",
+   "from": "s. 1(1)",
+   "from_uri": "ukpga/2006/4/section/1/1",
+   "phrase": "section 78",
+   "snippet": "th February 2006 but with the exception (if in force on that date) of section 78 (sentencing of children convicted of scheduled offences).",
+   "title": "",
+   "from_status": "live",
+   "target": "s78"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

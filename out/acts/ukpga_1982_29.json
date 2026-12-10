@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1982/29",
+ "title": "Supply of Goods and Services Act 1982",
+ "valid": "2015-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 300,
+  "refs": 42,
+  "skipped_provisions": 33,
+  "relative_refs": 30,
+  "adjusted_levels": 0,
+  "live_provisions": 262
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

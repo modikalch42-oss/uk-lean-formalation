@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/2021/2",
+ "title": "High Speed Rail (West Midlands - Crewe) Act 2021",
+ "valid": "2024-10-30",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 2684,
+  "refs": 794,
+  "skipped_provisions": 406,
+  "relative_refs": 427,
+  "adjusted_levels": 0,
+  "live_provisions": 2684
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 25 para. 3(1) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  sch25.p3.«sp(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 21 para. 4(2)(b)",
+   "from_uri": "ukpga/2021/2/schedule/21/paragraph/4/2/b",
+   "phrase": "paragraph 3(1)(a), (b) or (c) of Schedule 25",
+   "snippet": "“relevant flood risk activity” means an activity within paragraph 3(1)(a), (b) or (c) of Schedule 25 to those Regulations;",
+   "title": "",
+   "from_status": "live",
+   "target": "sch25.p3.sp(1).p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt8`",
+   "confidence": "low",
+   "from": "Sch. 31 para. 1(2) [list item 1]",
+   "from_uri": "",
+   "phrase": "Part 8",
+   "snippet": "in Part 8, classes A, B, C and D;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt8"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt9`",
+   "confidence": "low",
+   "from": "Sch. 31 para. 1(2) [list item 2]",
+   "from_uri": "",
+   "phrase": "Part 9",
+   "snippet": "in Part 9, class C;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt13`",
+   "confidence": "low",
+   "from": "Sch. 31 para. 1(2) [list item 3]",
+   "from_uri": "",
+   "phrase": "Part 13",
+   "snippet": "in Part 13, classes A, B and D;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt13"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt15`",
+   "confidence": "low",
+   "from": "Sch. 31 para. 1(2) [list item 4]",
+   "from_uri": "",
+   "phrase": "Part 15",
+   "snippet": "Part 15;",
+   "title": "",
+   "from_status": "live",
+   "target": "pt15"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt16`",
+   "confidence": "low",
+   "from": "Sch. 31 para. 1(2) [list item 5]",
+   "from_uri": "",
+   "phrase": "Part 16",
+   "snippet": "in Part 16, classes A, B, C and E.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt16"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

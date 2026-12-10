@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1976/58",
+ "title": "International Carriage of Perishable Foodstuffs Act 1976",
+ "valid": "1999-09-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 182,
+  "refs": 40,
+  "skipped_provisions": 5,
+  "relative_refs": 23,
+  "adjusted_levels": 0,
+  "live_provisions": 180
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) and (ii) of subsection (1)”, but the provision with that number is s. 9(1)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/1976/58/section/9/2",
+   "phrase": "paragraphs (i) and (ii) of subsection (1)",
+   "snippet": "ive—shall be guilty of an offence and shall be liable as mentioned in paragraphs (i) and (ii) of subsection (1) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) and (ii) of subsection (1)”, but the provision with that number is s. 9(1)(ii)",
+   "lean": "Invalid field `p(ii)`: The environment does not contain `UKLaw.Provision.«p(ii)»`, so it is not possible to project the field `p(ii)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 9(2)",
+   "from_uri": "ukpga/1976/58/section/9/2",
+   "phrase": "paragraphs (i) and (ii) of subsection (1)",
+   "snippet": "ive—shall be guilty of an offence and shall be liable as mentioned in paragraphs (i) and (ii) of subsection (1) above.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(ii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

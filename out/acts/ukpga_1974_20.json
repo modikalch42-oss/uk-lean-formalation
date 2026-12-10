@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/1974/20",
+ "title": "Dumping at Sea Act 1974",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 168,
+  "refs": 35,
+  "skipped_provisions": 8,
+  "relative_refs": 25,
+  "adjusted_levels": 0,
+  "live_provisions": 168
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1974/20/section/5/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Enforcement of Act."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

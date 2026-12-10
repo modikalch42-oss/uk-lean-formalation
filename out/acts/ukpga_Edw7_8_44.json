@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/8/44",
+ "title": "Commons Act 1908",
+ "valid": "2012-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 0,
+  "skipped_provisions": 4,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1982/28",
+ "title": "Taking of Hostages Act 1982",
+ "valid": "1991-08-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 24,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

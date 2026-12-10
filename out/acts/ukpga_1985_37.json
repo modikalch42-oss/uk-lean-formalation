@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/37",
+ "title": "Family Law (Scotland) Act 1985",
+ "valid": "2021-06-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 504,
+  "refs": 171,
+  "skipped_provisions": 42,
+  "relative_refs": 94,
+  "adjusted_levels": 0,
+  "live_provisions": 499
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

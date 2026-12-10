@@ -1,0 +1,92 @@
+{
+ "act": "ukpga/1970/35",
+ "title": "Conveyancing and Feudal Reform (Scotland) Act 1970",
+ "valid": "2016-11-30",
+ "unapplied_effects": 16,
+ "stats": {
+  "provisions": 532,
+  "refs": 133,
+  "skipped_provisions": 33,
+  "relative_refs": 47,
+  "adjusted_levels": 0,
+  "live_provisions": 475
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_35.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/35/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/35/section/1",
+   "context": "stale",
+   "from": "s. 54(2)(a)",
+   "from_uri": "ukpga/1970/35/section/54/2/a",
+   "phrase": "sections 1 to 6",
+   "snippet": "except as respects sections 1 to 6, section 50, sections 51 to 53 in so far as they relate to those sect",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_35.s6` has been deprecated: s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/35/section/6)",
+   "hint": "s. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/35/section/6",
+   "context": "stale",
+   "from": "s. 54(2)(a)",
+   "from_uri": "ukpga/1970/35/section/54/2/a",
+   "phrase": "sections 1 to 6",
+   "snippet": "except as respects sections 1 to 6, section 50, sections 51 to 53 in so far as they relate to those sect",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_35.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/35/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/35/section/1",
+   "context": "stale",
+   "from": "s. 54(2)(b)",
+   "from_uri": "ukpga/1970/35/section/54/2/b",
+   "phrase": "sections 1 to 6",
+   "snippet": "as respects sections 1 to 6 and sections 51 to 53 in so far as they relate to those sections, on ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1970_35.s6` has been deprecated: s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1970/35/section/6)",
+   "hint": "s. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1970/35/section/6",
+   "context": "stale",
+   "from": "s. 54(2)(b)",
+   "from_uri": "ukpga/1970/35/section/54/2/b",
+   "phrase": "sections 1 to 6",
+   "snippet": "as respects sections 1 to 6 and sections 51 to 53 in so far as they relate to those sections, on ",
+   "title": "",
+   "from_status": "live",
+   "target": "s6"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4(i)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4(ii)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 6 Pt. FORM",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

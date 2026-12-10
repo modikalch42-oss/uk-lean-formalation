@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/5",
+ "title": "Ministerial and other Maternity Allowances Act 2021",
+ "valid": "2021-03-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 68,
+  "refs": 19,
+  "skipped_provisions": 2,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 68
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2021/7",
+ "title": "Telecommunications Infrastructure (Leasehold Property) Act 2021",
+ "valid": "2023-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 92,
+  "refs": 1,
+  "skipped_provisions": 47,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 92
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/1/9",
+ "title": "An Act for granting the Privileges of British Ships to Vessels built at Malta, Gibraltar and Heligoland, and certain of those Privileges to Vessels built in the British Settlements at Honduras.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

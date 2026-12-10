@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/38/45",
+ "title": "An Act to prevent, during the War, Persons residing or being in Great Britain from advancing Money or Effects for the Purchase or on the Credit of Debts owing to any of the Governments in Switzerland, or any Bodies Politic or Corporate, or any Persons therein, without Licence for that Purpose; for extending the Provisions of an Act, made in the thirty third Year of the Reign of His present Majesty, more effectually to prevent, during the present War between Great Britain and France, all Traitorous Correspondence with or Aid or Assistance being given to His Majesty's Enemies, to Switzerland; and also the Provisions of an Act, made in the thirty fourth Year of the Reign of His present Majesty, for preventing Money or Effects in the Hands of His Majesty's Subjects, belonging to or disposeable by any Persons resident in France, being applied to the use of the Persons exercising the Powers of Government in France, and for preserving the Property thereof for the Benefit of the Individual Owners thereof, to the United Provinces, and to Switzerland, and to the Persons exercising the Powers of Government therein, and also to the Persons, Territories and Places, under their Government.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

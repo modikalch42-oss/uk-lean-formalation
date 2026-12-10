@@ -1,0 +1,70 @@
+{
+ "act": "ukpga/1997/66",
+ "title": "Plant Varieties Act 1997",
+ "valid": "2026-03-17",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 534,
+  "refs": 199,
+  "skipped_provisions": 16,
+  "relative_refs": 91,
+  "adjusted_levels": 0,
+  "live_provisions": 526
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_66.s9.«ss(5)»` has been deprecated: s. 9(5) — repealed (https://www.legislation.gov.uk/ukpga/1997/66/section/9/5)",
+   "hint": "s. 9(5): repealed",
+   "target_uri": "ukpga/1997/66/section/9/5",
+   "context": "stale",
+   "from": "s. 9(6)",
+   "from_uri": "ukpga/1997/66/section/9/6",
+   "phrase": "subsection (5)",
+   "snippet": ", on such date after 30th June 2001 as may be specified in the order, subsection (5) above shall cease to have effect in relation to a variety so specifie",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_66.s9.«ss(12)»` has been deprecated: s. 9(12) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/66/section/9/12)",
+   "hint": "s. 9(12): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/66/section/9/12",
+   "context": "stale",
+   "from": "s. 48(3)",
+   "from_uri": "ukpga/1997/66/section/48/3",
+   "phrase": "section 9(12)",
+   "snippet": "order under this Act made by the Ministers, other than an order under section 9(12) above, shall be subject to annulment in pursuance of a resolution of ",
+   "title": "",
+   "from_status": "live",
+   "target": "s9.ss(12)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_66.s9.«ss(12)»` has been deprecated: s. 9(12) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/66/section/9/12)",
+   "hint": "s. 9(12): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/66/section/9/12",
+   "context": "historic",
+   "from": "s. 48(4)",
+   "from_uri": "ukpga/1997/66/section/48/4",
+   "phrase": "section 9(12)",
+   "snippet": "No order shall be made under section 9(12) above unless a draft of the order has been laid before and approved b",
+   "title": "",
+   "from_status": "live",
+   "target": "s9.ss(12)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 46",
+   "uri": "ukpga/1997/66/section/46",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Interpretation of Part II."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

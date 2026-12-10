@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw8and1Geo6/1/6",
+ "title": "Public Order Act 1936",
+ "valid": "2018-01-25",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 41,
+  "refs": 0,
+  "skipped_provisions": 6,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,88 @@
+{
+ "act": "ukpga/1981/56",
+ "title": "Transport Act 1981",
+ "valid": "2017-09-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 660,
+  "refs": 83,
+  "skipped_provisions": 230,
+  "relative_refs": 34,
+  "adjusted_levels": 0,
+  "live_provisions": 619
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_56.sch4.p7.«sp(1)»` has been deprecated: Sch. 4 para. 7(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/56/schedule/4/paragraph/7/1)",
+   "hint": "Sch. 4 para. 7(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/56/schedule/4/paragraph/7/1",
+   "context": "stale",
+   "from": "s. 13(2)",
+   "from_uri": "ukpga/1981/56/section/13/2",
+   "phrase": "paragraphs 4, 7(1) and (4) and 8 of Schedule 4",
+   "snippet": "t references to the Holding Company in section 6, this subsection and paragraphs 4, 7(1) and (4) and 8 of Schedule 4; and those references remain references to the company designated und",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p7.sp(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s27`",
+   "confidence": "high",
+   "from": "s. 41(3)",
+   "from_uri": "ukpga/1981/56/section/41/3",
+   "phrase": "sections 27 and 28",
+   "snippet": "4 which contains a statement that its purposes correspond to those of sections 27 and 28 of this Act shall be subject to annulment in pursuance of a resolutio",
+   "title": "",
+   "from_status": "live",
+   "target": "s27"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s28`",
+   "confidence": "high",
+   "from": "s. 41(3)",
+   "from_uri": "ukpga/1981/56/section/41/3",
+   "phrase": "sections 27 and 28",
+   "snippet": "4 which contains a statement that its purposes correspond to those of sections 27 and 28 of this Act shall be subject to annulment in pursuance of a resolutio",
+   "title": "",
+   "from_status": "live",
+   "target": "s28"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_56.s15.«ss(1)»` has been deprecated: s. 15(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/56/section/15/1)",
+   "hint": "s. 15(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/56/section/15/1",
+   "context": "stale",
+   "from": "Sch. 5 para. 6(1)",
+   "from_uri": "ukpga/1981/56/schedule/5/paragraph/6/1",
+   "phrase": "section 15(1)(b)",
+   "snippet": "y or obligation is transferred to the Secretary of State by virtue of section 15(1)(b) or paragraph 4(2)(b), he and all other persons have the same rights, ",
+   "title": "",
+   "from_status": "live",
+   "target": "s15.ss(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_56.sch5.p4` has been deprecated: Sch. 5 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/56/schedule/5/paragraph/4)",
+   "hint": "Sch. 5 para. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/56/schedule/5/paragraph/4",
+   "context": "stale",
+   "from": "Sch. 5 para. 6(1)",
+   "from_uri": "ukpga/1981/56/schedule/5/paragraph/6/1",
+   "phrase": "paragraph 4(2)(b)",
+   "snippet": "ransferred to the Secretary of State by virtue of section 15(1)(b) or paragraph 4(2)(b), he and all other persons have the same rights, powers and remedies (",
+   "title": "",
+   "from_status": "live",
+   "target": "p4.sp(2).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

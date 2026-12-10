@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/2001/24",
+ "title": "Anti-terrorism, Crime and Security Act 2001",
+ "valid": "2024-04-26",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 2915,
+  "refs": 653,
+  "skipped_provisions": 381,
+  "relative_refs": 324,
+  "adjusted_levels": 0,
+  "live_provisions": 2840
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_24.pt11` has been deprecated: Pt. 11 — marked as repealed (https://www.legislation.gov.uk/ukpga/2001/24/part/11)",
+   "hint": "Pt. 11: marked as repealed",
+   "target_uri": "ukpga/2001/24/part/11",
+   "context": "stale",
+   "from": "s. 127(2)(g)",
+   "from_uri": "ukpga/2001/24/section/127/2/g",
+   "phrase": "Part 11",
+   "snippet": "Part 11,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt11"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_24.pt12` has been deprecated: Pt. 12 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/24/part/12)",
+   "hint": "Pt. 12: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/24/part/12",
+   "context": "stale",
+   "from": "s. 128(1)(b)",
+   "from_uri": "ukpga/2001/24/section/128/1/b",
+   "phrase": "Part 12",
+   "snippet": "Part 12,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt12"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_24.s76` has been deprecated: s. 76 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/24/section/76)",
+   "hint": "s. 76: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/24/section/76",
+   "context": "stale",
+   "from": "s. 128(2)(a)",
+   "from_uri": "ukpga/2001/24/section/128/2/a",
+   "phrase": "section 76",
+   "snippet": "section 76,",
+   "title": "",
+   "from_status": "live",
+   "target": "s76"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

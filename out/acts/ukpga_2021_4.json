@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2021/4",
+ "title": "Covert Human Intelligence Sources (Criminal Conduct) Act 2021",
+ "valid": "2021-09-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 121,
+  "refs": 1,
+  "skipped_provisions": 114,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 121
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2021/4/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2021_4.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2021/4/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2021_4.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/40",
+ "title": "Criminal Justice (Terrorism and Conspiracy) Act 1998",
+ "valid": "2010-12-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 105,
+  "refs": 0,
+  "skipped_provisions": 57,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 96
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

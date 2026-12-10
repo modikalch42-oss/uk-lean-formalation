@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/26",
+ "title": "Pesticides Act 1998",
+ "valid": "1998-09-09",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 0,
+  "skipped_provisions": 10,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

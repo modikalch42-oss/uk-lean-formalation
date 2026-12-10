@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1989/37",
+ "title": "Football Spectators Act 1989",
+ "valid": "2026-04-01",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 602,
+  "refs": 132,
+  "skipped_provisions": 49,
+  "relative_refs": 72,
+  "adjusted_levels": 0,
+  "live_provisions": 513
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1989_37.s1.«ss(4)».«p(b)»` has been deprecated: s. 1(4)(b) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1989/37/section/1/4/b)",
+   "hint": "s. 1(4)(b): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1989/37/section/1/4/b",
+   "context": "stale",
+   "from": "s. 10(7)",
+   "from_uri": "ukpga/1989/37/section/10/7",
+   "phrase": "section 1(4)(b)",
+   "snippet": "Where a designation order includes the provision authorised by section 1(4)(b) above as respects the admission of spectators to any ground as author",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(4).p(b)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

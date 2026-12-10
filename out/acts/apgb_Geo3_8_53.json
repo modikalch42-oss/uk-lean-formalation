@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/53",
+ "title": "An Act for repairing and widening the Road from Buckland Dinham, to the End of the Parish of Timsbury; and also the Road from Midsummer Norton to the End of the Parish of Norton Saint Phillips; and also the Road from Tucker's Grave to the Road leading from Wellow, to a Place known by the Name of The Red Post, in the County of Somerset.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

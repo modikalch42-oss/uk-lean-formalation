@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2002/27",
+ "title": "Divorce (Religious Marriages) Act 2002",
+ "valid": "2003-02-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 7,
+  "refs": 1,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 7
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

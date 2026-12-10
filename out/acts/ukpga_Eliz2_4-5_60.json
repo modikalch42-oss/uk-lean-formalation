@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/4-5/60",
+ "title": "Valuation and Rating (Scotland) Act 1956",
+ "valid": "2026-01-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 327,
+  "refs": 47,
+  "skipped_provisions": 53,
+  "relative_refs": 34,
+  "adjusted_levels": 0,
+  "live_provisions": 277
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

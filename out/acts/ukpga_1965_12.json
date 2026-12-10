@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/12",
+ "title": "Industrial and Provident Societies Act 1965 (repealed)",
+ "valid": "2014-12-08",
+ "unapplied_effects": 11,
+ "stats": {
+  "provisions": 127,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 3
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

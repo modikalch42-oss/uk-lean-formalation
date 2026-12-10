@@ -1,0 +1,108 @@
+{
+ "act": "ukpga/1990/31",
+ "title": "Aviation and Maritime Security Act 1990",
+ "valid": "2021-07-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 898,
+  "refs": 292,
+  "skipped_provisions": 156,
+  "relative_refs": 167,
+  "adjusted_levels": 0,
+  "live_provisions": 885
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(9)(a)",
+   "from_uri": "ukpga/1990/31/part/I/crossheading/endangering-safety-at-aerodromes/section/1/9/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s1.«ss(9)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(9)(b)",
+   "from_uri": "ukpga/1990/31/part/I/crossheading/endangering-safety-at-aerodromes/section/1/9/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s1.«ss(9)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 11(7)(a)",
+   "from_uri": "ukpga/1990/31/part/II/section/11/7/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s11.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 11(7)(b)",
+   "from_uri": "ukpga/1990/31/part/II/section/11/7/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s11.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(a)",
+   "from_uri": "ukpga/1990/31/part/II/section/17/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s17.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(b)",
+   "from_uri": "ukpga/1990/31/part/II/section/17/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s17.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(a)",
+   "from_uri": "ukpga/1990/31/part/II/section/17/1/an3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s17.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)(b)",
+   "from_uri": "ukpga/1990/31/part/II/section/17/1/bn3",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1990_31.s17.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

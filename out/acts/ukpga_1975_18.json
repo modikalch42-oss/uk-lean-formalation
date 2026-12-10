@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1975/18",
+ "title": "Social Security (Consequential Provisions) Act 1975",
+ "valid": "2013-06-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 235,
+  "refs": 2,
+  "skipped_provisions": 104,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 151
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

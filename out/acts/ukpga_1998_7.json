@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/7",
+ "title": "Nuclear Explosions (Prohibition and Inspections) Act 1998",
+ "valid": "2003-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 128,
+  "refs": 24,
+  "skipped_provisions": 7,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 128
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

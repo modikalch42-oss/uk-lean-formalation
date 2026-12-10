@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/29/22",
+ "title": "An Act for draining and preserving certain Fen Lands in the Isle of Ely and County of Norfolk, lying between the Hundred Foot River and the Ouse, and bounded on the South by the Hard Lands of Mepall, Wicham, Wentworth, Wichford, Ely, Downham and Littleport; and for impowering the Governor, Bailiffs and Commonalty of the Company of Conservators of the Great Level of the Fens, commonly called Bedford Level, to sell certain Lands lying within the Limits aforesaid, commonly called Invested Lands.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

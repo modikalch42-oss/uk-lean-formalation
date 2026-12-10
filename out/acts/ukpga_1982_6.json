@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/1982/6",
+ "title": "Transport (Finance) Act 1982",
+ "valid": "1994-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 2,
+  "skipped_provisions": 4,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 14
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1982/6/schedule/part/I",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_6.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/1982/6/schedule/part/II",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_1982_6.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

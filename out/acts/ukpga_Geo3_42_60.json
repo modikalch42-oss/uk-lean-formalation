@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/60",
+ "title": "An Act to continue, until the Thirtieth Day of May One thousand eight hundred and three, and amend an Act, made in the last Session of Parliament, for regulating and allowing Drawbacks on Sugar exported from Ireland; and for allowing British Plantation Sugar to be warehoused in Ireland; and for granting an additional Drawback on the Exportation of refined Sugar.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

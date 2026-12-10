@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/19",
+ "title": "Community Care (Residential Accommodation) Act 1998",
+ "valid": "1998-08-11",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 8,
+  "refs": 2,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 8
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

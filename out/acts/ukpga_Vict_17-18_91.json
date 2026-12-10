@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/17-18/91",
+ "title": "Lands Valuation (Scotland) Act 1854",
+ "valid": "2023-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 56,
+  "refs": 8,
+  "skipped_provisions": 0,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

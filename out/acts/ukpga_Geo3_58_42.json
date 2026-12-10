@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/58/42",
+ "title": "An Act for enabling the Trustee of certain Premises at Great Yarmouth in the County of Norfolk, held in Trust for His Majesty, to execute a Conveyance of the same to a Purchaser thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

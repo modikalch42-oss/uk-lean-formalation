@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5and1Edw8/26/47",
+ "title": "Crown Lands Act 1936",
+ "valid": "",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 69,
+  "refs": 0,
+  "skipped_provisions": 39,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 69
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

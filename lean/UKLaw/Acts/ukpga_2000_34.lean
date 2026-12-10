@@ -1,0 +1,131 @@
+import UKLaw.Core
+/-!
+# Race Relations (Amendment) Act 2000
+Generated from https://www.legislation.gov.uk/ukpga/2000/34/data.xml (revised text as at 2011-04-04; 2 amendments not yet applied by the editors).
+-/
+set_option linter.all false
+set_option linter.deprecated true
+set_option maxErrors 1000000
+namespace UKLaw.ukpga_2000_34
+
+@[deprecated "s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/1)" (since := "revised text 2011-04-04")]
+def «s1» : Provision := repealed "ukpga/2000/34/section/1"
+@[deprecated "s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/2)" (since := "revised text 2011-04-04")]
+def «s2» : Provision := repealed "ukpga/2000/34/section/2"
+@[deprecated "s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/3)" (since := "revised text 2011-04-04")]
+def «s3» : Provision := repealed "ukpga/2000/34/section/3"
+@[deprecated "s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/4)" (since := "revised text 2011-04-04")]
+def «s4» : Provision := repealed "ukpga/2000/34/section/4"
+@[deprecated "s. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/5)" (since := "revised text 2011-04-04")]
+def «s5» : Provision := repealed "ukpga/2000/34/section/5"
+@[deprecated "s. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/6)" (since := "revised text 2011-04-04")]
+def «s6» : Provision := repealed "ukpga/2000/34/section/6"
+@[deprecated "s. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/7)" (since := "revised text 2011-04-04")]
+def «s7» : Provision := repealed "ukpga/2000/34/section/7"
+@[deprecated "s. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/section/8)" (since := "revised text 2011-04-04")]
+def «s8» : Provision := repealed "ukpga/2000/34/section/8"
+def «s9» : Provision := live "ukpga/2000/34/section/9"
+@[deprecated "s. 9(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/9/1)" (since := "revised text 2011-04-04")]
+def «s9».«ss(1)» : Provision := repealed "ukpga/2000/34/section/9/1"
+@[deprecated "s. 9(2) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/9/2)" (since := "revised text 2011-04-04")]
+def «s9».«ss(2)» : Provision := repealed "ukpga/2000/34/section/9/2"
+def «s10» : Provision := live "ukpga/2000/34/section/10"
+@[deprecated "s. 10(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/1)" (since := "revised text 2011-04-04")]
+def «s10».«ss(1)» : Provision := repealed "ukpga/2000/34/section/10/1"
+@[deprecated "s. 10(2) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/2)" (since := "revised text 2011-04-04")]
+def «s10».«ss(2)» : Provision := repealed "ukpga/2000/34/section/10/2"
+def «s10».«ss(3)» : Provision := live "ukpga/2000/34/section/10/3"
+@[deprecated "s. 10(3)(a) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/3/a)" (since := "revised text 2011-04-04")]
+def «s10».«ss(3)».«p(a)» : Provision := repealed "ukpga/2000/34/section/10/3/a"
+@[deprecated "s. 10(3)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/3/b)" (since := "revised text 2011-04-04")]
+def «s10».«ss(3)».«p(b)» : Provision := repealed "ukpga/2000/34/section/10/3/b"
+@[deprecated "s. 10(4) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/4)" (since := "revised text 2011-04-04")]
+def «s10».«ss(4)» : Provision := repealed "ukpga/2000/34/section/10/4"
+@[deprecated "s. 10(5) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/5)" (since := "revised text 2011-04-04")]
+def «s10».«ss(5)» : Provision := repealed "ukpga/2000/34/section/10/5"
+@[deprecated "s. 10(6) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/2000/34/section/10/6)" (since := "revised text 2011-04-04")]
+def «s10».«ss(6)» : Provision := repealed "ukpga/2000/34/section/10/6"
+@[deprecated "Sch. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/2000/34/schedule/1)" (since := "revised text 2011-04-04")]
+def «sch1» : Provision := repealed "ukpga/2000/34/schedule/1"
+def «sch2» : Provision := live "ukpga/2000/34/schedule/2"
+@[deprecated "Sch. 2 para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/1)" (since := "revised text 2011-04-04")]
+def «sch2».«p1» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/1"
+@[deprecated "Sch. 2 para. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/2)" (since := "revised text 2011-04-04")]
+def «sch2».«p2» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/2"
+@[deprecated "Sch. 2 para. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/3)" (since := "revised text 2011-04-04")]
+def «sch2».«p3» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/3"
+@[deprecated "Sch. 2 para. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/4)" (since := "revised text 2011-04-04")]
+def «sch2».«p4» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/4"
+@[deprecated "Sch. 2 para. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/5)" (since := "revised text 2011-04-04")]
+def «sch2».«p5» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/5"
+@[deprecated "Sch. 2 para. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/6)" (since := "revised text 2011-04-04")]
+def «sch2».«p6» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/6"
+@[deprecated "Sch. 2 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/7)" (since := "revised text 2011-04-04")]
+def «sch2».«p7» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/7"
+@[deprecated "Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/8)" (since := "revised text 2011-04-04")]
+def «sch2».«p8» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/8"
+@[deprecated "Sch. 2 para. 9 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/9)" (since := "revised text 2011-04-04")]
+def «sch2».«p9» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/9"
+@[deprecated "Sch. 2 para. 10 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/10)" (since := "revised text 2011-04-04")]
+def «sch2».«p10» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/10"
+@[deprecated "Sch. 2 para. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/11)" (since := "revised text 2011-04-04")]
+def «sch2».«p11» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/11"
+@[deprecated "Sch. 2 para. 12 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/12)" (since := "revised text 2011-04-04")]
+def «sch2».«p12» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/12"
+@[deprecated "Sch. 2 para. 13 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/13)" (since := "revised text 2011-04-04")]
+def «sch2».«p13» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/13"
+@[deprecated "Sch. 2 para. 14 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/14)" (since := "revised text 2011-04-04")]
+def «sch2».«p14» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/14"
+@[deprecated "Sch. 2 para. 15 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/15)" (since := "revised text 2011-04-04")]
+def «sch2».«p15» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/15"
+@[deprecated "Sch. 2 para. 16 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/16)" (since := "revised text 2011-04-04")]
+def «sch2».«p16» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/16"
+@[deprecated "Sch. 2 para. 17 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/17)" (since := "revised text 2011-04-04")]
+def «sch2».«p17» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/17"
+@[deprecated "Sch. 2 para. 18 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/18)" (since := "revised text 2011-04-04")]
+def «sch2».«p18» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/18"
+def «sch2».«p19» : Provision := live "ukpga/2000/34/schedule/2/paragraph/19"
+@[deprecated "Sch. 2 para. 20 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/20)" (since := "revised text 2011-04-04")]
+def «sch2».«p20» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/20"
+@[deprecated "Sch. 2 para. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/21)" (since := "revised text 2011-04-04")]
+def «sch2».«p21» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/21"
+@[deprecated "Sch. 2 para. 22 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/22)" (since := "revised text 2011-04-04")]
+def «sch2».«p22» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/22"
+@[deprecated "Sch. 2 para. 23 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/23)" (since := "revised text 2011-04-04")]
+def «sch2».«p23» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/23"
+@[deprecated "Sch. 2 para. 24 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/24)" (since := "revised text 2011-04-04")]
+def «sch2».«p24» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/24"
+@[deprecated "Sch. 2 para. 25 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/25)" (since := "revised text 2011-04-04")]
+def «sch2».«p25» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/25"
+@[deprecated "Sch. 2 para. 26 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/26)" (since := "revised text 2011-04-04")]
+def «sch2».«p26» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/26"
+@[deprecated "Sch. 2 para. 27 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/27)" (since := "revised text 2011-04-04")]
+def «sch2».«p27» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/27"
+@[deprecated "Sch. 2 para. 28 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/28)" (since := "revised text 2011-04-04")]
+def «sch2».«p28» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/28"
+@[deprecated "Sch. 2 para. 29 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/29)" (since := "revised text 2011-04-04")]
+def «sch2».«p29» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/29"
+@[deprecated "Sch. 2 para. 30 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/30)" (since := "revised text 2011-04-04")]
+def «sch2».«p30» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/30"
+def «sch2».«p31» : Provision := live "ukpga/2000/34/schedule/2/paragraph/31"
+@[deprecated "Sch. 2 para. 34 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/34)" (since := "revised text 2011-04-04")]
+def «sch2».«p34» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/34"
+@[deprecated "Sch. 2 para. 35 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/35)" (since := "revised text 2011-04-04")]
+def «sch2».«p35» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/35"
+@[deprecated "Sch. 2 para. 36 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/36)" (since := "revised text 2011-04-04")]
+def «sch2».«p36» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/36"
+@[deprecated "Sch. 2 para. 37 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/37)" (since := "revised text 2011-04-04")]
+def «sch2».«p37» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/37"
+@[deprecated "Sch. 2 para. 38 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/38)" (since := "revised text 2011-04-04")]
+def «sch2».«p38» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/38"
+@[deprecated "Sch. 2 para. 39 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/39)" (since := "revised text 2011-04-04")]
+def «sch2».«p39» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/39"
+@[deprecated "Sch. 2 para. 40 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/40)" (since := "revised text 2011-04-04")]
+def «sch2».«p40» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/40"
+@[deprecated "Sch. 2 para. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/32)" (since := "revised text 2011-04-04")]
+def «sch2».«p32» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/32"
+@[deprecated "Sch. 2 para. 33 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/34/schedule/2/paragraph/33)" (since := "revised text 2011-04-04")]
+def «sch2».«p33» : Provision := repealed "ukpga/2000/34/schedule/2/paragraph/33"
+def «sch3» : Provision := live "ukpga/2000/34/schedule/3"
+end UKLaw.ukpga_2000_34
+

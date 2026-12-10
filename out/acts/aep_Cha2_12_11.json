@@ -1,0 +1,39 @@
+{
+ "act": "aep/Cha2/12/11",
+ "title": "Indemnity and Oblivion Act 1660",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 47,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. VI",
+   "from_uri": "aep/Cha2/12/11/section/VIn2/enacted",
+   "confidence": "low",
+   "lean": "`UKLaw.aep_Cha2_12_11.sVI` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. XXV",
+   "uri": "aep/Cha2/12/11/section/XXV/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Exception of Persons plotting or designing the Irish Rebellion, 16 Car.I.c.33."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

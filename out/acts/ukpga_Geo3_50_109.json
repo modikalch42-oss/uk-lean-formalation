@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/109",
+ "title": "An Act to continue for Two Years, and from thence until the End of the then next Session of Parliament, and amend an act made in the Forty-seventh Year of His present Majesty, for the preventing improper Persons from having Arms in Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

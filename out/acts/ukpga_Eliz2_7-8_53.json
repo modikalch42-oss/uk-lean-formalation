@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/53",
+ "title": "Town and Country Planning Act 1959",
+ "valid": "2013-06-25",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 148,
+  "refs": 5,
+  "skipped_provisions": 1,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 86
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

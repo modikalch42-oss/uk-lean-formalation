@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1974/56",
+ "title": "Prevention of Terrorism (Temporary Provisions) Act 1974",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 203,
+  "refs": 54,
+  "skipped_provisions": 13,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 203
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

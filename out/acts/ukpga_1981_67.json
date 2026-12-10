@@ -1,0 +1,160 @@
+{
+ "act": "ukpga/1981/67",
+ "title": "Acquisition of Land Act 1981",
+ "valid": "2026-10-31",
+ "unapplied_effects": 24,
+ "stats": {
+  "provisions": 1047,
+  "refs": 229,
+  "skipped_provisions": 246,
+  "relative_refs": 101,
+  "adjusted_levels": 0,
+  "live_provisions": 969
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 7(1)(a)",
+   "from_uri": "ukpga/1981/67/part/I/crossheading/interpretation/section/7/1/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_67.s7.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 7(1)(b)",
+   "from_uri": "ukpga/1981/67/part/I/crossheading/interpretation/section/7/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1981_67.s7.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.s11.«ss(2)».«p(d)»` has been deprecated: s. 11(2)(d) — repealed (https://www.legislation.gov.uk/ukpga/1981/67/section/11/2/d)",
+   "hint": "s. 11(2)(d): repealed",
+   "target_uri": "ukpga/1981/67/section/11/2/d",
+   "context": "stale",
+   "from": "s. 11(1)(b)",
+   "from_uri": "ukpga/1981/67/section/11/1/b",
+   "phrase": "subsection (2)(d)",
+   "snippet": "for a period of at least 21 days ending with the day specified under subsection (2)(d), publish a notice in the prescribed form on an appropriate website.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(d)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/67/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/67/section/20",
+   "context": "stale",
+   "from": "s. 21",
+   "from_uri": "ukpga/1981/67/section/21",
+   "phrase": "sections 17 to 20",
+   "snippet": "In the case of land falling within more than one of sections 17 to 20 above a compulsory purchase order shall be subject to special parliam",
+   "title": "Land within more than one provision in Part III.",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.s26.«ss(1)»` has been deprecated: s. 26(1) — repealed (https://www.legislation.gov.uk/ukpga/1981/67/section/26/1)",
+   "hint": "s. 26(1): repealed",
+   "target_uri": "ukpga/1981/67/section/26/1",
+   "context": "stale",
+   "from": "s. 29(9)",
+   "from_uri": "ukpga/1981/67/section/29/9",
+   "phrase": "section 26(1)",
+   "snippet": " compulsory rights order becomes operative shall be that mentioned in section 26(1) of this Act or such later date (not being more than one year after co",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.s20` has been deprecated: s. 20 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/67/section/20)",
+   "hint": "s. 20: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/67/section/20",
+   "context": "stale",
+   "from": "s. 30(2)(b)",
+   "from_uri": "ukpga/1981/67/section/30/2/b",
+   "phrase": "sections 19 and 20",
+   "snippet": "as if sections 19 and 20 of this Act were omitted.",
+   "title": "",
+   "from_status": "live",
+   "target": "s20"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.sch1.p2.«sp(2)».«p(d)»` has been deprecated: Sch. 1 para. 2(2)(d) — repealed (https://www.legislation.gov.uk/ukpga/1981/67/schedule/1/paragraph/2/2/d)",
+   "hint": "Sch. 1 para. 2(2)(d): repealed",
+   "target_uri": "ukpga/1981/67/schedule/1/paragraph/2/2/d",
+   "context": "stale",
+   "from": "Sch. 1 para. 2(1)(b)",
+   "from_uri": "ukpga/1981/67/schedule/1/paragraph/2/1/b",
+   "phrase": "sub-paragraph (2)(d)",
+   "snippet": "for a period of at least 21 days ending with the day specified under sub-paragraph (2)(d), publish a notice in the prescribed form on an appropriate website.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(2).p(d)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 28 exists but has no (1)",
+   "lean": "Invalid field `ss(1)`: The environment does not contain `UKLaw.Provision.«ss(1)»`, so it is not possible to project the field `ss(1)` from an expression\n  s28\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 1",
+   "from_uri": "ukpga/1981/67/schedule/3/paragraph/1",
+   "phrase": "section 28(1)",
+   "snippet": "In this Schedule “right” means a right to which section 28(1) of this Act applies, or any right to which this Schedule is applied b",
+   "title": "",
+   "from_status": "live",
+   "target": "s28.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_67.sch3.p7` has been deprecated: Sch. 3 para. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/67/schedule/3/paragraph/7)",
+   "hint": "Sch. 3 para. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/67/schedule/3/paragraph/7",
+   "context": "stale",
+   "from": "Sch. 3 para. 8",
+   "from_uri": "ukpga/1981/67/schedule/3/paragraph/8",
+   "phrase": "paragraphs 4 to 7",
+   "snippet": "In the case of land falling within more than one of paragraphs 4 to 7 above, a compulsory purchase order shall be subject to special parlia",
+   "title": "Acquisition of New Rights Over Special Kinds of Land",
+   "from_status": "live",
+   "target": "p7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 11(2)(d)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 12(1)(c)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2(2)(d)",
+   "detail": "repealed/- and live/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3(1)(c)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,43 @@
+{
+ "act": "ukpga/1986/33",
+ "title": "Disabled Persons (Services, Consultation and Representation) Act 1986",
+ "valid": "2026-01-01",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 294,
+  "refs": 79,
+  "skipped_provisions": 21,
+  "relative_refs": 72,
+  "adjusted_levels": 0,
+  "live_provisions": 281
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 5",
+   "uri": "ukpga/1986/33/section/5",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Disabled persons leaving special education : England."
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 1(3)(a)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(3)(a)(i)",
+   "detail": "prospective/- and prospective/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 1(3)(a)(ii)",
+   "detail": "prospective/- and prospective/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/18-19/117",
+ "title": "Ordnance Board Transfer Act 1855",
+ "valid": "2014-12-08",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 6,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

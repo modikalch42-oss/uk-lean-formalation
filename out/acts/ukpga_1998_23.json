@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1998/23",
+ "title": "Public Interest Disclosure Act 1998",
+ "valid": "2004-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 42,
+  "refs": 3,
+  "skipped_provisions": 23,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

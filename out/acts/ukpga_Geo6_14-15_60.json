@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/14-15/60",
+ "title": "Mineral Workings Act 1951",
+ "valid": "1997-05-27",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 11,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 16
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

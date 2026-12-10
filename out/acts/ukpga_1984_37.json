@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1984/37",
+ "title": "Child Abduction Act 1984",
+ "valid": "2026-11-06",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 166,
+  "refs": 35,
+  "skipped_provisions": 45,
+  "relative_refs": 19,
+  "adjusted_levels": 0,
+  "live_provisions": 165
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

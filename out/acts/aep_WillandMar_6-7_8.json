@@ -1,0 +1,27 @@
+{
+ "act": "aep/WillandMar/6-7/8",
+ "title": "Mutiny (No. 2) Act 1694",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. V",
+   "uri": "aep/WillandMar/6-7/8/section/V/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioned Officer, before Mutter and Commission registered, to take the following Oath."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

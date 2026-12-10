@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/16",
+ "title": "Specialist Printing Equipment and Materials (Offences) Act 2015",
+ "valid": "2020-12-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 71,
+  "refs": 7,
+  "skipped_provisions": 1,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 71
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/7-8/5",
+ "title": "Taxation Act 1695",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 77,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 77
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. VIII",
+   "uri": "aep/Will3/7-8/5/section/VIII/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners to direct Precepts to a certain Number of Inhabitants, &c. to appear before them, and on their Appearance Commissioners to openly read the Rates, and instruct them how to act in the Execution of this Statute."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/93",
+ "title": "An Act for exempting from the Auction Duty Estates and Effects bought in for the Owner, and Goods imported in any British Ship from any British Colony in America, or from any Part of the United States; for better collecting and securing the Duties of Excise on Wine, Home-made Spirits, Starch, Auctioneers, Rum shipped as Stores, and on Goods or Merchandize chargable with Duties of Excise; for granting a further Allowance of Salt in the curing and preserving of Pilchards and Scads; and for allowing certain Draining Tiles to be made free of Duty.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2022/16",
+ "title": "National Insurance Contributions (Increase of Thresholds) Act 2022",
+ "valid": "2022-03-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 35,
+  "refs": 3,
+  "skipped_provisions": 19,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 35
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

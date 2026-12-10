@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1968/77",
+ "title": "Sea Fisheries Act 1968",
+ "valid": "2024-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 167,
+  "refs": 41,
+  "skipped_provisions": 43,
+  "relative_refs": 6,
+  "adjusted_levels": 0,
+  "live_provisions": 149
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1968_77.s16` has been deprecated: s. 16 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1968/77/section/16)",
+   "hint": "s. 16: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1968/77/section/16",
+   "context": "stale",
+   "from": "s. 21(1)",
+   "from_uri": "ukpga/1968/77/section/21/1",
+   "phrase": "sections 5 to 14, 16, 17, 19, 22 and 23",
+   "snippet": "y may by Order in Council direct that all or any of the provisions of sections 5 to 14, 16, 17, 19, 22 and 23 of this Act and of Part II of Schedule 1 and Part II of Schedule 2 th",
+   "title": "",
+   "from_status": "live",
+   "target": "s16"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

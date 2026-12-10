@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/1-2/14",
+ "title": "Prevention of Crime Act 1953",
+ "valid": "2023-02-07",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 37,
+  "refs": 4,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 24
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1994/2",
+ "title": "Statutory Sick Pay Act 1994",
+ "valid": "2006-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 5,
+  "skipped_provisions": 13,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

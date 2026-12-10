@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/36/51",
+ "title": "An Act for paving, lighting, cleansing, and otherwise improving, the Streets, and other publick Passages, and Places, within the Town of Beccles, in the County of Suffolk.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

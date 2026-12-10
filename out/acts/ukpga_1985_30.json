@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/30",
+ "title": "Ports (Finance) Act 1985",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 34,
+  "refs": 6,
+  "skipped_provisions": 4,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 33
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

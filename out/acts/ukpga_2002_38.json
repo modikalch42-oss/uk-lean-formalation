@@ -1,0 +1,199 @@
+{
+ "act": "ukpga/2002/38",
+ "title": "Adoption and Children Act 2002",
+ "valid": "2026-11-09",
+ "unapplied_effects": 20,
+ "stats": {
+  "provisions": 2089,
+  "refs": 465,
+  "skipped_provisions": 393,
+  "relative_refs": 199,
+  "adjusted_levels": 0,
+  "live_provisions": 1974
+ },
+ "findings": [
+  {
+   "kind": "dangling-pending",
+   "hint": "s. 4A is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
+   "lean": "Unknown identifier `s4A`",
+   "confidence": "high",
+   "from": "s. 4B(2)(c)",
+   "from_uri": "ukpga/2002/38/section/4B/2/c",
+   "phrase": "section 4A",
+   "snippet": "information about the authority's duties under section 4A (adoption support services: personal budgets) and regulations made un",
+   "title": "",
+   "from_status": "live",
+   "target": "s4A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(g)»`",
+   "confidence": "low",
+   "from": "s. 123(2)(c)",
+   "from_uri": "ukpga/2002/38/section/123/2/c",
+   "phrase": "paragraphs (a) to (e), (g) and (h)",
+   "snippet": "ther than an adoption agency is willing to take any step mentioned in paragraphs (a) to (e), (g) and (h) and (so far as relating to those paragraphs) (i) of section 92(2),",
+   "title": "",
+   "from_status": "live",
+   "target": "p(g)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(h)»`",
+   "confidence": "low",
+   "from": "s. 123(2)(c)",
+   "from_uri": "ukpga/2002/38/section/123/2/c",
+   "phrase": "paragraphs (a) to (e), (g) and (h)",
+   "snippet": "ther than an adoption agency is willing to take any step mentioned in paragraphs (a) to (e), (g) and (h) and (so far as relating to those paragraphs) (i) of section 92(2),",
+   "title": "",
+   "from_status": "live",
+   "target": "p(h)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.s129` has been deprecated: s. 129 — repealed (https://www.legislation.gov.uk/ukpga/2002/38/section/129)",
+   "hint": "s. 129: repealed",
+   "target_uri": "ukpga/2002/38/section/129",
+   "context": "stale",
+   "from": "s. 138",
+   "from_uri": "ukpga/2002/38/section/138",
+   "phrase": "section 9, 59, 93, 94, 95 or 129",
+   "snippet": "Proceedings for an offence by virtue of section 9, 59, 93, 94, 95 or 129—",
+   "title": "Proceedings in Great Britain",
+   "from_status": "live",
+   "target": "s129"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.s125` has been deprecated: s. 125 — repealed (https://www.legislation.gov.uk/ukpga/2002/38/section/125)",
+   "hint": "s. 125: repealed",
+   "target_uri": "ukpga/2002/38/section/125",
+   "context": "stale",
+   "from": "s. 148(4)",
+   "from_uri": "ukpga/2002/38/section/148/4",
+   "phrase": "sections 125 to 131",
+   "snippet": "Before making an order under subsection (1) bringing sections 125 to 131 into force, the Secretary of State must also consult the Scottish Min",
+   "title": "",
+   "from_status": "live",
+   "target": "s125"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.s132` has been deprecated: s. 132 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/38/section/132)",
+   "hint": "s. 132: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/38/section/132",
+   "context": "stale",
+   "from": "s. 148(5)(b)",
+   "from_uri": "ukpga/2002/38/section/148/5/b",
+   "phrase": "sections 132 to 134",
+   "snippet": "sections 132 to 134,",
+   "title": "",
+   "from_status": "live",
+   "target": "s132"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.sch3.p21` has been deprecated: Sch. 3 para. 21 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/38/schedule/3/paragraph/21)",
+   "hint": "Sch. 3 para. 21: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/38/schedule/3/paragraph/21",
+   "context": "stale",
+   "from": "s. 148(5)(c)",
+   "from_uri": "ukpga/2002/38/section/148/5/c",
+   "phrase": "paragraphs 21 to 35 and 82 to 84 of Schedule 3",
+   "snippet": "paragraphs 21 to 35 and 82 to 84 of Schedule 3,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p21"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.sch3.p35` has been deprecated: Sch. 3 para. 35 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/38/schedule/3/paragraph/35)",
+   "hint": "Sch. 3 para. 35: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/38/schedule/3/paragraph/35",
+   "context": "stale",
+   "from": "s. 148(5)(c)",
+   "from_uri": "ukpga/2002/38/section/148/5/c",
+   "phrase": "paragraphs 21 to 35 and 82 to 84 of Schedule 3",
+   "snippet": "paragraphs 21 to 35 and 82 to 84 of Schedule 3,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p35"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.sch3.p84` has been deprecated: Sch. 3 para. 84 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/38/schedule/3/paragraph/84)",
+   "hint": "Sch. 3 para. 84: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/38/schedule/3/paragraph/84",
+   "context": "stale",
+   "from": "s. 148(5)(c)",
+   "from_uri": "ukpga/2002/38/section/148/5/c",
+   "phrase": "paragraphs 21 to 35 and 82 to 84 of Schedule 3",
+   "snippet": "paragraphs 21 to 35 and 82 to 84 of Schedule 3,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch3.p84"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.sch4.p3` has been deprecated: Sch. 4 para. 3 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/38/schedule/4/paragraph/3)",
+   "hint": "Sch. 4 para. 3: marked as repealed",
+   "target_uri": "ukpga/2002/38/schedule/4/paragraph/3",
+   "context": "commencement",
+   "from": "s. 148(6)",
+   "from_uri": "ukpga/2002/38/section/148/6",
+   "phrase": "paragraphs 3 and 5 of Schedule 4",
+   "snippet": " to 65 and 98, paragraphs 13, 65, 66 and 111 to 113 of Schedule 3 and paragraphs 3 and 5 of Schedule 4 are to come into force on such day as the appropriate Minister may by",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.sch4.p5` has been deprecated: Sch. 4 para. 5 — marked as repealed (https://www.legislation.gov.uk/ukpga/2002/38/schedule/4/paragraph/5)",
+   "hint": "Sch. 4 para. 5: marked as repealed",
+   "target_uri": "ukpga/2002/38/schedule/4/paragraph/5",
+   "context": "commencement",
+   "from": "s. 148(6)",
+   "from_uri": "ukpga/2002/38/section/148/6",
+   "phrase": "paragraphs 3 and 5 of Schedule 4",
+   "snippet": " to 65 and 98, paragraphs 13, 65, 66 and 111 to 113 of Schedule 3 and paragraphs 3 and 5 of Schedule 4 are to come into force on such day as the appropriate Minister may by",
+   "title": "",
+   "from_status": "live",
+   "target": "sch4.p5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2002_38.s63.«ss(5)»` has been deprecated: s. 63(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2002/38/section/63/5)",
+   "hint": "s. 63(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2002/38/section/63/5",
+   "context": "stale",
+   "from": "s. 149(3)(a)",
+   "from_uri": "ukpga/2002/38/section/149/3/a",
+   "phrase": "sections 63(2) to (5), 65(2)(a) and (b) and (3), 123 and 124",
+   "snippet": "sections 63(2) to (5), 65(2)(a) and (b) and (3), 123 and 124,",
+   "title": "",
+   "from_status": "live",
+   "target": "s63.ss(5)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 105",
+   "uri": "ukpga/2002/38/section/105",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Effect of certain Scottish orders and provisions"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 3A",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,30 @@
+{
+ "act": "ukpga/1993/41",
+ "title": "European Parliamentary Elections Act 1993",
+ "valid": "2002-10-24",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 19,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 1
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch.",
+   "detail": "live/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/52",
+ "title": "An Act for rebuilding, widening and enlarging the Bridge over the River Avon, in the City of Bristol, and erecting a temporary Bridge adjoining; and for widening the Streets, Lanes, Ways and Passages, leading thereto, and for Building another Bridge, over some other Part of the said River, within the said City, if necessary; and for opening proper Ways and Passages thereto.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,41 @@
+{
+ "act": "ukpga/Eliz2/2-3/49",
+ "title": "Long Leases (Scotland) Act 1954",
+ "valid": "2004-11-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 80,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. FOURTH para. 2",
+   "uri": "ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Form of Feu Contract to be used in the Grant of a Feu Right under Part I of this Act"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. FOURTH para. 2",
+   "uri": "ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Form of Feu Contract to be used in the Grant of a Feu Right under Part I of this Act"
+  },
+  {
+   "kind": "brackets",
+   "at": "Sch. FOURTH para. 2",
+   "uri": "ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Form of Feu Contract to be used in the Grant of a Feu Right under Part I of this Act"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

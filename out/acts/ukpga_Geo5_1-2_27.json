@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo5/1-2/27",
+ "title": "Protection of Animals Act 1911",
+ "valid": "2017-11-30",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 63,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

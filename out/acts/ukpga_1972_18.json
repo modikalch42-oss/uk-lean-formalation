@@ -1,0 +1,73 @@
+{
+ "act": "ukpga/1972/18",
+ "title": "Maintenance Orders (Reciprocal Enforcement) Act 1972",
+ "valid": "2020-12-31",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 699,
+  "refs": 126,
+  "skipped_provisions": 260,
+  "relative_refs": 73,
+  "adjusted_levels": 0,
+  "live_provisions": 642
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 31(4)(ii)",
+   "from_uri": "ukpga/1972/18/part/II/crossheading/application-by-person-in-convention-country-for-recovery-of-maintenance-in-scotland/section/31/4/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1972_18.s31.«ss(4)».«p(ii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_18.s28B` has been deprecated: s. 28B — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/18/section/28B)",
+   "hint": "s. 28B: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/18/section/28B",
+   "context": "stale",
+   "from": "s. 27A(2)",
+   "from_uri": "ukpga/1972/18/section/27A/2",
+   "phrase": "sections 27B to 28B",
+   "snippet": "Subject to sections 27B to 28B of this Act, an application to which this section applies shall be tr",
+   "title": "",
+   "from_status": "live",
+   "target": "s28B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_18.s28D.«ss(4)»` has been deprecated: s. 28D(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/18/section/28D/4)",
+   "hint": "s. 28D(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/18/section/28D/4",
+   "context": "historic",
+   "from": "s. 28D(2)",
+   "from_uri": "ukpga/1972/18/section/28D/2",
+   "phrase": "subsection (4)",
+   "snippet": "Subject to subsection (4) below, if notice of the hearing of the application by a magistrates’ ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_18.s4.«ss(3)»` has been deprecated: s. 4(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/18/section/4/3)",
+   "hint": "s. 4(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/18/section/4/3",
+   "context": "stale",
+   "from": "s. 43A(3)(i)",
+   "from_uri": "ukpga/1972/18/section/43A/3/i",
+   "phrase": "sections 1 and 4(2), (3) and (4)",
+   "snippet": "any finanacial conditions imposed by, or by virtue of sections 1 and 4(2), (3) and (4); and",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

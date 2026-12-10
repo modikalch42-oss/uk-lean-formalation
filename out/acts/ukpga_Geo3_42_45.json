@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/45",
+ "title": "An Act to continue, until Three Months after any Restriction imposed by any Act of the present Session of Parliament on the Bank of England from issuing Cash in Payments shall cease, an Act made in the Parliament of Ireland in the Thirty-seventh Year of the Reign of His present Majesty, for confirming and continuing the Restrictions on Payments in Cash by the Bank of Ireland.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

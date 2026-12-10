@@ -1,0 +1,123 @@
+{
+ "act": "ukpga/1982/45",
+ "title": "Civic Government (Scotland) Act 1982",
+ "valid": "2026-03-26",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 2803,
+  "refs": 1135,
+  "skipped_provisions": 250,
+  "relative_refs": 623,
+  "adjusted_levels": 2,
+  "live_provisions": 2738
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 1 para. 15(1)(b)",
+   "from_uri": "ukpga/1982/45/schedule/1/crossheading/fees/paragraph/15/1/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_45.sch1.p15.«sp(1)».«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 2 para. 9(3)(f)",
+   "from_uri": "ukpga/1982/45/schedule/2/crossheading/disposal-of-applications-for-licences/paragraph/9/3/fn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_45.sch2.p9.«sp(3)».«p(f)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_45.s77.«ss(2)»` has been deprecated: s. 77(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/45/section/77/2)",
+   "hint": "s. 77(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/45/section/77/2",
+   "context": "stale",
+   "from": "s. 86I",
+   "from_uri": "ukpga/1982/45/section/86I",
+   "phrase": "Subsection (2) of section 77",
+   "snippet": "Subsection (2) of section 77 of this Act shall apply in respect of functions under this Part of th",
+   "title": "Further financial provision.",
+   "from_status": "live",
+   "target": "s77.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_45.s87.«ss(1)»` has been deprecated: s. 87(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/45/section/87/1)",
+   "hint": "s. 87(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/45/section/87/1",
+   "context": "historic",
+   "from": "s. 87(3)",
+   "from_uri": "ukpga/1982/45/section/87/3",
+   "phrase": "subsection (1)",
+   "snippet": "efects in the building as could have been specified in a notice under subsection (1) above had such a notice been served and any person authorised by them",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_45.s87.«ss(1)»` has been deprecated: s. 87(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/45/section/87/1)",
+   "hint": "s. 87(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/45/section/87/1",
+   "context": "historic",
+   "from": "s. 108(1)(b)",
+   "from_uri": "ukpga/1982/45/section/108/1/b",
+   "phrase": "section 87(1)",
+   "snippet": "tes to failure to rectify a defect specified in a notice served under section 87(1) thereof)",
+   "title": "",
+   "from_status": "live",
+   "target": "s87.ss(1)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 1 para. 18(9)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 1 para. 18(9)",
+   "from_uri": "ukpga/1982/45/schedule/1/paragraph/18/9",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "der this paragraph, the sheriff may—and on remitting a case under sub-sub-paragraph (a) above, the sheriff may—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 2 para. 15(2)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 15(2)(b)",
+   "from_uri": "ukpga/1982/45/schedule/2/paragraph/15/2/b",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "shall give each of the persons mentioned in sub-paragraph (a) above an opportunity to be heard by the authority on that day.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 2 para. 24(9)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 24(9)",
+   "from_uri": "ukpga/1982/45/schedule/2/paragraph/24/9",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "l under this paragraph, the sheriff may—and on remitting a case under sub-paragraph (a) above, the sheriff may—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

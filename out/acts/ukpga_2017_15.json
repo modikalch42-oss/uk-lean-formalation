@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/15",
+ "title": "National Citizen Service Act 2017",
+ "valid": "2018-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 134,
+  "refs": 12,
+  "skipped_provisions": 18,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 134
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

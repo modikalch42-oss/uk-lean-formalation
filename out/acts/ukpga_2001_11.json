@@ -1,0 +1,42 @@
+{
+ "act": "ukpga/2001/11",
+ "title": "Social Security Fraud Act 2001",
+ "valid": "2026-04-01",
+ "unapplied_effects": 40,
+ "stats": {
+  "provisions": 335,
+  "refs": 100,
+  "skipped_provisions": 37,
+  "relative_refs": 42,
+  "adjusted_levels": 0,
+  "live_provisions": 307
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2001_11.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2001/11/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2001/11/section/2",
+   "context": "historic",
+   "from": "s. 20(3)",
+   "from_uri": "ukpga/2001/11/section/20/3",
+   "phrase": "sections 1 and 2",
+   "snippet": "ction to appoint a day for the coming into force of the provisions of sections 1 and 2 shall not authorise the appointment for those purposes of any day bef",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 6B",
+   "uri": "ukpga/2001/11/section/6B",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Loss of benefit in case of conviction, penalty or caution for benefit offence"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

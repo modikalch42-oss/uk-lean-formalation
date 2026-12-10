@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/5/73",
+ "title": "An Act to relieve Bankers in Ireland from divers Restraints imposed by the Provisions of the Twenty ninth of George the Second, and to render all and each of the Members of certain Copartnerships of Bankers which may be established liable to the Engagements of such Copartnerships, and to enable such Copartnerships to sue and be sued in the Name of their Public Officer.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

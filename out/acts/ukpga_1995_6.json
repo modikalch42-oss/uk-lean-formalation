@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/6",
+ "title": "Civil Evidence (Family Mediation) (Scotland) Act 1995",
+ "valid": "2018-12-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 54,
+  "refs": 10,
+  "skipped_provisions": 0,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

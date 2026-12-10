@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/1-2/106",
+ "title": "Pluralities Act 1838",
+ "valid": "2019-03-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 100,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 5
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

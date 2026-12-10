@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2008/12",
+ "title": "Statute Law (Repeals) Act 2008",
+ "valid": "2018-05-25",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 39,
+  "refs": 4,
+  "skipped_provisions": 16,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 39
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

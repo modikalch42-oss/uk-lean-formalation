@@ -1,0 +1,113 @@
+{
+ "act": "ukpga/2005/7",
+ "title": "Finance Act 2005",
+ "valid": "2025-03-21",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 1305,
+  "refs": 111,
+  "skipped_provisions": 523,
+  "relative_refs": 57,
+  "adjusted_levels": 0,
+  "live_provisions": 1117
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2005_7.s41.«ss(2)»` has been deprecated: s. 41(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2005/7/section/41/2)",
+   "hint": "s. 41(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2005/7/section/41/2",
+   "context": "stale",
+   "from": "s. 28(7)(a)",
+   "from_uri": "ukpga/2005/7/section/28/7/a",
+   "phrase": "section 41(2)",
+   "snippet": "able person is non-UK resident is to be determined in accordance with section 41(2), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s41.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(9)»`",
+   "confidence": "low",
+   "from": "s. 86(2)(b)",
+   "from_uri": "ukpga/2005/7/section/86/2/b",
+   "phrase": "subsections (4) to (9)",
+   "snippet": "subsections (4) to (9) shall cease to have effect.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(9)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2005_7.s86.«ss(1)»` has been deprecated: s. 86(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2005/7/section/86/1)",
+   "hint": "s. 86(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2005/7/section/86/1",
+   "context": "stale",
+   "from": "s. 86(3)",
+   "from_uri": "ukpga/2005/7/section/86/3",
+   "phrase": "Subsections (1) and (2)",
+   "snippet": "Subsections (1) and (2) shall have effect—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s280.«ss(2)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 10",
+   "from_uri": "ukpga/2005/7/schedule/10/paragraph/10",
+   "phrase": "section 280(2)",
+   "snippet": "In the table in section 280(2) (index of defined expressions), insert at the appropriate place—.",
+   "title": "Pension schemes etc.",
+   "from_status": "live",
+   "target": "s280.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s280.«ss(2)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 17",
+   "from_uri": "ukpga/2005/7/schedule/10/paragraph/17",
+   "phrase": "section 280(2)",
+   "snippet": "In the table in section 280(2) (index of defined expressions), insert at the appropriate place—.",
+   "title": "Pension schemes etc.",
+   "from_status": "live",
+   "target": "s280.ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s216.«ss(1)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 31",
+   "from_uri": "ukpga/2005/7/schedule/10/paragraph/31",
+   "phrase": "section 216(1)",
+   "snippet": "In the table in section 216(1) (benefit crystallisation events and amounts crystallised), in benefit",
+   "title": "Pension schemes etc.",
+   "from_status": "live",
+   "target": "s216.ss(1)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s280.«ss(2)»`",
+   "confidence": "low",
+   "from": "Sch. 10 para. 33",
+   "from_uri": "ukpga/2005/7/schedule/10/paragraph/33",
+   "phrase": "section 280(2)",
+   "snippet": "In the table in section 280(2) (index of defined expressions), insert at the appropriate place—.",
+   "title": "Pension schemes etc.",
+   "from_status": "live",
+   "target": "s280.ss(2)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+ "act": "aep/Will3/10/25",
+ "title": "Aire and Calder Navigation Act 1698",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 15,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 15
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. II",
+   "uri": "aep/Will3/10/25/section/II/enacted",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Commissioners for executing this Act appointed; with Powers to mediate between Undertakers and Owners of Premises, and settle Satisfaction for Damages, Proportions of Purchase Monies, &c."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

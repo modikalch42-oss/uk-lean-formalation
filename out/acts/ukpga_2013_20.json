@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2013/20",
+ "title": "Succession to the Crown Act 2013",
+ "valid": "2015-03-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 51,
+  "refs": 3,
+  "skipped_provisions": 25,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

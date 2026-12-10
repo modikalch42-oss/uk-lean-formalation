@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/65",
+ "title": "An Act for empowering the Justices of the Peace for the County of Middlesex, at their General or Quarter-Sessions of the Peace, to make a fair and equal County Rate for the said County.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,270 @@
+{
+ "act": "ukpga/1997/50",
+ "title": "Police Act 1997",
+ "valid": "2026-04-01",
+ "unapplied_effects": 86,
+ "stats": {
+  "provisions": 2503,
+  "refs": 300,
+  "skipped_provisions": 354,
+  "relative_refs": 153,
+  "adjusted_levels": 0,
+  "live_provisions": 1678
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 113BC(1)(c)",
+   "from_uri": "ukpga/1997/50/section/113BC/1/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_50.s113BC.«ss(1)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 119B(8A)",
+   "from_uri": "ukpga/1997/50/section/119B/8An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1997_50.s119B.«ss(8A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(ab)»`",
+   "confidence": "high",
+   "from": "s. 93(1B)(b)",
+   "from_uri": "ukpga/1997/50/section/93/1B/b",
+   "phrase": "paragraph (ab)",
+   "snippet": "paragraph (ab).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ab)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(ee)»`",
+   "confidence": "high",
+   "from": "s. 93(6)(cb)",
+   "from_uri": "ukpga/1997/50/section/93/6/cb",
+   "phrase": "paragraph (ee)",
+   "snippet": "in relation to a person within paragraph (ee), means the United Kingdom;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(ee)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s118.«ss(3B)»` has been deprecated: s. 118(3B) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/118/3B)",
+   "hint": "s. 118(3B): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/118/3B",
+   "context": "historic",
+   "from": "s. 116A(3)",
+   "from_uri": "ukpga/1997/50/section/116A/3",
+   "phrase": "section 118(3B)",
+   "snippet": "ave not ceased to have effect in accordance with a notice given under section 118(3B).",
+   "title": "",
+   "from_status": "live",
+   "target": "s118.ss(3B)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s117.«ss(2)»` has been deprecated: s. 117(2) — repealed (for E+S+W) (https://www.legislation.gov.uk/ukpga/1997/50/section/117/2)",
+   "hint": "s. 117(2): repealed (for E+S+W)",
+   "target_uri": "ukpga/1997/50/section/117/2",
+   "context": "historic",
+   "from": "s. 116A(6)(a)",
+   "from_uri": "ukpga/1997/50/section/116A/6/a",
+   "phrase": "section 117(2) or 117A(5)(b)",
+   "snippet": "the certificate was issued under section 117(2) or 117A(5)(b), and",
+   "title": "",
+   "from_status": "live",
+   "target": "s117.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s113B.«ss(2)».«p(b)»` has been deprecated: s. 113B(2)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/113B/2/b/england+wales+scotland)",
+   "hint": "s. 113B(2)(b): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/113B/2/b/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 116A(11) [list item 5](c)(ii)",
+   "from_uri": "",
+   "phrase": "section 113B(2)(b)",
+   "snippet": "purposes of an exempted question asked for a purpose prescribed under section 113B(2)(b).",
+   "title": "",
+   "from_status": "live",
+   "target": "s113B.ss(2).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s113B.«ss(4A)»` has been deprecated: s. 113B(4A) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/113B/4A/england+wales+scotland)",
+   "hint": "s. 113B(4A): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/113B/4A/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 117A(4)",
+   "from_uri": "ukpga/1997/50/section/117A/4/england+wales",
+   "phrase": "section 113B(4A)",
+   "snippet": "d must have regard to any guidance for the time being published under section 113B(4A).",
+   "title": "",
+   "from_status": "live",
+   "target": "s113B.ss(4A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s113B.«ss(4A)»` has been deprecated: s. 113B(4A) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/113B/4A/england+wales+scotland)",
+   "hint": "s. 113B(4A): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/113B/4A/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 117A(7)",
+   "from_uri": "ukpga/1997/50/section/117A/7/england+wales",
+   "phrase": "section 113B(4A)",
+   "snippet": "r must have regard to any guidance for the time being published under section 113B(4A).",
+   "title": "",
+   "from_status": "live",
+   "target": "s113B.ss(4A)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s113B.«ss(4)».«p(b)»` has been deprecated: s. 113B(4)(b) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/113B/4/b/england+wales+scotland)",
+   "hint": "s. 113B(4)(b): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/113B/4/b/england+wales+scotland",
+   "context": "stale",
+   "from": "s. 119B(5)(c)",
+   "from_uri": "ukpga/1997/50/section/119B/5/c",
+   "phrase": "section 113B(4)(b)",
+   "snippet": "ation must not be included in a certificate or report in pursuance of section 113B(4)(b) ;",
+   "title": "",
+   "from_status": "live",
+   "target": "s113B.ss(4).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s122` has been deprecated: s. 122 — repealed (for E+NI+S+W) (https://www.legislation.gov.uk/ukpga/1997/50/section/122)",
+   "hint": "s. 122: repealed (for E+NI+S+W)",
+   "target_uri": "ukpga/1997/50/section/122",
+   "context": "stale",
+   "from": "s. 120ZA(4)(c)",
+   "from_uri": "ukpga/1997/50/section/120ZA/4/c",
+   "phrase": "section 122",
+   "snippet": "to comply with any code of practice for the time being in force under section 122.",
+   "title": "",
+   "from_status": "live",
+   "target": "s122"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s113BA.«ss(1)»` has been deprecated: s. 113BA(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/1997/50/section/113BA/1)",
+   "hint": "s. 113BA(1): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/1997/50/section/113BA/1",
+   "context": "stale",
+   "from": "s. 120AC(4)(b)",
+   "from_uri": "ukpga/1997/50/section/120AC/4/b/england+wales",
+   "phrase": "section 113BA(1) or 113BB(1)",
+   "snippet": "if section 113BA(1) or 113BB(1) applies to the certificate, containing no suitability information ind",
+   "title": "",
+   "from_status": "live",
+   "target": "s113BA.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/part/I)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/50/part/I",
+   "context": "stale",
+   "from": "s. 135(3)",
+   "from_uri": "ukpga/1997/50/section/135/3",
+   "phrase": "Part I, II or IV",
+   "snippet": "An order under this section may, in relation to Part I, II or IV make provision—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.pt4` has been deprecated: Pt. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/part/IV)",
+   "hint": "Pt. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/50/part/IV",
+   "context": "stale",
+   "from": "s. 135(3)",
+   "from_uri": "ukpga/1997/50/section/135/3",
+   "phrase": "Part I, II or IV",
+   "snippet": "An order under this section may, in relation to Part I, II or IV make provision—",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.s101` has been deprecated: s. 101 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/section/101)",
+   "hint": "s. 101: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/50/section/101",
+   "context": "historic",
+   "from": "s. 135(4)",
+   "from_uri": "ukpga/1997/50/section/135/4",
+   "phrase": "section 101",
+   "snippet": " not be earlier than the day on which a code of practice issued under section 101 comes into operation.",
+   "title": "",
+   "from_status": "live",
+   "target": "s101"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_50.pt1` has been deprecated: Pt. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/part/I)",
+   "hint": "Pt. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/50/part/I",
+   "context": "stale",
+   "from": "s. 136",
+   "from_uri": "ukpga/1997/50/section/136",
+   "phrase": "Parts I and II",
+   "snippet": "o exercise their functions, so as to facilitate the implementation of Parts I and II of this Act and any transfer of property or staff made by an order un",
+   "title": "Police: co-operation on implementation.",
+   "from_status": "live",
+   "target": "pt1"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "Sch. 8A para. 57",
+   "uri": "ukpga/1997/50/schedule/8A/paragraph/57",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Statutory aggravations"
+  }
+ ],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 114(1)(aa)",
+   "detail": "repealed/E+W and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 116(1)(aa)",
+   "detail": "repealed/E+W and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 117(1A)",
+   "detail": "repealed/E+W and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 119(4A)",
+   "detail": "repealed/E+W and repealed/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "s. 126(3)",
+   "detail": "repealed/N.I. and repealed/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

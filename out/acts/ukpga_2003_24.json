@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2003/24",
+ "title": "Human Fertilisation and Embryology (Deceased Fathers) Act 2003",
+ "valid": "2009-09-28",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 48,
+  "refs": 1,
+  "skipped_provisions": 28,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 38
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

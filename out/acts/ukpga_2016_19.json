@@ -1,0 +1,27 @@
+{
+ "act": "ukpga/2016/19",
+ "title": "Immigration Act 2016",
+ "valid": "2026-05-01",
+ "unapplied_effects": 13,
+ "stats": {
+  "provisions": 2271,
+  "refs": 308,
+  "skipped_provisions": 1180,
+  "relative_refs": 175,
+  "adjusted_levels": 0,
+  "live_provisions": 2183
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 48",
+   "uri": "ukpga/2016/19/section/48",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Seizure and retention in relation to offences"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

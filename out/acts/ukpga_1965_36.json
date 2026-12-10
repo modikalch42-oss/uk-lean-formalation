@@ -1,0 +1,68 @@
+{
+ "act": "ukpga/1965/36",
+ "title": "Gas Act 1965",
+ "valid": "2025-05-01",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 600,
+  "refs": 109,
+  "skipped_provisions": 67,
+  "relative_refs": 39,
+  "adjusted_levels": 0,
+  "live_provisions": 582
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 6 para. 2(3)",
+   "from_uri": "ukpga/1965/36/schedule/6/crossheading/search-for-underground-storage-sites/paragraph/2/3n2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1965_36.sch6.p2.«sp(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch. 6 para. 2(6)(c)",
+   "from_uri": "ukpga/1965/36/schedule/6/crossheading/search-for-underground-storage-sites/paragraph/2/6/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1965_36.sch6.p2.«sp(6)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) and (iii)”, but the provision with that number is Sch. 6 para. 2(6)(c)(i)",
+   "lean": "Unknown identifier `«p(i)»`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 2(6)(c)(iv)",
+   "from_uri": "ukpga/1965/36/schedule/6/paragraph/2/6/c/iv",
+   "phrase": "paragraphs (i) and (iii)",
+   "snippet": "river authority in England or Wales (not being functions mentioned in paragraphs (i) and (iii) of this sub-paragraph), the Minister concerned with water resources, ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraphs (i) and (iii)”, but the provision with that number is Sch. 6 para. 2(6)(c)(iii)",
+   "lean": "Unknown identifier `«p(iii)»`",
+   "confidence": "low",
+   "from": "Sch. 6 para. 2(6)(c)(iv)",
+   "from_uri": "ukpga/1965/36/schedule/6/paragraph/2/6/c/iv",
+   "phrase": "paragraphs (i) and (iii)",
+   "snippet": "river authority in England or Wales (not being functions mentioned in paragraphs (i) and (iii) of this sub-paragraph), the Minister concerned with water resources, ",
+   "title": "",
+   "from_status": "live",
+   "target": "p(iii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,109 @@
+{
+ "act": "ukpga/2011/16",
+ "title": "Energy Act 2011",
+ "valid": "2022-12-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1702,
+  "refs": 477,
+  "skipped_provisions": 362,
+  "relative_refs": 279,
+  "adjusted_levels": 0,
+  "live_provisions": 1693
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch20`",
+   "confidence": "low",
+   "from": "s. 96(3)",
+   "from_uri": "ukpga/2011/16/section/96/3",
+   "phrase": "Schedule 20",
+   "snippet": "In the application of Schedule 20—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch20"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch21`",
+   "confidence": "low",
+   "from": "s. 96(4)",
+   "from_uri": "ukpga/2011/16/section/96/4",
+   "phrase": "Schedule 21",
+   "snippet": "In the application of Schedule 21—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch21"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s171.«ss(1)»`",
+   "confidence": "low",
+   "from": "s. 96(6)",
+   "from_uri": "ukpga/2011/16/section/96/6",
+   "phrase": "section 171(1)",
+   "snippet": "In the application of section 171(1)—",
+   "title": "",
+   "from_status": "live",
+   "target": "s171.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_16.s25` has been deprecated: s. 25 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/16/section/25)",
+   "hint": "s. 25: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/16/section/25",
+   "context": "stale",
+   "from": "s. 120(7)",
+   "from_uri": "ukpga/2011/16/section/120/7",
+   "phrase": "sections 25 to 29",
+   "snippet": "The amendments made by sections 25 to 29 (green deal: modifying consumer credit legislation) extend to England",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_16.s76` has been deprecated: s. 76 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/16/section/76)",
+   "hint": "s. 76: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/16/section/76",
+   "context": "stale",
+   "from": "s. 121(3)(d)",
+   "from_uri": "ukpga/2011/16/section/121/3/d",
+   "phrase": "sections 76 to 78",
+   "snippet": "sections 76 to 78 (information about tariffs);",
+   "title": "",
+   "from_status": "live",
+   "target": "s76"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2011_16.s78` has been deprecated: s. 78 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2011/16/section/78)",
+   "hint": "s. 78: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2011/16/section/78",
+   "context": "stale",
+   "from": "s. 121(3)(d)",
+   "from_uri": "ukpga/2011/16/section/121/3/d",
+   "phrase": "sections 76 to 78",
+   "snippet": "sections 76 to 78 (information about tariffs);",
+   "title": "",
+   "from_status": "live",
+   "target": "s78"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 42",
+   "uri": "ukpga/2011/16/section/42",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Meaning of “domestic PR property” and “non-domestic PR property”: England and Wales"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

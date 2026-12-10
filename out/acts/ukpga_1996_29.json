@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1996/29",
+ "title": "Sexual Offences (Conspiracy and Incitement) Act 1996",
+ "valid": "2009-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 50,
+  "refs": 12,
+  "skipped_provisions": 1,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 41
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1996_29.s3.«ss(3)»` has been deprecated: s. 3(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1996/29/section/3/3)",
+   "hint": "s. 3(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1996/29/section/3/3",
+   "context": "stale",
+   "from": "s. 3(2)",
+   "from_uri": "ukpga/1996/29/section/3/2",
+   "phrase": "subsection (3)",
+   "snippet": "Subject to subsection (3), a condition in section  2(1)(c) is to be taken to be satisfied unles",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

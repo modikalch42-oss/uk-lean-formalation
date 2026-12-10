@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/37/7",
+ "title": "An Act to continue for a limited time, and amend an Act made in the last Session of Parliament, intituled, An Act to prohibit the Exportation of Corn, Meal, Flour and Potatoes, and to permit the Importation of Corn and other Articles of Provision, for a limited time, in any Ships whatever, without Payment of Duty; and for permitting Wheat, Wheat Flour and Meal, imported, in order to obtain the Bounties granted by an Act of the last Session of Parliament, but which have not been found fit for making Bread, to be used in the Manufacture of Starch, Hair Powder and Blue, or in the Distillation of Low Wines and Spirits.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/73",
+ "title": "Legitimacy Act 1959",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 27,
+  "refs": 0,
+  "skipped_provisions": 9,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 27
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

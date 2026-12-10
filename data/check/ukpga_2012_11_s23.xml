@@ -1,0 +1,245 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11" NumberOfProvisions="117" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted</dc:identifier><dc:title>Scotland Act 2012</dc:title><dc:subject>General elections</dc:subject><dc:subject>Legislation</dc:subject><dc:subject>Income tax</dc:subject><dc:subject>Local government</dc:subject><dc:subject>Electoral registration</dc:subject><dc:language>en</dc:language><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2016-03-09</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/2012/11/resources" title="More Resources"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/notes" href="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/notes" title="Explanatory Notes"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/notes/toc" href="http://www.legislation.gov.uk/ukpga/2012/11/notes/contents" title="Explanatory Notes Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/2012/11/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/2012/11/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/2012/11/body/enacted" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/2012/11/schedules/enacted" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/2012/11/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23/2012-07-01" title="2012-07-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2012/11/section/23" title="current"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/ukpga/2012/11/enacted" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/ukpga/2012/11/section/22/enacted" title="Provision; Section 22"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/ukpga/2012/11/section/22/enacted" title="Provision; Section 22"/><atom:link rel="next" href="http://www.legislation.gov.uk/ukpga/2012/11/section/24/enacted" title="Provision; Section 24"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/ukpga/2012/11/section/24/enacted" title="Provision; Section 24"/>
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="2012"/><ukm:Number Value="11"/><ukm:EnactmentDate Date="2012-05-01"/></ukm:PrimaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/notes" DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2012/11/pdfs/ukpgaen_20120011_en.pdf" Date="2012-05-16" Title="Explanatory Note" Size="180438"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2012/11/pdfs/ukpga_20120011_en.pdf" Date="2012-05-03" Size="240890"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="117"/>
+									<ukm:BodyParagraphs Value="65"/>
+									<ukm:ScheduleParagraphs Value="52"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary><Body DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/body" NumberOfProvisions="65" NumberFormat="default"><Part DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/part/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/part/3" NumberOfProvisions="23" id="part-3"><Number>Part 3</Number><Title>Finance</Title><Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/part/3/crossheading/introductory/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/part/3/crossheading/introductory" NumberOfProvisions="4" id="part-3-crossheading-introductory"><Title>Introductory</Title><P1group><Title>Taxation: introductory</Title><P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23" id="section-23">
+<Pnumber>23</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/1" id="section-23-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The <Abbreviation Expansion="Scotland Act 1998 c. 46">1998 Act</Abbreviation> is amended as follows.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/2" id="section-23-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Before Part 5 insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<Part>
+<Number>Part 4A</Number>
+<Title>Taxation</Title>
+<Chapter>
+<Number>CHAPTER 1</Number>
+<Title>Introductory</Title>
+<P1group>
+<Title>Overview of Part 4A</Title>
+<P1>
+<Pnumber>80A</Pnumber>
+<P1para>
+<P2>
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>In this Part—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>Chapter 2 confers on the Scottish Parliament power to set a rate of income tax to be paid by Scottish taxpayers, and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>Chapters 3 and 4 specify the taxes about which the Scottish Parliament may make provision in the exercise of the power conferred by section 28(1).</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The power to make provision about a devolved tax is subject to the restrictions imposed by—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>subsection (3), and</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>the other provisions of this Part.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>A devolved tax may not be imposed where to do so would be incompatible with any international obligations.</Text>
+</P2para>
+</P2>
+<P2>
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In this Act “devolved tax” means a tax specified in this Part as a devolved tax.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Power to add new devolved taxes</Title>
+<P1>
+<Pnumber>80B</Pnumber>
+<P1para>
+<P2>
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Her Majesty may by Order in Council amend this Part so as to—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>specify, as an additional devolved tax, a tax of any description, or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>make any other modifications of the provisions relating to devolved taxes which She considers necessary or expedient.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2>
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>An Order in Council under this section may also make such modifications of—</Text>
+<P3>
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>any enactment or prerogative instrument (including any enactment comprised in or made under this Act), or</Text>
+</P3para>
+</P3>
+<P3>
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>any other instrument or document,</Text>
+</P3para>
+</P3>
+<Text>as Her Majesty considers necessary or expedient in connection with other provision made by the Order.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+</Chapter>
+</Part>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/3" id="section-23-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In section 93 (agency arrangements)—</Text>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/3/a/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/3/a" id="section-23-3-a">
+<Pnumber>a</Pnumber>
+<P3para>
+<Text>after subsection (2) insert—</Text>
+<BlockAmendment TargetClass="primary" Context="main" TargetSubClass="unknown" Format="double">
+<P2>
+<Pnumber>2A</Pnumber>
+<P2para>
+<Text>The collection and management of a devolved tax is a specified function of the Scottish Ministers.</Text>
+</P2para>
+</P2>
+</BlockAmendment>
+<AppendText>;</AppendText>
+</P3para>
+</P3>
+<P3 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/3/b/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/3/b" id="section-23-3-b">
+<Pnumber>b</Pnumber>
+<P3para>
+<Text>in subsection (3), in the definition of “specified”, after “specified” insert “(subject to subsection (2A))”.</Text>
+</P3para>
+</P3>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/4" id="section-23-4">
+<Pnumber>4</Pnumber>
+<P2para>
+<Text>In section 127 (index of defined expressions), at the appropriate place insert—</Text>
+<BlockAmendment TargetClass="primary" Context="unknown" TargetSubClass="unknown" Format="double">
+<Tabular Orientation="portrait">
+<table xmlns="http://www.w3.org/1999/xhtml" cols="2">
+<col span="1" width="56%"/>
+<col span="1" width="44%"/>
+<tbody><tr><td colspan="1" rowspan="1">Devolved tax</td><td xmlns:fo="http://www.w3.org/1999/XSL/Format" fo:border-left-style="solid" fo:border-left-width="0.5pt" fo:border-left-color="black" colspan="1" rowspan="1">Section 80A(4)</td></tr></tbody>
+</table>
+</Tabular>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/5" id="section-23-5">
+<Pnumber>5</Pnumber>
+<P2para>
+<Text>In Part 2 of Schedule 5 to that Act, in Section A1 (specific reservations: fiscal, economic and monetary policy), for “<Emphasis>Exception</Emphasis>” substitute “<Emphasis>Exceptions</Emphasis>” and after that heading insert—</Text>
+<BlockAmendment TargetClass="primary" Context="schedule" TargetSubClass="unknown" Format="double">
+<UnorderedList Decoration="none">
+<ListItem>
+<Para>
+<Text>Devolved taxes, including their collection and management.</Text>
+</Para>
+</ListItem>
+</UnorderedList>
+</BlockAmendment>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2012/11/section/23/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/2012/11/section/23/6" id="section-23-6">
+<Pnumber>6</Pnumber>
+<P2para>
+<Text>In Schedule 7 (procedure for subordinate legislation), in paragraph 1, at the appropriate place insert—</Text>
+<BlockAmendment TargetClass="primary" Context="unknown" TargetSubClass="unknown" Format="double">
+<Tabular Orientation="portrait">
+<table xmlns="http://www.w3.org/1999/xhtml" cols="2">
+<col span="1" width="56%"/>
+<col span="1" width="44%"/>
+<tbody><tr><td colspan="1" rowspan="1">Section 80B</td><td xmlns:fo="http://www.w3.org/1999/XSL/Format" fo:border-left-style="solid" fo:border-left-width="0.5pt" fo:border-left-color="black" colspan="1" rowspan="1">Type A</td></tr></tbody>
+</table>
+</Tabular>
+</BlockAmendment>
+<AppendText>.</AppendText>
+</P2para>
+</P2>
+</P1para>
+</P1></P1group></Pblock></Part></Body></Primary></Legislation>

@@ -1,0 +1,135 @@
+{
+ "act": "ukpga/2008/14",
+ "title": "Health and Social Care Act 2008",
+ "valid": "2023-04-01",
+ "unapplied_effects": 12,
+ "stats": {
+  "provisions": 2586,
+  "refs": 594,
+  "skipped_provisions": 735,
+  "relative_refs": 252,
+  "adjusted_levels": 0,
+  "live_provisions": 2487
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 162(3)(c)",
+   "from_uri": "ukpga/2008/14/section/162/3/cn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2008_14.s162.«ss(3)».«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_14.s162.«ss(4)»` has been deprecated: s. 162(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/14/section/162/4)",
+   "hint": "s. 162(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/14/section/162/4",
+   "context": "stale",
+   "from": "s. 162(2)(a)",
+   "from_uri": "ukpga/2008/14/section/162/2/a",
+   "phrase": "subsection (3) or (4)",
+   "snippet": "a statutory instrument to which subsection (3) or (4) applies, or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_14.s124` has been deprecated: s. 124 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/14/section/124)",
+   "hint": "s. 124: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/14/section/124",
+   "context": "stale",
+   "from": "s. 162(3)(f)",
+   "from_uri": "ukpga/2008/14/section/162/3/f",
+   "phrase": "section 124",
+   "snippet": "regulations under section 124 (regulation of social care workers) or section 126 (education and tra",
+   "title": "",
+   "from_status": "live",
+   "target": "s124"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_14.s126` has been deprecated: s. 126 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/14/section/126)",
+   "hint": "s. 126: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/14/section/126",
+   "context": "stale",
+   "from": "s. 162(3)(f)",
+   "from_uri": "ukpga/2008/14/section/162/3/f",
+   "phrase": "section 126",
+   "snippet": "regulations under section 124 (regulation of social care workers) or section 126 (education and training of approved mental health professionals), or",
+   "title": "",
+   "from_status": "live",
+   "target": "s126"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_14.s98` has been deprecated: s. 98 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/14/section/98)",
+   "hint": "s. 98: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/14/section/98",
+   "context": "stale",
+   "from": "s. 169(2)(c)",
+   "from_uri": "ukpga/2008/14/section/169/2/c",
+   "phrase": "sections 98 to 119, 123, 127 and 128",
+   "snippet": "sections 98 to 119, 123, 127 and 128 and Schedules 6, 7, 8 and 10 (regulation of the health professions),",
+   "title": "",
+   "from_status": "live",
+   "target": "s98"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2008_14.sch6` has been deprecated: Sch. 6 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/14/schedule/6)",
+   "hint": "Sch. 6: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2008/14/schedule/6",
+   "context": "stale",
+   "from": "s. 169(2)(c)",
+   "from_uri": "ukpga/2008/14/section/169/2/c",
+   "phrase": "Schedules 6, 7, 8 and 10",
+   "snippet": "sections 98 to 119, 123, 127 and 128 and Schedules 6, 7, 8 and 10 (regulation of the health professions),",
+   "title": "",
+   "from_status": "live",
+   "target": "sch6"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 para. 3(1) exists but has no (c)",
+   "lean": "Invalid field `p(c)`: The environment does not contain `UKLaw.Provision.«p(c)»`, so it is not possible to project the field `p(c)` from an expression\n  «sp(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 3(1B)",
+   "from_uri": "ukpga/2008/14/schedule/1/paragraph/3/1B",
+   "phrase": "sub-paragraph (1)(c) and (d)",
+   "snippet": "The members appointed under sub-paragraph (1)(c) and (d)—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).p(c)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 1 para. 3(1) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  «sp(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 3(1B)",
+   "from_uri": "ukpga/2008/14/schedule/1/paragraph/3/1B",
+   "phrase": "sub-paragraph (1)(c) and (d)",
+   "snippet": "The members appointed under sub-paragraph (1)(c) and (d)—",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(1).p(d)"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 19",
+   "uri": "ukpga/2008/14/section/19",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Applications by registered persons"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

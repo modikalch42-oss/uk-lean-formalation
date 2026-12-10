@@ -1,0 +1,64 @@
+{
+ "act": "ukpga/1982/42",
+ "title": "Derelict Land Act 1982",
+ "valid": "2015-05-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 57,
+  "refs": 8,
+  "skipped_provisions": 8,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(5)(a)",
+   "from_uri": "ukpga/1982/42/section/1/5/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_42.s1.«ss(5)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(5)(b)",
+   "from_uri": "ukpga/1982/42/section/1/5/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_42.s1.«ss(5)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(6)(a)",
+   "from_uri": "ukpga/1982/42/section/1/6/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_42.s1.«ss(6)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 1(6)(b)",
+   "from_uri": "ukpga/1982/42/section/1/6/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_42.s1.«ss(6)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1985/71",
+ "title": "Housing (Consequential Provisions) Act 1985",
+ "valid": "2014-08-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 361,
+  "refs": 16,
+  "skipped_provisions": 286,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 328
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

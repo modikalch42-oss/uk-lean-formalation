@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/46/51",
+ "title": "An Act to repeal several Acts, passed in the Forty third and Forty fourth Years respectively of His present Majesty's Reign, for the raising and establishing an additional Force for the Defence of the Realm.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

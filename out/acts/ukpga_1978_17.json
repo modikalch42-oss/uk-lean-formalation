@@ -1,0 +1,33 @@
+{
+ "act": "ukpga/1978/17",
+ "title": "Internationally Protected Persons Act 1978",
+ "valid": "2010-04-12",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 53,
+  "refs": 5,
+  "skipped_provisions": 6,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 51
+ },
+ "findings": [
+  {
+   "kind": "dangling-historic",
+   "hint": "the text itself says this refers to a repealed or earlier version",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "high",
+   "from": "s. 5(4)(a)",
+   "from_uri": "ukpga/1978/17/section/5/4/a",
+   "phrase": "subsections (2) and (6)",
+   "snippet": "subsections (2) and (6) are hereby repealed ; and",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

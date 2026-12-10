@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2025/10",
+ "title": "Terrorism (Protection of Premises) Act 2025",
+ "valid": "2026-06-15",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 887,
+  "refs": 215,
+  "skipped_provisions": 68,
+  "relative_refs": 93,
+  "adjusted_levels": 0,
+  "live_provisions": 887
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

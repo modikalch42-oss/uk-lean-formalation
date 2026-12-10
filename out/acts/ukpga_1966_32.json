@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1966/32",
+ "title": "Selective Employment Payments Act 1966",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 197,
+  "refs": 95,
+  "skipped_provisions": 1,
+  "relative_refs": 40,
+  "adjusted_levels": 0,
+  "live_provisions": 197
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

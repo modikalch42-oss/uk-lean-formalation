@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/29/10",
+ "title": "An Act for the better ascertaining, recovering and collecting certain Duties payable upon the Importation and Exportation of Goods and Merchandises into or out of the Harbour of the Town and County of Poole; and also of Ballast and Boomage Duties, payable in respect of Ships and Vessels coming into and going out of the said Harbour; and for the enlarging, better repairing and keeping in Repair, the said Harbour, and the Quays and Wharfs; and for providing a proper Place for keeping Gunpowder in or near the said Town; and for establishing and regulating a Nightly Watch, and enlightening the Streets in the said Town.",
+ "valid": "",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

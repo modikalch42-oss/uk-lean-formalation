@@ -1,0 +1,147 @@
+{
+ "act": "ukpga/1993/8",
+ "title": "Judicial Pensions and Retirement Act 1993",
+ "valid": "2026-10-01",
+ "unapplied_effects": 4,
+ "stats": {
+  "provisions": 1125,
+  "refs": 254,
+  "skipped_provisions": 202,
+  "relative_refs": 107,
+  "adjusted_levels": 0,
+  "live_provisions": 993
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 2(7A)",
+   "from_uri": "ukpga/1993/8/section/2/7An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s2.«ss(7A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(7A)(a)",
+   "from_uri": "ukpga/1993/8/section/2/7A/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s2.«ss(7A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 2(7A)(b)",
+   "from_uri": "ukpga/1993/8/section/2/7A/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s2.«ss(7A)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 4(3A)",
+   "from_uri": "ukpga/1993/8/section/4/3An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s4.«ss(3A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(3A)(a)",
+   "from_uri": "ukpga/1993/8/section/4/3A/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s4.«ss(3A)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 4(3A)(b)",
+   "from_uri": "ukpga/1993/8/section/4/3A/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s4.«ss(3A)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 5(7)",
+   "from_uri": "ukpga/1993/8/section/5/7n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s5.«ss(7)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(7)(a)",
+   "from_uri": "ukpga/1993/8/section/5/7/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s5.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 5(7)(b)",
+   "from_uri": "ukpga/1993/8/section/5/7/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1993_8.s5.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_8.s26.«ss(11)»` has been deprecated: s. 26(11) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/8/section/26/11)",
+   "hint": "s. 26(11): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/8/section/26/11",
+   "context": "historic",
+   "from": "s. 26(3)",
+   "from_uri": "ukpga/1993/8/section/26/3",
+   "phrase": "subsection (11)",
+   "snippet": "Subject to the transitional provision referred to in subsection (11) below, subsection (1) above applies whether the person was appointed ",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(11)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_8.sch7` has been deprecated: Sch. 7 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/8/schedule/7)",
+   "hint": "Sch. 7: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/8/schedule/7",
+   "context": "commencement",
+   "from": "s. 26(10)",
+   "from_uri": "ukpga/1993/8/section/26/10",
+   "phrase": "Schedule 7",
+   "snippet": "at Schedule; but those amendments are subject to section 27 below and Schedule 7 to this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "sch7"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

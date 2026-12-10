@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/33",
+ "title": "Disabled Persons (Employment) Act 1958",
+ "valid": "2016-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 16,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

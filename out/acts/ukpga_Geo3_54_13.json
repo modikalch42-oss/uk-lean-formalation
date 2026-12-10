@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/54/13",
+ "title": "An Act for giving Effect to certain Engagements of His Majesty with the Emperor of all the Russias and the King of Prussia, for furnishing a Part of the pecuniary Succours for assisting His Majesty's said Allies, in supporting the Expences of the War with France.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

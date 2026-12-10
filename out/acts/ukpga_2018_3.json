@@ -1,0 +1,106 @@
+{
+ "act": "ukpga/2018/3",
+ "title": "Finance Act 2018",
+ "valid": "2026-03-18",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1208,
+  "refs": 60,
+  "skipped_provisions": 948,
+  "relative_refs": 24,
+  "adjusted_levels": 0,
+  "live_provisions": 1188
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(7)»`",
+   "confidence": "low",
+   "from": "Sch. 3 para. 2(1)(d)",
+   "from_uri": "ukpga/2018/3/schedule/3/paragraph/2/1/d",
+   "phrase": "sub-paragraph (7)",
+   "snippet": "sub-paragraph (7) so far as it inserts an index entry relating to that definition.",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(7)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 Pt. 2 exists but has no para. 17",
+   "lean": "Invalid field `p17`: The environment does not contain `UKLaw.Provision.p17`, so it is not possible to project the field `p17` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 35",
+   "from_uri": "ukpga/2018/3/schedule/9/paragraph/35",
+   "phrase": "paragraphs 17 and 22 to 34 of Part 2",
+   "snippet": "The amendments made by Part 1, and by paragraphs 17 and 22 to 34 of Part 2, of this Schedule have effect in relation to chargeable periods endin",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt2.p17"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 Pt. 2 exists but has no para. 22",
+   "lean": "Invalid field `p22`: The environment does not contain `UKLaw.Provision.p22`, so it is not possible to project the field `p22` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 35",
+   "from_uri": "ukpga/2018/3/schedule/9/paragraph/35",
+   "phrase": "paragraphs 17 and 22 to 34 of Part 2",
+   "snippet": "The amendments made by Part 1, and by paragraphs 17 and 22 to 34 of Part 2, of this Schedule have effect in relation to chargeable periods endin",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt2.p22"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 Pt. 2 exists but has no para. 34",
+   "lean": "Invalid field `p34`: The environment does not contain `UKLaw.Provision.p34`, so it is not possible to project the field `p34` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 35",
+   "from_uri": "ukpga/2018/3/schedule/9/paragraph/35",
+   "phrase": "paragraphs 17 and 22 to 34 of Part 2",
+   "snippet": "The amendments made by Part 1, and by paragraphs 17 and 22 to 34 of Part 2, of this Schedule have effect in relation to chargeable periods endin",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt2.p34"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 Pt. 2 exists but has no para. 18",
+   "lean": "Invalid field `p18`: The environment does not contain `UKLaw.Provision.p18`, so it is not possible to project the field `p18` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 36",
+   "from_uri": "ukpga/2018/3/schedule/9/paragraph/36",
+   "phrase": "paragraphs 18 and 19 of Part 2",
+   "snippet": "The amendments made by paragraphs 18 and 19 of Part 2 of this Schedule have effect in relation to chargeable periods ending",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt2.p18"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 9 Pt. 2 exists but has no para. 19",
+   "lean": "Invalid field `p19`: The environment does not contain `UKLaw.Provision.p19`, so it is not possible to project the field `p19` from an expression\n  pt2\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 9 para. 36",
+   "from_uri": "ukpga/2018/3/schedule/9/paragraph/36",
+   "phrase": "paragraphs 18 and 19 of Part 2",
+   "snippet": "The amendments made by paragraphs 18 and 19 of Part 2 of this Schedule have effect in relation to chargeable periods ending",
+   "title": "Commencement",
+   "from_status": "live",
+   "target": "pt2.p19"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 12",
+   "uri": "ukpga/2018/3/section/12",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Trading income provided through third parties"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

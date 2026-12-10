@@ -1,0 +1,34 @@
+{
+ "act": "ukpga/1995/8",
+ "title": "Agricultural Tenancies Act 1995",
+ "valid": "2025-05-19",
+ "unapplied_effects": 2,
+ "stats": {
+  "provisions": 507,
+  "refs": 135,
+  "skipped_provisions": 135,
+  "relative_refs": 74,
+  "adjusted_levels": 0,
+  "live_provisions": 503
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1995_8.s28.«ss(4)»` has been deprecated: s. 28(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/8/section/28/4)",
+   "hint": "s. 28(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1995/8/section/28/4",
+   "context": "stale",
+   "from": "s. 28(1)",
+   "from_uri": "ukpga/1995/8/section/28/1",
+   "phrase": "subsections (4) and (5)",
+   "snippet": "Subject to subsections (4) and (5) below and to section 29 of this Act, any dispute between the landlord",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/63",
+ "title": "An Act for building a Bridge or Bridges cross the River of Thames, from a certain Place in Old Brentford, in the Parish of Ealing, in the County of Middlesex, known by the Name of Smith or Smith's Hill, to the opposite Shore in the County of Surrey.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

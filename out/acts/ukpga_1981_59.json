@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1981/59",
+ "title": "Matrimonial Homes (Family Protection) (Scotland) Act 1981",
+ "valid": "2025-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 333,
+  "refs": 121,
+  "skipped_provisions": 65,
+  "relative_refs": 75,
+  "adjusted_levels": 0,
+  "live_provisions": 325
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_59.s13.«ss(11)»` has been deprecated: s. 13(11) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/59/section/13/11)",
+   "hint": "s. 13(11): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/59/section/13/11",
+   "context": "stale",
+   "from": "s. 13(1)",
+   "from_uri": "ukpga/1981/59/section/13/1",
+   "phrase": "subsection (11)",
+   "snippet": "enancy of a matrimonial home to that spouse and providing, subject to subsection (11) below, for the payment by the non-entitled spouse to the entitled spo",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(11)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1981_59.s13.«ss(11)»` has been deprecated: s. 13(11) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1981/59/section/13/11)",
+   "hint": "s. 13(11): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1981/59/section/13/11",
+   "context": "stale",
+   "from": "s. 13(9)",
+   "from_uri": "ukpga/1981/59/section/13/9",
+   "phrase": "subsection (11)",
+   "snippet": "r vesting the tenancy in that spouse solely and providing, subject to subsection (11) below, for the payment by the applicant to the other spouse of such c",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(11)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

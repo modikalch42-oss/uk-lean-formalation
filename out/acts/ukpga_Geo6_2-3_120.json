@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Geo6/2-3/120",
+ "title": "Restriction of Advertisement (War Risks Insurance) Act 1939",
+ "valid": "1998-01-05",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 43,
+  "refs": 1,
+  "skipped_provisions": 0,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 40
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

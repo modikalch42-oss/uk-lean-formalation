@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1965/2",
+ "title": "Administration of Justice Act 1965",
+ "valid": "2018-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 67,
+  "refs": 0,
+  "skipped_provisions": 24,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 31
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

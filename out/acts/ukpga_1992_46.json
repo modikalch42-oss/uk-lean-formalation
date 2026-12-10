@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1992/46",
+ "title": "Non-Domestic Rating Act 1992",
+ "valid": "2012-10-31",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 45,
+  "refs": 0,
+  "skipped_provisions": 34,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 45
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

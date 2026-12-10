@@ -1,0 +1,520 @@
+{
+ "act": "ukpga/1967/65",
+ "title": "Antarctic Treaty Act 1967",
+ "valid": "1995-11-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 137,
+  "refs": 7,
+  "skipped_provisions": 22,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 37
+ },
+ "findings": [
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1967_65.s1` has been deprecated: s. 1 — version ended 1995-11-01 (https://www.legislation.gov.uk/ukpga/1967/65/section/1)",
+   "hint": "s. 1: version ended 1995-11-01",
+   "target_uri": "ukpga/1967/65/section/1",
+   "context": "stale",
+   "from": "s. 6(1)",
+   "from_uri": "ukpga/1967/65/section/6/1",
+   "phrase": "sections 1 to 5",
+   "snippet": "rs to Her Majesty that further provision, in addition to that made by sections 1 to 5 of this Act, is necessary or expedient for giving effect to any of th",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1967_65.s5` has been deprecated: s. 5 — version ended 1995-11-01 (https://www.legislation.gov.uk/ukpga/1967/65/section/5)",
+   "hint": "s. 5: version ended 1995-11-01",
+   "target_uri": "ukpga/1967/65/section/5",
+   "context": "stale",
+   "from": "s. 6(1)",
+   "from_uri": "ukpga/1967/65/section/6/1",
+   "phrase": "sections 1 to 5",
+   "snippet": "rs to Her Majesty that further provision, in addition to that made by sections 1 to 5 of this Act, is necessary or expedient for giving effect to any of th",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1967_65.s4.«ss(1)».«p(a)»` has been deprecated: s. 4(1)(a) — version ended 1995-11-01 (https://www.legislation.gov.uk/ukpga/1967/65/section/4/1/a)",
+   "hint": "s. 4(1)(a): version ended 1995-11-01",
+   "target_uri": "ukpga/1967/65/section/4/1/a",
+   "context": "stale",
+   "from": "s. 6(2)",
+   "from_uri": "ukpga/1967/65/section/6/2",
+   "phrase": "paragraphs (a) and (b) of section 4(1)",
+   "snippet": "alties so prescribed shall not exceed those specified respectively in paragraphs (a) and (b) of section 4(1) of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(a)"
+  },
+  {
+   "kind": "cites-expired",
+   "lean": "`UKLaw.ukpga_1967_65.s4.«ss(1)».«p(b)»` has been deprecated: s. 4(1)(b) — version ended 1995-11-01 (https://www.legislation.gov.uk/ukpga/1967/65/section/4/1/b)",
+   "hint": "s. 4(1)(b): version ended 1995-11-01",
+   "target_uri": "ukpga/1967/65/section/4/1/b",
+   "context": "stale",
+   "from": "s. 6(2)",
+   "from_uri": "ukpga/1967/65/section/6/2",
+   "phrase": "paragraphs (a) and (b) of section 4(1)",
+   "snippet": "alties so prescribed shall not exceed those specified respectively in paragraphs (a) and (b) of section 4(1) of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4.ss(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_65.s7.«ss(5)»` has been deprecated: s. 7(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/65/section/7/5)",
+   "hint": "s. 7(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/65/section/7/5",
+   "context": "historic",
+   "from": "s. 7(7)",
+   "from_uri": "ukpga/1967/65/section/7/7",
+   "phrase": "subsections (2) to (5)",
+   "snippet": "Any Order in Council made under any of subsections (2) to (5) of this section shall be subject to annulment in pursuance of a resol",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1967_65.s7.«ss(1)»` has been deprecated: s. 7(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1967/65/section/7/1)",
+   "hint": "s. 7(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1967/65/section/7/1",
+   "context": "stale",
+   "from": "s. 8(2)(a)",
+   "from_uri": "ukpga/1967/65/section/8/2/a",
+   "phrase": "section 7(1)",
+   "snippet": "any Order in Council under section 7(1) of this Act shall be conclusive evidence of the matters certified by ",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 1 para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 6",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 3",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 4",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 5",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 6",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 7",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 Pt. ",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1(a)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1(b)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1(c)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 1(d)",
+   "detail": "expired/- and expired/-"
+  },
+  {
+   "kind": "version-pair",
+   "name": "Sch. 2 para. 2",
+   "detail": "expired/- and expired/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

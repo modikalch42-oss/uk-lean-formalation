@@ -1,0 +1,111 @@
+{
+ "act": "ukpga/1972/20",
+ "title": "Road Traffic Act 1972",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1652,
+  "refs": 818,
+  "skipped_provisions": 123,
+  "relative_refs": 254,
+  "adjusted_levels": 0,
+  "live_provisions": 1652
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(6)»`",
+   "confidence": "low",
+   "from": "s. 52(1)(b)",
+   "from_uri": "ukpga/1972/20/section/52/1/b/enacted",
+   "phrase": "subsection (6)",
+   "snippet": "h the licence is to be in force except for a purpose prescribed under subsection (6), or in an area prescribed under subsection (7), of the said section 4",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 52(1)(b)",
+   "from_uri": "ukpga/1972/20/section/52/1/b/enacted",
+   "phrase": "subsection (7)",
+   "snippet": "rpose prescribed under subsection (6), or in an area prescribed under subsection (7), of the said section 44, or",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of section 162(1)”, but the provision with that number is s. 162(1)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  s162.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 166(1)",
+   "from_uri": "ukpga/1972/20/section/166/1/enacted",
+   "phrase": "paragraph (i) of section 162(1)",
+   "snippet": "icate of insurance or security, or other evidence, as is mentioned in paragraph (i) of section 162(1) of this Act, the driver shall as soon as possible, and in any case wi",
+   "title": "",
+   "from_status": "live",
+   "target": "s162.ss(1).p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of section 162(1)”, but the provision with that number is s. 162(1)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  s162.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 169(2)(h)",
+   "from_uri": "ukpga/1972/20/section/169/2/h/enacted",
+   "phrase": "paragraph (i) of section 162(1)",
+   "snippet": "ations made by the Secretary of State in pursuance of his power under paragraph (i) of section 162(1) of this Act to prescribe evidence which may be produced in lieu of a ",
+   "title": "",
+   "from_status": "live",
+   "target": "s162.ss(1).p(i)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (i) of section 162(1)”, but the provision with that number is s. 162(1)(i)",
+   "lean": "Invalid field `p(i)`: The environment does not contain `UKLaw.Provision.«p(i)»`, so it is not possible to project the field `p(i)` from an expression\n  s162.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 170(6)(b)",
+   "from_uri": "ukpga/1972/20/section/170/6/b/enacted",
+   "phrase": "paragraph (i) of section 162(1)",
+   "snippet": "ations made by the Secretary of State in pursuance of his power under paragraph (i) of section 162(1) of this Act to prescribe evidence which may be produced in lieu of a ",
+   "title": "",
+   "from_status": "live",
+   "target": "s162.ss(1).p(i)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 4 exists but has no para. 3",
+   "lean": "Invalid field `p3`: The environment does not contain `UKLaw.Provision.p3`, so it is not possible to project the field `p3` from an expression\n  pt4\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 177(4)",
+   "from_uri": "ukpga/1972/20/section/177/4/enacted",
+   "phrase": "paragraph 3 of Part IV",
+   "snippet": " offences in column 7 of that Part; and in Scotland the provisions of paragraph 3 of Part IV shall have effect also in relation to the offence shown in Part II of",
+   "title": "",
+   "from_status": "live",
+   "target": "pt4.p3"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(iii)»`",
+   "confidence": "low",
+   "from": "s. 188(2)",
+   "from_uri": "ukpga/1972/20/section/188/2/enacted",
+   "phrase": "paragraph (iii)",
+   "snippet": "far as it provides for the production of any certificate mentioned in paragraph (iii) thereof, shall apply to a person in connection with a goods vehicle s",
+   "title": "",
+   "from_status": "live",
+   "target": "p(iii)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2017/1",
+ "title": "Small Charitable Donations and Childcare Payments Act 2017",
+ "valid": "2017-03-16",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 64,
+  "refs": 6,
+  "skipped_provisions": 57,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 64
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

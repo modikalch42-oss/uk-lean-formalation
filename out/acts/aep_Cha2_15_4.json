@@ -1,0 +1,27 @@
+{
+ "act": "aep/Cha2/15/4",
+ "title": "Better Ordering the Forces Act 1663",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 20,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 20
+ },
+ "findings": [],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. IV",
+   "uri": "aep/Cha2/15/4/section/IV/enacted",
+   "detail": "a closing bracket “)” with no matching “(”",
+   "title": "Lieutenants or Deputies may appoint and require Constables, on a Penalty, to furnish Foot Arms and Wages as may be charged, according to the Value of Estates and Property."
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

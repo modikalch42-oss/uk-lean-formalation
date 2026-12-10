@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/6-7/44",
+ "title": "Dramatic and Musical Performers' Protection Act 1958",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 2,
+  "skipped_provisions": 5,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 30
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

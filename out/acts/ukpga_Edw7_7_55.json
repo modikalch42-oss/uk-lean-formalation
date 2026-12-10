@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/7/55",
+ "title": "London Cab and Stage Carriage Act 1907",
+ "valid": "2008-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 30,
+  "refs": 2,
+  "skipped_provisions": 0,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

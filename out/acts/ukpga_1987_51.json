@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1987/51",
+ "title": "Finance (No. 2) Act 1987",
+ "valid": "2015-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 184,
+  "refs": 10,
+  "skipped_provisions": 84,
+  "relative_refs": 8,
+  "adjusted_levels": 0,
+  "live_provisions": 139
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

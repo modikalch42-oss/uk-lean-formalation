@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/30/59",
+ "title": "An Act for building a Bridge over the River Lea, at or near a Place called Jeremy's Ferry; and for making, repairing and widening Roads from thence into the great Roads at Snaresbrook in the County of Essex, and at Clapton in the County of Middlesex.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

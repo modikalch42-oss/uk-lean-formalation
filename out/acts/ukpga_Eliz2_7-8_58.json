@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/58",
+ "title": "Finance Act 1959",
+ "valid": "1991-02-02",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 55,
+  "refs": 0,
+  "skipped_provisions": 12,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 21
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

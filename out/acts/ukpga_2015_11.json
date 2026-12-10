@@ -1,0 +1,72 @@
+{
+ "act": "ukpga/2015/11",
+ "title": "Finance Act 2015",
+ "valid": "2026-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 1784,
+  "refs": 87,
+  "skipped_provisions": 1295,
+  "relative_refs": 39,
+  "adjusted_levels": 0,
+  "live_provisions": 1725
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt5B`",
+   "confidence": "low",
+   "from": "s. 36(b)",
+   "from_uri": "ukpga/2015/11/section/36/b",
+   "phrase": "Part 5B",
+   "snippet": "Part 5B (tax relief for social investments), and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5B"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt6`",
+   "confidence": "low",
+   "from": "s. 36(c)",
+   "from_uri": "ukpga/2015/11/section/36/c",
+   "phrase": "Part 6",
+   "snippet": "Part 6 (venture capital trusts).",
+   "title": "",
+   "from_status": "live",
+   "target": "pt6"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 66(2)(a)",
+   "from_uri": "ukpga/2015/11/section/66/2/a",
+   "phrase": "paragraph (d)",
+   "snippet": "in subsection (1), after paragraph (d) insert;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(d)»`",
+   "confidence": "low",
+   "from": "s. 66(2)(b)",
+   "from_uri": "ukpga/2015/11/section/66/2/b",
+   "phrase": "paragraph (d)",
+   "snippet": "in subsection (5), after paragraph (d) insert;",
+   "title": "",
+   "from_status": "live",
+   "target": "p(d)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

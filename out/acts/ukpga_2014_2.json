@@ -1,0 +1,95 @@
+{
+ "act": "ukpga/2014/2",
+ "title": "Local Audit and Accountability Act 2014",
+ "valid": "2026-10-05",
+ "unapplied_effects": 177,
+ "stats": {
+  "provisions": 3004,
+  "refs": 460,
+  "skipped_provisions": 865,
+  "relative_refs": 266,
+  "adjusted_levels": 0,
+  "live_provisions": 2992
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_2.s7.«ss(8)»` has been deprecated: s. 7(8) — repealed (https://www.legislation.gov.uk/ukpga/2014/2/section/7/8)",
+   "hint": "s. 7(8): repealed",
+   "target_uri": "ukpga/2014/2/section/7/8",
+   "context": "stale",
+   "from": "s. 7(9)",
+   "from_uri": "ukpga/2014/2/section/7/9",
+   "phrase": "subsection (8)",
+   "snippet": "Regulations under subsection (8) may, in particular—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(8)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_2.s21.«ss(3)»` has been deprecated: s. 21(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2014/2/section/21/3)",
+   "hint": "s. 21(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2014/2/section/21/3",
+   "context": "stale",
+   "from": "s. 21(5)(a)",
+   "from_uri": "ukpga/2014/2/section/21/5/a",
+   "phrase": "subsection (3)",
+   "snippet": "pinion on the accounts, including on the matters in subsection (1) or subsection (3), but",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_2.s21.«ss(3)»` has been deprecated: s. 21(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2014/2/section/21/3)",
+   "hint": "s. 21(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2014/2/section/21/3",
+   "context": "stale",
+   "from": "s. 21(5)(b)",
+   "from_uri": "ukpga/2014/2/section/21/5/b",
+   "phrase": "subsection (1)(c) or (3)(c)",
+   "snippet": "must not contain the auditor's opinion on the matter in subsection (1)(c) or (3)(c) if the auditor is satisfied as to that matter.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3).p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s6G`",
+   "confidence": "high",
+   "from": "s. 32E(1)",
+   "from_uri": "ukpga/2014/2/section/32E/1",
+   "phrase": "section 6G or 7",
+   "snippet": "ip constituted under the law of—is appointed as a local auditor under section 6G or 7.",
+   "title": "",
+   "from_status": "live",
+   "target": "s6G"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2014_2.s7.«ss(8)»` has been deprecated: s. 7(8) — repealed (https://www.legislation.gov.uk/ukpga/2014/2/section/7/8)",
+   "hint": "s. 7(8): repealed",
+   "target_uri": "ukpga/2014/2/section/7/8",
+   "context": "stale",
+   "from": "s. 43(4)(fa)",
+   "from_uri": "ukpga/2014/2/section/43/4/fa",
+   "phrase": "section 7(8)",
+   "snippet": "regulations under section 7(8) (power to make provision about appointment arrangements for health se",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(8)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [
+  {
+   "kind": "version-pair",
+   "name": "s. 7(8)",
+   "detail": "repealed/- and live/-"
+  }
+ ],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,92 @@
+{
+ "act": "ukpga/2018/24",
+ "title": "Parental Bereavement (Leave and Pay) Act 2018",
+ "valid": "2020-01-18",
+ "unapplied_effects": 3,
+ "stats": {
+  "provisions": 132,
+  "refs": 4,
+  "skipped_provisions": 111,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 132
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/24/schedule/part/1",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/24/schedule/part/2",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "Sch.",
+   "from_uri": "ukpga/2018/24/schedule/part/3",
+   "confidence": "low",
+   "lean": "`UKLaw.ukpga_2018_24.sch` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt1`",
+   "confidence": "low",
+   "from": "s. 1(a)",
+   "from_uri": "ukpga/2018/24/section/1/a",
+   "phrase": "Part 1",
+   "snippet": "Part 1 creates a statutory entitlement to parental bereavement leave,",
+   "title": "",
+   "from_status": "live",
+   "target": "pt1"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt2`",
+   "confidence": "low",
+   "from": "s. 1(b)",
+   "from_uri": "ukpga/2018/24/section/1/b",
+   "phrase": "Part 2",
+   "snippet": "Part 2 creates a statutory entitlement to parental bereavement pay, and",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "low",
+   "from": "s. 1(c)",
+   "from_uri": "ukpga/2018/24/section/1/c",
+   "phrase": "Part 3",
+   "snippet": "Part 3 contains related amendments.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,48 @@
+{
+ "act": "ukpga/1997/40",
+ "title": "Protection from Harassment Act 1997",
+ "valid": "2023-02-07",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 212,
+  "refs": 70,
+  "skipped_provisions": 13,
+  "relative_refs": 21,
+  "adjusted_levels": 0,
+  "live_provisions": 209
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_40.s5` has been deprecated: s. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/40/section/5)",
+   "hint": "s. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/40/section/5",
+   "context": "historic",
+   "from": "s. 5A(5)(b)",
+   "from_uri": "ukpga/1997/40/section/5A/5/b",
+   "phrase": "section 5",
+   "snippet": "the order had been made under section 5.",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1997_40.s5` has been deprecated: s. 5 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/40/section/5)",
+   "hint": "s. 5: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1997/40/section/5",
+   "context": "commencement",
+   "from": "s. 15(1)",
+   "from_uri": "ukpga/1997/40/section/15/1",
+   "phrase": "Sections 1, 2, 4, 5 and 7 to 12",
+   "snippet": "Sections 1, 2, 4, 5 and 7 to 12 are to come into force on such day as the Secretary of State may by o",
+   "title": "",
+   "from_status": "live",
+   "target": "s5"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

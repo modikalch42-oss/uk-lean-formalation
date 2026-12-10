@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/34/90",
+ "title": "An Act for making a Navigable Canal from the River Kennet, at or near the Town of Newbury in the County of Berks, to the River Avon at or near the City of Bath, and also certain Navigable Cuts therein described.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

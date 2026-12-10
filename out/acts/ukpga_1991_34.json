@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1991/34",
+ "title": "Planning and Compensation Act 1991",
+ "valid": "2026-04-28",
+ "unapplied_effects": 8,
+ "stats": {
+  "provisions": 1347,
+  "refs": 65,
+  "skipped_provisions": 823,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 1121
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_34.s60.«ss(2)»` has been deprecated: s. 60(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/34/section/60/2)",
+   "hint": "s. 60(2): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/34/section/60/2",
+   "context": "commencement",
+   "from": "s. 84(4)",
+   "from_uri": "ukpga/1991/34/section/84/4",
+   "phrase": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5)",
+   "snippet": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5), paragraphs 1, 5 and 13 of Schedule 6 and the related repeals shall c",
+   "title": "",
+   "from_status": "live",
+   "target": "s60.ss(2)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_34.s60.«ss(3)»` has been deprecated: s. 60(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/34/section/60/3)",
+   "hint": "s. 60(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/34/section/60/3",
+   "context": "commencement",
+   "from": "s. 84(4)",
+   "from_uri": "ukpga/1991/34/section/84/4",
+   "phrase": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5)",
+   "snippet": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5), paragraphs 1, 5 and 13 of Schedule 6 and the related repeals shall c",
+   "title": "",
+   "from_status": "live",
+   "target": "s60.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1991_34.s60.«ss(5)»` has been deprecated: s. 60(5) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1991/34/section/60/5)",
+   "hint": "s. 60(5): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1991/34/section/60/5",
+   "context": "commencement",
+   "from": "s. 84(4)",
+   "from_uri": "ukpga/1991/34/section/84/4",
+   "phrase": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5)",
+   "snippet": "Sections 31(2), (3), (7) and (8) and 60(2), (3) and (5), paragraphs 1, 5 and 13 of Schedule 6 and the related repeals shall c",
+   "title": "",
+   "from_status": "live",
+   "target": "s60.ss(5)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

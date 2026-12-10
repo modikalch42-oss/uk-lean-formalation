@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/10/97",
+ "title": "An Act to extend the Provisions in Two Acts passed in the Third and Fifth Years of His present Majesty, for repairing the Road from Cambridge to Ely, and from Ely to Littleport, and other Roads therein mentioned, to the Road from Willburton to Mepall; and for making other Provision for repairing the said Road from Ely to Littleport; and for making and keeping in Repair a Road from Littleport to Chequer Corner, in Downham, in the Counties of Cambridge and Norfolk.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "act": "ukpga/1973/43",
+ "title": "Hallmarking Act 1973",
+ "valid": "2025-04-06",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 594,
+  "refs": 132,
+  "skipped_provisions": 29,
+  "relative_refs": 67,
+  "adjusted_levels": 0,
+  "live_provisions": 585
+ },
+ "findings": [
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 2 para. 10(4)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 10(4)(b)",
+   "from_uri": "ukpga/1973/43/schedule/2/paragraph/10/4/b",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "if sub-paragraph (a) is not practical, they must be struck together on another precious me",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “sub-paragraph (a)”, but the provision with that number is Sch. 2 para. 10(4)(a)",
+   "lean": "Unknown identifier `«sp(a)»`",
+   "confidence": "high",
+   "from": "Sch. 2 para. 10(4)(c)",
+   "from_uri": "ukpga/1973/43/schedule/2/paragraph/10/4/c",
+   "phrase": "sub-paragraph (a)",
+   "snippet": "if neither sub-paragraph (a) nor (b) is practical, the assay office mark and the standard mark for",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(a)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

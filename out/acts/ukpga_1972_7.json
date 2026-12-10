@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1972/7",
+ "title": "Civil List Act 1972",
+ "valid": "2012-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 26,
+  "refs": 4,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 9
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_7.s1` has been deprecated: s. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/7/section/1)",
+   "hint": "s. 1: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/7/section/1",
+   "context": "stale",
+   "from": "s. 8(5)",
+   "from_uri": "ukpga/1972/7/section/8/5",
+   "phrase": "Sections 1, 2 and 3",
+   "snippet": "Sections 1, 2 and 3 of this Act shall have effect as respects payments to be made for the",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_7.s2` has been deprecated: s. 2 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/7/section/2)",
+   "hint": "s. 2: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/7/section/2",
+   "context": "stale",
+   "from": "s. 8(5)",
+   "from_uri": "ukpga/1972/7/section/8/5",
+   "phrase": "Sections 1, 2 and 3",
+   "snippet": "Sections 1, 2 and 3 of this Act shall have effect as respects payments to be made for the",
+   "title": "",
+   "from_status": "live",
+   "target": "s2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1972_7.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1972/7/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1972/7/section/3",
+   "context": "stale",
+   "from": "s. 8(5)",
+   "from_uri": "ukpga/1972/7/section/8/5",
+   "phrase": "Sections 1, 2 and 3",
+   "snippet": "Sections 1, 2 and 3 of this Act shall have effect as respects payments to be made for the",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

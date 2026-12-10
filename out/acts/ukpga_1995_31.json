@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1995/31",
+ "title": "National Health Service (Amendment) Act 1995",
+ "valid": "2001-12-14",
+ "unapplied_effects": 6,
+ "stats": {
+  "provisions": 55,
+  "refs": 9,
+  "skipped_provisions": 36,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

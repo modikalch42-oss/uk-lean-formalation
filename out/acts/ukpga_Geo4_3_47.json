@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo4/3/47",
+ "title": "An Act to repeal an Act of His present Majesty, for explaining an Act made in the Twelfth Year of Queen Anne, to reduce the Rate of Interest without Prejudice to Parliamentary Securities, and to Subsitute other Provisions in lieu thereof.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

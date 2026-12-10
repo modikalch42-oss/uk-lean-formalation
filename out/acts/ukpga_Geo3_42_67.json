@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/67",
+ "title": "An Act to extend the Provisions of an Act, made in the Thirteenth Year of the Reign of His present Majesty, intituled, An Act for repealing so much of an Act, made in the Twenty-third Year of His late Majesty King George the Second, as relates to the preventing the stealing or destroying of Turnips, and for the more effectually preventing the stealing or destroying of Turnips, Potatoes, Cabbages, Parsnips, Pease, and Carrots to certain other Field Crops, and to Orchards; and for amending the said Act.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

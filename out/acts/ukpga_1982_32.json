@@ -1,0 +1,90 @@
+{
+ "act": "ukpga/1982/32",
+ "title": "Local Government Finance Act 1982",
+ "valid": "2004-07-22",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 267,
+  "refs": 16,
+  "skipped_provisions": 46,
+  "relative_refs": 7,
+  "adjusted_levels": 0,
+  "live_provisions": 106
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_32.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/32/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/32/section/1",
+   "context": "stale",
+   "from": "s. 3(8)",
+   "from_uri": "ukpga/1982/32/section/3/8",
+   "phrase": "section 1 or 2",
+   "snippet": " one made or issued after the passing of this Act in contravention of section 1 or 2 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_32.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/32/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/32/section/1",
+   "context": "stale",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/1982/32/section/7/2",
+   "phrase": "Sections 1 to 3 and 6(1) and (3)",
+   "snippet": "Sections 1 to 3 and 6(1) and (3) above have effect in relation to any financial year beginning on or a",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_32.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/32/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/32/section/6",
+   "context": "stale",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/1982/32/section/7/2",
+   "phrase": "Sections 1 to 3 and 6(1) and (3)",
+   "snippet": "Sections 1 to 3 and 6(1) and (3) above have effect in relation to any financial year beginning on or a",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(1)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_32.s6` has been deprecated: s. 6 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/32/section/6)",
+   "hint": "s. 6: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/32/section/6",
+   "context": "stale",
+   "from": "s. 7(2)",
+   "from_uri": "ukpga/1982/32/section/7/2",
+   "phrase": "Sections 1 to 3 and 6(1) and (3)",
+   "snippet": "Sections 1 to 3 and 6(1) and (3) above have effect in relation to any financial year beginning on or a",
+   "title": "",
+   "from_status": "live",
+   "target": "s6.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_32.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/32/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/32/section/1",
+   "context": "stale",
+   "from": "s. 7(3)",
+   "from_uri": "ukpga/1982/32/section/7/3",
+   "phrase": "sections 1 and 2",
+   "snippet": "his Act shall have effect in connection with the coming into force of sections 1 and 2 above.",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

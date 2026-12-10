@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Vict/14-15/67",
+ "title": "An Act to repeal so much of an Act of the Twelfth Year of King George the Third, relating to the making, keeping, and Carriage of Gunpowder, as exempts therefrom certain Gunpowder Magazines and Stores near Liverpool, and to make certain temporary Provisions with regard to the said Magazines and Stores.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

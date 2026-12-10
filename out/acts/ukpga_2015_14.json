@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2015/14",
+ "title": "House of Lords (Expulsion and Suspension) Act 2015",
+ "valid": "2015-06-26",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 17,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,88 @@
+{
+ "act": "ukpga/1993/39",
+ "title": "National Lottery etc. Act 1993",
+ "valid": "2023-02-07",
+ "unapplied_effects": 31,
+ "stats": {
+  "provisions": 1096,
+  "refs": 369,
+  "skipped_provisions": 127,
+  "relative_refs": 140,
+  "adjusted_levels": 0,
+  "live_provisions": 935
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_39.s22.«ss(3)».«p(e)»` has been deprecated: s. 22(3)(e) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/39/section/22/3/e)",
+   "hint": "s. 22(3)(e): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/39/section/22/3/e",
+   "context": "stale",
+   "from": "s. 25C(7)",
+   "from_uri": "ukpga/1993/39/section/25C/7",
+   "phrase": "section 22(3)(e)",
+   "snippet": " any body which distributes under section 25(1) money allocated under section 22(3)(e).",
+   "title": "",
+   "from_status": "live",
+   "target": "s22.ss(3).p(e)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 26(3A) exists but has no (4)",
+   "lean": "Invalid field `sp(4)`: The environment does not contain `UKLaw.Provision.«sp(4)»`, so it is not possible to project the field `sp(4)` from an expression\n  s26.«ss(3A)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 26A(1)(a)",
+   "from_uri": "ukpga/1993/39/section/26A/1/a",
+   "phrase": "section 26(1), (3), (3A) (4) and (5)",
+   "snippet": "under section 26(1), (3), (3A) (4) and (5) shall, as regards directions to–",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(3A).sp(4)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 26(3A) exists but has no (5)",
+   "lean": "Invalid field `sp(5)`: The environment does not contain `UKLaw.Provision.«sp(5)»`, so it is not possible to project the field `sp(5)` from an expression\n  s26.«ss(3A)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 26A(1)(a)",
+   "from_uri": "ukpga/1993/39/section/26A/1/a",
+   "phrase": "section 26(1), (3), (3A) (4) and (5)",
+   "snippet": "under section 26(1), (3), (3A) (4) and (5) shall, as regards directions to–",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(3A).sp(5)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_39.s43B` has been deprecated: s. 43B — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/39/section/43B)",
+   "hint": "s. 43B: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/39/section/43B",
+   "context": "historic",
+   "from": "s. 26A(3)(b)",
+   "from_uri": "ukpga/1993/39/section/26A/3/b",
+   "phrase": "section 43B",
+   "snippet": "except in relation to any initiative specified in an order made under section 43B which applies only in Scotland, the general conditions subject to whi",
+   "title": "",
+   "from_status": "live",
+   "target": "s43B"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1993_39.s7.«ss(6)»` has been deprecated: s. 7(6) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1993/39/section/7/6)",
+   "hint": "s. 7(6): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1993/39/section/7/6",
+   "context": "stale",
+   "from": "s. 31(4)",
+   "from_uri": "ukpga/1993/39/section/31/4",
+   "phrase": "section 7(6)",
+   "snippet": "into account sums paid or to be paid into the Consolidated Fund under section 7(6).",
+   "title": "",
+   "from_status": "live",
+   "target": "s7.ss(6)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

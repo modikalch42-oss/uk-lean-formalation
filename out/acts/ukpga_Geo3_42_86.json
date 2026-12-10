@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/42/86",
+ "title": "An Act to continue, until the Eighth Day of April One thousand eight hundred and three, an Act, passed in the last Session of Parliament for staying Proceedings in Actions under the Statute of King Henry the Eighth, 'for abridging Spiritual Persons from having Pluralities of Livings, and of taking of Ferms'; and also to stay Proceedings in Actions under an Act of the Thirteenth Year of Queen Elizabeth, touching Leases of Benefices, and other Ecclesiastical Livings, with Cure.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

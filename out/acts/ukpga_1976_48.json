@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1976/48",
+ "title": "Parliamentary And Other Pensions And Salaries Act 1976",
+ "valid": "2012-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 28,
+  "refs": 0,
+  "skipped_provisions": 15,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 26
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

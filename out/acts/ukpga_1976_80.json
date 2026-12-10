@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1976/80",
+ "title": "Rent (Agriculture) Act 1976",
+ "valid": "2026-10-05",
+ "unapplied_effects": 1,
+ "stats": {
+  "provisions": 704,
+  "refs": 178,
+  "skipped_provisions": 67,
+  "relative_refs": 80,
+  "adjusted_levels": 0,
+  "live_provisions": 686
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

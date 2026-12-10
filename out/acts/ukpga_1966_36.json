@@ -1,0 +1,95 @@
+{
+ "act": "ukpga/1966/36",
+ "title": "Veterinary Surgeons Act 1966",
+ "valid": "2021-07-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 444,
+  "refs": 43,
+  "skipped_provisions": 26,
+  "relative_refs": 11,
+  "adjusted_levels": 0,
+  "live_provisions": 378
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 5(a)",
+   "from_uri": "ukpga/1966/36/schedule/3/part/I/paragraph/5/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_36.sch3.p5.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "Sch. 3 para. 5(b)",
+   "from_uri": "ukpga/1966/36/schedule/3/part/I/paragraph/5/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1966_36.sch3.p5.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1966_36.sch1B` has been deprecated: Sch. 1B — marked as repealed (https://www.legislation.gov.uk/ukpga/1966/36/schedule/1B)",
+   "hint": "Sch. 1B: marked as repealed",
+   "target_uri": "ukpga/1966/36/schedule/1B",
+   "context": "historic",
+   "from": "s. 2(2)(e)",
+   "from_uri": "ukpga/1966/36/section/2/2/e",
+   "phrase": "Schedule 1B",
+   "snippet": "ely before IP completion day, were entitled to be so registered under Schedule 1B to this Act",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1B"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 1(1) exists but has no (d)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  s1.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 4A",
+   "from_uri": "ukpga/1966/36/schedule/1/paragraph/4A",
+   "phrase": "section 1(1)(d)",
+   "snippet": "A member of the Council appointed by virtue of section 1(1)(d) ceases to hold office if the member ceases to be a registered veterin",
+   "title": "Provisions as to the Council",
+   "from_status": "live",
+   "target": "s1.ss(1).p(d)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 1(1) exists but has no (e)",
+   "lean": "Invalid field `p(e)`: The environment does not contain `UKLaw.Provision.«p(e)»`, so it is not possible to project the field `p(e)` from an expression\n  s1.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 4B",
+   "from_uri": "ukpga/1966/36/schedule/1/paragraph/4B",
+   "phrase": "section 1(1)(e)",
+   "snippet": "A member of the Council appointed by virtue of section 1(1)(e) ceases to hold office if the member ceases to be a lay person.",
+   "title": "Provisions as to the Council",
+   "from_status": "live",
+   "target": "s1.ss(1).p(e)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 1(1) exists but has no (e)",
+   "lean": "Invalid field `p(e)`: The environment does not contain `UKLaw.Provision.«p(e)»`, so it is not possible to project the field `p(e)` from an expression\n  s1.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 1 para. 7(1C)",
+   "from_uri": "ukpga/1966/36/schedule/1/paragraph/7/1C",
+   "phrase": "section 1(1)(e)",
+   "snippet": " having regard to the recommendations of the committee referred to in section 1(1)(e).",
+   "title": "",
+   "from_status": "live",
+   "target": "s1.ss(1).p(e)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

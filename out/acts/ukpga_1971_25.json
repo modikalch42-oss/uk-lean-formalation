@@ -1,0 +1,47 @@
+{
+ "act": "ukpga/1971/25",
+ "title": "Administration of Estates Act 1971",
+ "valid": "2009-10-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 93,
+  "refs": 24,
+  "skipped_provisions": 19,
+  "relative_refs": 12,
+  "adjusted_levels": 0,
+  "live_provisions": 90
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 11(2) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(2)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 11(1)(a)",
+   "from_uri": "ukpga/1971/25/section/11/1/a",
+   "phrase": "subsection (2)(b)",
+   "snippet": "subsection (2)(b) (which makes it a condition precedent to sealing in the United Kingdo",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1971_25.s13` has been deprecated: s. 13 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1971/25/section/13)",
+   "hint": "s. 13: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1971/25/section/13",
+   "context": "commencement",
+   "from": "s. 14(2)",
+   "from_uri": "ukpga/1971/25/section/14/2",
+   "phrase": "Section 13",
+   "snippet": "Section 13 of this Act and this section shall come into force on the passing of ",
+   "title": "",
+   "from_status": "live",
+   "target": "s13"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

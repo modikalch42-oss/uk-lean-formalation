@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo3/8/48",
+ "title": "An Act for continuing the Terms of several Acts made in the Thirteenth Year of King George the First, and in the Seventeenth and Thirty second Years of His late Majesty, for repairing several Roads leading from and through Chippenham, and from Chippenham Bridge, in the County of Wilts; and for amending the said Acts, and reducing them into One Act of Parliament.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

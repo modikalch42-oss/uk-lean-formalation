@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/2019/14",
+ "title": "Healthcare (International Arrangements) Act 2019",
+ "valid": "2024-01-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 108,
+  "refs": 15,
+  "skipped_provisions": 1,
+  "relative_refs": 9,
+  "adjusted_levels": 0,
+  "live_provisions": 106
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

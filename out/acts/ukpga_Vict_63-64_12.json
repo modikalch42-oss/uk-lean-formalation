@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/63-64/12",
+ "title": "Commonwealth of Australia Constitution Act 1900",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 10,
+  "refs": 0,
+  "skipped_provisions": 1,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 10
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/14-15/99",
+ "title": "Evidence Act 1851",
+ "valid": "2005-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 24,
+  "refs": 1,
+  "skipped_provisions": 1,
+  "relative_refs": 1,
+  "adjusted_levels": 0,
+  "live_provisions": 17
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

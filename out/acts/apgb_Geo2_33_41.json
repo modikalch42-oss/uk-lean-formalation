@@ -1,0 +1,20 @@
+{
+ "act": "apgb/Geo2/33/41",
+ "title": "An Act for amending, widening and keeping in Repair, the High Road from the Borough of Tamworth, to Ashby de la Zouch, in the County of Leicester; and from Sawley Ferry in the said County, to a Turnpike Gate, at or near the End of Swarcliff Lane, leading to Ashby de la Zouch aforesaid.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

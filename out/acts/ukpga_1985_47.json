@@ -1,0 +1,62 @@
+{
+ "act": "ukpga/1985/47",
+ "title": "Further Education Act 1985",
+ "valid": "2018-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 58,
+  "refs": 28,
+  "skipped_provisions": 2,
+  "relative_refs": 17,
+  "adjusted_levels": 0,
+  "live_provisions": 55
+ },
+ "findings": [
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_47.s3` has been deprecated: s. 3 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/47/section/3)",
+   "hint": "s. 3: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/47/section/3",
+   "context": "stale",
+   "from": "s. 6(1)",
+   "from_uri": "ukpga/1985/47/section/6/1",
+   "phrase": "Sections 1 to 3",
+   "snippet": "Sections 1 to 3 above extend to England and Wales only.",
+   "title": "",
+   "from_status": "live",
+   "target": "s3"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_47.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/47/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/47/section/4",
+   "context": "stale",
+   "from": "s. 6(2)",
+   "from_uri": "ukpga/1985/47/section/6/2",
+   "phrase": "Section 4",
+   "snippet": "Section 4 above extends to England and Wales and Scotland.",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1985_47.s4` has been deprecated: s. 4 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1985/47/section/4)",
+   "hint": "s. 4: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1985/47/section/4",
+   "context": "commencement",
+   "from": "s. 7(1)",
+   "from_uri": "ukpga/1985/47/section/7/1",
+   "phrase": "Section 4",
+   "snippet": "Section 4 above shall come into force on such day as the Secretary of State may",
+   "title": "",
+   "from_status": "live",
+   "target": "s4"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

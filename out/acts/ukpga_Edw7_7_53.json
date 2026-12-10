@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Edw7/7/53",
+ "title": "Public Health Acts Amendment Act 1907",
+ "valid": "2026-06-29",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 112,
+  "refs": 3,
+  "skipped_provisions": 18,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 81
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

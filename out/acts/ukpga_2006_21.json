@@ -1,0 +1,132 @@
+{
+ "act": "ukpga/2006/21",
+ "title": "Childcare Act 2006",
+ "valid": "2024-11-01",
+ "unapplied_effects": 10,
+ "stats": {
+  "provisions": 2055,
+  "refs": 707,
+  "skipped_provisions": 194,
+  "relative_refs": 336,
+  "adjusted_levels": 0,
+  "live_provisions": 1987
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 32(b)",
+   "from_uri": "ukpga/2006/21/section/32/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2006_21.s32.«p(b)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 54(1)(a) is in the text, but legislation.gov.uk tags it as s. 54(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 54(3)",
+   "from_uri": "ukpga/2006/21/section/54/3",
+   "phrase": "subsection (1) (a)",
+   "snippet": "The Chief Inspector must grant an application under subsection (1) (a) if—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 54(1)(a) is in the text, but legislation.gov.uk tags it as s. 54(a) (nested at the wrong level)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 54(4)",
+   "from_uri": "ukpga/2006/21/section/54/4",
+   "phrase": "subsection (1) (a)",
+   "snippet": "The Chief Inspector must refuse any application under subsection (1) (a) which subsection (3) does not require him to grant.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-markup",
+   "hint": "s. 54(1)(b) is in the text, but legislation.gov.uk tags it as s. 54(b) (nested at the wrong level)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 54(4A)",
+   "from_uri": "ukpga/2006/21/section/54/4A",
+   "phrase": "subsection (1)(b)",
+   "snippet": "A later years childminder agency may grant an application under subsection (1)(b) only if—",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54(1) exists but has no (a)",
+   "lean": "Invalid field `p(a)`: The environment does not contain `UKLaw.Provision.«p(a)»`, so it is not possible to project the field `p(a)` from an expression\n  s54.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 56(1)",
+   "from_uri": "ukpga/2006/21/section/56/1",
+   "phrase": "section 54(1) (a)",
+   "snippet": "If an application under section 54(1) (a) is granted, the Chief Inspector must—",
+   "title": "",
+   "from_status": "live",
+   "target": "s54.ss(1).p(a)"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 54(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  s54.«ss(1)»\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 56A(1)",
+   "from_uri": "ukpga/2006/21/section/56A/1",
+   "phrase": "section 54(1)(b)",
+   "snippet": "If an application under section 54(1)(b) is granted, the later years childminder with domestic premises agency",
+   "title": "",
+   "from_status": "live",
+   "target": "s54.ss(1).p(b)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_21.s42.«ss(4)»` has been deprecated: s. 42(4) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/21/section/42/4)",
+   "hint": "s. 42(4): text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/21/section/42/4",
+   "context": "historic",
+   "from": "s. 78(1)(a)",
+   "from_uri": "ukpga/2006/21/section/78/1/a",
+   "phrase": "section 42(1) and (4)",
+   "snippet": "provision made by virtue of section 42(1) and (4) in a learning and development order specifying assessment arrangement",
+   "title": "",
+   "from_status": "live",
+   "target": "s42.ss(4)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2006_21.s100` has been deprecated: s. 100 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/21/section/100)",
+   "hint": "s. 100: text shown as repealed (. . .)",
+   "target_uri": "ukpga/2006/21/section/100",
+   "context": "stale",
+   "from": "s. 110(2)",
+   "from_uri": "ukpga/2006/21/section/110/2",
+   "phrase": "sections 99 and 100",
+   "snippet": "In relation to Parts 1 and 3 (including Schedule 1) and sections 99 and 100, the appropriate authority is the Secretary of State.",
+   "title": "",
+   "from_status": "live",
+   "target": "s100"
+  }
+ ],
+ "text_findings": [
+  {
+   "kind": "brackets",
+   "at": "s. 101",
+   "uri": "ukpga/2006/21/section/101",
+   "detail": "1 opening bracket(s) “(” never closed",
+   "title": "Provision of information about children: Wales"
+  }
+ ],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

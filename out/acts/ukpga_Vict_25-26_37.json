@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Vict/25-26/37",
+ "title": "Crown Private Estates Act 1862",
+ "valid": "2023-10-03",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 13,
+  "refs": 0,
+  "skipped_provisions": 2,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 13
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

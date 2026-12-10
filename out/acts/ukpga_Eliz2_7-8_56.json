@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/Eliz2/7-8/56",
+ "title": "Rights of Light Act 1959",
+ "valid": "2015-04-12",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 51,
+  "refs": 6,
+  "skipped_provisions": 4,
+  "relative_refs": 5,
+  "adjusted_levels": 0,
+  "live_provisions": 47
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1989/5",
+ "title": "Security Service Act 1989",
+ "valid": "2018-12-27",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 91,
+  "refs": 3,
+  "skipped_provisions": 1,
+  "relative_refs": 2,
+  "adjusted_levels": 0,
+  "live_provisions": 25
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

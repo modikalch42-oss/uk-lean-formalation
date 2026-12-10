@@ -1,0 +1,59 @@
+{
+ "act": "ukpga/Geo6/9-10/59",
+ "title": "Coal Industry Nationalisation Act 1946",
+ "valid": "2004-11-28",
+ "unapplied_effects": 9,
+ "stats": {
+  "provisions": 294,
+  "refs": 6,
+  "skipped_provisions": 25,
+  "relative_refs": 3,
+  "adjusted_levels": 0,
+  "live_provisions": 52
+ },
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "Sch. 2A para. 3(3)",
+   "from_uri": "ukpga/Geo6/9-10/59/schedule/2A/paragraph/3/3",
+   "phrase": "paragraphs (a), (b) and (c)",
+   "snippet": "gulations may prescribe different kinds of interests for cases within paragraphs (a), (b) and (c) above respectively.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 2A para. 3(3)",
+   "from_uri": "ukpga/Geo6/9-10/59/schedule/2A/paragraph/3/3",
+   "phrase": "paragraphs (a), (b) and (c)",
+   "snippet": "gulations may prescribe different kinds of interests for cases within paragraphs (a), (b) and (c) above respectively.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "Sch. 2A para. 3(3)",
+   "from_uri": "ukpga/Geo6/9-10/59/schedule/2A/paragraph/3/3",
+   "phrase": "paragraphs (a), (b) and (c)",
+   "snippet": "gulations may prescribe different kinds of interests for cases within paragraphs (a), (b) and (c) above respectively.",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

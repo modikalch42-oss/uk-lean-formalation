@@ -1,0 +1,98 @@
+{
+ "act": "ukpga/1969/19",
+ "title": "Decimal Currency Act 1969",
+ "valid": "2013-04-01",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 193,
+  "refs": 23,
+  "skipped_provisions": 81,
+  "relative_refs": 16,
+  "adjusted_levels": 0,
+  "live_provisions": 173
+ },
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 6(11)(b)(iii)",
+   "from_uri": "ukpga/1969/19/section/6/11/b/iii",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1969_19.s6.«ss(11)».«p(b)».«sp(iii)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_19.s1` has been deprecated: s. 1 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/19/section/1)",
+   "hint": "s. 1: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/19/section/1",
+   "context": "commencement",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1969/19/section/19/2",
+   "phrase": "Section 1",
+   "snippet": "Section 1 of this Act, and section 15 of this Act, except subsections (4), (5) ",
+   "title": "",
+   "from_status": "live",
+   "target": "s1"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1969_19.s15` has been deprecated: s. 15 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1969/19/section/15)",
+   "hint": "s. 15: heading and text shown as repealed (. . .)",
+   "target_uri": "ukpga/1969/19/section/15",
+   "context": "commencement",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1969/19/section/19/2",
+   "phrase": "section 15",
+   "snippet": "Section 1 of this Act, and section 15 of this Act, except subsections (4), (5) and (7), shall not come into",
+   "title": "",
+   "from_status": "live",
+   "target": "s15"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(4)»`",
+   "confidence": "low",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1969/19/section/19/2",
+   "phrase": "subsections (4), (5) and (7)",
+   "snippet": "Section 1 of this Act, and section 15 of this Act, except subsections (4), (5) and (7), shall not come into force until the appointed day.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(4)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "low",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1969/19/section/19/2",
+   "phrase": "subsections (4), (5) and (7)",
+   "snippet": "Section 1 of this Act, and section 15 of this Act, except subsections (4), (5) and (7), shall not come into force until the appointed day.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(7)»`",
+   "confidence": "low",
+   "from": "s. 19(2)",
+   "from_uri": "ukpga/1969/19/section/19/2",
+   "phrase": "subsections (4), (5) and (7)",
+   "snippet": "Section 1 of this Act, and section 15 of this Act, except subsections (4), (5) and (7), shall not come into force until the appointed day.",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

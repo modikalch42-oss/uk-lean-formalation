@@ -1,0 +1,20 @@
+{
+ "act": "ukpga/Geo3/50/21",
+ "title": "An Act for amending and continuing so amended, until the Twenty-fifth Day of March One thousand eight hundred and twelve, an Act of the Forty-fifth Year of His present Majesty, for consolidating and extending the several Laws in force, for allowing the Importation and Exportation of certain Goods and Merchandize into and from certain Ports in the West Indies.",
+ "valid": "",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 0,
+  "refs": 0,
+  "skipped_provisions": 0,
+  "relative_refs": 0,
+  "adjusted_levels": 0,
+  "live_provisions": 0
+ },
+ "no_live_text": true,
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

@@ -1,0 +1,19 @@
+{
+ "act": "ukpga/1978/47",
+ "title": "Civil Liability (Contribution) Act 1978",
+ "valid": "2021-04-21",
+ "unapplied_effects": 0,
+ "stats": {
+  "provisions": 52,
+  "refs": 8,
+  "skipped_provisions": 14,
+  "relative_refs": 4,
+  "adjusted_levels": 0,
+  "live_provisions": 48
+ },
+ "findings": [],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}

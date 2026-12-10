@@ -1,0 +1,112 @@
+{
+ "act": "ukpga/1982/36",
+ "title": "Aviation Security Act 1982",
+ "valid": "2024-03-21",
+ "unapplied_effects": 5,
+ "stats": {
+  "provisions": 1321,
+  "refs": 445,
+  "skipped_provisions": 82,
+  "relative_refs": 202,
+  "adjusted_levels": 0,
+  "live_provisions": 1288
+ },
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 38(1)(a)",
+   "from_uri": "ukpga/1982/36/section/38/1/an1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_36.s38.«ss(1)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 38(1)(b)",
+   "from_uri": "ukpga/1982/36/section/38/1/bn1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_1982_36.s38.«ss(1)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_36.s27.«ss(7)»` has been deprecated: s. 27(7) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/36/section/27/7)",
+   "hint": "s. 27(7): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/36/section/27/7",
+   "context": "stale",
+   "from": "s. 27(6)",
+   "from_uri": "ukpga/1982/36/section/27/6",
+   "phrase": "subsection (7)",
+   "snippet": "In this section cargo area means, subject to subsection (7) below, any area which appears to the Secretary of State to be used wh",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(7)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_36.s26.«ss(3)»` has been deprecated: s. 26(3) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/36/section/26/3)",
+   "hint": "s. 26(3): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/36/section/26/3",
+   "context": "stale",
+   "from": "s. 32(4)(a)",
+   "from_uri": "ukpga/1982/36/section/32/4/a",
+   "phrase": "section 26(3)",
+   "snippet": "any payments made or other expenses incurred by the manager under section 26(3) of this Act;",
+   "title": "",
+   "from_status": "live",
+   "target": "s26.ss(3)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_36.s30` has been deprecated: s. 30 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/36/section/30)",
+   "hint": "s. 30: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/36/section/30",
+   "context": "stale",
+   "from": "s. 32(4)(b)",
+   "from_uri": "ukpga/1982/36/section/32/4/b",
+   "phrase": "section 30",
+   "snippet": "any payments made by the manager by virtue of any order under section 30 of this Act.",
+   "title": "",
+   "from_status": "live",
+   "target": "s30"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_36.s30` has been deprecated: s. 30 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/36/section/30)",
+   "hint": "s. 30: text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/36/section/30",
+   "context": "stale",
+   "from": "s. 38(8)",
+   "from_uri": "ukpga/1982/36/section/38/8",
+   "phrase": "section 30(2)(a)",
+   "snippet": "erences in this Act to enactments (including the reference to Acts in section 30(2)(a) of this Act) shall include references to Northern Ireland enactments,",
+   "title": "",
+   "from_status": "live",
+   "target": "s30.ss(2).p(a)"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_1982_36.s39.«ss(1)»` has been deprecated: s. 39(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1982/36/section/39/1)",
+   "hint": "s. 39(1): text shown as repealed (. . .)",
+   "target_uri": "ukpga/1982/36/section/39/1",
+   "context": "stale",
+   "from": "s. 39(4)",
+   "from_uri": "ukpga/1982/36/section/39/4",
+   "phrase": "subsection (1)",
+   "snippet": "Except in pursuance of subsection (1), . . .or (3) above, the provisions of this Act and, in particular, th",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
+ "text_findings": [],
+ "notes": [],
+ "other_lean_messages": [],
+ "stderr": ""
+}
