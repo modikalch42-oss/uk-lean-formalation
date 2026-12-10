@@ -1,0 +1,21 @@
+import UKLaw.Cert
+import UKLaw.CertTactic
+open UKLaw.Cert
+
+set_option maxRecDepth 100000
+namespace UKLaw.Certs.ukpga_Eliz2_9_10_62
+
+/-- Trustee Investments Act 1961: revised text as at 2026-10-05, read from
+https://www.legislation.gov.uk/ukpga/Eliz2/9-10/62/data.xml -/
+def source : Source := { act := "ukpga/Eliz2/9-10/62", title := "Trustee Investments Act 1961", revised := "2026-10-05", sha256 := "3af72cb8ca248f6bae2821b05d03a7f1d773807c7911672b7edc1762a8e418bf" }
+
+/-- Everything at the top level of the Act (sections, Schedules, Parts). -/
+def root : List String := ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "schFIFTH", "schFIRST", "schFOURTH", "schSECOND", "schTHIRD"]
+
+/-- s. 11
+The whole text of the provision; words inside “ ” are ignored.
+https://www.legislation.gov.uk/ukpga/Eliz2/9-10/62/section/11 -/
+theorem «s. 11 — unbalanced brackets» :
+    Unbalanced "Without prejudice to powers conferred by or under any other enactment, any authority to which this section applies may invest property held by the authority in accordance with a scheme submitted to the Treasury by an association of local authorities ... ... and approved by the Treasury as enabling investments to be made collectively without in substance extending the scope of powers of investment.A scheme under this section may apply to a specified authority or to a specified class of authorities, may make different provisions as respects different authorities or different classes of authorities or as respects different descriptions of property or property held for different purposes, and may impose restrictions on the extent to which the power conferred by the foregoing subsection shall be exercisable.In approving a scheme under this section, the Treasury may direct that the Financial Services and Markets Act 2000, shall not apply to dealings undertaken or documents issued for the purposes of the scheme, or to such dealings or documents of such descriptions as may be specified in the direction.The authorities to which this section applies are—in England and Wales , the Greater London Authority,, the council of a county a county borough,, a ... borough ... a ... district or a parish, a river authority the Common parish, the Common Council of the City of London , a functional body (within the meaning of the Greater London Authority Act 1999),the Broads Authoritya National Park authority, a police and crime commissioner ... , ... , a joint authority established by Part IV of the Local Government Act 1985 , an authority established for an area in England by an order under section 207 of the Local Government and Public Involvement in Health Act 2007 (joint waste authorities), an economic prosperity board established under section 88 of the Local Democracy, Economic Development and Construction Act 2009, a combined authority established under section 103 of that Act , a combined county authority established under section 9(1) of the Levelling-up and Regeneration Act 2023, a fire and rescue authority created by an order under section 4A of the Fire and Rescue Services Act 2004 , a corporate joint committee established by regulations under Part 5 of the Local Government and Elections (Wales) Act 2021 ... ... and the Council of the Isles of Scilly;in Scotland, a local authority within the meaning of the Local Government (Scotland) Act, 1947;in any part of Great Britain, a joint board or joint committee constituted to discharge or advise on the discharge of the functions of any two or more of the authorities mentioned in the foregoing paragraphs (including a joint committee established by those authorities acting in combination in accordance with regulations made under section 7 of the Superannuation Act 1972;in Northern Ireland, a district council established under the Local Government Act (Northern Ireland) 1972, and the Northern Ireland Local Government Officers’ Superannuation committee established under the Local Government (Superannuation) Act (Northern Ireland), 1950.. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ." = true := by unbalanced_kernel
+
+end UKLaw.Certs.ukpga_Eliz2_9_10_62

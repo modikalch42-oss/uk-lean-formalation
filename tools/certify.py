@@ -133,8 +133,25 @@ def scopes(citing):
     return [citing[:k] for k in range(len(citing), -1, -1)]
 
 
+def exists_from(kids, base, path):
+    """Python twin of UKLaw.Cert.existsFrom, with complete evidence (used only to choose)."""
+    cur = list(base)
+    for c in path:
+        if c not in kids.get(tuple(cur), set()):
+            return False
+        cur.append(c)
+    return True
+
+
+def refuted(kids, bases, cited):
+    """True if the certificate rules say the cited path does exist from some scope, so no `Unresolved`
+    certificate can be proved. The main check can disagree, e.g. when a Part has two versions in the
+    XML and the parser names them pt3n1/pt3n2 while filing its Chapters under pt3."""
+    return any(exists_from(kids, sc, cited) for sc in bases)
+
+
 def certify_act(act_id, findings, text_findings):
-    p, _lean_file, linemap, declared, *_ = build.generate(act_id)
+    p, _lean_file, linemap, declared, *_ = build.generate(act_id, write=False)
     kids = ns_children(declared)
     refs = {}
     for rec in linemap.values():
@@ -151,6 +168,7 @@ def certify_act(act_id, findings, text_findings):
          "/-- Everything at the top level of the Act (sections, Schedules, Parts). -/",
          f"def root : List String := {llist(root_kids)}", ""]
     index = []
+    refused = []          # findings the certificate rules refute: listed, not certified
     used = set()
 
     def tree_src(tree):
@@ -193,6 +211,12 @@ def certify_act(act_id, findings, text_findings):
             citing, cited = rec["from"], rec["target"].split(".")
             opens = [o.split(".") for o in rec.get("opens", [])]
             bases = scopes(citing) + opens
+            if k != "cites-repealed" and refuted(kids, bases, cited):
+                refused.append({"act": act_id, "title": title, "provision": f["from"], "kind": k,
+                                "phrase": f.get("phrase") or "", "target": ".".join(cited),
+                                "link": SITE + f.get("from_uri", ""),
+                                "reason": "the cited provision exists under the certificate rules"})
+                continue
             tree = {}
             evidence_walk(kids, bases, cited, tree)
             o = "[" + ", ".join(lpath(x) for x in opens) + "]"
@@ -268,15 +292,16 @@ def certify_act(act_id, findings, text_findings):
             f"Unbalanced {lstr(node.full_text)}",
             "\nThe whole text of the provision; words inside “ ” are ignored.", proof="unbalanced_kernel")
     L += [f"end {ns}", ""]
+    out = CERT_DIR / (re.sub(r"[^A-Za-z0-9_]", "_", act_id) + ".lean")
     if not index:
-        return act_id, []
+        out.unlink(missing_ok=True)       # no certificates left: drop any older file
+        return act_id, [], refused
     if any(row["kind"] == "unbalanced brackets" for row in index):
         L.insert(1, "import UKLaw.CertTactic")
-    out = CERT_DIR / (re.sub(r"[^A-Za-z0-9_]", "_", act_id) + ".lean")
     out.write_text("\n".join(L), encoding="utf-8")
     for row in index:
         row["file"] = out.relative_to(ROOT).as_posix()
-    return act_id, index
+    return act_id, index, refused
 
 
 def cite_text_safe(s):
@@ -288,7 +313,7 @@ def work(args):
     try:
         return certify_act(act_id, findings, text_findings)
     except Exception as e:  # keep going; report at the end
-        return act_id, [{"error": repr(e)}]
+        return act_id, [{"error": repr(e)}], []
 
 
 def main():
@@ -309,9 +334,10 @@ def main():
     if not only:
         for old in CERT_DIR.glob("*.lean"):
             old.unlink()
-    rows, errors = [], []
+    rows, errors, refused = [], [], []
     with ProcessPoolExecutor(max_workers=6) as ex:
-        for act_id, idx in ex.map(work, jobs, chunksize=4):
+        for act_id, idx, ref in ex.map(work, jobs, chunksize=4):
+            refused += ref
             for row in idx:
                 (errors if "error" in row else rows).append(row if "error" not in row else (act_id, row["error"]))
     mods = sorted(CERT_DIR.glob("*.lean"))
@@ -322,10 +348,19 @@ def main():
             w = csv.DictWriter(fh, fieldnames=["act", "title", "provision", "kind", "confirmed", "theorem", "file", "link", "phrase"])
             w.writeheader()
             w.writerows(rows)
+        with open(OUT / "certificates_refuted.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=["act", "title", "provision", "kind", "phrase", "target", "link", "reason"])
+            w.writeheader()
+            w.writerows(refused)
     kinds = {}
     for r in rows:
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
     print(f"{len(rows):,} certificates in {len(mods):,} files; {sum(1 for r in rows if r['confirmed']):,} hand-confirmed; {kinds}")
+    if refused:
+        print(f"{len(refused):,} findings not certified because the certificate rules refute them "
+              f"(out/certificates_refuted.csv):")
+        for r in refused[:10]:
+            print(f"  {r['act']} {r['provision']}: “{r['phrase']}” ({r['kind']})")
     for a, e in errors[:20]:
         print("ERROR", a, e)
 

@@ -26,6 +26,12 @@ Most genuine "does not exist" hits are **stale**: live text, usually extent, com
 provisions, still names a section that was repealed and has since been dropped from the revised
 text. Example: "section 17(1) of this Act" in the Housing Act 1974, where s. 17 is gone.
 
+**Certificates (10 December 2026).** Building a Lean certificate for each high-confidence finding
+refuted four "does not exist" hits, all parser errors: "Part 3" in the Armed Forces Act 2006
+(s. 200(1)(e)(iii), Sch. 12 paras. 9(8)(b) and 12(3)) and "Part I of Schedule 2" in the Channel
+Tunnel Act 1987 (s. 6(1)). Each Part exists in two versions, which the parser misnames (see the README,
+Certificates). They are listed in [out/certificates_refuted.csv](out/certificates_refuted.csv).
+
 A second group of hits is **not counted** above:
 
 - 224 references to provisions that legislation.gov.uk's own metadata lists in an amendment not yet

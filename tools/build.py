@@ -82,7 +82,8 @@ def cite_text(comps):
 
 
 # ------------------------------------------------------------------ generation
-def generate(act_id: str):
+def generate(act_id: str, write: bool = True):
+    """Parse an Act. With write=False, only parse: lean/UKLaw/Acts/<act>.lean is left alone."""
     path = raw_path(act_id)
     p = ActParser(str(path)).parse()
     ns = "UKLaw." + re.sub(r"[^A-Za-z0-9_]", "_", act_id)
@@ -238,7 +239,8 @@ def generate(act_id: str):
                                       "detail": issue, "title": n.title})
 
     lean_file = ACTS_DIR / (act_id.replace("/", "_") + ".lean")
-    lean_file.write_text("\n".join(lines), encoding="utf-8")
+    if write:
+        lean_file.write_text("\n".join(lines), encoding="utf-8")
     return p, lean_file, linemap, declared, stats, text_findings, notes
 
 

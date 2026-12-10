@@ -100,19 +100,44 @@ high-confidence findings for review. `show.py` shows how one provision was parse
 - `out/findings.md`: high-confidence structural findings, grouped by Act (machine list, unreviewed)
 - `out/findings.csv`: every finding, with its category, confidence and a link
 - `FINDINGS.md`: the findings I checked by hand, and how much to trust each category
+- `lean/UKLaw/Cert.lean`, `lean/UKLaw/CertTactic.lean`: the certificate rules, and the tactic for brackets
+- `tools/certify.py`: writes the certificates into `lean/UKLaw/Certs/`, one file per Act
+- `tools/check_certs.py`, `tools/verify_certs.py`: check the certificates in Lean, and against the XML
+- `out/certificates.csv`, `out/certificates_refuted.csv`, `out/cert_check.csv`, `out/cert_verify.csv`:
+  every certificate, the findings the certificate rules refute, and the results of the two checks
 
-## Certificates (in progress)
+## Certificates
 
-Each fault can carry a certificate: a Lean theorem that holds its evidence from the XML and proves
-the fault, checked by the kernel with `decide +kernel`. For example, the full list of subsections
-that exist under s. 1084 proves that "subsection (2A)" names nothing. The rules live in
+Each high-confidence finding carries a certificate: a Lean theorem that holds its evidence from
+the XML and proves the fault, checked by the kernel. For example, the full list of subsections that
+exist under s. 1084 proves that "subsection (2A)" names nothing. The rules live in
 `lean/UKLaw/Cert.lean`, and `tools/certify.py` writes one file per Act into `lean/UKLaw/Certs/`.
 
-There are 12 sample files so far, holding 249 certificates. All 249 pass the kernel check and
-depend only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Still
-to come: certificates for the full set of findings, and `tools/verify_certs.py`, which will
-re-read the XML to confirm that each evidence list is complete (`Cert.lean` describes it, but it
-is not written yet).
+There are **4,799 certificates in 736 files**, listed in `out/certificates.csv`: 3,454 citations of
+repealed text, 599 dead references, 345 unbalanced brackets, 218 duplicate numbers, 150 wrong level
+words and 33 citations not updated. Two checks back them:
+
+- **Lean.** Every file passes the kernel (`out/cert_check.csv`). The proofs are `decide +kernel` or
+  `unbalanced_kernel`, never `sorry` or `native_decide`; for the 249 certificates of the first 12
+  Acts, `#print axioms` shows only Lean's standard three (`propext`, `Classical.choice`,
+  `Quot.sound`).
+- **The XML.** `tools/verify_certs.py` re-reads each Act and checks every certificate's evidence:
+  the XML's SHA-256, that each list of what exists under a provision is complete and exact, that
+  the citation is in the text, that a provision said to be repealed is shown as repealed, and that
+  a bracket text is a provision's current text. All 4,799 match (`out/cert_verify.csv`). Planted
+  faults of each kind are caught.
+
+A certificate does not show that a hit is a genuine error in the law. It proves the claim about
+the text as the parser reads it: if the parser takes "section 5 of the Police Act 1997" for an
+internal reference, the certificate truly proves that this Act has no section 5. The precision
+figures in `FINDINGS.md` still apply.
+
+**Four findings were refuted.** For four high-confidence dead references, the certificate rules
+show that the cited Part does exist, so no certificate can be proved; they are listed in
+`out/certificates_refuted.csv`. In each, the Part has two versions in the XML, and the parser names
+them `pt3n1` and `pt3n2` while filing their Chapters under `pt3`, so the main check found no `pt3`.
+The same naming affects 948 provision names in 81 Acts. Fixing it in `tools/ukparse.py` needs a
+rerun of the whole statute book.
 
 Unbalanced-bracket certificates are proved by the tactic `unbalanced_kernel`
 (`lean/UKLaw/CertTactic.lean`), not `decide +kernel`. On a text, `decide +kernel` makes the kernel
@@ -120,15 +145,24 @@ decode UTF-8 bytes in quadratic time: 51 s and 5 GB for 640 characters, out of r
 provisions of 17,000. The tactic hands the kernel the list of characters instead (7 s for 17,000).
 It is not trusted: the kernel checks the proof it builds.
 
-Build them with:
+Make and check them with:
 
 ```powershell
-cd lean; ~\.elan\bin\lake.exe build Certs
+python -I tools/certify.py
 ```
 
-Built one at a time, the 12 files take about 2 minutes in all and at most 1.2 GB of memory each.
-`lake build Certs` builds several at once, so on a 16 GB machine you can build them singly instead,
-for example `lake build UKLaw.Certs.ukpga_2009_4`.
+```powershell
+python -I tools/check_certs.py
+```
+
+```powershell
+python -I tools/verify_certs.py
+```
+
+`check_certs.py` runs Lean on two files at a time (`--jobs`), with a limit of 15 minutes and 6 GB
+per file; `--resume` skips files that passed and have not changed since. On a 16 GB laptop the
+full set takes about 25 minutes, and no file needs more than 1.2 GB. `lake build Certs` also works,
+but it builds as many files at once as the machine has cores.
 
 ## Data and licence
 
@@ -153,3 +187,9 @@ The legislation is Crown copyright; the editorial revisions come from legislatio
   `FINDINGS.md` section F), so a hit can be an error in the website rather than in the law.
 - Commencement, savings and "as it had effect before" provisions legitimately cite repealed law.
   Those hits are labelled but not suppressed.
+- **The stored results predate the last parser change.** Nearly all of `out/acts/` was written on
+  9 December between 05:02 and 05:21, and `tools/ukparse.py` was last changed at 05:22. Some
+  readings differ under the current code: in the Bail Act 1976, "subsection (6)(d) or (e)" now
+  resolves, but `out/acts/` still holds two low-confidence hits for it.
+  `python -I tools/build.py --all --force` brings everything up to date. Certificates are not
+  affected: they are made from, and checked against, the current parser.
