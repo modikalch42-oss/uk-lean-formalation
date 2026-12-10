@@ -159,7 +159,7 @@ def certify_act(act_id, findings, text_findings):
             parts.append(f"({lpath(list(k))}, {'root' if (k == () and v == root_kids) else llist(v)})")
         return "[" + ",\n     ".join(parts) + "]"
 
-    def add(kind, f, stmt, extra_doc=""):
+    def add(kind, f, stmt, extra_doc="", proof="decide +kernel"):
         base = f"{f['from']} — {kind}"
         name = base
         i = 2
@@ -173,7 +173,7 @@ def certify_act(act_id, findings, text_findings):
         L.append(f"/-- {doc(cite_text_safe(f['from']))}{': “' + doc(quote) + '”' if quote else ''}"
                  f"{(' — …' + doc(snippet[:240]) + '…') if snippet else ''}{extra_doc}")
         L.append(f"{SITE}{f.get('from_uri', '')} -/")
-        L.append(f"theorem {tname(name)} :\n    {stmt} = true := by decide +kernel")
+        L.append(f"theorem {tname(name)} :\n    {stmt} = true := by {proof}")
         L.append("")
         index.append({"act": act_id, "title": title, "provision": f["from"], "kind": kind,
                       "theorem": f"{ns}.{tname(name)}", "confirmed": "yes" if conf else "",
@@ -263,12 +263,15 @@ def certify_act(act_id, findings, text_findings):
                      and not n.alt_version and cite_text(n.name) == t["at"] and n.full_text), None)
         if node is None or not bracket_scan(node.full_text):
             continue
+        # `decide +kernel` would decode the text's UTF-8 bytes in quadratic time; see UKLaw/CertTactic.lean
         add("unbalanced brackets", {"from": t["at"], "from_uri": t["uri"], "kind": "brackets"},
             f"Unbalanced {lstr(node.full_text)}",
-            "\nThe whole text of the provision; words inside “ ” are ignored.")
+            "\nThe whole text of the provision; words inside “ ” are ignored.", proof="unbalanced_kernel")
     L += [f"end {ns}", ""]
     if not index:
         return act_id, []
+    if any(row["kind"] == "unbalanced brackets" for row in index):
+        L.insert(1, "import UKLaw.CertTactic")
     out = CERT_DIR / (re.sub(r"[^A-Za-z0-9_]", "_", act_id) + ".lean")
     out.write_text("\n".join(L), encoding="utf-8")
     for row in index:

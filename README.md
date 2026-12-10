@@ -107,12 +107,28 @@ Each fault can carry a certificate: a Lean theorem that holds its evidence from 
 the fault, checked by the kernel with `decide +kernel`. For example, the full list of subsections
 that exist under s. 1084 proves that "subsection (2A)" names nothing. The rules live in
 `lean/UKLaw/Cert.lean`, and `tools/certify.py` writes one file per Act into `lean/UKLaw/Certs/`.
-There are 12 sample files so far; they are not yet verified, and the full set is still to come.
+
+There are 12 sample files so far, holding 249 certificates. All 249 pass the kernel check and
+depend only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Still
+to come: certificates for the full set of findings, and `tools/verify_certs.py`, which will
+re-read the XML to confirm that each evidence list is complete (`Cert.lean` describes it, but it
+is not written yet).
+
+Unbalanced-bracket certificates are proved by the tactic `unbalanced_kernel`
+(`lean/UKLaw/CertTactic.lean`), not `decide +kernel`. On a text, `decide +kernel` makes the kernel
+decode UTF-8 bytes in quadratic time: 51 s and 5 GB for 640 characters, out of reach for
+provisions of 17,000. The tactic hands the kernel the list of characters instead (7 s for 17,000).
+It is not trusted: the kernel checks the proof it builds.
+
 Build them with:
 
 ```powershell
 cd lean; ~\.elan\bin\lake.exe build Certs
 ```
+
+Built one at a time, the 12 files take about 2 minutes in all and at most 1.2 GB of memory each.
+`lake build Certs` builds several at once, so on a 16 GB machine you can build them singly instead,
+for example `lake build UKLaw.Certs.ukpga_2009_4`.
 
 ## Data and licence
 

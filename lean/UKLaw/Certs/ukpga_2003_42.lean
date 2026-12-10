@@ -1,4 +1,5 @@
 import UKLaw.Cert
+import UKLaw.CertTactic
 open UKLaw.Cert
 
 set_option maxRecDepth 100000
@@ -871,24 +872,24 @@ theorem «Sch. 5 para. 170 — cites repealed text» :
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2003/42/schedule/3/paragraph/82 -/
 theorem «Sch. 3 para. 82 — unbalanced brackets» :
-    Unbalanced "An offence under Article 15 of the Criminal Justice (Evidence, etc.) (Northern Ireland) Order 1988 (S.I. 1988/1847 (N.I. 17) (possession of indecent photographs of children) if the offender—was 18 or over, oris or has been sentenced in respect of the offence to imprisonment for a term of at least 12 months." = true := by decide +kernel
+    Unbalanced "An offence under Article 15 of the Criminal Justice (Evidence, etc.) (Northern Ireland) Order 1988 (S.I. 1988/1847 (N.I. 17) (possession of indecent photographs of children) if the offender—was 18 or over, oris or has been sentenced in respect of the offence to imprisonment for a term of at least 12 months." = true := by unbalanced_kernel
 
 /-- Sch. 5 para. 143
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2003/42/schedule/5/paragraph/143 -/
 theorem «Sch. 5 para. 143 — unbalanced brackets» :
-    Unbalanced "An offence of arson under Article 3 of the Criminal Damage Northern Ireland) Order 1977 (S.I. 1977/426 (N.I. 4))." = true := by decide +kernel
+    Unbalanced "An offence of arson under Article 3 of the Criminal Damage Northern Ireland) Order 1977 (S.I. 1977/426 (N.I. 4))." = true := by unbalanced_kernel
 
 /-- Sch. 5 para. 156
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2003/42/schedule/5/paragraph/156 -/
 theorem «Sch. 5 para. 156 — unbalanced brackets» :
-    Unbalanced "An offence under Article 121 of the Mental Health (Northern Ireland) Order 1986 (S.I. 1986/595 (N.I. 4) (ill-treatment of patients)." = true := by decide +kernel
+    Unbalanced "An offence under Article 121 of the Mental Health (Northern Ireland) Order 1986 (S.I. 1986/595 (N.I. 4) (ill-treatment of patients)." = true := by unbalanced_kernel
 
 /-- Sch. 5 para. 165A
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2003/42/schedule/5/paragraph/165A -/
 theorem «Sch. 5 para. 165A — unbalanced brackets» :
-    Unbalanced "An offence under Article 4 of the Protection from Harassment (Northern Ireland) Order 1997 (S.I. 1997/1180) (N.I. 9)) (offence of harassment)." = true := by decide +kernel
+    Unbalanced "An offence under Article 4 of the Protection from Harassment (Northern Ireland) Order 1997 (S.I. 1997/1180) (N.I. 9)) (offence of harassment)." = true := by unbalanced_kernel
 
 end UKLaw.Certs.ukpga_2003_42

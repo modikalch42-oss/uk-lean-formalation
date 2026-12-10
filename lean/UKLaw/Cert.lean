@@ -3,7 +3,8 @@
 
 A certificate is a theorem that carries its own evidence, read from the official XML on
 legislation.gov.uk, and proves one fault from that evidence. The Lean kernel checks each proof
-(`decide +kernel`, no compiled code is trusted).
+(`decide +kernel`, or `unbalanced_kernel` from `UKLaw.CertTactic` for brackets; no compiled code
+is trusted).
 
 The rules that turn evidence into a verdict live here, not in the certificates:
 
@@ -93,21 +94,40 @@ def CitesRepealed (t : Tree) (citing : Path) (opens : List Path) (cited : Path)
   (scopes citing ++ opens).any (fun sc =>
     existsStrict t sc cited && (status.find? (·.1 == sc ++ cited)).map (·.2) == some "repealed")
 
-/-- Bracket depth over a text, ignoring anything between “ and ”: (final depth, lowest depth). -/
-def bracketScan (s : String) : Int × Int :=
-  let step : (Bool × Int × Int) → Char → (Bool × Int × Int) := fun (q, d, lo) c =>
-    if c == '“' then (true, d, lo)
-    else if c == '”' then (false, d, lo)
-    else if q then (q, d, lo)
-    else if c == '(' then (q, d + 1, lo)
-    else if c == ')' then (q, d - 1, min lo (d - 1))
-    else (q, d, lo)
-  let (_, d, lo) := s.toList.foldl step (false, 0, 0)
+/-- One character of the bracket scan. The state is (inside “ ”?, depth, lowest depth). -/
+def bracketStep : (Bool × Int × Int) → Char → (Bool × Int × Int) := fun (q, d, lo) c =>
+  if c == '“' then (true, d, lo)
+  else if c == '”' then (false, d, lo)
+  else if q then (q, d, lo)
+  else if c == '(' then (q, d + 1, lo)
+  else if c == ')' then (q, d - 1, min lo (d - 1))
+  else (q, d, lo)
+
+/-- Bracket depth over a list of characters, ignoring anything between “ and ”:
+(final depth, lowest depth). -/
+def bracketScanList (l : List Char) : Int × Int :=
+  let (_, d, lo) := l.foldl bracketStep (false, 0, 0)
   (d, lo)
 
-/-- **Unbalanced brackets.** Some "(" is never closed, or some ")" closes nothing. -/
-def Unbalanced (s : String) : Bool :=
-  let (d, lo) := bracketScan s
+/-- Bracket depth over a text: (final depth, lowest depth). -/
+def bracketScan (s : String) : Int × Int := bracketScanList s.toList
+
+/-- Unbalanced brackets, on the characters of a text. -/
+def UnbalancedList (l : List Char) : Bool :=
+  let (d, lo) := bracketScanList l
   d != 0 || lo < 0
+
+/-- **Unbalanced brackets.** Some "(" is never closed, or some ")" closes nothing. -/
+def Unbalanced (s : String) : Bool := UnbalancedList s.toList
+
+/-- The rule on a text is the rule on its characters. A text literal `"…"` *is* `String.ofList`
+of its characters, so this lets the kernel scan the characters directly instead of decoding the
+text's UTF-8 bytes, which takes time quadratic in its length. Used by `unbalanced_kernel`
+(`UKLaw.CertTactic`). -/
+theorem unbalanced_ofList (l : List Char) (h : UnbalancedList l = true) :
+    Unbalanced (String.ofList l) = true := by
+  unfold Unbalanced
+  rw [String.toList_ofList]
+  exact h
 
 end UKLaw.Cert
