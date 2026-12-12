@@ -685,13 +685,7 @@ def «s62».«ss(1)» : Provision := live "ukpga/1986/55/section/62/1"
 def «s62».«ss(2)» : Provision := live "ukpga/1986/55/section/62/2"
 @[deprecated "s. 63 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/55/section/63)" (since := "revised text 2022-04-06")]
 def «s63» : Provision := repealed "ukpga/1986/55/section/63"
-def «ptIVn1» : Provision := live "ukpga/1986/55/part/IVn1"
-@[deprecated "s. 64 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/55/section/64)" (since := "revised text 2022-04-06")]
-def «s64» : Provision := repealed "ukpga/1986/55/section/64"
-def «s65» : Provision := live "ukpga/1986/55/section/65"
-@[deprecated "s. 66 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/55/section/66)" (since := "revised text 2022-04-06")]
-def «s66» : Provision := repealed "ukpga/1986/55/section/66"
-def «ptIVn2» : Provision := live "ukpga/1986/55/part/IVn2"
+def «pt4» : Provision := live "ukpga/1986/55/part/IVn2"
 def «s67» : Provision := live "ukpga/1986/55/section/67"
 def «s67».«ss(1)» : Provision := live "ukpga/1986/55/section/67/1"
 def «s67».«ss(2)» : Provision := live "ukpga/1986/55/section/67/2"
@@ -801,6 +795,11 @@ def «sch1».«p32» : Provision := repealed "ukpga/1986/55/schedule/1/paragraph
 def «sch1».«p33» : Provision := repealed "ukpga/1986/55/schedule/1/paragraph/33"
 def «sch1».«p34» : Provision := live "ukpga/1986/55/schedule/1/paragraph/34"
 def «sch2» : Provision := live "ukpga/1986/55/schedule/2"
+@[deprecated "s. 64 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/55/section/64)" (since := "revised text 2022-04-06")]
+def «s64» : Provision := repealed "ukpga/1986/55/section/64"
+def «s65» : Provision := live "ukpga/1986/55/section/65"
+@[deprecated "s. 66 — heading and text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1986/55/section/66)" (since := "revised text 2022-04-06")]
+def «s66» : Provision := repealed "ukpga/1986/55/section/66"
 end UKLaw.ukpga_1986_55
 
 namespace UKLaw.ukpga_1986_55.«s1».«ss(1)».«p(b)».«sp(viii)»

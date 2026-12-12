@@ -10,22 +10,13 @@ https://www.legislation.gov.uk/ukpga/1988/52/data.xml -/
 def source : Source := { act := "ukpga/1988/52", title := "Road Traffic Act 1988", revised := "2026-11-18", sha256 := "954ea5102f8b64c26d4b024624340a2b9dfbe41c3d914f5e851bcc9bc53e6607" }
 
 /-- Everything at the top level of the Act (sections, Schedules, Parts). -/
-def root : List String := ["ptIVn1", "ptIVn2", "pt1", "pt2", "pt3", "pt5", "pt6", "pt7", "s1", "s1A", "s2", "s2A", "s2B", "s2C", "s3", "s3A", "s3ZA", "s3ZB", "s3ZC", "s3ZD", "s4", "s5", "s5A", "s6", "s6A", "s6B", "s6C", "s6D", "s6E", "s7", "s7A", "s8", "s9", "s10", "s11", "s12", "s12A", "s12B", "s12C", "s12D", "s12E", "s12F", "s12G", "s12H", "s12I", "s13", "s13A", "s14", "s15", "s15A", "s15B", "s16", "s17", "s18", "s19", "s19A", "s20", "s21", "s22", "s22A", "s23", "s24", "s25", "s26", "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35", "s36", "s37", "s38", "s39", "s40", "s40A", "s41", "s41A", "s41B", "s41C", "s41D", "s42", "s43", "s44", "s45", "s46", "s46A", "s46B", "s47", "s48", "s49", "s49A", "s50", "s51", "s52", "s53", "s54", "s55", "s56", "s57", "s58", "s59", "s60", "s61", "s62", "s63", "s63A", "s64", "s64A", "s65", "s65A", "s66", "s66A", "s66B", "s66C", "s67", "s67A", "s67B", "s68", "s69", "s69A", "s70", "s71", "s72", "s72A", "s73", "s74", "s75", "s76", "s77", "s78", "s79", "s80", "s81", "s82", "s83", "s84", "s85", "s86", "s87", "s88", "s89", "s89A", "s90", "s91", "s92", "s93", "s94", "s94A", "s95", "s96", "s97", "s97A", "s98", "s98A", "s99", "s99A", "s99B", "s99C", "s99D", "s99E", "s99ZA", "s99ZB", "s99ZC", "s100", "s101", "s102", "s102A", "s103", "s104", "s105", "s106", "s107", "s108", "s109", "s109A", "s109B", "s109C", "s110", "s111", "s112", "s113", "s114", "s115", "s115A", "s116", "s117", "s117A", "s118", "s119", "s120", "s121", "s122", "s123", "s124", "s125", "s125A", "s125B", "s126", "s127", "s128", "s129", "s130", "s131", "s131A", "s132", "s133", "s133A", "s133B", "s133C", "s133D", "s133E", "s134", "s135", "s136", "s137", "s138", "s139", "s140", "s141", "s141A", "s142", "s143", "s144", "s144A", "s144B", "s144C", "s144D", "s145", "s146", "s147", "s148", "s149", "s150", "s151", "s152", "s153", "s154", "s155", "s156", "s156A", "s157", "s158", "s159", "s159A", "s160", "s161", "s162", "s162A", "s163", "s164", "s165", "s165A", "s165B", "s166", "s167", "s168", "s169", "s170", "s171", "s172", "s173", "s174", "s175", "s176", "s177", "s178", "s179", "s180", "s181", "s182", "s183", "s184", "s185", "s186", "s187", "s188", "s189", "s190", "s191", "s192", "s192A", "s193", "s193A", "s194", "s195", "s196", "s197", "sch1", "sch2", "sch2An1", "sch2An2", "sch3", "sch4"]
+def root : List String := ["pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "s1", "s1A", "s2", "s2A", "s2B", "s2C", "s3", "s3A", "s3ZA", "s3ZB", "s3ZC", "s3ZD", "s4", "s5", "s5A", "s6", "s6A", "s6B", "s6C", "s6D", "s6E", "s7", "s7A", "s8", "s9", "s10", "s11", "s12", "s12A", "s12B", "s12C", "s12D", "s12E", "s12F", "s12G", "s12H", "s12I", "s13", "s13A", "s14", "s15", "s15A", "s15B", "s16", "s17", "s18", "s19", "s19A", "s20", "s21", "s22", "s22A", "s23", "s24", "s25", "s26", "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35", "s36", "s37", "s38", "s39", "s40", "s40A", "s41", "s41A", "s41B", "s41C", "s41D", "s42", "s43", "s44", "s45", "s46", "s46A", "s46B", "s47", "s48", "s49", "s49A", "s50", "s51", "s52", "s53", "s54", "s55", "s56", "s57", "s58", "s59", "s60", "s61", "s62", "s63", "s63A", "s64", "s64A", "s65", "s65A", "s66", "s66A", "s66B", "s66C", "s67", "s67A", "s67B", "s68", "s69", "s69A", "s70", "s71", "s72", "s72A", "s73", "s74", "s75", "s76", "s77", "s78", "s79", "s80", "s81", "s82", "s83", "s84", "s85", "s86", "s87", "s88", "s89", "s89A", "s90", "s91", "s92", "s93", "s94", "s94A", "s95", "s96", "s97", "s97A", "s98", "s98A", "s99", "s99A", "s99B", "s99C", "s99D", "s99E", "s99ZA", "s99ZB", "s99ZC", "s100", "s101", "s102", "s102A", "s103", "s104", "s105", "s106", "s107", "s108", "s109", "s109A", "s109B", "s109C", "s110", "s111", "s112", "s113", "s114", "s115", "s115A", "s116", "s117", "s117A", "s118", "s119", "s120", "s121", "s122", "s123", "s124", "s125", "s125A", "s125B", "s126", "s127", "s128", "s129", "s130", "s131", "s131A", "s132", "s133", "s133A", "s133B", "s133C", "s133D", "s133E", "s134", "s135", "s136", "s137", "s138", "s139", "s140", "s141", "s141A", "s142", "s143", "s144", "s144A", "s144B", "s144C", "s144D", "s145", "s146", "s147", "s148", "s149", "s150", "s151", "s152", "s153", "s154", "s155", "s156", "s156A", "s157", "s158", "s159", "s159A", "s160", "s161", "s162", "s162A", "s163", "s164", "s165", "s165A", "s165B", "s166", "s167", "s168", "s169", "s170", "s171", "s172", "s173", "s174", "s175", "s176", "s177", "s178", "s179", "s180", "s181", "s182", "s183", "s184", "s185", "s186", "s187", "s188", "s189", "s190", "s191", "s192", "s192A", "s193", "s193A", "s194", "s195", "s196", "s197", "sch1", "sch2", "sch2A", "sch3", "sch4"]
 
 /-- s. 6D(2A)
 Everything under s. 6D, in document order.
 https://www.legislation.gov.uk/ukpga/1988/52/section/6D/2A -/
 theorem «s. 6D(2A) — same number twice» :
     Duplicated ["ss(1)", "ss(1A)", "ss(2)", "ss(2A)", "ss(2A)", "ss(3)"] "ss(2A)" = true := by decide +kernel
-
-/-- s. 15B(3): “Schedule 2A” — …hat takes the form of a pictorial symbol must be in the form shown in Schedule 2A, depicting a white figure on a blue background.…
-https://www.legislation.gov.uk/ukpga/1988/52/section/15B/3 -/
-theorem «s. 15B(3) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s15B"], ["li1", "li2", "li3", "li4", "ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
-     (["s15B", "ss(3)"], [])]
-    ["s15B", "ss(3)"] [] ["sch2A"] = true := by decide +kernel
 
 /-- s. 55(1E): “paragraph (1D)” — …The Secretary of State may exercise the power under paragraph (1D) in relation to a vehicle—…
 The text says paragraph (1D); what exists is (1D).
@@ -76,81 +67,6 @@ theorem «s. 72(8)(b)(ii) — citation not updated» :
      (["s72", "ss(8)", "p(b)", "sp(ii)"], [])]
     ["s72", "ss(8)", "p(b)", "sp(ii)"] [] ["s46", "p(c)"] ["s46", "ss(1)", "p(c)"] = true := by decide +kernel
 
-/-- s. 88(7)(a)(i): “Part IV” — …d in that behalf in accordance with the requirements of this Part and Part IV of this Act, or…
-https://www.legislation.gov.uk/ukpga/1988/52/section/88/7/a/i -/
-theorem «s. 88(7)(a)(i) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s88"], ["ss(1)", "ss(1A)", "ss(1B)", "ss(2)", "ss(2A)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)"]),
-     (["s88", "ss(7)"], ["p(a)", "p(b)", "p(ii)"]),
-     (["s88", "ss(7)", "p(a)"], ["sp(i)"]),
-     (["s88", "ss(7)", "p(a)", "sp(i)"], [])]
-    ["s88", "ss(7)", "p(a)", "sp(i)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 89A(7): “Part IV” — …ervice vehicle” have the same meaning as they had for the purposes of Part IV of this Act or section 22 of the Public Passenger Vehicles Act 1981 b…
-https://www.legislation.gov.uk/ukpga/1988/52/section/89A/7 -/
-theorem «s. 89A(7) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s89A"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
-     (["s89A", "ss(7)"], [])]
-    ["s89A", "ss(7)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 97(1): “Part IV” — …nces to drive large goods vehicles or passenger-carrying vehicles, to Part IV of this Act, the Secretary of State must  grant a licence to a person…
-https://www.legislation.gov.uk/ukpga/1988/52/section/97/1 -/
-theorem «s. 97(1) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s97"], ["ss(1)", "ss(1A)", "ss(1AA)", "ss(2)", "ss(3)", "ss(3A)", "ss(3B)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
-     (["s97", "ss(1)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"])]
-    ["s97", "ss(1)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 99A(7): “Part IV” — …For the purposes of this Part and Part IV of this Act a Community licence shall not be treated as authorising a…
-https://www.legislation.gov.uk/ukpga/1988/52/section/99A/7 -/
-theorem «s. 99A(7) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s99A"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)"]),
-     (["s99A", "ss(7)"], [])]
-    ["s99A", "ss(7)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 99B(4)(f): “Part IV” — …ses of the proper exercise of any of his functions under this Part or Part IV of this Act.…
-https://www.legislation.gov.uk/ukpga/1988/52/section/99B/4/f -/
-theorem «s. 99B(4)(f) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s99B"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)", "ss(9)", "ss(10)", "ss(11)", "ss(12)", "ss(13)", "ss(14)"]),
-     (["s99B", "ss(4)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)"]),
-     (["s99B", "ss(4)", "p(f)"], [])]
-    ["s99B", "ss(4)", "p(f)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 107: “Part IV” — …A notice authorised to be served on any person under this Part or Part IV of this Act or a Community licence required to be returned to its hol…
-https://www.legislation.gov.uk/ukpga/1988/52/section/107 -/
-theorem «s. 107 — dead reference» :
-    Unresolved
-    [([], root),
-     (["s107"], [])]
-    ["s107"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 109(1): “Part IV” — …ive, and which he is not disqualified from driving under this Part or Part IV of this Act, notwithstanding that he is not the holder of a licence u…
-https://www.legislation.gov.uk/ukpga/1988/52/section/109/1 -/
-theorem «s. 109(1) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s109"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
-     (["s109", "ss(1)"], [])]
-    ["s109", "ss(1)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 109A(3)(f): “Part 4” — …ses of the proper exercise of any of his functions under this Part or Part 4 of this Act.…
-https://www.legislation.gov.uk/ukpga/1988/52/section/109A/3/f -/
-theorem «s. 109A(3)(f) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s109A"], ["ss(1)", "ss(3)", "ss(4)", "ss(5)"]),
-     (["s109A", "ss(3)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)"]),
-     (["s109A", "ss(3)", "p(f)"], [])]
-    ["s109A", "ss(3)", "p(f)"] [] ["pt4"] = true := by decide +kernel
-
 /-- s. 133B(1): “section 125B(6)(a)” — …ergo a further assessment until after the end of—unless, by virtue of section 125B(6)(a) of this Act or subsection (2) below, he is required by the Registrar…
 s. 125B(6)(a): repealed
 https://www.legislation.gov.uk/ukpga/1988/52/section/133B/1 -/
@@ -190,24 +106,6 @@ theorem «s. 144B(3) — cites repealed text» :
      (["s144", "ss(2)", "p(d)"], [])]
     ["s144B", "ss(3)"] [] ["s144", "ss(2)", "p(d)"] [(["s144", "ss(2)", "p(d)"], "repealed")] = true := by decide +kernel
 
-/-- s. 144D(1): “Schedule 2A” — …Schedule 2A makes provision about the immobilisation of vehicles as regards which…
-https://www.legislation.gov.uk/ukpga/1988/52/section/144D/1 -/
-theorem «s. 144D(1) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s144D"], ["ss(1)", "ss(2)"]),
-     (["s144D", "ss(1)"], [])]
-    ["s144D", "ss(1)"] [] ["sch2A"] = true := by decide +kernel
-
-/-- s. 144D(2): “Schedule 2A” — …or under regulations made under section 160 of this Act by virtue of Schedule 2A to this Act—…
-https://www.legislation.gov.uk/ukpga/1988/52/section/144D/2 -/
-theorem «s. 144D(2) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s144D"], ["ss(1)", "ss(2)"]),
-     (["s144D", "ss(2)"], ["p(a)", "p(b)"])]
-    ["s144D", "ss(2)"] [] ["sch2A"] = true := by decide +kernel
-
 /-- s. 183(1)(c): “section 103(3)” — …Part III of this Act, except section 103(3),…
 s. 103(3): text shown as repealed (. . .)
 https://www.legislation.gov.uk/ukpga/1988/52/section/183/1/c -/
@@ -220,25 +118,6 @@ theorem «s. 183(1)(c) — cites repealed text» :
      (["s183", "ss(1)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"]),
      (["s183", "ss(1)", "p(c)"], [])]
     ["s183", "ss(1)", "p(c)"] [] ["s103", "ss(3)"] [(["s103", "ss(3)"], "repealed")] = true := by decide +kernel
-
-/-- s. 183(1)(d): “Part IV” — …Part IV of this Act, and…
-https://www.legislation.gov.uk/ukpga/1988/52/section/183/1/d -/
-theorem «s. 183(1)(d) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s183"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)"]),
-     (["s183", "ss(1)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"]),
-     (["s183", "ss(1)", "p(d)"], [])]
-    ["s183", "ss(1)", "p(d)"] [] ["pt4"] = true := by decide +kernel
-
-/-- s. 183(6): “Part IV” — …The functions under Part IV of this Act of traffic commissioners in relation to licences issued t…
-https://www.legislation.gov.uk/ukpga/1988/52/section/183/6 -/
-theorem «s. 183(6) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s183"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)"]),
-     (["s183", "ss(6)"], [])]
-    ["s183", "ss(6)"] [] ["pt4"] = true := by decide +kernel
 
 /-- s. 108
 The whole text of the provision; words inside “ ” are ignored.

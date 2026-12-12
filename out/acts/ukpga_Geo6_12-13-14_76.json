@@ -11,7 +11,57 @@
   "adjusted_levels": 0,
   "live_provisions": 1260
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 27A(7)(a)",
+   "from_uri": "ukpga/Geo6/12-13-14/76/part/III/crossheading/issue-of-certificates/section/27A/7/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_76.s27A.«ss(7)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 27A(7)(b)",
+   "from_uri": "ukpga/Geo6/12-13-14/76/part/III/crossheading/issue-of-certificates/section/27A/7/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_76.s27A.«ss(7)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_76.s38` has been deprecated: s. 38 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/76/section/38)",
+   "hint": "s. 38: text shown as repealed (. . .)",
+   "target_uri": "ukpga/Geo6/12-13-14/76/section/38",
+   "context": "stale",
+   "from": "s. 33(3)(a)",
+   "from_uri": "ukpga/Geo6/12-13-14/76/section/33/3/a",
+   "phrase": "section 26(1)(dd), 37 or 38",
+   "snippet": "in the case of a marriage which is to be solemnized in pursuance of section 26(1)(dd), 37 or 38, on the expiry of three months; and",
+   "title": "",
+   "from_status": "live",
+   "target": "s38"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 37 has no (d) directly; the provision is now s. 37(1)(d) (a level was added later and this citation was not updated)",
+   "lean": "Invalid field `p(d)`: The environment does not contain `UKLaw.Provision.«p(d)»`, so it is not possible to project the field `p(d)` from an expression\n  s37\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 39A(7)(b)",
+   "from_uri": "ukpga/Geo6/12-13-14/76/section/39A/7/b",
+   "phrase": "section 37(d)",
+   "snippet": "section 37(d) does not apply.",
+   "title": "",
+   "from_status": "live",
+   "target": "s37.p(d)"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

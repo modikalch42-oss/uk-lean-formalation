@@ -4,12 +4,12 @@
  "valid": "2026-10-05",
  "unapplied_effects": 35,
  "stats": {
-  "provisions": 3504,
-  "refs": 547,
+  "provisions": 3503,
+  "refs": 539,
   "skipped_provisions": 1084,
-  "relative_refs": 284,
+  "relative_refs": 280,
   "adjusted_levels": 0,
-  "live_provisions": 3317
+  "live_provisions": 3316
  },
  "findings": [
   {
@@ -155,35 +155,9 @@
   {
    "kind": "dangling-missing",
    "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `p23`",
-   "confidence": "low",
-   "from": "Sch. 5 Pt. 3 para. 7(1)",
-   "from_uri": "ukpga/2003/39/schedule/5/paragraph/7/1",
-   "phrase": "paragraph 23, 32",
-   "snippet": "t apply where the court is hearing P's case following an appeal under paragraph 23, 32 or, 37(9) or 37A(4).",
-   "title": "",
-   "from_status": "live",
-   "target": "p23"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `p32`",
-   "confidence": "low",
-   "from": "Sch. 5 Pt. 3 para. 7(1)",
-   "from_uri": "ukpga/2003/39/schedule/5/paragraph/7/1",
-   "phrase": "paragraph 23, 32",
-   "snippet": "t apply where the court is hearing P's case following an appeal under paragraph 23, 32 or, 37(9) or 37A(4).",
-   "title": "",
-   "from_status": "live",
-   "target": "p32"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
    "lean": "Unknown identifier `p1`",
    "confidence": "low",
-   "from": "Sch. 5 Pt. 3n1 para. 9C(3B) [list item 2]",
+   "from": "Sch. 5 Pt. 3 para. 9C(3B) [list item 2]",
    "from_uri": "",
    "phrase": "paragraph 1",
    "snippet": "“P” has the meaning given by paragraph 1.",

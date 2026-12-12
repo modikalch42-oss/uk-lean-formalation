@@ -4,12 +4,12 @@
  "valid": "2026-10-01",
  "unapplied_effects": 20,
  "stats": {
-  "provisions": 8658,
+  "provisions": 8657,
   "refs": 2391,
   "skipped_provisions": 526,
   "relative_refs": 1048,
   "adjusted_levels": 0,
-  "live_provisions": 8260
+  "live_provisions": 8259
  },
  "findings": [
   {
@@ -83,19 +83,6 @@
    "title": "",
    "from_status": "live",
    "target": "s124C"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt2`",
-   "confidence": "high",
-   "from": "s. 62(6)",
-   "from_uri": "ukpga/1986/45/section/62/6",
-   "phrase": "Part II",
-   "snippet": "en of any period during which the company is in administration, under Part II of this Act ",
-   "title": "",
-   "from_status": "live",
-   "target": "pt2"
   },
   {
    "kind": "cites-repealed",
@@ -367,11 +354,6 @@
   }
  ],
  "notes": [
-  {
-   "kind": "version-pair",
-   "name": "s. 9(3)(b)(i)",
-   "detail": "expired/- and expired/-"
-  },
   {
    "kind": "version-pair",
    "name": "s. 422(1A)",

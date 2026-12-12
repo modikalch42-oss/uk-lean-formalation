@@ -11,7 +11,19 @@
   "adjusted_levels": 0,
   "live_provisions": 81
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 6",
+   "from_uri": "ukpga/Edw7/7/53/part/6",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Edw7_7_53.pt6` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

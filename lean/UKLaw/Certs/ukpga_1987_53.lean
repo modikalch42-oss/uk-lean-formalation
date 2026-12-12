@@ -21,14 +21,4 @@ theorem «s. 9(7)(b) — dead reference» :
      (["s9", "ss(7)", "p(b)"], [])]
     ["s9", "ss(7)", "p(b)"] [] ["s28G", "ss(2)"] = true := by decide +kernel
 
-/-- s. 35(1): “Part I of Schedule 4” — …nce with the provisions of this Act, construct the works specified in Part I of Schedule 4 to this Act (referred to below in this Act as the A20 improvement wor…
-https://www.legislation.gov.uk/ukpga/1987/53/section/35/1 -/
-theorem «s. 35(1) — dead reference» :
-    Unresolved
-    [([], root),
-     (["s35"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)"]),
-     (["sch4"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "ptIIn1", "ptIIn2", "ptIn1", "ptIn2", "pt3"]),
-     (["s35", "ss(1)"], [])]
-    ["s35", "ss(1)"] [] ["sch4", "pt1"] = true := by decide +kernel
-
 end UKLaw.Certs.ukpga_1987_53

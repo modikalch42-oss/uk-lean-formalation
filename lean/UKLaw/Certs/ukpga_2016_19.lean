@@ -12,6 +12,75 @@ def source : Source := { act := "ukpga/2016/19", title := "Immigration Act 2016"
 /-- Everything at the top level of the Act (sections, Schedules, Parts). -/
 def root : List String := ["pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9", "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s26", "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35", "s36", "s37", "s38", "s39", "s40", "s41", "s42", "s43", "s44", "s45", "s46", "s47", "s48", "s49", "s50", "s51", "s52", "s53", "s54", "s55", "s56", "s57", "s58", "s59", "s60", "s61", "s62", "s63", "s64", "s65", "s66", "s67", "s68", "s69", "s70", "s71", "s72", "s73", "s74", "s75", "s76", "s77", "s78", "s79", "s80", "s81", "s82", "s83", "s84", "s85", "s86", "s87", "s88", "s89", "s90", "s91", "s92", "s93", "s94", "s95", "s96", "sch1", "sch2", "sch3", "sch4", "sch5", "sch6", "sch7", "sch8", "sch9", "sch10", "sch11", "sch12", "sch13", "sch14", "sch15"]
 
+/-- s. 74(2): “Part 1A” — …In that Schedule after Part 1 insert the Part 1A set out in Schedule 13.…
+https://www.legislation.gov.uk/ukpga/2016/19/section/74/2 -/
+theorem «s. 74(2) — dead reference» :
+    Unresolved
+    [([], root),
+     (["s74"], ["ss(1)", "ss(2)"]),
+     (["s74", "ss(2)"], [])]
+    ["s74", "ss(2)"] [] ["pt1A"] = true := by decide +kernel
+
+/-- s. 93(2)(a): “section 3” — …regulations under section 3 which amend or repeal primary legislation,…
+s. 3: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2016/19/section/93/2/a -/
+theorem «s. 93(2)(a) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s3"], []),
+     (["s93"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s93", "ss(2)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(fb)", "p(g)", "p(h)", "p(i)", "p(j)", "p(k)", "p(l)", "p(m)"]),
+     (["s93", "ss(2)", "p(a)"], [])]
+    ["s93", "ss(2)", "p(a)"] [] ["s3"] [(["s3"], "repealed")] = true := by decide +kernel
+
+/-- s. 93(2)(b): “section 6” — …regulations under section 6,…
+s. 6: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2016/19/section/93/2/b -/
+theorem «s. 93(2)(b) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s6"], []),
+     (["s93"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s93", "ss(2)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(fb)", "p(g)", "p(h)", "p(i)", "p(j)", "p(k)", "p(l)", "p(m)"]),
+     (["s93", "ss(2)", "p(b)"], [])]
+    ["s93", "ss(2)", "p(b)"] [] ["s6"] [(["s6"], "repealed")] = true := by decide +kernel
+
+/-- s. 93(2)(d): “section 14, 15 or 21” — …regulations under section 14, 15 or 21,…
+s. 14: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2016/19/section/93/2/d -/
+theorem «s. 93(2)(d) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s14"], []),
+     (["s93"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s93", "ss(2)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(fb)", "p(g)", "p(h)", "p(i)", "p(j)", "p(k)", "p(l)", "p(m)"]),
+     (["s93", "ss(2)", "p(d)"], [])]
+    ["s93", "ss(2)", "p(d)"] [] ["s14"] [(["s14"], "repealed")] = true := by decide +kernel
+
+/-- s. 93(2)(d): “section 14, 15 or 21” — …regulations under section 14, 15 or 21,…
+s. 15: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2016/19/section/93/2/d -/
+theorem «s. 93(2)(d) — cites repealed text #2» :
+    CitesRepealed
+    [([], root),
+     (["s15"], []),
+     (["s93"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s93", "ss(2)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(fb)", "p(g)", "p(h)", "p(i)", "p(j)", "p(k)", "p(l)", "p(m)"]),
+     (["s93", "ss(2)", "p(d)"], [])]
+    ["s93", "ss(2)", "p(d)"] [] ["s15"] [(["s15"], "repealed")] = true := by decide +kernel
+
+/-- s. 93(2)(d): “section 14, 15 or 21” — …regulations under section 14, 15 or 21,…
+s. 21: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2016/19/section/93/2/d -/
+theorem «s. 93(2)(d) — cites repealed text #3» :
+    CitesRepealed
+    [([], root),
+     (["s21"], []),
+     (["s93"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s93", "ss(2)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(fb)", "p(g)", "p(h)", "p(i)", "p(j)", "p(k)", "p(l)", "p(m)"]),
+     (["s93", "ss(2)", "p(d)"], [])]
+    ["s93", "ss(2)", "p(d)"] [] ["s21"] [(["s21"], "repealed")] = true := by decide +kernel
+
 /-- s. 48
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2016/19/section/48 -/

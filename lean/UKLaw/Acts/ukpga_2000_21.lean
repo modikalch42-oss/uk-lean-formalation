@@ -359,10 +359,6 @@ def «s69» : Provision := repealed "ukpga/2000/21/section/69"
 def «s70» : Provision := repealed "ukpga/2000/21/section/70"
 @[deprecated "s. 71 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/21/section/71)" (since := "revised text 2026-09-01")]
 def «s71» : Provision := repealed "ukpga/2000/21/section/71"
-@[deprecated "Pt. 3 Ch. IVn1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/21/part/III/chapter/IVn1)" (since := "revised text 2026-09-01")]
-def «pt3».«chIVn1» : Provision := repealed "ukpga/2000/21/part/III/chapter/IVn1"
-@[deprecated "s. 72 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/21/section/72)" (since := "revised text 2026-09-01")]
-def «s72» : Provision := repealed "ukpga/2000/21/section/72"
 def «pt4» : Provision := live "ukpga/2000/21/part/IV"
 def «s73» : Provision := live "ukpga/2000/21/section/73"
 @[deprecated "s. 73(1) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/21/section/73/1)" (since := "revised text 2026-09-01")]
@@ -1619,6 +1615,8 @@ def «sch10».«p18» : Provision := live "ukpga/2000/21/schedule/10/paragraph/1
 def «sch10».«p18».«sp(1)» : Provision := live "ukpga/2000/21/schedule/10/paragraph/18/1"
 def «sch10».«p18».«sp(2)» : Provision := live "ukpga/2000/21/schedule/10/paragraph/18/2"
 def «sch11» : Provision := live "ukpga/2000/21/schedule/11"
+@[deprecated "s. 72 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2000/21/section/72)" (since := "revised text 2026-09-01")]
+def «s72» : Provision := repealed "ukpga/2000/21/section/72"
 end UKLaw.ukpga_2000_21
 
 namespace UKLaw.ukpga_2000_21.«s33A».«ss(2)».«p(a)»

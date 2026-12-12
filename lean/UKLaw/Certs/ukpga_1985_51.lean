@@ -30,7 +30,7 @@ theorem «s. 29(1) — cites repealed text» :
     CitesRepealed
     [([], root),
      (["s29"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)"]),
-     (["sch10"], ["ptIIIn1", "ptIIIn2", "pt1", "pt2", "pt4", "pt5", "pt6"]),
+     (["sch10"], ["pt1", "pt2", "pt3", "pt4", "pt5", "pt6"]),
      (["s29", "ss(1)"], [])]
     ["s29", "ss(1)"] [] ["sch10"] [(["sch10"], "repealed")] = true := by decide +kernel
 

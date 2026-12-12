@@ -195,150 +195,7 @@ def «s21».«li1» : Provision := repealed ""
 def «s21».«li2» : Provision := repealed ""
 def «s21».«li3» : Provision := live ""
 def «s21».«li4» : Provision := live ""
-def «pt2» : Provision := live "ukpga/2008/13/part/2"
-def «s22» : Provision := live "ukpga/2008/13/section/22"
-def «s22».«ss(A1)» : Provision := live "ukpga/2008/13/section/22/A1"
-def «s22».«ss(1)» : Provision := live "ukpga/2008/13/section/22/1"
-def «s22».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/22/1/a"
-def «s22».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/22/1/b"
-def «s22».«ss(1A)» : Provision := live "ukpga/2008/13/section/22/1A"
-def «s22».«ss(1B)» : Provision := live "ukpga/2008/13/section/22/1B"
-def «s22».«ss(1B)».«p(a)» : Provision := live "ukpga/2008/13/section/22/1B/a"
-def «s22».«ss(1B)».«p(b)» : Provision := live "ukpga/2008/13/section/22/1B/b"
-def «s22».«ss(1B)».«p(c)» : Provision := live "ukpga/2008/13/section/22/1B/c"
-def «s22».«ss(1B)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/22/1B/c/i"
-def «s22».«ss(1B)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/22/1B/c/ii"
-def «s22».«ss(2)» : Provision := live "ukpga/2008/13/section/22/2"
-def «s22».«ss(3)» : Provision := live "ukpga/2008/13/section/22/3"
-def «s22».«ss(4)» : Provision := live "ukpga/2008/13/section/22/4"
-def «s23» : Provision := live "ukpga/2008/13/section/23"
-def «s23».«ss(1)» : Provision := live "ukpga/2008/13/section/23/1"
-def «s23».«ss(2)» : Provision := live "ukpga/2008/13/section/23/2"
-def «s23».«ss(3)» : Provision := live "ukpga/2008/13/section/23/3"
-def «s23».«ss(4)» : Provision := live "ukpga/2008/13/section/23/4"
-def «s24» : Provision := live "ukpga/2008/13/section/24"
-def «s24».«ss(1)» : Provision := live "ukpga/2008/13/section/24/1"
-def «s24».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/24/1/a"
-def «s24».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/24/1/b"
-def «s24».«ss(1)».«p(c)» : Provision := live "ukpga/2008/13/section/24/1/c"
-def «s24».«ss(2)» : Provision := live "ukpga/2008/13/section/24/2"
-def «s24».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/24/2/a"
-def «s24».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/24/2/b"
-def «s24».«ss(3)» : Provision := live "ukpga/2008/13/section/24/3"
-def «s24».«ss(4)» : Provision := live "ukpga/2008/13/section/24/4"
-def «s24».«ss(5)» : Provision := live "ukpga/2008/13/section/24/5"
-def «s24».«ss(6)» : Provision := live "ukpga/2008/13/section/24/6"
-def «s24».«ss(7)» : Provision := live "ukpga/2008/13/section/24/7"
-def «s25» : Provision := live "ukpga/2008/13/section/25"
-def «s25».«ss(1)» : Provision := live "ukpga/2008/13/section/25/1"
-def «s25».«ss(2)» : Provision := live "ukpga/2008/13/section/25/2"
-def «s26» : Provision := live "ukpga/2008/13/section/26"
-def «s26».«ss(1)» : Provision := live "ukpga/2008/13/section/26/1"
-def «s26».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/26/1/a"
-def «s26».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/26/1/b"
-def «s26».«ss(2)» : Provision := live "ukpga/2008/13/section/26/2"
-def «s26».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/26/2/a"
-def «s26».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/26/2/b"
-def «s26».«ss(3)» : Provision := live "ukpga/2008/13/section/26/3"
-def «s26».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/26/3/a"
-def «s26».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/26/3/b"
-def «s26».«ss(4)» : Provision := live "ukpga/2008/13/section/26/4"
-def «s26».«ss(5)» : Provision := live "ukpga/2008/13/section/26/5"
-def «s26».«ss(5)».«p(a)» : Provision := live "ukpga/2008/13/section/26/5/a"
-def «s26».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/26/5/b"
-def «s26».«ss(6)» : Provision := live "ukpga/2008/13/section/26/6"
-def «s27» : Provision := live "ukpga/2008/13/section/27"
-def «s27».«ss(1)» : Provision := live "ukpga/2008/13/section/27/1"
-def «s27».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/27/1/a"
-def «s27».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/27/1/b"
-def «s27».«ss(2)» : Provision := live "ukpga/2008/13/section/27/2"
-def «s28» : Provision := live "ukpga/2008/13/section/28"
-def «s28».«ss(1)» : Provision := live "ukpga/2008/13/section/28/1"
-def «s28».«ss(2)» : Provision := live "ukpga/2008/13/section/28/2"
-def «s28».«ss(3)» : Provision := live "ukpga/2008/13/section/28/3"
-def «s28».«ss(4)» : Provision := live "ukpga/2008/13/section/28/4"
-def «s28».«ss(4)».«p(a)» : Provision := live "ukpga/2008/13/section/28/4/a"
-def «s28».«ss(4)».«p(b)» : Provision := live "ukpga/2008/13/section/28/4/b"
-def «s28».«ss(5)» : Provision := live "ukpga/2008/13/section/28/5"
-def «s28».«ss(5)».«p(a)» : Provision := live "ukpga/2008/13/section/28/5/a"
-def «s28».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/28/5/b"
-def «s28».«ss(5)».«p(c)» : Provision := live "ukpga/2008/13/section/28/5/c"
-def «s28».«ss(6)» : Provision := live "ukpga/2008/13/section/28/6"
-def «s28».«ss(7)» : Provision := live "ukpga/2008/13/section/28/7"
-def «s28».«ss(8)» : Provision := live "ukpga/2008/13/section/28/8"
-def «s28».«ss(9)» : Provision := live "ukpga/2008/13/section/28/9"
-def «s28».«ss(9)».«p(a)» : Provision := live "ukpga/2008/13/section/28/9/a"
-def «s28».«ss(9)».«p(b)» : Provision := live "ukpga/2008/13/section/28/9/b"
-def «s28».«ss(10)» : Provision := live "ukpga/2008/13/section/28/10"
-def «s28».«ss(10)».«p(a)» : Provision := live "ukpga/2008/13/section/28/10/a"
-def «s28».«ss(10)».«p(b)» : Provision := live "ukpga/2008/13/section/28/10/b"
-def «s28».«ss(10)».«p(c)» : Provision := live "ukpga/2008/13/section/28/10/c"
-def «s28».«ss(10)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/28/10/c/i"
-def «s28».«ss(10)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/28/10/c/ii"
-def «s29» : Provision := live "ukpga/2008/13/section/29"
-def «s29».«ss(1)» : Provision := live "ukpga/2008/13/section/29/1"
-def «s29».«ss(2)» : Provision := live "ukpga/2008/13/section/29/2"
-def «s29».«ss(3)» : Provision := live "ukpga/2008/13/section/29/3"
-def «s29».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/29/3/a"
-def «s29».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/29/3/b"
-def «s30» : Provision := live "ukpga/2008/13/section/30"
-def «s30».«ss(1)» : Provision := live "ukpga/2008/13/section/30/1"
-def «s30».«ss(2)» : Provision := live "ukpga/2008/13/section/30/2"
-def «s30».«ss(3)» : Provision := live "ukpga/2008/13/section/30/3"
-def «s30».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/30/3/a"
-def «s30».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/30/3/b"
-def «s30».«ss(3A)» : Provision := live "ukpga/2008/13/section/30/3A"
-def «s30».«ss(4)» : Provision := live "ukpga/2008/13/section/30/4"
-def «s30».«ss(5)» : Provision := live "ukpga/2008/13/section/30/5"
-def «s30».«ss(6)» : Provision := live "ukpga/2008/13/section/30/6"
-def «s30».«ss(7)» : Provision := live "ukpga/2008/13/section/30/7"
-def «s30».«ss(7A)» : Provision := live "ukpga/2008/13/section/30/7A"
-def «s30».«ss(7A)».«p(a)» : Provision := live "ukpga/2008/13/section/30/7A/a"
-def «s30».«ss(7A)».«p(b)» : Provision := live "ukpga/2008/13/section/30/7A/b"
-def «s30».«ss(7B)» : Provision := live "ukpga/2008/13/section/30/7B"
-def «s30».«ss(7C)» : Provision := live "ukpga/2008/13/section/30/7C"
-def «s30».«ss(7D)» : Provision := live "ukpga/2008/13/section/30/7D"
-def «s30».«ss(7E)» : Provision := live "ukpga/2008/13/section/30/7E"
-@[deprecated "s. 30(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/30/8)" (since := "revised text 2026-10-29")]
-def «s30».«ss(8)» : Provision := repealed "ukpga/2008/13/section/30/8"
-def «s30».«ss(9)» : Provision := live "ukpga/2008/13/section/30/9"
-def «s30».«ss(9A)» : Provision := live "ukpga/2008/13/section/30/9A"
-def «s30».«ss(9B)» : Provision := live "ukpga/2008/13/section/30/9B"
-def «s30».«ss(10)» : Provision := live "ukpga/2008/13/section/30/10"
-def «s30».«ss(11)» : Provision := live "ukpga/2008/13/section/30/11"
-def «s30».«ss(11)».«p(a)» : Provision := live "ukpga/2008/13/section/30/11/a"
-def «s30».«ss(11)».«p(b)» : Provision := live "ukpga/2008/13/section/30/11/b"
-def «s30».«ss(11)».«p(c)» : Provision := live "ukpga/2008/13/section/30/11/c"
-def «s30».«ss(11)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/30/11/c/i"
-def «s30».«ss(11)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/30/11/c/ii"
-def «s31» : Provision := live "ukpga/2008/13/section/31"
-@[deprecated "s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/32)" (since := "revised text 2026-10-29")]
-def «s32» : Provision := repealed "ukpga/2008/13/section/32"
-def «s33» : Provision := live "ukpga/2008/13/section/33"
-def «s33».«ss(1)» : Provision := live "ukpga/2008/13/section/33/1"
-def «s33».«ss(2)» : Provision := live "ukpga/2008/13/section/33/2"
-def «s33».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/33/2/a"
-def «s33».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/33/2/b"
-def «s33».«ss(2)».«p(c)» : Provision := live "ukpga/2008/13/section/33/2/c"
-def «s33».«ss(3)» : Provision := live "ukpga/2008/13/section/33/3"
-def «s33».«ss(4)» : Provision := live "ukpga/2008/13/section/33/4"
-def «s33».«ss(5)» : Provision := live "ukpga/2008/13/section/33/5"
-@[deprecated "s. 33(5)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/33/5/a)" (since := "revised text 2026-10-29")]
-def «s33».«ss(5)».«p(a)» : Provision := repealed "ukpga/2008/13/section/33/5/a"
-def «s33».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/33/5/b"
-def «s33».«ss(6)» : Provision := live "ukpga/2008/13/section/33/6"
-def «s33».«ss(7)» : Provision := live "ukpga/2008/13/section/33/7"
-def «s34» : Provision := live "ukpga/2008/13/section/34"
-def «s34».«ss(1)» : Provision := live "ukpga/2008/13/section/34/1"
-def «s34».«ss(2)» : Provision := live "ukpga/2008/13/section/34/2"
-def «s35» : Provision := live "ukpga/2008/13/section/35"
-def «s35».«li1» : Provision := live ""
-@[deprecated "s. 35 [list item 2] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2026-10-29")]
-def «s35».«li2» : Provision := repealed ""
-def «s35».«li3» : Provision := live ""
-def «s35».«li4» : Provision := live ""
-def «s35».«li5» : Provision := live ""
-def «pt2n1» : Provision := live "ukpga/2008/13/part/2n1"
+def «pt2» : Provision := live "ukpga/2008/13/part/2n1"
 def «s22A» : Provision := live "ukpga/2008/13/section/22A"
 def «s22A».«ss(1)» : Provision := live "ukpga/2008/13/section/22A/1"
 def «s22A».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/22A/1/a"
@@ -1454,6 +1311,148 @@ def «sch4A».«p9» : Provision := live "ukpga/2008/13/schedule/4A/paragraph/9"
 def «sch5» : Provision := live "ukpga/2008/13/schedule/5"
 def «sch6» : Provision := live "ukpga/2008/13/schedule/6"
 def «sch7» : Provision := live "ukpga/2008/13/schedule/7"
+def «s22» : Provision := live "ukpga/2008/13/section/22"
+def «s22».«ss(A1)» : Provision := live "ukpga/2008/13/section/22/A1"
+def «s22».«ss(1)» : Provision := live "ukpga/2008/13/section/22/1"
+def «s22».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/22/1/a"
+def «s22».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/22/1/b"
+def «s22».«ss(1A)» : Provision := live "ukpga/2008/13/section/22/1A"
+def «s22».«ss(1B)» : Provision := live "ukpga/2008/13/section/22/1B"
+def «s22».«ss(1B)».«p(a)» : Provision := live "ukpga/2008/13/section/22/1B/a"
+def «s22».«ss(1B)».«p(b)» : Provision := live "ukpga/2008/13/section/22/1B/b"
+def «s22».«ss(1B)».«p(c)» : Provision := live "ukpga/2008/13/section/22/1B/c"
+def «s22».«ss(1B)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/22/1B/c/i"
+def «s22».«ss(1B)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/22/1B/c/ii"
+def «s22».«ss(2)» : Provision := live "ukpga/2008/13/section/22/2"
+def «s22».«ss(3)» : Provision := live "ukpga/2008/13/section/22/3"
+def «s22».«ss(4)» : Provision := live "ukpga/2008/13/section/22/4"
+def «s23» : Provision := live "ukpga/2008/13/section/23"
+def «s23».«ss(1)» : Provision := live "ukpga/2008/13/section/23/1"
+def «s23».«ss(2)» : Provision := live "ukpga/2008/13/section/23/2"
+def «s23».«ss(3)» : Provision := live "ukpga/2008/13/section/23/3"
+def «s23».«ss(4)» : Provision := live "ukpga/2008/13/section/23/4"
+def «s24» : Provision := live "ukpga/2008/13/section/24"
+def «s24».«ss(1)» : Provision := live "ukpga/2008/13/section/24/1"
+def «s24».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/24/1/a"
+def «s24».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/24/1/b"
+def «s24».«ss(1)».«p(c)» : Provision := live "ukpga/2008/13/section/24/1/c"
+def «s24».«ss(2)» : Provision := live "ukpga/2008/13/section/24/2"
+def «s24».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/24/2/a"
+def «s24».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/24/2/b"
+def «s24».«ss(3)» : Provision := live "ukpga/2008/13/section/24/3"
+def «s24».«ss(4)» : Provision := live "ukpga/2008/13/section/24/4"
+def «s24».«ss(5)» : Provision := live "ukpga/2008/13/section/24/5"
+def «s24».«ss(6)» : Provision := live "ukpga/2008/13/section/24/6"
+def «s24».«ss(7)» : Provision := live "ukpga/2008/13/section/24/7"
+def «s25» : Provision := live "ukpga/2008/13/section/25"
+def «s25».«ss(1)» : Provision := live "ukpga/2008/13/section/25/1"
+def «s25».«ss(2)» : Provision := live "ukpga/2008/13/section/25/2"
+def «s26» : Provision := live "ukpga/2008/13/section/26"
+def «s26».«ss(1)» : Provision := live "ukpga/2008/13/section/26/1"
+def «s26».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/26/1/a"
+def «s26».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/26/1/b"
+def «s26».«ss(2)» : Provision := live "ukpga/2008/13/section/26/2"
+def «s26».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/26/2/a"
+def «s26».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/26/2/b"
+def «s26».«ss(3)» : Provision := live "ukpga/2008/13/section/26/3"
+def «s26».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/26/3/a"
+def «s26».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/26/3/b"
+def «s26».«ss(4)» : Provision := live "ukpga/2008/13/section/26/4"
+def «s26».«ss(5)» : Provision := live "ukpga/2008/13/section/26/5"
+def «s26».«ss(5)».«p(a)» : Provision := live "ukpga/2008/13/section/26/5/a"
+def «s26».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/26/5/b"
+def «s26».«ss(6)» : Provision := live "ukpga/2008/13/section/26/6"
+def «s27» : Provision := live "ukpga/2008/13/section/27"
+def «s27».«ss(1)» : Provision := live "ukpga/2008/13/section/27/1"
+def «s27».«ss(1)».«p(a)» : Provision := live "ukpga/2008/13/section/27/1/a"
+def «s27».«ss(1)».«p(b)» : Provision := live "ukpga/2008/13/section/27/1/b"
+def «s27».«ss(2)» : Provision := live "ukpga/2008/13/section/27/2"
+def «s28» : Provision := live "ukpga/2008/13/section/28"
+def «s28».«ss(1)» : Provision := live "ukpga/2008/13/section/28/1"
+def «s28».«ss(2)» : Provision := live "ukpga/2008/13/section/28/2"
+def «s28».«ss(3)» : Provision := live "ukpga/2008/13/section/28/3"
+def «s28».«ss(4)» : Provision := live "ukpga/2008/13/section/28/4"
+def «s28».«ss(4)».«p(a)» : Provision := live "ukpga/2008/13/section/28/4/a"
+def «s28».«ss(4)».«p(b)» : Provision := live "ukpga/2008/13/section/28/4/b"
+def «s28».«ss(5)» : Provision := live "ukpga/2008/13/section/28/5"
+def «s28».«ss(5)».«p(a)» : Provision := live "ukpga/2008/13/section/28/5/a"
+def «s28».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/28/5/b"
+def «s28».«ss(5)».«p(c)» : Provision := live "ukpga/2008/13/section/28/5/c"
+def «s28».«ss(6)» : Provision := live "ukpga/2008/13/section/28/6"
+def «s28».«ss(7)» : Provision := live "ukpga/2008/13/section/28/7"
+def «s28».«ss(8)» : Provision := live "ukpga/2008/13/section/28/8"
+def «s28».«ss(9)» : Provision := live "ukpga/2008/13/section/28/9"
+def «s28».«ss(9)».«p(a)» : Provision := live "ukpga/2008/13/section/28/9/a"
+def «s28».«ss(9)».«p(b)» : Provision := live "ukpga/2008/13/section/28/9/b"
+def «s28».«ss(10)» : Provision := live "ukpga/2008/13/section/28/10"
+def «s28».«ss(10)».«p(a)» : Provision := live "ukpga/2008/13/section/28/10/a"
+def «s28».«ss(10)».«p(b)» : Provision := live "ukpga/2008/13/section/28/10/b"
+def «s28».«ss(10)».«p(c)» : Provision := live "ukpga/2008/13/section/28/10/c"
+def «s28».«ss(10)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/28/10/c/i"
+def «s28».«ss(10)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/28/10/c/ii"
+def «s29» : Provision := live "ukpga/2008/13/section/29"
+def «s29».«ss(1)» : Provision := live "ukpga/2008/13/section/29/1"
+def «s29».«ss(2)» : Provision := live "ukpga/2008/13/section/29/2"
+def «s29».«ss(3)» : Provision := live "ukpga/2008/13/section/29/3"
+def «s29».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/29/3/a"
+def «s29».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/29/3/b"
+def «s30» : Provision := live "ukpga/2008/13/section/30"
+def «s30».«ss(1)» : Provision := live "ukpga/2008/13/section/30/1"
+def «s30».«ss(2)» : Provision := live "ukpga/2008/13/section/30/2"
+def «s30».«ss(3)» : Provision := live "ukpga/2008/13/section/30/3"
+def «s30».«ss(3)».«p(a)» : Provision := live "ukpga/2008/13/section/30/3/a"
+def «s30».«ss(3)».«p(b)» : Provision := live "ukpga/2008/13/section/30/3/b"
+def «s30».«ss(3A)» : Provision := live "ukpga/2008/13/section/30/3A"
+def «s30».«ss(4)» : Provision := live "ukpga/2008/13/section/30/4"
+def «s30».«ss(5)» : Provision := live "ukpga/2008/13/section/30/5"
+def «s30».«ss(6)» : Provision := live "ukpga/2008/13/section/30/6"
+def «s30».«ss(7)» : Provision := live "ukpga/2008/13/section/30/7"
+def «s30».«ss(7A)» : Provision := live "ukpga/2008/13/section/30/7A"
+def «s30».«ss(7A)».«p(a)» : Provision := live "ukpga/2008/13/section/30/7A/a"
+def «s30».«ss(7A)».«p(b)» : Provision := live "ukpga/2008/13/section/30/7A/b"
+def «s30».«ss(7B)» : Provision := live "ukpga/2008/13/section/30/7B"
+def «s30».«ss(7C)» : Provision := live "ukpga/2008/13/section/30/7C"
+def «s30».«ss(7D)» : Provision := live "ukpga/2008/13/section/30/7D"
+def «s30».«ss(7E)» : Provision := live "ukpga/2008/13/section/30/7E"
+@[deprecated "s. 30(8) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/30/8)" (since := "revised text 2026-10-29")]
+def «s30».«ss(8)» : Provision := repealed "ukpga/2008/13/section/30/8"
+def «s30».«ss(9)» : Provision := live "ukpga/2008/13/section/30/9"
+def «s30».«ss(9A)» : Provision := live "ukpga/2008/13/section/30/9A"
+def «s30».«ss(9B)» : Provision := live "ukpga/2008/13/section/30/9B"
+def «s30».«ss(10)» : Provision := live "ukpga/2008/13/section/30/10"
+def «s30».«ss(11)» : Provision := live "ukpga/2008/13/section/30/11"
+def «s30».«ss(11)».«p(a)» : Provision := live "ukpga/2008/13/section/30/11/a"
+def «s30».«ss(11)».«p(b)» : Provision := live "ukpga/2008/13/section/30/11/b"
+def «s30».«ss(11)».«p(c)» : Provision := live "ukpga/2008/13/section/30/11/c"
+def «s30».«ss(11)».«p(c)».«sp(i)» : Provision := live "ukpga/2008/13/section/30/11/c/i"
+def «s30».«ss(11)».«p(c)».«sp(ii)» : Provision := live "ukpga/2008/13/section/30/11/c/ii"
+def «s31» : Provision := live "ukpga/2008/13/section/31"
+@[deprecated "s. 32 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/32)" (since := "revised text 2026-10-29")]
+def «s32» : Provision := repealed "ukpga/2008/13/section/32"
+def «s33» : Provision := live "ukpga/2008/13/section/33"
+def «s33».«ss(1)» : Provision := live "ukpga/2008/13/section/33/1"
+def «s33».«ss(2)» : Provision := live "ukpga/2008/13/section/33/2"
+def «s33».«ss(2)».«p(a)» : Provision := live "ukpga/2008/13/section/33/2/a"
+def «s33».«ss(2)».«p(b)» : Provision := live "ukpga/2008/13/section/33/2/b"
+def «s33».«ss(2)».«p(c)» : Provision := live "ukpga/2008/13/section/33/2/c"
+def «s33».«ss(3)» : Provision := live "ukpga/2008/13/section/33/3"
+def «s33».«ss(4)» : Provision := live "ukpga/2008/13/section/33/4"
+def «s33».«ss(5)» : Provision := live "ukpga/2008/13/section/33/5"
+@[deprecated "s. 33(5)(a) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2008/13/section/33/5/a)" (since := "revised text 2026-10-29")]
+def «s33».«ss(5)».«p(a)» : Provision := repealed "ukpga/2008/13/section/33/5/a"
+def «s33».«ss(5)».«p(b)» : Provision := live "ukpga/2008/13/section/33/5/b"
+def «s33».«ss(6)» : Provision := live "ukpga/2008/13/section/33/6"
+def «s33».«ss(7)» : Provision := live "ukpga/2008/13/section/33/7"
+def «s34» : Provision := live "ukpga/2008/13/section/34"
+def «s34».«ss(1)» : Provision := live "ukpga/2008/13/section/34/1"
+def «s34».«ss(2)» : Provision := live "ukpga/2008/13/section/34/2"
+def «s35» : Provision := live "ukpga/2008/13/section/35"
+def «s35».«li1» : Provision := live ""
+@[deprecated "s. 35 [list item 2] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2026-10-29")]
+def «s35».«li2» : Provision := repealed ""
+def «s35».«li3» : Provision := live ""
+def «s35».«li4» : Provision := live ""
+def «s35».«li5» : Provision := live ""
 end UKLaw.ukpga_2008_13
 
 namespace UKLaw.ukpga_2008_13.«s1».«ss(3)»
@@ -1558,166 +1557,6 @@ end UKLaw.ukpga_2008_13.«s21».«li3»
 namespace UKLaw.ukpga_2008_13.«s21».«li4»
 example := cite «s4»
 end UKLaw.ukpga_2008_13.«s21».«li4»
-namespace UKLaw.ukpga_2008_13.«s22».«ss(A1)»
-example := cite «ss(1)»
-open UKLaw.ukpga_2008_13.«s22».«ss(1)» in example := cite «ss(1A)»
-end UKLaw.ukpga_2008_13.«s22».«ss(A1)»
-namespace UKLaw.ukpga_2008_13.«s22».«ss(1A)»
-example := cite «ss(1B)»
-end UKLaw.ukpga_2008_13.«s22».«ss(1A)»
-namespace UKLaw.ukpga_2008_13.«s22».«ss(3)»
-example := cite «ss(1B)».«p(b)»
-end UKLaw.ukpga_2008_13.«s22».«ss(3)»
-namespace UKLaw.ukpga_2008_13.«s23».«ss(2)»
-example := cite «pt1»
-end UKLaw.ukpga_2008_13.«s23».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(1)».«p(a)»
-example := cite «pt1»
-end UKLaw.ukpga_2008_13.«s24».«ss(1)».«p(a)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(2)»
-example := cite «ss(1)».«p(b)»
-example := cite «ss(1)».«p(c)»
-end UKLaw.ukpga_2008_13.«s24».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(2)».«p(a)»
-example := cite «pt1»
-end UKLaw.ukpga_2008_13.«s24».«ss(2)».«p(a)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(3)»
-example := cite «ss(1)».«p(b)»
-end UKLaw.ukpga_2008_13.«s24».«ss(3)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(4)»
-example := cite «ss(1)».«p(c)»
-end UKLaw.ukpga_2008_13.«s24».«ss(4)»
-namespace UKLaw.ukpga_2008_13.«s24».«ss(7)»
-example := cite «s22».«ss(1)»
-example := cite «s22».«ss(1A)»
-end UKLaw.ukpga_2008_13.«s24».«ss(7)»
-namespace UKLaw.ukpga_2008_13.«s25».«ss(2)»
-example := cite «s27»
-example := cite «s32»
-end UKLaw.ukpga_2008_13.«s25».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(1)»
-example := cite «s25».«ss(1)»
-end UKLaw.ukpga_2008_13.«s26».«ss(1)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(1)».«p(b)»
-example := cite «s25».«ss(1)»
-end UKLaw.ukpga_2008_13.«s26».«ss(1)».«p(b)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(2)»
-example := cite «s22».«ss(1)»
-open UKLaw.ukpga_2008_13.«s22».«ss(1)» in example := cite «ss(1)»
-end UKLaw.ukpga_2008_13.«s26».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(3)»
-example := cite «s25».«ss(1)»
-example := cite «ss(1)».«p(b)»
-end UKLaw.ukpga_2008_13.«s26».«ss(3)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(4)»
-example := cite «ss(3)»
-end UKLaw.ukpga_2008_13.«s26».«ss(4)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(5)»
-example := cite «s25».«ss(1)»
-example := cite «ss(2)»
-open UKLaw.ukpga_2008_13.«s26».«ss(2)» in example := cite «ss(4)»
-end UKLaw.ukpga_2008_13.«s26».«ss(5)»
-namespace UKLaw.ukpga_2008_13.«s26».«ss(6)»
-example := cite «s25».«ss(1)»
-end UKLaw.ukpga_2008_13.«s26».«ss(6)»
-namespace UKLaw.ukpga_2008_13.«s27».«ss(2)»
-example := cite «ss(1)»
-end UKLaw.ukpga_2008_13.«s27».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(3)»
-example := cite «ss(2)»
-end UKLaw.ukpga_2008_13.«s28».«ss(3)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(4)».«p(b)»
-example := cite «ss(2)»
-end UKLaw.ukpga_2008_13.«s28».«ss(4)».«p(b)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(5)»
-example := cite «ss(6)»
-end UKLaw.ukpga_2008_13.«s28».«ss(5)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(7)»
-example := cite «sch4»
-end UKLaw.ukpga_2008_13.«s28».«ss(7)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(8)»
-example := cite «sch4»
-end UKLaw.ukpga_2008_13.«s28».«ss(8)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(9)».«p(a)»
-example := cite «ss(1)»
-end UKLaw.ukpga_2008_13.«s28».«ss(9)».«p(a)»
-namespace UKLaw.ukpga_2008_13.«s28».«ss(10)»
-example := cite «ss(9)».«p(b)»
-end UKLaw.ukpga_2008_13.«s28».«ss(10)»
-namespace UKLaw.ukpga_2008_13.«s29».«ss(1)»
-example := cite «s28».«ss(1)»
-example := cite «s28».«ss(4)»
-end UKLaw.ukpga_2008_13.«s29».«ss(1)»
-namespace UKLaw.ukpga_2008_13.«s29».«ss(2)»
-example := cite «ss(1)»
-end UKLaw.ukpga_2008_13.«s29».«ss(2)»
-namespace UKLaw.ukpga_2008_13.«s29».«ss(3)»
-example := cite «ss(1)»
-example := cite «s28».«ss(1)»
-example := cite «s28».«ss(4)»
-end UKLaw.ukpga_2008_13.«s29».«ss(3)»
-namespace UKLaw.ukpga_2008_13.«s29».«ss(3)».«p(b)»
-example := cite «s28».«ss(1)»
-example := cite «s28».«ss(4)»
-end UKLaw.ukpga_2008_13.«s29».«ss(3)».«p(b)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7)»
-example := cite «ss(6)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7A)»
-example := cite «ss(6)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7A)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7B)»
-example := cite «ss(7C)»
-example := cite «ss(7A)».«p(a)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7B)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7C)»
-example := cite «ss(7A)».«p(b)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7C)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7D)»
-example := cite «ss(7B)»
-example := cite «ss(7C)»
-example := cite «ss(7A)».«p(a)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7D)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(7E)»
-example := cite «ss(3A)»
-end UKLaw.ukpga_2008_13.«s30».«ss(7E)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(9)»
-example := cite «ss(7A)».«p(a)»
-end UKLaw.ukpga_2008_13.«s30».«ss(9)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(9B)»
-example := cite «ss(9A)»
-end UKLaw.ukpga_2008_13.«s30».«ss(9B)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(10)»
-example := cite «ss(3)»
-open UKLaw.ukpga_2008_13.«s30».«ss(3)» in example := cite «ss(9B)»
-end UKLaw.ukpga_2008_13.«s30».«ss(10)»
-namespace UKLaw.ukpga_2008_13.«s30».«ss(11)»
-example := cite «ss(7D)»
-end UKLaw.ukpga_2008_13.«s30».«ss(11)»
-namespace UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(a)»
-example := cite «s27».«ss(2)»
-end UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(a)»
-namespace UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(b)»
-example := cite «s30».«ss(6)»
-end UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(b)»
-namespace UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(c)»
-example := cite «s31»
-end UKLaw.ukpga_2008_13.«s33».«ss(2)».«p(c)»
-namespace UKLaw.ukpga_2008_13.«s33».«ss(5)»
-example := cite «ss(2)».«p(c)»
-end UKLaw.ukpga_2008_13.«s33».«ss(5)»
-namespace UKLaw.ukpga_2008_13.«s35».«li1»
-example := cite «s28».«ss(5)»
-end UKLaw.ukpga_2008_13.«s35».«li1»
-namespace UKLaw.ukpga_2008_13.«s35».«li3»
-example := cite «s23»
-end UKLaw.ukpga_2008_13.«s35».«li3»
-namespace UKLaw.ukpga_2008_13.«s35».«li4»
-example := cite «s22».«ss(2)»
-end UKLaw.ukpga_2008_13.«s35».«li4»
-namespace UKLaw.ukpga_2008_13.«s35».«li5»
-example := cite «s24»
-end UKLaw.ukpga_2008_13.«s35».«li5»
 namespace UKLaw.ukpga_2008_13.«s22B».«ss(3)».«p(a)»
 example := cite «pt1»
 end UKLaw.ukpga_2008_13.«s22B».«ss(3)».«p(a)»

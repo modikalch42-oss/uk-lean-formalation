@@ -11,7 +11,35 @@
   "adjusted_levels": 0,
   "live_provisions": 3292
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s101A`",
+   "confidence": "high",
+   "from": "s. 171(3)",
+   "from_uri": "ukpga/2017/3/section/171/3",
+   "phrase": "section 101A",
+   "snippet": "Regulations under subsection (1) adding an offence may also amend section 101A so as to provide that, in relation to the offence, condition A is tha",
+   "title": "",
+   "from_status": "live",
+   "target": "s101A"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_2017_3.s156` has been deprecated: s. 156 — marked as repealed (https://www.legislation.gov.uk/ukpga/2017/3/section/156)",
+   "hint": "s. 156: marked as repealed",
+   "target_uri": "ukpga/2017/3/section/156",
+   "context": "stale",
+   "from": "s. 182(2)(q)",
+   "from_uri": "ukpga/2017/3/section/182/2/q",
+   "phrase": "sections 143 to 149 and 151 to 156",
+   "snippet": "sections 143 to 149 and 151 to 156;",
+   "title": "",
+   "from_status": "live",
+   "target": "s156"
+  }
+ ],
  "text_findings": [
   {
    "kind": "brackets",

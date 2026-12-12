@@ -71,10 +71,30 @@ def norm_plabel(raw: str) -> str:
     return re.sub(r"[\s​]+", "", raw).strip("()[].")
 
 
+# legislation.gov.uk gives each version of a Part, Chapter or Schedule its own label: part/3n1 and
+# part/3n2 are two versions of Part 3 (for example, different text for different parts of the UK).
+# Marks can repeat (part/1n1n1), and one version may carry none (schedule/1A beside schedule/1An1).
+VERSION_MARK = re.compile(r"^(.*?[0-9A-Z])(?:n\d+)+$")
+
+
+def strip_version(lab: str) -> str:
+    """'3n1' -> '3', 'IIn2' -> 'II', '1n1n1' -> '1'; other labels unchanged."""
+    m = VERSION_MARK.match(lab or "")
+    return m.group(1) if m else lab
+
+
+def own_version(uri: str) -> bool:
+    """True if the URI's own (last) Part, Chapter or Schedule label carries a version mark.
+    The URI may end in a further segment, as in schedule/An1/enacted."""
+    labels = re.findall(r"/(?:part|chapter|schedule)/([^/]+)", uri)
+    return bool(labels and VERSION_MARK.match(labels[-1]))
+
+
 def names_from_uri(uri: str):
-    """'ukpga/1998/42/schedule/1/part/I/chapter/1' -> ['sch1', 'pt1', 'ch1']."""
+    """'ukpga/1998/42/schedule/1/part/I/chapter/1' -> ['sch1', 'pt1', 'ch1']; version marks dropped."""
     comps = []
     for kind, lab in re.findall(r"/(schedule|part|chapter)(?:/([^/]+))?", uri):
+        lab = strip_version(lab)
         if kind == "schedule":
             comps.append(f"sch{norm_container_label(lab or '')}")
         elif kind == "part":
@@ -104,6 +124,8 @@ class Node:
     numbered: bool = True          # False: unnumbered text block that shares its parent's name
     chapeau: object = None         # (scope, target) from an "In subsection (1)—" lead-in above
     list_item: bool = False
+    ver: tuple = ()                # the Parts/Chapters/Schedules this sits in, itself included: ((name, uri), ...)
+    versioned: bool = False        # a container whose URI label carries a version mark
 
 
 def _collect(e, out, stop_at_children: bool, keep_repeal: bool):
@@ -281,6 +303,7 @@ class ActParser:
         self.nodes: list[Node] = []      # provisions and containers, document order
         self.unnumbered_in = set()       # provisions with sub-provisions tagged without a number
         self.meta = {}
+        self._ver = []                   # containers the walk is inside: [(name, uri), ...]
 
     def parse(self):
         r = self.root
@@ -308,7 +331,34 @@ class ActParser:
                     insched = "/schedule" in uri
                     ns = names_from_uri(uri)[:1] if insched else []
                     self.walk_one(c, ns, insched, "live", "", "", "alternative version", True, "")
+        self._resolve_versions()
         return self
+
+    def _resolve_versions(self):
+        """A Part, Chapter or Schedule in several versions (part/3n1, part/3n2) is one provision. Keep one
+        version as the text and mark the others, with everything in them, as alternative versions, as
+        for the <Versions> block. The kept version is the one with the most provisions in force (a Part
+        can be live while all its sections are shown repealed), then a live one, then the first."""
+        live_in = {}
+        for n in self.nodes:
+            if n.kind == "provision" and n.status == "live" and not n.alt_version:
+                for e in n.ver:
+                    live_in[e] = live_in.get(e, 0) + 1
+        groups = {}
+        for n in self.nodes:
+            if n.kind != "provision" and n.name and n.ver:
+                groups.setdefault(tuple(n.name), []).append(n)
+        others = set()
+        for versions in groups.values():
+            if len(versions) < 2 or not any(v.versioned for v in versions):
+                continue          # one container, or same-numbered ones with no version mark (a real duplicate)
+            main = max(versions, key=lambda v: (not v.alt_version, live_in.get(v.ver[-1], 0),
+                                                v.status == "live", -versions.index(v)))
+            others |= {v.ver[-1] for v in versions if v is not main}
+        if others:
+            for n in self.nodes:
+                if any(e in others for e in n.ver):
+                    n.alt_version = True
 
     # ---------------------------------------------------------------- tree walk
     def walk(self, e, ns, in_sched, status, note, part, skip, alt, title=""):
@@ -331,6 +381,9 @@ class ActParser:
                 st, nt = "repealed", rs
             node = Node(t.lower(), name, uri=uri, in_schedule=in_sched or t == "Schedule", status=st,
                         status_note=nt, title=ttl, alt_version=alt)
+            node.versioned = own_version(uri)
+            self._ver.append((tuple(name), uri))
+            node.ver = tuple(self._ver)
             self.nodes.append(node)
             sk = skip or (f"{t} headed “{ttl}”" if (AMEND_TITLE_RE.search(ttl) or ENACTMENT_RE.search(ttl)) else "")
             if t == "Schedule":
@@ -351,6 +404,7 @@ class ActParser:
                 p = name[0][2:] if t == "Part" and name and name[0].startswith("pt") else part
                 # Sections are numbered across the whole Act: they do not nest under Parts.
                 self.walk(c, ns, False, st, nt, p, sk, alt, ttl)
+            self._ver.pop()
         elif t == "P1group":
             ttl = self._titles(c)
             if st == "live" and ttl and DOTS_ONLY.match(ttl) and "." in ttl and not subtree_text(c).strip(" .…"):
@@ -419,6 +473,7 @@ class ActParser:
                     rel_off=ro, part=part, numbered=bool(lab))
         node.chapeau = chapeau
         node.list_item = list_lab is not None
+        node.ver = tuple(self._ver)
         if lab or txt:
             self.nodes.append(node)
         # A list item that just names another enactment ("Police Act 1997 (c. 50)"), or a lead-in like

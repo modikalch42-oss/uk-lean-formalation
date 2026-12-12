@@ -11,7 +11,47 @@
   "adjusted_levels": 0,
   "live_provisions": 129
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(I)»`",
+   "confidence": "low",
+   "from": "s. 41(2)",
+   "from_uri": "ukpga/Geo6/9-10/64/section/41/2",
+   "phrase": "subsection (I)",
+   "snippet": "virtue of the making of the allowance, be treated for the purposes of subsection (I) of this section as costs in respect of which relief is allowable apar",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(I)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `pt3`",
+   "confidence": "high",
+   "from": "s. 45",
+   "from_uri": "ukpga/Geo6/9-10/64/section/45",
+   "phrase": "Part III",
+   "snippet": "The provisions of Part III of this Act providing for deductions for income tax purposes of payme",
+   "title": "Payments for technical education.",
+   "from_status": "live",
+   "target": "pt3"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “paragraph (1)”, but the provision with that number is Sch. Eighth para. 2(1)",
+   "lean": "Unknown identifier `«p(1)»`",
+   "confidence": "low",
+   "from": "Sch. Eighth para. 2(3)",
+   "from_uri": "ukpga/Geo6/9-10/64/schedule/Eighth/paragraph/2/3",
+   "phrase": "paragraph (1)",
+   "snippet": "nder sub-paragraph (2) of this paragraph is the amount referred to in paragraph (1) of this Schedule as the total original cost or value of the trading s",
+   "title": "",
+   "from_status": "live",
+   "target": "p(1)"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

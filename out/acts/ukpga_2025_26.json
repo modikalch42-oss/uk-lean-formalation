@@ -11,7 +11,69 @@
   "adjusted_levels": 0,
   "live_provisions": 2714
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 65(10) [list item 5](a)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2025_26.s65.«ss(10)».li5.«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 65(10) [list item 5](b)",
+   "from_uri": "",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_2025_26.s65.«ss(10)».li5.«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Pt. 5 exists but has no Ch. 5",
+   "lean": "Invalid field `ch5`: The environment does not contain `UKLaw.Provision.ch5`, so it is not possible to project the field `ch5` from an expression\n  pt5\nof type `Provision`",
+   "confidence": "low",
+   "from": "s. 144(2)",
+   "from_uri": "ukpga/2025/26/section/144/2",
+   "phrase": "Chapter 5",
+   "snippet": "Part 1, Chapter 5 extends to Scotland only.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt5.ch5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4A`",
+   "confidence": "high",
+   "from": "s. 146(1)",
+   "from_uri": "ukpga/2025/26/section/146/1",
+   "phrase": "section 4A",
+   "snippet": " effect that, on the commencement date, an existing tenancy becomes a section 4A assured tenancy) does not affect the continuation of an existing tena",
+   "title": "",
+   "from_status": "live",
+   "target": "s4A"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s4A`",
+   "confidence": "high",
+   "from": "s. 146(1)",
+   "from_uri": "ukpga/2025/26/section/146/1",
+   "phrase": "section 4A",
+   "snippet": "ation of an existing tenancy on and after the commencement date (as a section 4A assured tenancy that is subject to the other provisions of that Chapt",
+   "title": "",
+   "from_status": "live",
+   "target": "s4A"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

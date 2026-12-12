@@ -4,12 +4,12 @@
  "valid": "2026-09-30",
  "unapplied_effects": 140,
  "stats": {
-  "provisions": 4093,
+  "provisions": 4092,
   "refs": 956,
-  "skipped_provisions": 556,
+  "skipped_provisions": 542,
   "relative_refs": 453,
   "adjusted_levels": 13,
-  "live_provisions": 3887
+  "live_provisions": 3886
  },
  "findings": [
   {

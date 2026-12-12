@@ -11,7 +11,19 @@
   "adjusted_levels": 0,
   "live_provisions": 96
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 8(1A)",
+   "from_uri": "ukpga/Geo5/10-11/41/section/8/1An2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo5_10_11_41.s8.«ss(1A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

@@ -93,9 +93,6 @@ References to repealed provisions are in `findings.csv`.
 ## [Courts-Martial (Appeals) Act 1968](https://www.legislation.gov.uk/ukpga/1968/20)
 
 - **Two provisions with the same number** — [s. 52(e)](https://www.legislation.gov.uk/ukpga/1968/20/part/IV/section/52/en2): two provisions with the same number in the same place
-- **Cites a provision that does not exist** — [s. 20(6)](https://www.legislation.gov.uk/ukpga/1968/20/section/20/6) “Schedule 1”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 21(1B)](https://www.legislation.gov.uk/ukpga/1968/20/section/21/1B) “paragraph 2 of Schedule 1”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 25(2)(b)](https://www.legislation.gov.uk/ukpga/1968/20/section/25/2/b) “paragraph 2 of Schedule 1”: no such provision anywhere in this Act
 
 ## [Firearms Act 1968](https://www.legislation.gov.uk/ukpga/1968/27)
 
@@ -1016,7 +1013,6 @@ References to repealed provisions are in `findings.csv`.
 ## [Insolvency Act 1986](https://www.legislation.gov.uk/ukpga/1986/45)
 
 - **Two provisions with the same number** — [Sch. 9 para. 7A](https://www.legislation.gov.uk/ukpga/1986/45/schedule/9/paragraph/7A): two provisions with the same number in the same place
-- **Cites a provision that does not exist** — [s. 62(6)](https://www.legislation.gov.uk/ukpga/1986/45/section/62/6) “Part II”: no such provision anywhere in this Act
 - **Brackets** — [s. 72GA](https://www.legislation.gov.uk/ukpga/1986/45/section/72GA): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 76](https://www.legislation.gov.uk/ukpga/1986/45/section/76): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 419](https://www.legislation.gov.uk/ukpga/1986/45/section/419): 1 opening bracket(s) “(” never closed
@@ -1074,9 +1070,7 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Channel Tunnel Act 1987](https://www.legislation.gov.uk/ukpga/1987/53)
 
-- **Cites a subsection/paragraph the provision does not have** — [s. 6(1)](https://www.legislation.gov.uk/ukpga/1987/53/section/6/1) “Part I of Schedule 2”: Sch. 2 exists but has no Pt. 1
 - **Cites a provision that does not exist** — [s. 9(7)(b)](https://www.legislation.gov.uk/ukpga/1987/53/section/9/7/b/england+wales) “sections 28G(2)”: no such provision anywhere in this Act
-- **Cites a subsection/paragraph the provision does not have** — [s. 35(1)](https://www.legislation.gov.uk/ukpga/1987/53/section/35/1) “Part I of Schedule 4”: Sch. 4 exists but has no Pt. 1
 
 ## [Animals (Scotland) Act 1987](https://www.legislation.gov.uk/ukpga/1987/9)
 
@@ -1145,21 +1139,8 @@ References to repealed provisions are in `findings.csv`.
 ## [Road Traffic Act 1988](https://www.legislation.gov.uk/ukpga/1988/52)
 
 - **Two provisions with the same number** — [s. 6D(2A)](https://www.legislation.gov.uk/ukpga/1988/52/section/6D/2A): two provisions with the same number in the same place
-- **Cites a provision that does not exist** — [s. 15B(3)](https://www.legislation.gov.uk/ukpga/1988/52/section/15B/3) “Schedule 2A”: no such provision anywhere in this Act
 - **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 55(1E)](https://www.legislation.gov.uk/ukpga/1988/52/section/55/1E) “paragraph (1D)”: text calls it “paragraph (1D)”, but the provision with that number is s. 55(1D)
 - **Cites a subsection/paragraph the provision does not have** — [s. 72(8)(b)(ii)](https://www.legislation.gov.uk/ukpga/1988/52/section/72/8/b/ii) “section 46(c)”: s. 46 has no (c) directly; the provision is now s. 46(1)(c) (a level was added later and this citation was not updated)
-- **Cites a provision that does not exist** — [s. 88(7)(a)(i)](https://www.legislation.gov.uk/ukpga/1988/52/section/88/7/a/i) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 89A(7)](https://www.legislation.gov.uk/ukpga/1988/52/section/89A/7) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 97(1)](https://www.legislation.gov.uk/ukpga/1988/52/section/97/1) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 99A(7)](https://www.legislation.gov.uk/ukpga/1988/52/section/99A/7) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 99B(4)(f)](https://www.legislation.gov.uk/ukpga/1988/52/section/99B/4/f) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 107](https://www.legislation.gov.uk/ukpga/1988/52/section/107) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 109(1)](https://www.legislation.gov.uk/ukpga/1988/52/section/109/1) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 109A(3)(f)](https://www.legislation.gov.uk/ukpga/1988/52/section/109A/3/f) “Part 4”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 144D(1)](https://www.legislation.gov.uk/ukpga/1988/52/section/144D/1) “Schedule 2A”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 144D(2)](https://www.legislation.gov.uk/ukpga/1988/52/section/144D/2) “Schedule 2A”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 183(1)(d)](https://www.legislation.gov.uk/ukpga/1988/52/section/183/1/d) “Part IV”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 183(6)](https://www.legislation.gov.uk/ukpga/1988/52/section/183/6) “Part IV”: no such provision anywhere in this Act
 - **Brackets** — [s. 108](https://www.legislation.gov.uk/ukpga/1988/52/section/108): a closing bracket “)” with no matching “(”
 
 ## [Road Traffic Offenders Act 1988](https://www.legislation.gov.uk/ukpga/1988/53)
@@ -2260,14 +2241,9 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Armed Forces Act 2006](https://www.legislation.gov.uk/ukpga/2006/52)
 
-- **Cites a provision that does not exist** — [s. 50(2)(a)](https://www.legislation.gov.uk/ukpga/2006/52/section/50/2/a) “Part 1”: no such provision anywhere in this Act
 - **Cites a provision that does not exist** — [s. 200(1)(aa)](https://www.legislation.gov.uk/ukpga/2006/52/section/200/1/aa) “section 264A”: no such provision anywhere in this Act
 - **Cites a provision that does not exist** — [s. 200(1)(ba)](https://www.legislation.gov.uk/ukpga/2006/52/section/200/1/ba) “section 277A”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 200(1)(e)(iii)](https://www.legislation.gov.uk/ukpga/2006/52/section/200/1/e/iii) “Part 3”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [s. 370(2)](https://www.legislation.gov.uk/ukpga/2006/52/section/370/2) “Part 1”: no such provision anywhere in this Act
 - **Cites a provision that does not exist** — [Sch. 3A para. 15(7)(b)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/3A/paragraph/15/7/b) “section 14A”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [Sch. 12 para. 9(8)(b)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9/8/b) “Part 3”: no such provision anywhere in this Act
-- **Cites a provision that does not exist** — [Sch. 12 para. 12(3)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/12/3) “Part 3”: no such provision anywhere in this Act
 - **Brackets** — [s. 343AD](https://www.legislation.gov.uk/ukpga/2006/52/section/343AD): a closing bracket “)” with no matching “(”
 - **Brackets** — [s. 343AD](https://www.legislation.gov.uk/ukpga/2006/52/section/343AD): 1 opening bracket(s) “(” never closed
 
@@ -2404,6 +2380,7 @@ References to repealed provisions are in `findings.csv`.
 - **Cites a subsection/paragraph the provision does not have** — [s. 5(1)](https://www.legislation.gov.uk/ukpga/2009/4/section/5/1) “Chapter 3A”: Pt. 2 exists but has no Ch. 3A
 - **Cites a subsection/paragraph the provision does not have** — [s. 803(b)](https://www.legislation.gov.uk/ukpga/2009/4/section/803/b) “Chapter 3A of Part 2”: Pt. 2 exists but has no Ch. 3A
 - **Cites a subsection/paragraph the provision does not have** — [s. 848A(2)](https://www.legislation.gov.uk/ukpga/2009/4/section/848A/2) “Chapter 3A of Part 2”: Pt. 2 exists but has no Ch. 3A
+- **Cites a provision that does not exist** — [s. 1119(3)](https://www.legislation.gov.uk/ukpga/2009/4/section/1119/3) “section 1081”: no such provision anywhere in this Act
 - **Brackets** — [s. 105](https://www.legislation.gov.uk/ukpga/2009/4/section/105): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 471](https://www.legislation.gov.uk/ukpga/2009/4/section/471): a closing bracket “)” with no matching “(”
 - **Brackets** — [s. 490](https://www.legislation.gov.uk/ukpga/2009/4/section/490): 1 opening bracket(s) “(” never closed
@@ -2440,6 +2417,10 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Corporation Tax Act 2010](https://www.legislation.gov.uk/ukpga/2010/4)
 
+- **Cites a provision that does not exist** — [s. 357BLB(7)(d)](https://www.legislation.gov.uk/ukpga/2010/4/section/357BLB/7/d) “sections 1126 to 1126B”: no such provision anywhere in this Act
+- **Cites a subsection/paragraph the provision does not have** — [s. 357CG(4)(a)](https://www.legislation.gov.uk/ukpga/2010/4/section/357CG/4/a) “Chapter 1A of Part 13”: Pt. 13 exists but has no Ch. 1A
+- **Cites a subsection/paragraph the provision does not have** — [s. 357P(1)(a)](https://www.legislation.gov.uk/ukpga/2010/4/section/357P/1/a) “Chapter 1A of Part 13”: Pt. 13 exists but has no Ch. 1A
+- **Cites a provision that does not exist** — [s. 676AH(4)](https://www.legislation.gov.uk/ukpga/2010/4/section/676AH/4) “section 463G”: no such provision anywhere in this Act
 - **Brackets** — [s. 36](https://www.legislation.gov.uk/ukpga/2010/4/section/36): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 188](https://www.legislation.gov.uk/ukpga/2010/4/section/188): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 269ZD](https://www.legislation.gov.uk/ukpga/2010/4/section/269ZD): 1 opening bracket(s) “(” never closed
@@ -2528,6 +2509,10 @@ References to repealed provisions are in `findings.csv`.
 - **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 3 para. 34(1)(c)](https://www.legislation.gov.uk/ukpga/2013/22/schedule/3/paragraph/34/1/c) “sub-paragraph (a) or (b)”: text calls it “sub-paragraph (a) or (b)”, but the provision with that number is Sch. 3 para. 34(1)(a)
 - **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 3 para. 34(1)(c)](https://www.legislation.gov.uk/ukpga/2013/22/schedule/3/paragraph/34/1/c) “sub-paragraph (a) or (b)”: text calls it “sub-paragraph (a) or (b)”, but the provision with that number is Sch. 3 para. 34(1)(b)
 
+## [Finance Act 2013](https://www.legislation.gov.uk/ukpga/2013/29)
+
+- **Cites a provision that does not exist** — [Sch. 43D para. 3(2)](https://www.legislation.gov.uk/ukpga/2013/29/schedule/43D/paragraph/3/2) “section 12AA”: no such provision anywhere in this Act
+
 ## [Financial Services (Banking Reform) Act 2013](https://www.legislation.gov.uk/ukpga/2013/33)
 
 - **Cites a provision that does not exist** — [s. 11(6)(b)](https://www.legislation.gov.uk/ukpga/2013/33/section/11/6/b) “Part 4A”: no such provision anywhere in this Act
@@ -2554,6 +2539,15 @@ References to repealed provisions are in `findings.csv`.
 
 - **Cites a provision that does not exist** — [s. 32E(1)](https://www.legislation.gov.uk/ukpga/2014/2/section/32E/1) “section 6G or 7”: no such provision anywhere in this Act
 
+## [Water Act 2014](https://www.legislation.gov.uk/ukpga/2014/21)
+
+- **Cites a provision that does not exist** — [s. 46(2)](https://www.legislation.gov.uk/ukpga/2014/21/section/46/2) “section 66D”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 46(5)(a)](https://www.legislation.gov.uk/ukpga/2014/21/section/46/5/a) “section 63AC(2)”: no such provision anywhere in this Act
+
+## [Supply and Appropriation (Main Estimates) Act 2014](https://www.legislation.gov.uk/ukpga/2014/25)
+
+- **Two provisions with the same number** — [s. 7](https://www.legislation.gov.uk/ukpga/2014/25/section/7n2): two provisions with the same number in the same place
+
 ## [Finance Act 2014](https://www.legislation.gov.uk/ukpga/2014/26)
 
 - **Cites a provision that does not exist** — [Sch. 7 para. 22](https://www.legislation.gov.uk/ukpga/2014/26/schedule/7/paragraph/22) “Sections 272A to 272C”: no such provision anywhere in this Act
@@ -2565,16 +2559,34 @@ References to repealed provisions are in `findings.csv`.
 - **Brackets** — [Sch. 34 para. 7](https://www.legislation.gov.uk/ukpga/2014/26/schedule/34/paragraph/7): 4 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 34 para. 10](https://www.legislation.gov.uk/ukpga/2014/26/schedule/34/paragraph/10): 1 opening bracket(s) “(” never closed
 
+## [Children and Families Act 2014](https://www.legislation.gov.uk/ukpga/2014/6)
+
+- **Two provisions with the same number** — [Sch. 3 para. 33(2)](https://www.legislation.gov.uk/ukpga/2014/6/schedule/3/part/1/paragraph/33/2n2): two provisions with the same number in the same place
+
 ## [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15)
 
 - **Brackets** — [Sch. 5 para. 10](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/10): a closing bracket “)” with no matching “(”
 
 ## [Immigration Act 2016](https://www.legislation.gov.uk/ukpga/2016/19)
 
+- **Cites a provision that does not exist** — [s. 74(2)](https://www.legislation.gov.uk/ukpga/2016/19/section/74/2) “Part 1A”: no such provision anywhere in this Act
 - **Brackets** — [s. 48](https://www.legislation.gov.uk/ukpga/2016/19/section/48): 1 opening bracket(s) “(” never closed
+
+## [Psychoactive Substances Act 2016](https://www.legislation.gov.uk/ukpga/2016/2)
+
+- **Cites a provision that does not exist** — [s. 33(2)(c)](https://www.legislation.gov.uk/ukpga/2016/2/section/33/2/c) “section 22A”: no such provision anywhere in this Act
 
 ## [Finance Act 2016](https://www.legislation.gov.uk/ukpga/2016/24)
 
+- **Cites a provision that does not exist** — [s. 141(5)(a)](https://www.legislation.gov.uk/ukpga/2016/24/section/141/5/a) “sections 67A(1) and 67B(1)”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 141(5)(a)](https://www.legislation.gov.uk/ukpga/2016/24/section/141/5/a) “sections 67A(1) and 67B(1)”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 18 para. 8A(2)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/18/paragraph/8A/2) “Schedule 11A”: no such provision anywhere in this Act
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 18 para. 32(2)(b)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/18/paragraph/32/2/b) “paragraph (a) (c) or (d) of sub-paragraph (1)”: “paragraph (a) (c) or (d) of sub-paragraph (1)” runs two same-level labels together ((a)(c)); Sch. 18 para. 32(1)(c) exists — probably a missing comma
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 18 para. 32(2)(b)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/18/paragraph/32/2/b) “paragraph (a) (c) or (d) of sub-paragraph (1)”: “paragraph (a) (c) or (d) of sub-paragraph (1)” runs two same-level labels together ((a)(d)); Sch. 18 para. 32(1)(d) exists — probably a missing comma
+- **Cites a provision that does not exist** — [Sch. 18 para. 58(1) [list item 5]](https://www.legislation.gov.uk/) “Schedule 11A”: no such provision anywhere in this Act
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 22 para. 2(1)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/22/paragraph/2/1) “sub-paragraph (2), (3) (4), (4A) or (4B)”: “sub-paragraph (2), (3) (4), (4A) or (4B)” runs two same-level labels together ((3)(4)); Sch. 22 para. 2(4) exists — probably a missing comma
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 22 para. 2(1)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/22/paragraph/2/1) “sub-paragraph (2), (3) (4), (4A) or (4B)”: “sub-paragraph (2), (3) (4), (4A) or (4B)” runs two same-level labels together ((3)4A)); Sch. 22 para. 2(4A) exists — probably a missing comma
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 22 para. 2(1)](https://www.legislation.gov.uk/ukpga/2016/24/schedule/22/paragraph/2/1) “sub-paragraph (2), (3) (4), (4A) or (4B)”: “sub-paragraph (2), (3) (4), (4A) or (4B)” runs two same-level labels together ((3)4B)); Sch. 22 para. 2(4B) exists — probably a missing comma
 - **Brackets** — [s. 30](https://www.legislation.gov.uk/ukpga/2016/24/section/30): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 170](https://www.legislation.gov.uk/ukpga/2016/24/section/170): 1 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 1 para. 73](https://www.legislation.gov.uk/ukpga/2016/24/schedule/1/paragraph/73): 1 opening bracket(s) “(” never closed
@@ -2593,13 +2605,26 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Policing and Crime Act 2017](https://www.legislation.gov.uk/ukpga/2017/3)
 
+- **Cites a provision that does not exist** — [s. 171(3)](https://www.legislation.gov.uk/ukpga/2017/3/section/171/3) “section 101A”: no such provision anywhere in this Act
 - **Brackets** — [s. 68](https://www.legislation.gov.uk/ukpga/2017/3/section/68): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 171](https://www.legislation.gov.uk/ukpga/2017/3/section/171): a closing bracket “)” with no matching “(”
 
 ## [Finance (No. 2) Act 2017](https://www.legislation.gov.uk/ukpga/2017/32)
 
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 18 para. 13(6)](https://www.legislation.gov.uk/ukpga/2017/32/schedule/18/paragraph/13/6) “subsection (5)”: text calls it “subsection (5)”, but the provision with that number is Sch. 18 para. 13(5)
 - **Brackets** — [Sch. 17 para. 38](https://www.legislation.gov.uk/ukpga/2017/32/schedule/17/paragraph/38): a closing bracket “)” with no matching “(”
 - **Brackets** — [Sch. 18 para. 32](https://www.legislation.gov.uk/ukpga/2017/32/schedule/18/paragraph/32): 1 opening bracket(s) “(” never closed
+
+## [Cultural Property (Armed Conflicts) Act 2017](https://www.legislation.gov.uk/ukpga/2017/6)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 4 para. Article30(3)(c)](https://www.legislation.gov.uk/ukpga/2017/6/schedule/4/part/chapter/7/paragraph/Article/3/c) “sub-paragraphs (a) and (b)”: text calls it “sub-paragraphs (a) and (b)”, but the provision with that number is Sch. 4 para. Article30(3)(a)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 4 para. Article30(3)(c)](https://www.legislation.gov.uk/ukpga/2017/6/schedule/4/part/chapter/7/paragraph/Article/3/c) “sub-paragraphs (a) and (b)”: text calls it “sub-paragraphs (a) and (b)”, but the provision with that number is Sch. 4 para. Article30(3)(b)
+
+## [Taxation (Cross-border Trade) Act 2018](https://www.legislation.gov.uk/ukpga/2018/22)
+
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 5A para. 24 [list item 4]](https://www.legislation.gov.uk/) “paragraph (aa) of paragraph 16(3) of Schedule 5”: Sch. 5 para. 16(3) exists but has no (aa)
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 5A para. 24 [list item 6]](https://www.legislation.gov.uk/) “paragraph (11)(3)(a) of Schedule 5”: Sch. 5 exists but has no (11)(3)(a)
+- **Cites a subsection/paragraph the provision does not have** — [Sch. 5A para. 24 [list item 7]](https://www.legislation.gov.uk/) “paragraph (aa) of paragraph 11(3) of Schedule 5”: Sch. 5 para. 11(3) exists but has no (aa)
 
 ## [Finance Act 2018](https://www.legislation.gov.uk/ukpga/2018/3)
 
@@ -2621,6 +2646,18 @@ References to repealed provisions are in `findings.csv`.
 - **Brackets** — [s. 66](https://www.legislation.gov.uk/ukpga/2020/17/section/66): 2 opening bracket(s) “(” never closed
 - **Brackets** — [s. 294](https://www.legislation.gov.uk/ukpga/2020/17/section/294): 1 opening bracket(s) “(” never closed
 
+## [European Union (Future Relationship) Act 2020](https://www.legislation.gov.uk/ukpga/2020/29)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 1 para. 1(2)](https://www.legislation.gov.uk/ukpga/2020/29/schedule/1/paragraph/1/2) “subsection (1)”: text calls it “subsection (1)”, but the provision with that number is Sch. 1 para. 1(1)
+
+## [Coronavirus Act 2020](https://www.legislation.gov.uk/ukpga/2020/7)
+
+- **Two provisions with the same number** — [s. 100(k)](https://www.legislation.gov.uk/ukpga/2020/7/part/2/section/100/kn2): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 100(l)](https://www.legislation.gov.uk/ukpga/2020/7/part/2/section/100/ln2): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 100(m)](https://www.legislation.gov.uk/ukpga/2020/7/part/2/section/100/mn2): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 100(n)](https://www.legislation.gov.uk/ukpga/2020/7/part/2/section/100/nn2): two provisions with the same number in the same place
+- **Cites a provision that does not exist** — [Sch. 7 para. 30(4)(a)](https://www.legislation.gov.uk/ukpga/2020/7/schedule/7/paragraph/30/4/a) “section 47H”: no such provision anywhere in this Act
+
 ## [Sentencing (Pre-consolidation Amendments) Act 2020](https://www.legislation.gov.uk/ukpga/2020/9)
 
 - **Brackets** — [Sch. 1 para. 1](https://www.legislation.gov.uk/ukpga/2020/9/schedule/1/paragraph/1): a closing bracket “)” with no matching “(”
@@ -2628,6 +2665,10 @@ References to repealed provisions are in `findings.csv`.
 ## [Pension Schemes Act 2021](https://www.legislation.gov.uk/ukpga/2021/1)
 
 - **Brackets** — [s. 29](https://www.legislation.gov.uk/ukpga/2021/1/section/29): 1 opening bracket(s) “(” never closed
+
+## [Domestic Abuse Act 2021](https://www.legislation.gov.uk/ukpga/2021/17)
+
+- **Cites a provision that does not exist** — [s. 49(2)(c)](https://www.legislation.gov.uk/ukpga/2021/17/section/49/2/c) “section 22A”: no such provision anywhere in this Act
 
 ## [Finance Act 2021](https://www.legislation.gov.uk/ukpga/2021/26)
 
@@ -2639,9 +2680,19 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Finance Act 2022](https://www.legislation.gov.uk/ukpga/2022/3)
 
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 2 para. 36(1)(c)](https://www.legislation.gov.uk/ukpga/2022/3/schedule/2/paragraph/36/1/c) “subsection (3)”: text calls it “subsection (3)”, but the provision with that number is Sch. 2 para. 36(3)
 - **Brackets** — [s. 90](https://www.legislation.gov.uk/ukpga/2022/3/section/90): 2 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 13 para. 1](https://www.legislation.gov.uk/ukpga/2022/3/schedule/13/paragraph/1): 4 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 17 para. 18](https://www.legislation.gov.uk/ukpga/2022/3/schedule/17/paragraph/18): 1 opening bracket(s) “(” never closed
+
+## [Police, Crime, Sentencing and Courts Act 2022](https://www.legislation.gov.uk/ukpga/2022/32)
+
+- **Two provisions with the same number** — [Sch. 4 para. 6](https://www.legislation.gov.uk/ukpga/2022/32/schedule/4/paragraph/16): two provisions with the same number in the same place
+- **Cites a provision that does not exist** — [s. 128(4) [list item 1]](https://www.legislation.gov.uk/) “section 27A”: no such provision anywhere in this Act
+
+## [Elections Act 2022](https://www.legislation.gov.uk/ukpga/2022/37)
+
+- **Cites a subsection/paragraph the provision does not have** — [s. 66(2)(b)(iii)](https://www.legislation.gov.uk/ukpga/2022/37/section/66/2/b/iii) “paragraphs 32, 33, 47 and 48 of Schedule 6”: Sch. 6 exists but has no para. 33
 
 ## [Energy Prices Act 2022](https://www.legislation.gov.uk/ukpga/2022/44)
 
@@ -2649,6 +2700,12 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Finance (No. 2) Act 2023](https://www.legislation.gov.uk/ukpga/2023/30)
 
+- **Cites a provision that does not exist** — [s. 267(3D)(c)](https://www.legislation.gov.uk/ukpga/2023/30/section/267/3D/c) “section 193A(2)”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 332(3)(a)](https://www.legislation.gov.uk/ukpga/2023/30/section/332/3/a) “section 270BNA”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 348(1)(c)](https://www.legislation.gov.uk/ukpga/2023/30/section/348/1/c) “section 274B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 348(1)(c)](https://www.legislation.gov.uk/ukpga/2023/30/section/348/1/c) “section 274A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 348(1)(c)](https://www.legislation.gov.uk/ukpga/2023/30/section/348/1/c) “section 274ZA”: no such provision anywhere in this Act
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 16A para. 3(8)](https://www.legislation.gov.uk/ukpga/2023/30/schedule/16A/paragraph/3/8) “subsection (7)”: text calls it “subsection (7)”, but the provision with that number is Sch. 16A para. 3(7)
 - **Brackets** — [s. 49](https://www.legislation.gov.uk/ukpga/2023/30/section/49): 2 opening bracket(s) “(” never closed
 - **Brackets** — [s. 54](https://www.legislation.gov.uk/ukpga/2023/30/section/54): a closing bracket “)” with no matching “(”
 - **Brackets** — [s. 111](https://www.legislation.gov.uk/ukpga/2023/30/section/111): 1 opening bracket(s) “(” never closed
@@ -2667,12 +2724,32 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Online Safety Act 2023](https://www.legislation.gov.uk/ukpga/2023/50)
 
+- **Cites a provision that does not exist** — [Sch. 3 para. 15(1)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/15/1) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 15(2)(b)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/15/2/b) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 15(3)(a)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/15/3/a) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 16(2)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/16/2) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 17(a)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/17/a) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 18(1)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/18/1) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 18(2)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/18/2) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 19(1)(b)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/19/1/b) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 19(2)(a)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/19/2/a) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 19(2)(b)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/19/2/b) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 19(4)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/19/4) “Part 4B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 3 para. 20(3)](https://www.legislation.gov.uk/ukpga/2023/50/schedule/3/paragraph/20/3) “Part 4B”: no such provision anywhere in this Act
 - **Brackets** — [s. 125](https://www.legislation.gov.uk/ukpga/2023/50/section/125): 1 opening bracket(s) “(” never closed
+
+## [Energy Act 2023](https://www.legislation.gov.uk/ukpga/2023/52)
+
+- **Two provisions with the same number** — [s. 334(3)(f)](https://www.legislation.gov.uk/ukpga/2023/52/part/15/section/334/3/fn2): two provisions with the same number in the same place
 
 ## [Procurement Act 2023](https://www.legislation.gov.uk/ukpga/2023/54)
 
 - **Brackets** — [Sch. 6 para. 20](https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/20): a closing bracket “)” with no matching “(”
 - **Brackets** — [Sch. 6 para. 25](https://www.legislation.gov.uk/ukpga/2023/54/schedule/6/paragraph/25): a closing bracket “)” with no matching “(”
+
+## [Economic Crime and Corporate Transparency Act 2023](https://www.legislation.gov.uk/ukpga/2023/56)
+
+- **Two provisions with the same number** — [Sch. 2 para. 11](https://www.legislation.gov.uk/ukpga/2023/56/schedule/2/part/3/paragraph/11n2): two provisions with the same number in the same place
 
 ## [Digital Markets, Competition and Consumers Act 2024](https://www.legislation.gov.uk/ukpga/2024/13)
 
@@ -2682,13 +2759,24 @@ References to repealed provisions are in `findings.csv`.
 
 - **Brackets** — [s. 22](https://www.legislation.gov.uk/ukpga/2024/3/section/22): 1 opening bracket(s) “(” never closed
 
+## [Renters’ Rights Act 2025](https://www.legislation.gov.uk/ukpga/2025/26)
+
+- **Cites a provision that does not exist** — [s. 146(1)](https://www.legislation.gov.uk/ukpga/2025/26/section/146/1) “section 4A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 146(1)](https://www.legislation.gov.uk/ukpga/2025/26/section/146/1) “section 4A”: no such provision anywhere in this Act
+
 ## [Finance Act 2025](https://www.legislation.gov.uk/ukpga/2025/8)
 
+- **Cites a provision that does not exist** — [Sch. 10 para. 5(1)(b)](https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/5/1/b) “Schedule 4C”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 10 para. 5(2)](https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/5/2) “Schedule 4C”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 10 para. 5(3)(a)](https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/5/3/a) “Schedule 4C”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 10 para. 5(5)(a)](https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/5/5/a) “Schedule 4C”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [Sch. 10 para. 5(6)](https://www.legislation.gov.uk/ukpga/2025/8/schedule/10/paragraph/5/6) “Schedule 4C”: no such provision anywhere in this Act
 - **Brackets** — [s. 19](https://www.legislation.gov.uk/ukpga/2025/8/section/19): 1 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 4 para. 72](https://www.legislation.gov.uk/ukpga/2025/8/schedule/4/paragraph/72): 2 opening bracket(s) “(” never closed
 
 ## [Finance Act 2026](https://www.legislation.gov.uk/ukpga/2026/11)
 
+- **Cites a provision that does not exist** — [Sch. 12 para. 16](https://www.legislation.gov.uk/ukpga/2026/11/schedule/12/paragraph/16) “section 124E”: no such provision anywhere in this Act
 - **Brackets** — [s. 25](https://www.legislation.gov.uk/ukpga/2026/11/section/25): 7 opening bracket(s) “(” never closed
 - **Brackets** — [s. 26](https://www.legislation.gov.uk/ukpga/2026/11/section/26): 5 opening bracket(s) “(” never closed
 - **Brackets** — [s. 27](https://www.legislation.gov.uk/ukpga/2026/11/section/27): 1 opening bracket(s) “(” never closed
@@ -2704,6 +2792,13 @@ References to repealed provisions are in `findings.csv`.
 - **Brackets** — [Sch. 8 para. 32](https://www.legislation.gov.uk/ukpga/2026/11/schedule/8/paragraph/32): 2 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. 8 para. 53](https://www.legislation.gov.uk/ukpga/2026/11/schedule/8/paragraph/53): 2 opening bracket(s) “(” never closed
 
+## [English Devolution and Community Empowerment Act 2026](https://www.legislation.gov.uk/ukpga/2026/23)
+
+- **Cites a provision that does not exist** — [s. 89(2)](https://www.legislation.gov.uk/ukpga/2026/23/section/89/2) “Schedule 1A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 90(2)](https://www.legislation.gov.uk/ukpga/2026/23/section/90/2) “Schedule 1B”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 90(2)](https://www.legislation.gov.uk/ukpga/2026/23/section/90/2) “Schedule 1C”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 90(2)](https://www.legislation.gov.uk/ukpga/2026/23/section/90/2) “Schedule 1D”: no such provision anywhere in this Act
+
 ## [Cremation Act 1902](https://www.legislation.gov.uk/ukpga/Edw7/2/8)
 
 - **Brackets** — [s. 8](https://www.legislation.gov.uk/ukpga/Edw7/2/8/section/8): 1 opening bracket(s) “(” never closed
@@ -2713,12 +2808,33 @@ References to repealed provisions are in `findings.csv`.
 - **Brackets** — [s. 15](https://www.legislation.gov.uk/ukpga/Edw7/3/37/section/15/enacted): 1 opening bracket(s) “(” never closed
 - **Brackets** — [s. 98](https://www.legislation.gov.uk/ukpga/Edw7/3/37/section/98/enacted): a closing bracket “)” with no matching “(”
 
+## [Sheriff Courts (Scotland) Act 1907](https://www.legislation.gov.uk/ukpga/Edw7/7/51)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 1 para. 33(4)](https://www.legislation.gov.uk/ukpga/Edw7/7/51/schedule/1/paragraph/33.21/4) “subparagraph (c) or (d) of paragraph (3)”: text calls it “subparagraph (c) or (d) of paragraph (3)”, but the provision with that number is Sch. 1 para. 33(3)(c)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 1 para. 33(4)](https://www.legislation.gov.uk/ukpga/Edw7/7/51/schedule/1/paragraph/33.21/4) “subparagraph (c) or (d) of paragraph (3)”: text calls it “subparagraph (c) or (d) of paragraph (3)”, but the provision with that number is Sch. 1 para. 33(3)(d)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 1 para. 33A(4)](https://www.legislation.gov.uk/ukpga/Edw7/7/51/schedule/1/paragraph/33A.21/4) “subparagraph (c) or (d) of paragraph (3)”: text calls it “subparagraph (c) or (d) of paragraph (3)”, but the provision with that number is Sch. 1 para. 33A(3)(c)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 1 para. 33A(4)](https://www.legislation.gov.uk/ukpga/Edw7/7/51/schedule/1/paragraph/33A.21/4) “subparagraph (c) or (d) of paragraph (3)”: text calls it “subparagraph (c) or (d) of paragraph (3)”, but the provision with that number is Sch. 1 para. 33A(3)(d)
+- **Cites a provision that does not exist** — [Sch. 1 para. 33A(1)(a)(iv)](https://www.legislation.gov.uk/ukpga/Edw7/7/51/schedule/1/part/2/chapter/33A/rule/33A.48/1/a/iv) “section 13(4)”: no such provision anywhere in this Act
+
+## [Public Health Acts Amendment Act 1907](https://www.legislation.gov.uk/ukpga/Edw7/7/53)
+
+- **Two provisions with the same number** — [Pt. 6](https://www.legislation.gov.uk/ukpga/Edw7/7/53/part/6): two provisions with the same number in the same place
+
 ## [Companies (Consolidation) Act 1908](https://www.legislation.gov.uk/ukpga/Edw7/8/69)
 
 - **Brackets** — [s. 230](https://www.legislation.gov.uk/ukpga/Edw7/8/69/section/230/enacted): 1 opening bracket(s) “(” never closed
 
+## [Births and Deaths Registration Act 1953](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20)
+
+- **Cites a provision that does not exist** — [s. 39A(5)](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20/section/39A/5) “sections 2B(1), (4) and (6), 2C, 2D, 2E, 10B, 10C, 34A and 38A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 39A(5)](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20/section/39A/5) “sections 2B(1), (4) and (6), 2C, 2D, 2E, 10B, 10C, 34A and 38A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 39A(5)](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20/section/39A/5) “sections 2B(1), (4) and (6), 2C, 2D, 2E, 10B, 10C, 34A and 38A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 39A(5)](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20/section/39A/5) “sections 2B(1), (4) and (6), 2C, 2D, 2E, 10B, 10C, 34A and 38A”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 39A(5)](https://www.legislation.gov.uk/ukpga/Eliz2/1-2/20/section/39A/5) “sections 2B(1), (4) and (6), 2C, 2D, 2E, 10B, 10C, 34A and 38A”: no such provision anywhere in this Act
+
 ## [Town and Country Planning Act 1962](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38)
 
+- **Two provisions with the same number** — [s. 64(3)](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/part/IV/crossheading/supplementary-provisions/section/64/3n2/enacted): two provisions with the same number in the same place
 - **Brackets** — [s. 17](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/section/17/enacted): a closing bracket “)” with no matching “(”
 - **Brackets** — [s. 19](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/section/19/enacted): a closing bracket “)” with no matching “(”
 - **Brackets** — [s. 191](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/section/191/enacted): 1 opening bracket(s) “(” never closed
@@ -2726,15 +2842,37 @@ References to repealed provisions are in `findings.csv`.
 - **Brackets** — [Sch. FIFTH para. 1](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/schedule/FIFTH/paragraph/1/enacted): 1 opening bracket(s) “(” never closed
 - **Brackets** — [Sch. SEVENTH para. 7](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/38/schedule/SEVENTH/paragraph/7/enacted): a closing bracket “)” with no matching “(”
 
+## [Transport Act 1962](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/46)
+
+- **Two provisions with the same number** — [s. 21A](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/46/part/I/crossheading/financial-provisions/section/21An2): two provisions with the same number in the same place
+- **Cites a provision that does not exist** — [s. 39(7)](https://www.legislation.gov.uk/ukpga/Eliz2/10-11/46/section/39/7) “subsection (6)”: no such provision anywhere in this Act
+
 ## [Long Leases (Scotland) Act 1954](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/49)
 
 - **Brackets** — [Sch. FOURTH para. 2](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2): a closing bracket “)” with no matching “(”
 - **Brackets** — [Sch. FOURTH para. 2](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2): a closing bracket “)” with no matching “(”
 - **Brackets** — [Sch. FOURTH para. 2](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/49/schedule/FOURTH/paragraph/2): a closing bracket “)” with no matching “(”
 
+## [Town and Country Planning Act 1954](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/72)
+
+- **Two provisions with the same number** — [Pt. 3](https://www.legislation.gov.uk/ukpga/Eliz2/2-3/72/part/3): two provisions with the same number in the same place
+
 ## [Magistrates’ Courts (Appeals From Binding Over Orders) Act 1956](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/44)
 
 - **Brackets** — [s. 1](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/44/section/1): 1 opening bracket(s) “(” never closed
+
+## [Finance Act 1956](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/54)
+
+- **Cites a provision that does not exist** — [s. 44(2)](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/54/section/44/2) “Part I”: no such provision anywhere in this Act
+
+## [Valuation and Rating (Scotland) Act 1956](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/60)
+
+- **Cites a provision that does not exist** — [s. 6A(1B)(b)](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/60/section/6A/1B/b) “paragraph (aa)”: no such provision anywhere in this Act
+
+## [Geneva Conventions Act 1957](https://www.legislation.gov.uk/ukpga/Eliz2/5-6/52)
+
+- **Two provisions with the same number** — [Sch. FIFTH Pt. 4 Ch. 4](https://www.legislation.gov.uk/ukpga/Eliz2/5-6/52/schedule/FIFTH/part/IV/chapter/IV): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. FIFTH Pt. 4 Ch. 6](https://www.legislation.gov.uk/ukpga/Eliz2/5-6/52/schedule/FIFTH/part/IV/chapter/VI): two provisions with the same number in the same place
 
 ## [Housing Act 1957](https://www.legislation.gov.uk/ukpga/Eliz2/5-6/56)
 
@@ -2742,11 +2880,24 @@ References to repealed provisions are in `findings.csv`.
 
 ## [Land Powers (Defence) Act 1958](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/30)
 
+- **Two provisions with the same number** — [s. 9(4)](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/30/section/9/4): two provisions with the same number in the same place
 - **Brackets** — [s. 14](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/30/section/14): a closing bracket “)” with no matching “(”
+
+## [Opencast Coal Act 1958](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/69)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. THIRD para. 5(2)](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/69/schedule/THIRD/paragraph/5/2) “sub-paragraph (c)”: text calls it “sub-paragraph (c)”, but the provision with that number is Sch. THIRD para. 5(2)(c)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. THIRD para. 5(3)](https://www.legislation.gov.uk/ukpga/Eliz2/6-7/69/schedule/THIRD/paragraph/5/3) “sub-paragraph (c)”: text calls it “sub-paragraph (c)”, but the provision with that number is Sch. THIRD para. 5(3)(c)
 
 ## [Town and Country Planning (Scotland) Act 1959](https://www.legislation.gov.uk/ukpga/Eliz2/7-8/70)
 
 - **Brackets** — [s. 54](https://www.legislation.gov.uk/ukpga/Eliz2/7-8/70/section/54): 1 opening bracket(s) “(” never closed
+
+## [Carriage by Air Act 1961](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/27)
+
+- **Two provisions with the same number** — [Sch. 1A Pt. 1 Ch. 2](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/27/schedule/1A/part/1/chapter/II): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. 1A Pt. 1 Ch. 3](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/27/schedule/1A/part/1/chapter/III): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. 1A Pt. 1 Ch. 5](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/27/schedule/1A/part/1/chapter/V): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. 1A Pt. 2](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/27/schedule/1A/part/II): two provisions with the same number in the same place
 
 ## [Trusts (Scotland) Act 1961](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/57)
 
@@ -2760,13 +2911,70 @@ References to repealed provisions are in `findings.csv`.
 
 - **Brackets** — [Sch. FIRST para. 6](https://www.legislation.gov.uk/ukpga/Eliz2/9-10/65/schedule/FIRST/paragraph/6/enacted): 1 opening bracket(s) “(” never closed
 
+## [Life Annuities Act 1808](https://www.legislation.gov.uk/ukpga/Geo3/48/142)
+
+- **Two provisions with the same number** — [s. 32](https://www.legislation.gov.uk/ukpga/Geo3/48/142/section/32): two provisions with the same number in the same place
+
+## [Duchy of Lancaster Act 1817](https://www.legislation.gov.uk/ukpga/Geo3/57/97)
+
+- **Cites a provision that does not exist** — [s. 25A(1)](https://www.legislation.gov.uk/ukpga/Geo3/57/97/section/25A/1) “section 25”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 25A(2)](https://www.legislation.gov.uk/ukpga/Geo3/57/97/section/25A/2) “section 25”: no such provision anywhere in this Act
+
+## [Jurors (Scotland) Act 1825](https://www.legislation.gov.uk/ukpga/Geo4/6/22)
+
+- **Cites a provision that does not exist** — [s. 3(2)](https://www.legislation.gov.uk/ukpga/Geo4/6/22/section/3/2) “subsection (1)”: no such provision anywhere in this Act
+
+## [Finance Act 1920](https://www.legislation.gov.uk/ukpga/Geo5/10-11/18)
+
+- **Two provisions with the same number** — [Pt. 3](https://www.legislation.gov.uk/ukpga/Geo5/10-11/18/part/3): two provisions with the same number in the same place
+
+## [Census Act 1920](https://www.legislation.gov.uk/ukpga/Geo5/10-11/41)
+
+- **Two provisions with the same number** — [s. 8(1A)](https://www.legislation.gov.uk/ukpga/Geo5/10-11/41/section/8/1An2): two provisions with the same number in the same place
+
+## [Law of Property Act 1922](https://www.legislation.gov.uk/ukpga/Geo5/12-13/16)
+
+- **Two provisions with the same number** — [s. 43(3)](https://www.legislation.gov.uk/ukpga/Geo5/12-13/16/section/43/3): two provisions with the same number in the same place
+
+## [Trustee Act 1925](https://www.legislation.gov.uk/ukpga/Geo5/15-16/19)
+
+- **Two provisions with the same number** — [s. 68(2)](https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/68/2n1): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 68(3)](https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/68/3n1): two provisions with the same number in the same place
+
 ## [Agricultural Credits Act 1932](https://www.legislation.gov.uk/ukpga/Geo5/22-23/35)
 
 - **Brackets** — [s. 3](https://www.legislation.gov.uk/ukpga/Geo5/22-23/35/section/3): a closing bracket “)” with no matching “(”
 
+## [Children and Young Persons Act 1933](https://www.legislation.gov.uk/ukpga/Geo5/23-24/12)
+
+- **Cites a provision that does not exist** — [s. 58(a)](https://www.legislation.gov.uk/ukpga/Geo5/23-24/12/part/III/crossheading/juvenile-offenders/section/58/an2) “section 91”: no such provision anywhere in this Act
+
 ## [London Passenger Transport Act 1933](https://www.legislation.gov.uk/ukpga/Geo5/23-24/14)
 
 - **Brackets** — [Sch. THIRD para. 1](https://www.legislation.gov.uk/ukpga/Geo5/23-24/14/schedule/THIRD/paragraph/1): 1 opening bracket(s) “(” never closed
+
+## [Public Health Act 1936](https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/49)
+
+- **Cites a provision that does not exist** — [s. 90(2)](https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/49/section/90/2) “sections 61 to 71”: no such provision anywhere in this Act
+- **Cites a provision that does not exist** — [s. 90(2)](https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/49/section/90/2) “sections 61 to 71”: no such provision anywhere in this Act
+
+## [Population (Statistics) Act 1938](https://www.legislation.gov.uk/ukpga/Geo6/1-2/12)
+
+- **Two provisions with the same number** — [Sch. para. 1(c)](https://www.legislation.gov.uk/ukpga/Geo6/1-2/12/schedule/paragraph/1/cn1): two provisions with the same number in the same place
+
+## [Sea Fish Industry Act 1938](https://www.legislation.gov.uk/ukpga/Geo6/1-2/30)
+
+- **Two provisions with the same number** — [Pt. 3](https://www.legislation.gov.uk/ukpga/Geo6/1-2/30/part/3): two provisions with the same number in the same place
+
+## [Polish Resettlement Act 1947](https://www.legislation.gov.uk/ukpga/Geo6/10-11/19)
+
+- **Two provisions with the same number** — [s. 3](https://www.legislation.gov.uk/ukpga/Geo6/10-11/19/section/3n2): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 4](https://www.legislation.gov.uk/ukpga/Geo6/10-11/19/section/4n2): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. para. 4](https://www.legislation.gov.uk/ukpga/Geo6/10-11/19/schedule/part/II/crossheading/provisions-as-to-charges-for-accommodation-etc-provided-under-section-three-of-this-act/paragraph/4n2): two provisions with the same number in the same place
+
+## [Superannuation (Miscellaneous Provisions) Act 1948](https://www.legislation.gov.uk/ukpga/Geo6/11-12/33)
+
+- **Cites a provision that does not exist** — [s. 2(4)(e)](https://www.legislation.gov.uk/ukpga/Geo6/11-12/33/section/2/4/e) “paragraph (cc)”: no such provision anywhere in this Act
 
 ## [Companies Act 1948](https://www.legislation.gov.uk/ukpga/Geo6/11-12/38)
 
@@ -2778,25 +2986,99 @@ References to repealed provisions are in `findings.csv`.
 
 - **Brackets** — [s. 32](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/27/section/32): 1 opening bracket(s) “(” never closed
 
+## [Agricultural Wages (Scotland) Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/30)
+
+- **Two provisions with the same number** — [s. 3A(“)(b)](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/30/section/3A/2/bn2): two provisions with the same number in the same place
+
 ## [Special Roads Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/32)
 
 - **Brackets** — [s. 16](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/32/section/16/enacted): 1 opening bracket(s) “(” never closed
+
+## [Coast Protection Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/74)
+
+- **Two provisions with the same number** — [s. 47(c)](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/74/part/IV/section/47/cn2): two provisions with the same number in the same place
+
+## [Marriage Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/76)
+
+- **Cites a subsection/paragraph the provision does not have** — [s. 39A(7)(b)](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/76/section/39A/7/b) “section 37(d)”: s. 37 has no (d) directly; the provision is now s. 37(1)(d) (a level was added later and this citation was not updated)
+
+## [Patents Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/87)
+
+- **Cites a provision that does not exist** — [s. 101(1) [list item 1]](https://www.legislation.gov.uk/) “section 85”: no such provision anywhere in this Act
 
 ## [Registered Designs Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/88)
 
 - **Brackets** — [Sch. 1B para. 1](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/88/schedule/1B/paragraph/1): 1 opening bracket(s) “(” never closed
 
+## [National Parks and Access to the Countryside Act 1949](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/97)
+
+- **Cites a provision that does not exist** — [s. 7(7)](https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/97/section/7/7) “Schedule 1”: no such provision anywhere in this Act
+
+## [Pet Animals Act 1951](https://www.legislation.gov.uk/ukpga/Geo6/14-15/35)
+
+- **Two provisions with the same number** — [s. 1(3A)](https://www.legislation.gov.uk/ukpga/Geo6/14-15/35/section/1/3An1): two provisions with the same number in the same place
+
+## [Rivers (Prevention of Pollution) Act 1951](https://www.legislation.gov.uk/ukpga/Geo6/14-15/64)
+
+- **Cites a subsection/paragraph the provision does not have** — [s. 5(7)](https://www.legislation.gov.uk/ukpga/Geo6/14-15/64/section/5/7) “paragraph (b) or (c) of subsection (1)”: s. 5(1) exists but has no (b)
+
+## [Arbitration Act 1950](https://www.legislation.gov.uk/ukpga/Geo6/14/27)
+
+- **Two provisions with the same number** — [s. 38(3)](https://www.legislation.gov.uk/ukpga/Geo6/14/27/part/II/section/38/3n2): two provisions with the same number in the same place
+
 ## [Maintenance Orders Act 1950](https://www.legislation.gov.uk/ukpga/Geo6/14/37)
 
+- **Two provisions with the same number** — [s. 15(1)(a)(iii)](https://www.legislation.gov.uk/ukpga/Geo6/14/37/section/15/1/a/iiin1): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 15(1)(a)(iv)](https://www.legislation.gov.uk/ukpga/Geo6/14/37/section/15/1/a/ivn1): two provisions with the same number in the same place
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 18(“)](https://www.legislation.gov.uk/ukpga/Geo6/14/37/section/18/8B) “paragraph (4)”: text calls it “paragraph (4)”, but the provision with that number is s. 18(4)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 18(“)](https://www.legislation.gov.uk/ukpga/Geo6/14/37/section/18/8B) “paragraph (8C)”: text calls it “paragraph (8C)”, but the provision with that number is s. 18(8C)
 - **Brackets** — [s. 12](https://www.legislation.gov.uk/ukpga/Geo6/14/37/section/12): 1 opening bracket(s) “(” never closed
+
+## [Finance Act 1940](https://www.legislation.gov.uk/ukpga/Geo6/3-4/29)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [Sch. 5 Pt. 4 para. 1(3)](https://www.legislation.gov.uk/ukpga/Geo6/3-4/29/schedule/5/paragraph/1/3) “subsection (1)”: text calls it “subsection (1)”, but the provision with that number is Sch. 5 Pt. 4 para. 1(1)
+- **Cites a provision that does not exist** — [Sch. 5 Pt. 4 para. 8(2)(a)](https://www.legislation.gov.uk/ukpga/Geo6/3-4/29/schedule/5/paragraph/8/2/a) “sub-paragraph (1)”: no such provision anywhere in this Act
+
+## [Finance Act 1942](https://www.legislation.gov.uk/ukpga/Geo6/5-6/21)
+
+- **Cites a provision that does not exist** — [s. 40](https://www.legislation.gov.uk/ukpga/Geo6/5-6/21/section/40) “Part III”: no such provision anywhere in this Act
 
 ## [Trunk Roads Act 1946](https://www.legislation.gov.uk/ukpga/Geo6/9-10/30)
 
 - **Brackets** — [s. 5](https://www.legislation.gov.uk/ukpga/Geo6/9-10/30/section/5/enacted): 1 opening bracket(s) “(” never closed
 
+## [Finance Act 1946](https://www.legislation.gov.uk/ukpga/Geo6/9-10/64)
+
+- **Cites a provision that does not exist** — [s. 45](https://www.legislation.gov.uk/ukpga/Geo6/9-10/64/section/45) “Part III”: no such provision anywhere in this Act
+
+## [Prison Act 1952](https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/52)
+
+- **Two provisions with the same number** — [s. 52(2A)](https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/52/section/52/2An1): two provisions with the same number in the same place
+
+## [Visiting Forces Act 1952](https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/67)
+
+- **Two provisions with the same number** — [Sch. para. 3(g)](https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/67/schedule/paragraph/3/gn1): two provisions with the same number in the same place
+- **Two provisions with the same number** — [Sch. para. 3(h)](https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/67/schedule/paragraph/3/hn1): two provisions with the same number in the same place
+
+## [Commissioners Clauses Act 1847](https://www.legislation.gov.uk/ukpga/Vict/10-11/16)
+
+- **Two provisions with the same number** — [s. 59(b)](https://www.legislation.gov.uk/): two provisions with the same number in the same place
+
+## [Cemeteries Clauses Act 1847](https://www.legislation.gov.uk/ukpga/Vict/10-11/65)
+
+- **Two provisions with the same number** — [s. 33](https://www.legislation.gov.uk/ukpga/Vict/10-11/65/crossheading/burials/section/33n2): two provisions with the same number in the same place
+
+## [Lands Valuation (Scotland) Act 1854](https://www.legislation.gov.uk/ukpga/Vict/17-18/91)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 42(2)(b)](https://www.legislation.gov.uk/ukpga/Vict/17-18/91/section/42/2/b) “paragraph (1)”: text calls it “paragraph (1)”, but the provision with that number is s. 42(1)
+
 ## [Naval Prize Act 1864](https://www.legislation.gov.uk/ukpga/Vict/27-28/25)
 
 - **Brackets** — [s. 47](https://www.legislation.gov.uk/ukpga/Vict/27-28/25/section/47): 1 opening bracket(s) “(” never closed
+
+## [Registration of Burials Act 1864](https://www.legislation.gov.uk/ukpga/Vict/27-28/97)
+
+- **Two provisions with the same number** — [s. 6](https://www.legislation.gov.uk/ukpga/Vict/27-28/97/section/6): two provisions with the same number in the same place
 
 ## [Regulation of Railways Act 1868](https://www.legislation.gov.uk/ukpga/Vict/31-32/119)
 
@@ -2805,6 +3087,51 @@ References to repealed provisions are in `findings.csv`.
 ## [Sale of Food and Drugs Act 1875](https://www.legislation.gov.uk/ukpga/Vict/38-39/63)
 
 - **Brackets** — [s. 22](https://www.legislation.gov.uk/ukpga/Vict/38-39/63/section/22/enacted): 1 opening bracket(s) “(” never closed
+
+## [Bills of Sale Act (1878) Amendment Act 1882](https://www.legislation.gov.uk/ukpga/Vict/45-46/43)
+
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 7A(1)](https://www.legislation.gov.uk/ukpga/Vict/45-46/43/section/7A/1) “Paragraph (1) of section 7”: text calls it “Paragraph (1) of section 7”, but the provision with that number is s. 7(1)
+- **Calls a provision by the wrong level (e.g. “subsection” for a sub-paragraph)** — [s. 7A(2)](https://www.legislation.gov.uk/ukpga/Vict/45-46/43/section/7A/2) “paragraph (1) of section 7”: text calls it “paragraph (1) of section 7”, but the provision with that number is s. 7(1)
+
+## [Sheriffs Act 1887](https://www.legislation.gov.uk/ukpga/Vict/50-51/55)
+
+- **Cites a provision that does not exist** — [s. 26(2)](https://www.legislation.gov.uk/ukpga/Vict/50-51/55/section/26/2) “Subsection (1)”: no such provision anywhere in this Act
+
+## [Military Lands Act 1892](https://www.legislation.gov.uk/ukpga/Vict/55-56/43)
+
+- **Two provisions with the same number** — [s. 13](https://www.legislation.gov.uk/ukpga/Vict/55-56/43/part/I/section/13n2): two provisions with the same number in the same place
+
+## [Revenue Act 1898](https://www.legislation.gov.uk/ukpga/Vict/61-62/46)
+
+- **Two provisions with the same number** — [Pt. 2](https://www.legislation.gov.uk/ukpga/Vict/61-62/46/part/II): two provisions with the same number in the same place
+
+## [Land Clauses Consolidation Act 1845](https://www.legislation.gov.uk/ukpga/Vict/8-9/18)
+
+- **Two provisions with the same number** — [s. 86](https://www.legislation.gov.uk/ukpga/Vict/8-9/18/crossheading/entry-on-lands/section/86n2): two provisions with the same number in the same place
+
+## [Railways Clauses Consolidation Act 1845](https://www.legislation.gov.uk/ukpga/Vict/8-9/20)
+
+- **Two provisions with the same number** — [s. 77](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/77): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 78](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/78): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 79](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/79): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 80](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/80): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 81](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/81): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 82](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/82): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 83](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/83): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 84](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/84): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 85](https://www.legislation.gov.uk/ukpga/Vict/8-9/20/crossheading/working-of-mines-editorial-note-ss-7785-as-originally-enacted-follow/section/85): two provisions with the same number in the same place
+
+## [Railways Clauses Consolidation (Scotland) Act 1845](https://www.legislation.gov.uk/ukpga/Vict/8-9/33)
+
+- **Two provisions with the same number** — [s. 70](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/70): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 71](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/71): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 72](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/72): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 73](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/73): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 74](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/74): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 75](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/75): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 76](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/76): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 77](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/77): two provisions with the same number in the same place
+- **Two provisions with the same number** — [s. 78](https://www.legislation.gov.uk/ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/78): two provisions with the same number in the same place
 
 ## [Wills Act 1837](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26)
 

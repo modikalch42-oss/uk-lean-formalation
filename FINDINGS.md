@@ -7,8 +7,18 @@ Scottish, Irish and Great Britain Acts. Two 1922 Acts could not be fetched becau
 their shared citation an HTTP 300 "multiple choices" answer.
 
 Of the 17,559 UK Public General Acts with revised text, 14,048 have nothing left in force. The other
-**3,511 Acts** contain 1,864,812 provisions, and their **412,488 internal cross-references** were
-all elaborated by Lean. Totals, the breakdown by decade and the Acts with the most hits are in
+**3,511 Acts** contain 1,864,633 provisions, and their **412,207 internal cross-references** were
+all elaborated by Lean.
+
+**Corrected 12 December 2026.** The first full run under-counted. On about 80 large Acts the Lean
+process died (most likely from lack of memory with 8 workers on a 16 GB laptop), and `build.py`
+read its silence as "no errors": 75 Acts were saved with no findings at all (the Sheriff Courts
+(Scotland) Act 1907 has 2,255; the Coronavirus Act 2020 has 141) and 5 of the largest only in part
+(the Corporation Tax Act 2010 has 70, not 12). `build.py` now treats a Lean run that ends without
+exit code 0, or 1 with messages, as a failure. Two full reruns with 4 workers agree Act by Act, with
+no failures. The same rerun includes a parser fix for Parts and Schedules that exist in several
+versions (see section G). The counts below are the corrected ones; the samples behind the
+precision column were drawn before the correction. Totals, the breakdown by decade and the Acts with the most hits are in
 [out/summary.md](out/summary.md). The full list is in [out/findings.csv](out/findings.csv) and the
 high-confidence structural list is in [out/findings.md](out/findings.md).
 
@@ -16,10 +26,10 @@ How far to trust each category: I classified random samples by hand.
 
 | Category (high confidence only) | Count | Sample | Roughly genuine | What the misses are |
 |---|---:|---:|---:|---|
-| Cites a provision that does not exist | 484 | 30 | 2 in 3 | References to another Act whose name the parser couldn't see |
-| Cites a subsection/paragraph the provision lacks | 150 | 20 | 3 in 4 | Tables, odd lead-ins |
-| Two provisions with the same number | 240 | 20 | about half | Parallel England/Scotland versions printed inline |
-| Calls a provision by the wrong level | 150 | 15 | about half | Schedules that reproduce another text, e.g. the Canadian Charter in the Canada Act 1982 |
+| Cites a provision that does not exist | 529 | 30 | 2 in 3 | References to another Act whose name the parser couldn't see |
+| Cites a subsection/paragraph the provision lacks | 161 | 20 | 3 in 4 | Tables, odd lead-ins |
+| Two provisions with the same number | 304 | 20 | about half | Parallel England/Scotland versions printed inline |
+| Calls a provision by the wrong level | 168 | 15 | about half | Schedules that reproduce another text, e.g. the Canadian Charter in the Canada Act 1982 |
 | Unbalanced brackets in a section | 448 | 12 | half to two thirds | List labels and glosses that run across elements |
 
 Most genuine "does not exist" hits are **stale**: live text, usually extent, commencement or citation
@@ -29,16 +39,18 @@ text. Example: "section 17(1) of this Act" in the Housing Act 1974, where s. 17 
 **Certificates (10 December 2026).** Building a Lean certificate for each high-confidence finding
 refuted four "does not exist" hits, all parser errors: "Part 3" in the Armed Forces Act 2006
 (s. 200(1)(e)(iii), Sch. 12 paras. 9(8)(b) and 12(3)) and "Part I of Schedule 2" in the Channel
-Tunnel Act 1987 (s. 6(1)). Each Part exists in two versions, which the parser misnames (see the README,
-Certificates). They are listed in [out/certificates_refuted.csv](out/certificates_refuted.csv).
+Tunnel Act 1987 (s. 6(1)). Each Part exists in two versions, which the parser misnamed. The parser is
+fixed (section G), and these four hits are gone from the findings.
 
 A second group of hits is **not counted** above:
 
-- 224 references to provisions that legislation.gov.uk's own metadata lists in an amendment not yet
+- 233 references to provisions that legislation.gov.uk's own metadata lists in an amendment not yet
   applied. That is editorial lag, not error.
-- 5,274 citations of repealed or expired provisions. Many are deliberate; for example, sentencing law
+- 5,594 citations of repealed or expired provisions. Many are deliberate; for example, sentencing law
   still has to deal with sentences passed under repealed sections.
-- 3,456 low-confidence hits, where the cited number lies outside the range the Act uses.
+- 3,421 low-confidence hits: a cited number or label outside the range the Act uses, labels that are
+  not provision numbers, or another numbering style (by kind in [out/summary.md](out/summary.md)).
+- 5,214 duplicates caused by missing markup, where unnumbered subsections make their (a), (b)… collide.
 
 ### New examples from the full run (wording confirmed in the source XML)
 
@@ -131,3 +143,22 @@ are simply left over:
 - Markup gaps mean Lean cannot see some provisions that are really there:
   - Employment Rights Act 1996 ss. 57ZA–70A: the agency-worker sections inserted in 2010 have their subsections typed inline instead of tagged.
   - Children Act 1989 s. 67(2)(b) and s. 32(1)(a)(i)–(ii), Immigration Act 1971 s. 19(1)(a)(i)–(ii) and PACE Sch. 2A para. 2(2)(b) are nested at the wrong level.
+
+## G. Parts and Schedules in several versions (parser fix, 12 December 2026)
+
+legislation.gov.uk keeps some Parts, Chapters and Schedules in several versions, for example
+different text for different parts of the UK, and labels each in its URI: `part/3n1` and `part/3n2`,
+sometimes repeated (`part/1n1n1`), and sometimes with one version unmarked (`schedule/1A` beside
+`schedule/1An1`). The parser used those labels as names, so "Part 3" named nothing. It now drops
+the marks and keeps one version as the text: the one with the most provisions in force. The others
+are treated as alternative versions, whose own cross-references are not checked.
+
+129 Acts in force have such versions. Rerun before and after the fix, they lost 52 findings and
+gained none:
+
+- 25 high-confidence "does not exist" hits for a Part or Schedule that exists in versions, e.g.
+  "Part IV" (10 times) and "Schedule 2A" (3 times) in the Road Traffic Act 1988, "Part 3" and "Part 1" in the
+  Armed Forces Act 2006, and "Part I of Schedule 2" and "of Schedule 4" in the Channel Tunnel Act 1987;
+- 22 "cites repealed" hits where the cited provision is in force in the version kept, e.g. section 31
+  of the Land Compensation (Scotland) Act 1963 (18 hits);
+- 5 low-confidence hits.

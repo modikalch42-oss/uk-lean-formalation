@@ -202,6 +202,54 @@ theorem «s. 1087B(3)(b) — cites repealed text» :
      (["s1087B", "ss(3)", "p(b)"], [])]
     ["s1087B", "ss(3)", "p(b)"] [] ["s167D"] [(["s167D"], "repealed")] = true := by decide +kernel
 
+/-- s. 1087B(3)(c): “section 790X” — …in circumstances where the subscribers gave notice of election under section 790X in respect of the company when the statement was delivered;…
+s. 790X: marked as repealed
+https://www.legislation.gov.uk/ukpga/2006/46/section/1087B/3/c -/
+theorem «s. 1087B(3)(c) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1087B"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
+     (["s790X"], []),
+     (["s1087B", "ss(3)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"]),
+     (["s1087B", "ss(3)", "p(c)"], [])]
+    ["s1087B", "ss(3)", "p(c)"] [] ["s790X"] [(["s790X"], "repealed")] = true := by decide +kernel
+
+/-- s. 1087B(3)(e): “section 790ZA” — …a document delivered by the company under section 790ZA (duty to notify registrar of changes while election in force).…
+s. 790ZA: marked as repealed
+https://www.legislation.gov.uk/ukpga/2006/46/section/1087B/3/e -/
+theorem «s. 1087B(3)(e) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1087B"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
+     (["s790ZA"], []),
+     (["s1087B", "ss(3)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"]),
+     (["s1087B", "ss(3)", "p(e)"], [])]
+    ["s1087B", "ss(3)", "p(e)"] [] ["s790ZA"] [(["s790ZA"], "repealed")] = true := by decide +kernel
+
+/-- s. 1139(3): “subsection (2)” — …In subsection (2) “registered address”—…
+s. 1139(2): repealed
+https://www.legislation.gov.uk/ukpga/2006/46/section/1139/3n1 -/
+theorem «s. 1139(3) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1139"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
+     (["s1139", "ss(2)"], ["p(a)", "p(b)"]),
+     (["s1139", "ss(3)"], ["p(a)", "p(b)"])]
+    ["s1139", "ss(3)"] [] ["ss(2)"] [(["s1139", "ss(2)"], "repealed")] = true := by decide +kernel
+
+/-- s. 1225(1)(a): “Part 2 or 3 of Schedule 10” — …in the case of a recognised supervisory body, that any requirement of Part 2 or 3 of Schedule 10 is not satisfied,…
+Sch. 10 Pt. 3: marked as repealed
+https://www.legislation.gov.uk/ukpga/2006/46/section/1225/1/a -/
+theorem «s. 1225(1)(a) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1225"], ["ss(1)", "ss(2)", "ss(3)"]),
+     (["sch10"], ["p1", "p2", "p3", "p4", "p5", "p5A", "p5B", "p6", "p7", "p7A", "p8", "p9", "p10", "p10A", "p10B", "p10C", "p11", "p12", "p13", "p14", "p15", "p16", "p16A", "p16AA", "p16AB", "p17", "p18", "p19", "p20", "p20A", "p20ZA", "p21", "p22", "p22A", "p22B", "p23", "p23A", "p24", "p25", "p26", "p27", "pt1", "pt2", "pt3"]),
+     (["s1225", "ss(1)"], ["p(a)", "p(b)", "p(c)", "p(d)"]),
+     (["sch10", "pt3"], []),
+     (["s1225", "ss(1)", "p(a)"], [])]
+    ["s1225", "ss(1)", "p(a)"] [] ["sch10", "pt3"] [(["sch10", "pt3"], "repealed")] = true := by decide +kernel
+
 /-- s. 1030
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2006/46/section/1030 -/

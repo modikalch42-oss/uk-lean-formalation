@@ -170,7 +170,7 @@
   {
    "kind": "dangling-missing",
    "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `«ss(7)».«ss(6)».«p(d)»`",
+   "lean": "Unknown identifier `«ss(6)».«p(d)»`",
    "confidence": "low",
    "from": "Sch. 1 Pt. 1 para. 8(1)",
    "from_uri": "ukpga/1976/63/schedule/1/part/I/paragraph/8/1",
@@ -178,12 +178,12 @@
    "snippet": "ditions shall be imposed under subsections (4) to (6B) or (7) (except subsection (6)(d) or (e))of section 3 of this Act unless it appears to the court that it is ne",
    "title": "",
    "from_status": "live",
-   "target": "ss(7).ss(6).p(d)"
+   "target": "ss(6).p(d)"
   },
   {
    "kind": "dangling-missing",
    "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `«ss(7)».«ss(6)».«p(e)»`",
+   "lean": "Unknown identifier `«ss(6)».«p(e)»`",
    "confidence": "low",
    "from": "Sch. 1 Pt. 1 para. 8(1)",
    "from_uri": "ukpga/1976/63/schedule/1/part/I/paragraph/8/1",
@@ -191,7 +191,7 @@
    "snippet": "ditions shall be imposed under subsections (4) to (6B) or (7) (except subsection (6)(d) or (e))of section 3 of this Act unless it appears to the court that it is ne",
    "title": "",
    "from_status": "live",
-   "target": "ss(7).ss(6).p(e)"
+   "target": "ss(6).p(e)"
   }
  ],
  "text_findings": [],

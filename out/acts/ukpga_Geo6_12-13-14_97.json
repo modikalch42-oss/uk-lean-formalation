@@ -11,7 +11,21 @@
   "adjusted_levels": 0,
   "live_provisions": 955
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch1`",
+   "confidence": "high",
+   "from": "s. 7(7)",
+   "from_uri": "ukpga/Geo6/12-13-14/97/section/7/7",
+   "phrase": "Schedule 1",
+   "snippet": "In this section and Schedule 1 “ local authority ” means—",
+   "title": "",
+   "from_status": "live",
+   "target": "sch1"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

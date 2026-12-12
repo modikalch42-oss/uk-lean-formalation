@@ -11,7 +11,21 @@
   "adjusted_levels": 0,
   "live_provisions": 14
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing-child",
+   "hint": "s. 5(1) exists but has no (b)",
+   "lean": "Invalid field `p(b)`: The environment does not contain `UKLaw.Provision.«p(b)»`, so it is not possible to project the field `p(b)` from an expression\n  «ss(1)»\nof type `Provision`",
+   "confidence": "high",
+   "from": "s. 5(7)",
+   "from_uri": "ukpga/Geo6/14-15/64/section/5/7",
+   "phrase": "paragraph (b) or (c) of subsection (1)",
+   "snippet": "Any person contravening bye-laws made by virtue of paragraph (b) or (c) of subsection (1) of this section shall be liable on summary conviction to a fine not e",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1).p(b)"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

@@ -4,12 +4,12 @@
  "valid": "",
  "unapplied_effects": 1,
  "stats": {
-  "provisions": 31,
+  "provisions": 30,
   "refs": 0,
   "skipped_provisions": 1,
   "relative_refs": 0,
   "adjusted_levels": 0,
-  "live_provisions": 31
+  "live_provisions": 30
  },
  "findings": [],
  "text_findings": [],

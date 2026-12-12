@@ -12,6 +12,18 @@ def source : Source := { act := "ukpga/2017/32", title := "Finance (No. 2) Act 2
 /-- Everything at the top level of the Act (sections, Schedules, Parts). -/
 def root : List String := ["pt1", "pt2", "pt3", "pt4", "pt5", "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s26", "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35", "s36", "s37", "s38", "s39", "s40", "s41", "s42", "s43", "s44", "s45", "s46", "s47", "s48", "s49", "s50", "s51", "s52", "s53", "s54", "s55", "s56", "s57", "s58", "s59", "s60", "s61", "s62", "s63", "s64", "s65", "s66", "s67", "s68", "s69", "s70", "s71", "s72", "sch1", "sch2", "sch3", "sch4", "sch5", "sch6", "sch7", "sch8", "sch9", "sch10", "sch11", "sch12", "sch13", "sch14", "sch15", "sch16", "sch17", "sch18"]
 
+/-- Sch. 18 para. 13(6): “subsection (5)” — …In subsection (5) “relevant information” means information relating to offshore tax tha…
+The text says subsection (5); what exists is (5).
+https://www.legislation.gov.uk/ukpga/2017/32/schedule/18/paragraph/13/6 -/
+theorem «Sch. 18 para. 13(6) — wrong level word» :
+    WrongLevel
+    [([], root),
+     (["sch18"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "pt1", "pt2", "pt3", "pt4"]),
+     (["sch18", "p13"], ["sp(1)", "sp(2)", "sp(3)", "sp(4)", "sp(5)", "sp(6)", "sp(7)", "sp(8)", "sp(9)"]),
+     (["sch18", "p13", "sp(5)"], ["p(a)", "p(b)", "p(c)", "p(d)"]),
+     (["sch18", "p13", "sp(6)"], ["p(a)", "p(b)"])]
+    ["sch18", "p13", "sp(6)"] [] ["ss(5)"] ["sp(5)"] = true := by decide +kernel
+
 /-- Sch. 17 para. 38
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2017/32/schedule/17/paragraph/38 -/

@@ -11,7 +11,112 @@
   "adjusted_levels": 0,
   "live_provisions": 5145
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch2`",
+   "confidence": "low",
+   "from": "Sch. 11 para. 4(3)(a)",
+   "from_uri": "ukpga/2017/32/schedule/11/paragraph/4/3/a",
+   "phrase": "Chapter 2",
+   "snippet": "any liability for income tax arising by virtue of the application of Chapter 2 by reason of the relevant step mentioned in sub-paragraph (1)(b), and",
+   "title": "",
+   "from_status": "live",
+   "target": "ch2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch2`",
+   "confidence": "low",
+   "from": "Sch. 11 para. 12(3)(a)",
+   "from_uri": "ukpga/2017/32/schedule/11/paragraph/12/3/a",
+   "phrase": "Chapter 2",
+   "snippet": "any liability for income tax arising by virtue of the application of Chapter 2 by reason of the relevant step mentioned in sub-paragraph (1)(b), and",
+   "title": "",
+   "from_status": "live",
+   "target": "ch2"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s180`",
+   "confidence": "low",
+   "from": "Sch. 11 para. 27(1)(c)",
+   "from_uri": "ukpga/2017/32/schedule/11/paragraph/27/1/c",
+   "phrase": "section 180",
+   "snippet": "at the time the right is acquired, the section 180 threshold is not exceeded in relation to the loan,",
+   "title": "",
+   "from_status": "live",
+   "target": "s180"
+  },
+  {
+   "kind": "dangling-missing-child",
+   "hint": "Sch. 11 Pt. 3 exists but has no Ch. 7",
+   "lean": "Invalid field `ch7`: The environment does not contain `UKLaw.Provision.ch7`, so it is not possible to project the field `ch7` from an expression\n  pt3\nof type `Provision`",
+   "confidence": "low",
+   "from": "Sch. 11 para. 27(3)",
+   "from_uri": "ukpga/2017/32/schedule/11/paragraph/27/3",
+   "phrase": "Chapter 7 of Part 3",
+   "snippet": "ment-related loan” has the same meaning as it has for the purposes of Chapter 7 of Part 3.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt3.ch7"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `ch2`",
+   "confidence": "low",
+   "from": "Sch. 11 para. 33(2)",
+   "from_uri": "ukpga/2017/32/schedule/11/paragraph/33/2",
+   "phrase": "Chapter 2",
+   "snippet": "Chapter 2 does not apply by reason of a relevant step within paragraph 1 which ",
+   "title": "",
+   "from_status": "live",
+   "target": "ch2"
+  },
+  {
+   "kind": "dangling-level",
+   "hint": "text calls it “subsection (5)”, but the provision with that number is Sch. 18 para. 13(5)",
+   "lean": "Unknown identifier `«ss(5)»`",
+   "confidence": "high",
+   "from": "Sch. 18 para. 13(6)",
+   "from_uri": "ukpga/2017/32/schedule/18/paragraph/13/6",
+   "phrase": "subsection (5)",
+   "snippet": "In subsection (5) “relevant information” means information relating to offshore tax tha",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(5)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `sch55.p5`",
+   "confidence": "low",
+   "from": "Sch. 18 para. 24(3)(b)",
+   "from_uri": "ukpga/2017/32/schedule/18/paragraph/24/3/b",
+   "phrase": "paragraph 5 of Schedule 55",
+   "snippet": "the amount of a penalty under paragraph 5 of Schedule 55 which is determined by reference to a liability to tax,",
+   "title": "",
+   "from_status": "live",
+   "target": "sch55.p5"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "Sch. 18 para. 31(1)",
+   "from_uri": "ukpga/2017/32/schedule/18/paragraph/31/1",
+   "phrase": "paragraph (b)",
+   "snippet": "nd paragraph 30(2) to vary the amount for the time being specified in paragraph (b).",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  }
+ ],
  "text_findings": [
   {
    "kind": "brackets",

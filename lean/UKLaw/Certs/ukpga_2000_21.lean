@@ -53,7 +53,7 @@ https://www.legislation.gov.uk/ukpga/2000/21/section/154/1/a -/
 theorem «s. 154(1)(a) — cites repealed text #2» :
     CitesRepealed
     [([], root),
-     (["pt3"], ["chIVn1", "ch2", "ch3", "ch4"]),
+     (["pt3"], ["ch2", "ch3", "ch4"]),
      (["s154"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)", "ss(8)"]),
      (["s154", "ss(1)"], ["p(a)", "p(b)", "p(c)", "p(d)", "p(e)"]),
      (["s154", "ss(1)", "p(a)"], [])]

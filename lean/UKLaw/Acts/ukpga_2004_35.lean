@@ -6245,8 +6245,6 @@ def «sch2».«p44L» : Provision := live "ukpga/2004/35/schedule/2/paragraph/44
 def «sch2».«p44M» : Provision := live "ukpga/2004/35/schedule/2/paragraph/44M"
 def «sch2».«p44N» : Provision := live "ukpga/2004/35/schedule/2/paragraph/44N"
 def «sch2».«p44O» : Provision := live "ukpga/2004/35/schedule/2/paragraph/44O"
-def «sch2».«pt4n1» : Provision := live "ukpga/2004/35/schedule/2/part/4n1"
-def «sch2».«p45» : Provision := live "ukpga/2004/35/schedule/2/paragraph/45"
 def «sch3» : Provision := live "ukpga/2004/35/schedule/3"
 @[deprecated "Sch. 4 — marked as repealed (https://www.legislation.gov.uk/ukpga/2004/35/schedule/4)" (since := "revised text 2026-07-31")]
 def «sch4» : Provision := repealed "ukpga/2004/35/schedule/4"
@@ -7677,6 +7675,7 @@ def «sch12».«p80» : Provision := live "ukpga/2004/35/schedule/12/paragraph/8
 def «sch13» : Provision := live "ukpga/2004/35/schedule/13"
 def «sch13».«pt1» : Provision := live "ukpga/2004/35/schedule/13/part/1"
 def «sch13».«pt2» : Provision := prospective "ukpga/2004/35/schedule/13/part/2"
+def «sch2».«p45» : Provision := live "ukpga/2004/35/schedule/2/paragraph/45"
 end UKLaw.ukpga_2004_35
 
 namespace UKLaw.ukpga_2004_35.«s2».«ss(2)»

@@ -28,25 +28,6 @@ lean/UKLaw/Certs/ukpga_1963_51.lean,s. 13(1) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1963_51.lean,s. 13(2) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1963_51.lean,s. 14(2) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1963_51.lean,s. 15(1) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 20(1) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 32(1) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 32(4) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 33(1) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 33(2) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 33(4) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 34(1) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 34(3)(a) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,s. 34(6) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 1 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 2 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 2 — cites repealed text #2,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 3 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 4 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 5 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 6 — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 7(1) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 7(3) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1963_51.lean,Sch. Third para. 8 — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1964_38.lean,s. 3(2) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1964_40.lean,s. 44(7) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_1964_40.lean,s. 44(8) — same number twice,Duplicated,ok
@@ -121,10 +102,7 @@ lean/UKLaw/Certs/ukpga_1967_9.lean,s. 63 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_1968_14.lean,s. 5(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1968_14.lean,s. 5(2)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1968_20.lean,s. 52(e) — same number twice,Duplicated,ok
-lean/UKLaw/Certs/ukpga_1968_20.lean,s. 20(6) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1968_20.lean,s. 21(1B) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1968_20.lean,s. 22(3A)(b) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1968_20.lean,s. 25(2)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1968_27.lean,s. 22(2) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1968_27.lean,s. 24(2)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1968_27.lean,s. 57(3) — cites repealed text,CitesRepealed,ok
@@ -1355,7 +1333,6 @@ lean/UKLaw/Certs/ukpga_1986_44.lean,Sch. 2B para. 28(1)(b) — cites repealed te
 lean/UKLaw/Certs/ukpga_1986_45.lean,Sch. 9 para. 7A — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_1986_45.lean,s. A20(3)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1986_45.lean,s. A20(3)(a) — cites repealed text #2,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1986_45.lean,s. 62(6) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1986_45.lean,s. 124(4)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1986_45.lean,s. 246B(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1986_45.lean,s. 415(3)(b) — cites repealed text,CitesRepealed,ok
@@ -1480,7 +1457,6 @@ lean/UKLaw/Certs/ukpga_1987_41.lean,s. 72(4) — cites repealed text #5,CitesRep
 lean/UKLaw/Certs/ukpga_1987_42.lean,s. 34(4)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1987_43.lean,s. 45(1) [list item 15] — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1987_53.lean,s. 9(7)(b) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1987_53.lean,s. 35(1) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_1.lean,s. 186(11) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_1.lean,s. 187(5) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_1.lean,s. 187(5) — cites repealed text #2,CitesRepealed,ok
@@ -1638,27 +1614,14 @@ lean/UKLaw/Certs/ukpga_1988_50.lean,Sch. 2A para. 5A — cites repealed text,Cit
 lean/UKLaw/Certs/ukpga_1988_50.lean,Sch. 2A para. 5A — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_50.lean,Sch. 8 para. 9(1)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 6D(2A) — same number twice,Duplicated,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 15B(3) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 55(1E) — wrong level word,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 67(4) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 67(5) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 72(8)(b)(ii) — citation not updated,Moved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 88(7)(a)(i) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 89A(7) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 97(1) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 99A(7) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 99B(4)(f) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 107 — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 109(1) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 109A(3)(f) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 133B(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 144B(2)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 144B(3) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 144D(1) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 144D(2) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 183(1)(c) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 183(1)(d) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1988_52.lean,s. 183(6) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1988_52.lean,s. 108 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_1988_53.lean,s. 13(3A) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_1988_53.lean,s. 15(3)(a)(i) — dead reference,Unresolved,ok
@@ -2674,7 +2637,6 @@ lean/UKLaw/Certs/ukpga_1995_50.lean,Sch. 3A para. 4(1)(c) — cites repealed tex
 lean/UKLaw/Certs/ukpga_1995_53.lean,s. 1(4) [list item 7] — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1995_53.lean,s. 10(3)(c) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_1995_53.lean,s. 11(8A) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_1995_7.lean,s. 13(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1995_8.lean,s. 28(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1996_10.lean,s. 7(2) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_1996_14.lean,s. 1 — unbalanced brackets,Unbalanced,ok
@@ -3585,6 +3547,11 @@ lean/UKLaw/Certs/ukpga_2003_1.lean,s. 554Z3(3) — cites repealed text,CitesRepe
 lean/UKLaw/Certs/ukpga_2003_1.lean,s. 554Z9(5)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2003_1.lean,s. 579CA(4)(i) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2003_1.lean,s. 688(2A)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2003_1.lean,Sch. 2 para. 13 [list item 1] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2003_1.lean,Sch. 2 para. 13 [list item 2] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2003_1.lean,Sch. 2 para. 13 [list item 3] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2003_1.lean,Sch. 2 para. 13 [list item 3] — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2003_1.lean,Sch. 3 para. 6(2)(d) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2003_1.lean,s. 326A — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2003_14.lean,Sch. 3 para. 3A — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_2003_14.lean,s. 77A(3) [list item 1] — cites repealed text,CitesRepealed,ok
@@ -4124,6 +4091,10 @@ lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1059A(3) [list item 4] — cites repealed
 lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1084(3) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1087B(3)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1087B(3)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1087B(3)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1087B(3)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1139(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1225(1)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1030 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2006_46.lean,s. 1278 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2006_47.lean,s. 30(2A) — cites repealed text,CitesRepealed,ok
@@ -4144,14 +4115,12 @@ lean/UKLaw/Certs/ukpga_2006_48.lean,s. 54(2) [list item 2] — cites repealed te
 lean/UKLaw/Certs/ukpga_2006_48.lean,s. 54(2) [list item 2] — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_49.lean,s. 16(4)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 39(4)(a) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_2006_52.lean,s. 50(2)(a) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 178(2)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 178(2)(l) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 182(3)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 182(3)(i) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 200(1)(aa) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 200(1)(ba) — dead reference,Unresolved,ok
-lean/UKLaw/Certs/ukpga_2006_52.lean,s. 370(2) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,Sch. 3A para. 15(7)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 343AD — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2006_52.lean,s. 343AD — unbalanced brackets #2,Unbalanced,ok
@@ -4226,6 +4195,15 @@ lean/UKLaw/Certs/ukpga_2007_3.lean,s. 786(7)(b) — cites repealed text,CitesRep
 lean/UKLaw/Certs/ukpga_2007_3.lean,s. 809D(1A) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2007_3.lean,s. 809YD(7)(a) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2007_3.lean,s. 809YD(7)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 814(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 814(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 814(7) [list item 2] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 835S(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 992(3)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 1012(5) [list item 2] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 1014(2)(g)(iic) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 1022(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2007_3.lean,s. 1034(4)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2007_3.lean,s. 280B — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2007_30.lean,s. 23(3)(a) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2007_30.lean,s. 23(3)(b) — dead reference,Unresolved,ok
@@ -4241,9 +4219,6 @@ lean/UKLaw/Certs/ukpga_2007_5.lean,s. 70(1)(b) — cites repealed text #2,CitesR
 lean/UKLaw/Certs/ukpga_2007_5.lean,s. 70(2)(c) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2007_6.lean,s. 48(2) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2007_6.lean,s. 52(1)(d) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_2008_13.lean,s. 25(2) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_2008_13.lean,s. 28(7) — cites repealed text,CitesRepealed,ok
-lean/UKLaw/Certs/ukpga_2008_13.lean,s. 28(8) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2008_14.lean,s. 162(3)(c) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_2008_14.lean,s. 162(2)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2008_14.lean,s. 162(3)(f) — cites repealed text,CitesRepealed,ok
@@ -4441,6 +4416,10 @@ lean/UKLaw/Certs/ukpga_2009_4.lean,s. 932(2) — cites repealed text,CitesRepeal
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 932(2) — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1000(5)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1038A(8) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1119(3) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1218ZCG(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1238(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2009_4.lean,s. 1328(2) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 105 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 471 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2009_4.lean,s. 736 — unbalanced brackets,Unbalanced,ok
@@ -4476,6 +4455,28 @@ lean/UKLaw/Certs/ukpga_2010_28.lean,s. 26(2)(e) — cites repealed text,CitesRep
 lean/UKLaw/Certs/ukpga_2010_28.lean,s. 26(2)(e) — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2010_29.lean,s. 1(2)(e) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_2010_32.lean,s. 4(c) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 97(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 269CK(8) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332C(4)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332C(4)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DA(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DA(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DA(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DA(4) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DB(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 332DB(4) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 357BLB(7)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 357BLB(7)(d) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 357CG(4)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 357NA(7) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 357P(1)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 496(3) [list item 3] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 496(3) [list item 3] — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 549A(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 676AH(4) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 814D(8) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 990(6) [list item 2] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2010_4.lean,s. 997(3)(d) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2010_4.lean,s. 188 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2010_4.lean,s. 269ZD — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2010_4.lean,s. 269ZH — unbalanced brackets,Unbalanced,ok
@@ -4565,6 +4566,11 @@ lean/UKLaw/Certs/ukpga_2013_22.lean,Sch. 3 para. 34(1)(b)(ii) — wrong level wo
 lean/UKLaw/Certs/ukpga_2013_22.lean,Sch. 3 para. 34(1)(c) — wrong level word,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_2013_22.lean,Sch. 3 para. 34(1)(c) — wrong level word #2,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_2013_27.lean,s. 32(3)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2013_29.lean,s. 50(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2013_29.lean,s. 50(4) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2013_29.lean,s. 68(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2013_29.lean,s. 209AB(1)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2013_29.lean,Sch. 43D para. 3(2) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2013_33.lean,s. 11(6)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2013_33.lean,s. 97D(3)(a) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2013_33.lean,s. 97D(3)(b) — dead reference,Unresolved,ok
@@ -4594,6 +4600,9 @@ lean/UKLaw/Certs/ukpga_2014_2.lean,s. 7(9) — cites repealed text,CitesRepealed
 lean/UKLaw/Certs/ukpga_2014_2.lean,s. 21(5)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2014_2.lean,s. 32E(1) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2014_2.lean,s. 43(4)(fa) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2014_21.lean,s. 46(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2014_21.lean,s. 46(5)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2014_25.lean,s. 7 — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_2014_26.lean,s. 154(5) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2014_26.lean,s. 182(2)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2014_26.lean,s. 237A(3C) — cites repealed text,CitesRepealed,ok
@@ -4608,6 +4617,9 @@ lean/UKLaw/Certs/ukpga_2014_26.lean,Sch. 36 para. 8(5) — cites repealed text,C
 lean/UKLaw/Certs/ukpga_2014_26.lean,Sch. 36 para. 10(6) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2014_29.lean,s. 23(9)(c) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2014_4.lean,s. 48(2)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2014_6.lean,Sch. 3 para. 33(2) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2014_6.lean,s. 135(6)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2014_6.lean,s. 140(4) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2015_15.lean,Sch. 5 para. 10 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2015_20.lean,s. 114(4) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2015_20.lean,s. 114(4) — cites repealed text #2,CitesRepealed,ok
@@ -4627,7 +4639,24 @@ lean/UKLaw/Certs/ukpga_2016_12.lean,s. 44(1)(f) — cites repealed text #2,Cites
 lean/UKLaw/Certs/ukpga_2016_12.lean,s. 44(1)(f) — cites repealed text #3,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2016_12.lean,s. 44(2)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2016_12.lean,s. 44(2)(g) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 74(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 93(2)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 93(2)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 93(2)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 93(2)(d) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_19.lean,s. 93(2)(d) — cites repealed text #3,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2016_19.lean,s. 48 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2016_2.lean,s. 33(2)(c) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,s. 141(5)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,s. 141(5)(a) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 18 para. 8A(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 18 para. 32(2)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 18 para. 32(2)(b) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 18 para. 58(1) [list item 5] — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 20 para. 3(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 22 para. 2(1) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 22 para. 2(1) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 22 para. 2(1) — dead reference #3,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 18 para. 16A — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2016_24.lean,Sch. 20 para. 14 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2016_25.lean,s. 60A(3)(b) — cites repealed text,CitesRepealed,ok
@@ -4650,11 +4679,16 @@ lean/UKLaw/Certs/ukpga_2016_7.lean,s. 36(2)(b) — cites repealed text,CitesRepe
 lean/UKLaw/Certs/ukpga_2017_17.lean,s. 39 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2017_22.lean,s. 57(2)(d) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2017_22.lean,s. 57(2)(d) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2017_3.lean,s. 171(3) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2017_3.lean,s. 182(2)(q) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2017_3.lean,s. 68 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2017_3.lean,s. 171 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2017_30.lean,s. 118(2)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2017_32.lean,Sch. 18 para. 13(6) — wrong level word,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_2017_32.lean,Sch. 17 para. 38 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2017_32.lean,Sch. 18 para. 32 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2017_6.lean,Sch. 4 para. Article30(3)(c) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_2017_6.lean,Sch. 4 para. Article30(3)(c) — wrong level word #2,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_2018_13.lean,s. 31(11) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2018_13.lean,s. 54(4)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2018_13.lean,s. 64(1)(a) — cites repealed text,CitesRepealed,ok
@@ -4667,6 +4701,9 @@ lean/UKLaw/Certs/ukpga_2018_16.lean,s. 25(1)(c) — cites repealed text,CitesRep
 lean/UKLaw/Certs/ukpga_2018_16.lean,s. 25(1)(d) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2018_16.lean,s. 25(1)(d) — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2018_16.lean,s. 25(1)(g) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2018_22.lean,Sch. 5A para. 24 [list item 4] — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2018_22.lean,Sch. 5A para. 24 [list item 6] — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2018_22.lean,Sch. 5A para. 24 [list item 7] — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2018_23.lean,s. 3(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2019_1.lean,s. 15 — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2019_1.lean,s. 92(1)(a) — cites repealed text,CitesRepealed,ok
@@ -4685,8 +4722,150 @@ lean/UKLaw/Certs/ukpga_2020_17.lean,s. 317(4) [list item 3] — cites repealed t
 lean/UKLaw/Certs/ukpga_2020_17.lean,s. 294 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2020_28.lean,s. 4(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2020_28.lean,s. 4(1) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_29.lean,Sch. 1 para. 1(2) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(k) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(l) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(m) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(n) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 17(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 17(10)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 17(11)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 87(2)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 87(2)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(k) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(l) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(m) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(m) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(n) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(n) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(o) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(p) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(q) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(r) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(r) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(s) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(s) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(t) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(t) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(u) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(u) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(v) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(v) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z5) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z5) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z5) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 88(6)(z6) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(o) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(p) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(r) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(r) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(r) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(r) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 89(2)(s) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(f) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(h) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(h) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(i) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(i) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(j) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(k) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(k) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(l) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(l) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(m) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(m) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(p) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(t) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(1)(t) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(2)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(2)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(2)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(e) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(h) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(i) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(4)(j) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(k) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(k) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(l) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(m) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(m) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(n) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(n) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(n) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(o) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(o) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(p) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(p) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(r) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(s) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(s) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(t) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(u) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(g) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(g) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(h) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(h) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(i) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(5)(j) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(k) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(k) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(l) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(m) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(m) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(e) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(g) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(h) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(i) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(i) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(j) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(j) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(k) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(k) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(l) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(m) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(m) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(o) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,s. 100(6)(p) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 7 para. 30(4)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 10 para. 19(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 10 para. 19(1)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 10 para. 19(2)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 10 para. 19(2)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 11 para. 22(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 11 para. 22(1) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 11 para. 22(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 11 para. 22(2) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 3(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 3(2) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 3(2) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 3(2) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 10(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 10(1) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 10(1) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2020_7.lean,Sch. 12 para. 10(1) — cites repealed text #4,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2020_9.lean,Sch. 1 para. 1 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2021_1.lean,s. 29 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2021_17.lean,s. 49(2)(c) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2021_22.lean,s. 48(2)(b) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2021_35.lean,s. 25 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2022_10.lean,s. 12(4) — cites repealed text,CitesRepealed,ok
@@ -4707,7 +4886,19 @@ lean/UKLaw/Certs/ukpga_2022_10.lean,s. 22(1)(d)(i) — cites repealed text,Cites
 lean/UKLaw/Certs/ukpga_2022_10.lean,s. 25(1)(c) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2022_10.lean,s. 25(4) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2022_10.lean,s. 25(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2022_3.lean,Sch. 2 para. 36(1)(c) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_2022_32.lean,Sch. 4 para. 6 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2022_32.lean,s. 128(4) [list item 1] — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2022_37.lean,s. 66(2)(b)(iii) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2022_44.lean,s. 16 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 214(4)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 220(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 267(3D)(c) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 332(3)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 348(1)(c) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 348(1)(c) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,s. 348(1)(c) — dead reference #3,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_30.lean,Sch. 16A para. 3(8) — wrong level word,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_2023_30.lean,s. 54 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2023_30.lean,s. 180A — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2023_30.lean,s. 206 — unbalanced brackets,Unbalanced,ok
@@ -4731,12 +4922,44 @@ lean/UKLaw/Certs/ukpga_2023_37.lean,s. 68(4)(i) — cites repealed text,CitesRep
 lean/UKLaw/Certs/ukpga_2023_37.lean,s. 68(4)(j) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2023_37.lean,s. 68(4)(k) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2023_41.lean,Sch. 1 para. 17 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 15(1) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 15(2)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 15(3)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 16(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 17(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 18(1) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 18(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 19(1)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 19(2)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 19(2)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 19(4) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2023_50.lean,Sch. 3 para. 20(3) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2023_50.lean,s. 125 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2023_52.lean,s. 334(3)(f) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_2023_54.lean,Sch. 6 para. 20 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2023_54.lean,Sch. 6 para. 25 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_2023_55.lean,s. 10(7)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_56.lean,Sch. 2 para. 11 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_2023_56.lean,s. 219(3)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_56.lean,s. 219(3)(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_56.lean,s. 219(3)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2023_56.lean,s. 219(3)(c) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_2024_13.lean,s. 24 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2025_26.lean,s. 146(1) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_26.lean,s. 146(1) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 5(1)(b) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 5(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 5(3)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 5(5)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 5(6) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 8(2C) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2025_8.lean,Sch. 10 para. 8(2D) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_2026_11.lean,Sch. 12 para. 16 — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_2026_11.lean,s. 203 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_2026_23.lean,s. 89(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2026_23.lean,s. 90(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2026_23.lean,s. 90(2) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_2026_23.lean,s. 90(2) — dead reference #3,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Edw7_2_8.lean,s. 8 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Edw7_3_37.lean,s. 15 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Edw7_3_37.lean,s. 98 — unbalanced brackets,Unbalanced,ok
@@ -4746,6 +4969,92 @@ lean/UKLaw/Certs/ukpga_Edw7_7_24.lean,s. 29(1) — cites repealed text,CitesRepe
 lean/UKLaw/Certs/ukpga_Edw7_7_24.lean,s. 29(1) — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Edw7_7_24.lean,s. 29(1)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Edw7_7_24.lean,s. 29(1)(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 7(2)(b)(iii) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33 [list item 14] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1)(f) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(c) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.7A(6)(d) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.19A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.19B(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.19C(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.19D(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.19D(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(4) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(4) — wrong level word #2,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1)(a)(i) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(4A) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1)(b)(iii) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(4A) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(4E)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.36A(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.36J(4)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(2)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33(1) — cites repealed text #4,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(6)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(6)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(6)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(6)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44A(6)(c) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44B(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33.44C(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A [list item 11] — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(c) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(d) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.7A(6)(d) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(3) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.19A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.19B(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.19C(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.19D(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.19D(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(4) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(4) — wrong level word #2,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(a) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(4A) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(b)(iii) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(4A) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(4E)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.36A(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.36J(4)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(2)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1) — cites repealed text #3,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(6)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(6)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(6)(b) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(6)(c) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41A(6)(c) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41B(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A.41C(1) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Edw7_7_51.lean,Sch. 1 para. 33A(1)(a)(iv) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Edw7_8_69.lean,s. 230 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 28(1)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 28(4)(b) — cites repealed text,CitesRepealed,ok
@@ -4753,22 +5062,40 @@ lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 28(6) — cites repealed text,C
 lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 28(6) — cites repealed text #2,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 31(2A) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Edw8and1Geo6_1_37.lean,s. 31(2A) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,s. 64(3) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,s. 17 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,s. 19 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,s. 191 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,s. 192 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,Sch. FIFTH para. 1 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_38.lean,Sch. SEVENTH para. 7 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,s. 21A — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,s. 3(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,s. 18(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,s. 22(5) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,s. 39(7) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_10_11_46.lean,Sch. SIXTH para. 3(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Eliz2_10_11_52.lean,s. 1(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_1_2_20.lean,s. 39A(5) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_1_2_20.lean,s. 39A(5) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_1_2_20.lean,s. 39A(5) — dead reference #3,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_1_2_20.lean,s. 39A(5) — dead reference #4,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_1_2_20.lean,s. 39A(5) — dead reference #5,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Eliz2_2_3_49.lean,Sch. FOURTH para. 2 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_2_3_49.lean,Sch. FOURTH para. 2 — unbalanced brackets #2,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_2_3_49.lean,Sch. FOURTH para. 2 — unbalanced brackets #3,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_4_5_44.lean,s. 1 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Eliz2_4_5_54.lean,s. 44(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Eliz2_4_5_60.lean,s. 6A(1B)(b) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Eliz2_5_6_56.lean,Sch. THIRD Pt. 1 para. 2 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Eliz2_6_7_30.lean,s. 9(4) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_Eliz2_6_7_30.lean,s. 14 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_6_7_39.lean,s. 2(6ZC) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Eliz2_6_7_39.lean,s. 5(4A) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Eliz2_6_7_55.lean,s. 60(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Eliz2_6_7_69.lean,Sch. THIRD para. 5(2) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Eliz2_6_7_69.lean,Sch. THIRD para. 5(3) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Eliz2_6_7_69.lean,Sch. SIXTH para. 11 — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Eliz2_7_8_49.lean,s. 2(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Eliz2_7_8_70.lean,s. 54 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_8_9_67.lean,s. 1(4B)(b) — cites repealed text,CitesRepealed,ok
@@ -4777,11 +5104,34 @@ lean/UKLaw/Certs/ukpga_Eliz2_9_10_34.lean,s. 176(5) — cites repealed text,Cite
 lean/UKLaw/Certs/ukpga_Eliz2_9_10_57.lean,s. 1 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_9_10_62.lean,s. 11 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Eliz2_9_10_65.lean,Sch. FIRST para. 6 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo3_48_142.lean,s. 32 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo3_57_97.lean,s. 25A(1) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo3_57_97.lean,s. 25A(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo4_6_22.lean,s. 3(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo5_10_11_41.lean,s. 8(1A) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo5_12_13_16.lean,s. 43(3) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo5_15_16_19.lean,s. 68(2) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo5_15_16_19.lean,s. 68(3) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_Geo5_15_16_23.lean,Sch. 1A para. 3(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo5_22_23_35.lean,s. 3 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 18(1)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 18(4)(b) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 18(6) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 18(6) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 21(2A) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 21(2A) — cites repealed text #2,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo5_23_24_12.lean,s. 58(a) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Geo5_23_24_14.lean,Sch. THIRD para. 1 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo5and1Edw8_26_49.lean,s. 90(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo5and1Edw8_26_49.lean,s. 90(2) — dead reference #2,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo6_10_11_19.lean,s. 3 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_10_11_19.lean,s. 4 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_10_11_19.lean,Sch. para. 4 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_10_11_19.lean,s. 12(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_10_11_53.lean,s. 113(1) [list item 2] — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_11_12_17.lean,s. 10(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6_11_12_33.lean,s. 2(4)(e) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6_11_12_33.lean,s. 2(4)(e) — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Geo6_11_12_38.lean,s. 328 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Geo6_11_12_38.lean,Sch. FIRST Pt. 1 para. 23 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Geo6_11_12_38.lean,Sch. EIGHTH para. 10 — unbalanced brackets,Unbalanced,ok
@@ -4789,12 +5139,62 @@ lean/UKLaw/Certs/ukpga_Geo6_11_12_47.lean,s. 12(8) — cites repealed text,Cites
 lean/UKLaw/Certs/ukpga_Geo6_11_12_47.lean,s. 12(9) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_11_12_47.lean,s. 15A(2)(a) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_12_13_14_27.lean,s. 32 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_30.lean,s. 3A(“)(b) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_30.lean,s. 9(1) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_12_13_14_32.lean,s. 16 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_74.lean,s. 47(c) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_74.lean,s. 50(2) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_76.lean,s. 33(3)(a) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_76.lean,s. 39A(7)(b) — citation not updated,Moved,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_87.lean,s. 101(1) [list item 1] — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Geo6_12_13_14_88.lean,s. 3A(3) — cites repealed text,CitesRepealed,ok
 lean/UKLaw/Certs/ukpga_Geo6_12_13_14_88.lean,Sch. 1B para. 1 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo6_12_13_14_97.lean,s. 7(7) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_15_35.lean,s. 1(3A) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_15_64.lean,s. 5(7) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_27.lean,s. 38(3) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_37.lean,s. 15(1)(a)(iii) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_37.lean,s. 15(1)(a)(iv) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_37.lean,s. 18(“) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Geo6_14_37.lean,s. 18(“) — wrong level word #2,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_Geo6_14_37.lean,s. 12 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo6_1_2_12.lean,Sch. para. 1(c) — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_Geo6_2_3_33.lean,s. 2(3) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6_3_4_29.lean,Sch. 5 Pt. 4 para. 1(3) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Geo6_3_4_29.lean,Sch. 5 Pt. 4 para. 8(2)(a) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo6_5_6_21.lean,s. 40 — dead reference,Unresolved,ok
 lean/UKLaw/Certs/ukpga_Geo6_9_10_30.lean,s. 5 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Geo6_9_10_64.lean,s. 45 — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Geo6and1Eliz2_15_16_52.lean,s. 52(2A) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6and1Eliz2_15_16_52.lean,s. 43(4) — cites repealed text,CitesRepealed,ok
+lean/UKLaw/Certs/ukpga_Geo6and1Eliz2_15_16_67.lean,Sch. para. 3(g) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Geo6and1Eliz2_15_16_67.lean,Sch. para. 3(h) — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_10_11_65.lean,s. 33 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_17_18_91.lean,s. 42(2)(b) — wrong level word,WrongLevel,ok
 lean/UKLaw/Certs/ukpga_Vict_27_28_25.lean,s. 47 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Vict_27_28_97.lean,s. 6 — same number twice,Duplicated,ok
 lean/UKLaw/Certs/ukpga_Vict_31_32_119.lean,s. 2 — unbalanced brackets,Unbalanced,ok
 lean/UKLaw/Certs/ukpga_Vict_38_39_63.lean,s. 22 — unbalanced brackets,Unbalanced,ok
+lean/UKLaw/Certs/ukpga_Vict_45_46_43.lean,s. 7A(1) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Vict_45_46_43.lean,s. 7A(2) — wrong level word,WrongLevel,ok
+lean/UKLaw/Certs/ukpga_Vict_50_51_55.lean,s. 26(2) — dead reference,Unresolved,ok
+lean/UKLaw/Certs/ukpga_Vict_55_56_43.lean,s. 13 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_18.lean,s. 86 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 77 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 78 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 79 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 80 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 81 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 82 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 83 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 84 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_20.lean,s. 85 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 70 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 71 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 72 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 73 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 74 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 75 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 76 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 77 — same number twice,Duplicated,ok
+lean/UKLaw/Certs/ukpga_Vict_8_9_33.lean,s. 78 — same number twice,Duplicated,ok

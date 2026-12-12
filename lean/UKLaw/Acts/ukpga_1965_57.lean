@@ -8,53 +8,6 @@ set_option linter.deprecated true
 set_option maxErrors 1000000
 namespace UKLaw.ukpga_1965_57
 
-def «pt1» : Provision := live "ukpga/1965/57/part/1"
-def «s1» : Provision := live "ukpga/1965/57/section/1"
-def «s1».«ss(1)» : Provision := live "ukpga/1965/57/section/1/1"
-def «s1».«ss(1)».«p(a)» : Provision := live "ukpga/1965/57/section/1/1/a"
-def «s1».«ss(1)».«p(b)» : Provision := live "ukpga/1965/57/section/1/1/b"
-def «s1».«ss(2)» : Provision := live "ukpga/1965/57/section/1/2"
-def «s1».«ss(2A)» : Provision := live "ukpga/1965/57/section/1/2A"
-def «s1».«ss(2B)» : Provision := live "ukpga/1965/57/section/1/2B"
-def «s1».«ss(2B)».«p(a)» : Provision := live "ukpga/1965/57/section/1/2B/a"
-def «s1».«ss(2B)».«p(b)» : Provision := live "ukpga/1965/57/section/1/2B/b"
-def «s1».«ss(3)» : Provision := live "ukpga/1965/57/section/1/3"
-def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/1965/57/section/1/3/a"
-def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/1965/57/section/1/3/b"
-def «s1».«ss(3)».«p(b)».«sp(i)» : Provision := live "ukpga/1965/57/section/1/3/b/i"
-def «s1».«ss(3)».«p(b)».«sp(ii)» : Provision := live "ukpga/1965/57/section/1/3/b/ii"
-def «s1».«ss(3)».«p(c)» : Provision := live "ukpga/1965/57/section/1/3/c"
-def «s1».«ss(3)».«p(c)».«sp(i)» : Provision := live "ukpga/1965/57/section/1/3/c/i"
-def «s1».«ss(3)».«p(c)».«sp(ii)» : Provision := live "ukpga/1965/57/section/1/3/c/ii"
-def «s1».«ss(4)» : Provision := live "ukpga/1965/57/section/1/4"
-def «s1».«ss(5)» : Provision := live "ukpga/1965/57/section/1/5"
-def «s1».«ss(5)».«p(a)» : Provision := live "ukpga/1965/57/section/1/5/a"
-def «s1».«ss(5)».«p(b)» : Provision := live "ukpga/1965/57/section/1/5/b"
-def «s1».«ss(6)» : Provision := live "ukpga/1965/57/section/1/6"
-def «s1».«ss(7)» : Provision := live "ukpga/1965/57/section/1/7"
-def «s1».«ss(7A)» : Provision := live "ukpga/1965/57/section/1/7A"
-def «s1».«ss(7A)».«p(a)» : Provision := live "ukpga/1965/57/section/1/7A/a"
-def «s1».«ss(7A)».«p(b)» : Provision := live "ukpga/1965/57/section/1/7A/b"
-def «s1».«ss(8)» : Provision := live "ukpga/1965/57/section/1/8"
-def «s1».«ss(8)».«p(a)» : Provision := live "ukpga/1965/57/section/1/8/a"
-def «s1».«ss(8)».«p(b)» : Provision := live "ukpga/1965/57/section/1/8/b"
-def «s1».«ss(9)» : Provision := live "ukpga/1965/57/section/1/9"
-def «s1».«ss(9)».«p(a)» : Provision := live "ukpga/1965/57/section/1/9/a"
-def «s1».«ss(9)».«p(b)» : Provision := live "ukpga/1965/57/section/1/9/b"
-def «s1».«ss(10)» : Provision := live "ukpga/1965/57/section/1/10"
-def «s1».«ss(11)» : Provision := live "ukpga/1965/57/section/1/11"
-def «s1».«ss(12)» : Provision := live "ukpga/1965/57/section/1/12"
-def «s2» : Provision := live "ukpga/1965/57/section/2"
-def «s2».«ss(1)» : Provision := live "ukpga/1965/57/section/2/1"
-def «s2».«ss(1)».«p(a)» : Provision := live "ukpga/1965/57/section/2/1/a"
-def «s2».«ss(1)».«p(b)» : Provision := live "ukpga/1965/57/section/2/1/b"
-def «s2».«ss(1A)» : Provision := live "ukpga/1965/57/section/2/1A"
-def «s2».«ss(1B)» : Provision := live "ukpga/1965/57/section/2/1B"
-def «s2».«ss(1C)» : Provision := live "ukpga/1965/57/section/2/1C"
-def «s2».«ss(1D)» : Provision := live "ukpga/1965/57/section/2/1D"
-def «s2».«ss(2)» : Provision := live "ukpga/1965/57/section/2/2"
-def «s2».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/2/2/a"
-def «s2».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/2/2/b"
 def «pt2» : Provision := live "ukpga/1965/57/part/2"
 def «s3» : Provision := live "ukpga/1965/57/section/3"
 def «s3».«ss(1)» : Provision := live "ukpga/1965/57/section/3/1"
@@ -373,7 +326,7 @@ def «s10».«ss(4)» : Provision := live "ukpga/1965/57/section/10/4"
 def «s11» : Provision := live "ukpga/1965/57/section/11"
 def «s11».«p(a)» : Provision := live "ukpga/1965/57/section/11/a"
 def «s11».«p(b)» : Provision := live "ukpga/1965/57/section/11/b"
-def «pt1n1» : Provision := live "ukpga/1965/57/part/1n1"
+def «pt1» : Provision := live "ukpga/1965/57/part/1n1"
 def «s11A» : Provision := live "ukpga/1965/57/section/11A"
 def «s11A».«ss(1)» : Provision := live "ukpga/1965/57/section/11A/1"
 def «s11A».«ss(2)» : Provision := live "ukpga/1965/57/section/11A/2"
@@ -457,62 +410,6 @@ def «s11E».«ss(3)».«p(c)».«sp(ii)» : Provision := live "ukpga/1965/57/se
 def «s11E».«ss(3)».«p(d)» : Provision := live "ukpga/1965/57/section/11E/3/d"
 def «s11E».«ss(3)».«p(e)» : Provision := live "ukpga/1965/57/section/11E/3/e"
 def «s11F» : Provision := live "ukpga/1965/57/section/11F"
-def «pt1n1n1» : Provision := live "ukpga/1965/57/part/1n1n1"
-def «s11G» : Provision := live "ukpga/1965/57/section/11G"
-def «s11G».«ss(1)» : Provision := live "ukpga/1965/57/section/11G/1"
-def «s11G».«ss(2)» : Provision := live "ukpga/1965/57/section/11G/2"
-def «s11G».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/11G/2/a"
-def «s11G».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/11G/2/b"
-def «s11G».«ss(2)».«p(c)» : Provision := live "ukpga/1965/57/section/11G/2/c"
-def «s11G».«ss(2)».«p(d)» : Provision := live "ukpga/1965/57/section/11G/2/d"
-def «s11G».«ss(2)».«p(e)» : Provision := live "ukpga/1965/57/section/11G/2/e"
-def «s11G».«ss(3)» : Provision := live "ukpga/1965/57/section/11G/3"
-def «s11G».«ss(4)» : Provision := live "ukpga/1965/57/section/11G/4"
-def «s11G».«ss(4)».«p(a)» : Provision := live "ukpga/1965/57/section/11G/4/a"
-def «s11G».«ss(4)».«p(b)» : Provision := live "ukpga/1965/57/section/11G/4/b"
-def «s11G».«ss(4)».«p(b)».«sp(i)» : Provision := live "ukpga/1965/57/section/11G/4/b/i"
-def «s11G».«ss(4)».«p(b)».«sp(ii)» : Provision := live "ukpga/1965/57/section/11G/4/b/ii"
-def «s11G».«ss(4)».«p(b)».«sp(iii)» : Provision := live "ukpga/1965/57/section/11G/4/b/iii"
-def «s11G».«ss(4)».«p(b)».«sp(iv)» : Provision := live "ukpga/1965/57/section/11G/4/b/iv"
-def «s11G».«ss(4)».«p(b)».«sp(v)» : Provision := live "ukpga/1965/57/section/11G/4/b/v"
-def «s11G».«ss(5)» : Provision := live "ukpga/1965/57/section/11G/5"
-def «pt1n1n1n1» : Provision := live "ukpga/1965/57/part/1n1n1n1"
-def «s11H» : Provision := live "ukpga/1965/57/section/11H"
-def «s11H».«ss(1)» : Provision := live "ukpga/1965/57/section/11H/1"
-def «s11H».«ss(2)» : Provision := live "ukpga/1965/57/section/11H/2"
-def «s11H».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/2/a"
-def «s11H».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/2/b"
-def «s11H».«ss(3)» : Provision := live "ukpga/1965/57/section/11H/3"
-def «s11H».«ss(4)» : Provision := live "ukpga/1965/57/section/11H/4"
-def «s11H».«ss(4)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/4/a"
-def «s11H».«ss(4)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/4/b"
-def «s11H».«ss(4)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/4/c"
-def «s11H».«ss(4)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/4/d"
-def «s11H».«ss(4)».«p(e)» : Provision := live "ukpga/1965/57/section/11H/4/e"
-def «s11H».«ss(5)» : Provision := live "ukpga/1965/57/section/11H/5"
-def «s11H».«ss(6)» : Provision := live "ukpga/1965/57/section/11H/6"
-def «s11H».«ss(7)» : Provision := live "ukpga/1965/57/section/11H/7"
-def «s11H».«ss(7)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/7/a"
-def «s11H».«ss(7)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/7/b"
-def «s11H».«ss(8)» : Provision := live "ukpga/1965/57/section/11H/8"
-def «s11H».«ss(9)» : Provision := live "ukpga/1965/57/section/11H/9"
-def «s11H».«ss(9)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/9/a"
-def «s11H».«ss(9)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/9/b"
-def «s11H».«ss(9)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/9/c"
-def «s11H».«ss(10)» : Provision := live "ukpga/1965/57/section/11H/10"
-def «s11H».«ss(11)» : Provision := live "ukpga/1965/57/section/11H/11"
-def «s11H».«ss(11)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/11/a"
-def «s11H».«ss(11)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/11/b"
-def «s11H».«ss(11)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/11/c"
-def «s11H».«ss(11)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/11/d"
-def «s11H».«ss(12)» : Provision := live "ukpga/1965/57/section/11H/12"
-def «s11H».«ss(12)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/12/a"
-def «s11H».«ss(12)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/12/b"
-def «s11H».«ss(13)» : Provision := live "ukpga/1965/57/section/11H/13"
-def «s11H».«ss(13)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/13/a"
-def «s11H».«ss(13)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/13/b"
-def «s11H».«ss(13)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/13/c"
-def «s11H».«ss(13)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/13/d"
 def «pt4» : Provision := live "ukpga/1965/57/part/4"
 def «s12» : Provision := live "ukpga/1965/57/section/12"
 def «s12».«ss(1)» : Provision := live "ukpga/1965/57/section/12/1"
@@ -1374,6 +1271,106 @@ def «sch2».«p7».«p(b)» : Provision := live "ukpga/1965/57/schedule/2/parag
 def «sch2».«p7».«sp(b)» : Provision := «sch2».«p7».«p(b)»
 @[deprecated "Sch. 2 para. 8 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1965/57/schedule/2/paragraph/8)" (since := "revised text 2026-01-01")]
 def «sch2».«p8» : Provision := repealed "ukpga/1965/57/schedule/2/paragraph/8"
+def «s1» : Provision := live "ukpga/1965/57/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/1965/57/section/1/1"
+def «s1».«ss(1)».«p(a)» : Provision := live "ukpga/1965/57/section/1/1/a"
+def «s1».«ss(1)».«p(b)» : Provision := live "ukpga/1965/57/section/1/1/b"
+def «s1».«ss(2)» : Provision := live "ukpga/1965/57/section/1/2"
+def «s1».«ss(2A)» : Provision := live "ukpga/1965/57/section/1/2A"
+def «s1».«ss(2B)» : Provision := live "ukpga/1965/57/section/1/2B"
+def «s1».«ss(2B)».«p(a)» : Provision := live "ukpga/1965/57/section/1/2B/a"
+def «s1».«ss(2B)».«p(b)» : Provision := live "ukpga/1965/57/section/1/2B/b"
+def «s1».«ss(3)» : Provision := live "ukpga/1965/57/section/1/3"
+def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/1965/57/section/1/3/a"
+def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/1965/57/section/1/3/b"
+def «s1».«ss(3)».«p(b)».«sp(i)» : Provision := live "ukpga/1965/57/section/1/3/b/i"
+def «s1».«ss(3)».«p(b)».«sp(ii)» : Provision := live "ukpga/1965/57/section/1/3/b/ii"
+def «s1».«ss(3)».«p(c)» : Provision := live "ukpga/1965/57/section/1/3/c"
+def «s1».«ss(3)».«p(c)».«sp(i)» : Provision := live "ukpga/1965/57/section/1/3/c/i"
+def «s1».«ss(3)».«p(c)».«sp(ii)» : Provision := live "ukpga/1965/57/section/1/3/c/ii"
+def «s1».«ss(4)» : Provision := live "ukpga/1965/57/section/1/4"
+def «s1».«ss(5)» : Provision := live "ukpga/1965/57/section/1/5"
+def «s1».«ss(5)».«p(a)» : Provision := live "ukpga/1965/57/section/1/5/a"
+def «s1».«ss(5)».«p(b)» : Provision := live "ukpga/1965/57/section/1/5/b"
+def «s1».«ss(6)» : Provision := live "ukpga/1965/57/section/1/6"
+def «s1».«ss(7)» : Provision := live "ukpga/1965/57/section/1/7"
+def «s1».«ss(7A)» : Provision := live "ukpga/1965/57/section/1/7A"
+def «s1».«ss(7A)».«p(a)» : Provision := live "ukpga/1965/57/section/1/7A/a"
+def «s1».«ss(7A)».«p(b)» : Provision := live "ukpga/1965/57/section/1/7A/b"
+def «s1».«ss(8)» : Provision := live "ukpga/1965/57/section/1/8"
+def «s1».«ss(8)».«p(a)» : Provision := live "ukpga/1965/57/section/1/8/a"
+def «s1».«ss(8)».«p(b)» : Provision := live "ukpga/1965/57/section/1/8/b"
+def «s1».«ss(9)» : Provision := live "ukpga/1965/57/section/1/9"
+def «s1».«ss(9)».«p(a)» : Provision := live "ukpga/1965/57/section/1/9/a"
+def «s1».«ss(9)».«p(b)» : Provision := live "ukpga/1965/57/section/1/9/b"
+def «s1».«ss(10)» : Provision := live "ukpga/1965/57/section/1/10"
+def «s1».«ss(11)» : Provision := live "ukpga/1965/57/section/1/11"
+def «s1».«ss(12)» : Provision := live "ukpga/1965/57/section/1/12"
+def «s2» : Provision := live "ukpga/1965/57/section/2"
+def «s2».«ss(1)» : Provision := live "ukpga/1965/57/section/2/1"
+def «s2».«ss(1)».«p(a)» : Provision := live "ukpga/1965/57/section/2/1/a"
+def «s2».«ss(1)».«p(b)» : Provision := live "ukpga/1965/57/section/2/1/b"
+def «s2».«ss(1A)» : Provision := live "ukpga/1965/57/section/2/1A"
+def «s2».«ss(1B)» : Provision := live "ukpga/1965/57/section/2/1B"
+def «s2».«ss(1C)» : Provision := live "ukpga/1965/57/section/2/1C"
+def «s2».«ss(1D)» : Provision := live "ukpga/1965/57/section/2/1D"
+def «s2».«ss(2)» : Provision := live "ukpga/1965/57/section/2/2"
+def «s2».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/2/2/a"
+def «s2».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/2/2/b"
+def «s11G» : Provision := live "ukpga/1965/57/section/11G"
+def «s11G».«ss(1)» : Provision := live "ukpga/1965/57/section/11G/1"
+def «s11G».«ss(2)» : Provision := live "ukpga/1965/57/section/11G/2"
+def «s11G».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/11G/2/a"
+def «s11G».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/11G/2/b"
+def «s11G».«ss(2)».«p(c)» : Provision := live "ukpga/1965/57/section/11G/2/c"
+def «s11G».«ss(2)».«p(d)» : Provision := live "ukpga/1965/57/section/11G/2/d"
+def «s11G».«ss(2)».«p(e)» : Provision := live "ukpga/1965/57/section/11G/2/e"
+def «s11G».«ss(3)» : Provision := live "ukpga/1965/57/section/11G/3"
+def «s11G».«ss(4)» : Provision := live "ukpga/1965/57/section/11G/4"
+def «s11G».«ss(4)».«p(a)» : Provision := live "ukpga/1965/57/section/11G/4/a"
+def «s11G».«ss(4)».«p(b)» : Provision := live "ukpga/1965/57/section/11G/4/b"
+def «s11G».«ss(4)».«p(b)».«sp(i)» : Provision := live "ukpga/1965/57/section/11G/4/b/i"
+def «s11G».«ss(4)».«p(b)».«sp(ii)» : Provision := live "ukpga/1965/57/section/11G/4/b/ii"
+def «s11G».«ss(4)».«p(b)».«sp(iii)» : Provision := live "ukpga/1965/57/section/11G/4/b/iii"
+def «s11G».«ss(4)».«p(b)».«sp(iv)» : Provision := live "ukpga/1965/57/section/11G/4/b/iv"
+def «s11G».«ss(4)».«p(b)».«sp(v)» : Provision := live "ukpga/1965/57/section/11G/4/b/v"
+def «s11G».«ss(5)» : Provision := live "ukpga/1965/57/section/11G/5"
+def «s11H» : Provision := live "ukpga/1965/57/section/11H"
+def «s11H».«ss(1)» : Provision := live "ukpga/1965/57/section/11H/1"
+def «s11H».«ss(2)» : Provision := live "ukpga/1965/57/section/11H/2"
+def «s11H».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/2/a"
+def «s11H».«ss(2)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/2/b"
+def «s11H».«ss(3)» : Provision := live "ukpga/1965/57/section/11H/3"
+def «s11H».«ss(4)» : Provision := live "ukpga/1965/57/section/11H/4"
+def «s11H».«ss(4)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/4/a"
+def «s11H».«ss(4)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/4/b"
+def «s11H».«ss(4)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/4/c"
+def «s11H».«ss(4)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/4/d"
+def «s11H».«ss(4)».«p(e)» : Provision := live "ukpga/1965/57/section/11H/4/e"
+def «s11H».«ss(5)» : Provision := live "ukpga/1965/57/section/11H/5"
+def «s11H».«ss(6)» : Provision := live "ukpga/1965/57/section/11H/6"
+def «s11H».«ss(7)» : Provision := live "ukpga/1965/57/section/11H/7"
+def «s11H».«ss(7)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/7/a"
+def «s11H».«ss(7)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/7/b"
+def «s11H».«ss(8)» : Provision := live "ukpga/1965/57/section/11H/8"
+def «s11H».«ss(9)» : Provision := live "ukpga/1965/57/section/11H/9"
+def «s11H».«ss(9)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/9/a"
+def «s11H».«ss(9)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/9/b"
+def «s11H».«ss(9)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/9/c"
+def «s11H».«ss(10)» : Provision := live "ukpga/1965/57/section/11H/10"
+def «s11H».«ss(11)» : Provision := live "ukpga/1965/57/section/11H/11"
+def «s11H».«ss(11)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/11/a"
+def «s11H».«ss(11)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/11/b"
+def «s11H».«ss(11)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/11/c"
+def «s11H».«ss(11)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/11/d"
+def «s11H».«ss(12)» : Provision := live "ukpga/1965/57/section/11H/12"
+def «s11H».«ss(12)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/12/a"
+def «s11H».«ss(12)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/12/b"
+def «s11H».«ss(13)» : Provision := live "ukpga/1965/57/section/11H/13"
+def «s11H».«ss(13)».«p(a)» : Provision := live "ukpga/1965/57/section/11H/13/a"
+def «s11H».«ss(13)».«p(b)» : Provision := live "ukpga/1965/57/section/11H/13/b"
+def «s11H».«ss(13)».«p(c)» : Provision := live "ukpga/1965/57/section/11H/13/c"
+def «s11H».«ss(13)».«p(d)» : Provision := live "ukpga/1965/57/section/11H/13/d"
 def «s24».«ss(2)».«p(a)» : Provision := live "ukpga/1965/57/section/24/2/a/ni"
 def «s24».«ss(2)».«p(a)».«sp(i)» : Provision := live "ukpga/1965/57/section/24/2/a/i/ni"
 def «s24».«ss(2)».«p(a)».«sp(ii)» : Provision := live "ukpga/1965/57/section/24/2/a/ii/ni"
@@ -1395,51 +1392,6 @@ def «s24».«ss(6)».«p(b)».«sp(iii)» : Provision := live "ukpga/1965/57/se
 def «s24».«ss(7)» : Provision := live "ukpga/1965/57/section/24/7/ni"
 end UKLaw.ukpga_1965_57
 
-namespace UKLaw.ukpga_1965_57.«s1».«ss(2A)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s1».«ss(2A)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(2B)»
-example := cite «ss(2A)»
-end UKLaw.ukpga_1965_57.«s1».«ss(2B)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(3)»
-example := cite «ss(1)».«p(b)»
-end UKLaw.ukpga_1965_57.«s1».«ss(3)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(4)»
-example := cite «ss(1)».«p(b)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s1».«ss(4)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(5)»
-example := cite «ss(4)»
-end UKLaw.ukpga_1965_57.«s1».«ss(5)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(5)».«p(b)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s1».«ss(5)».«p(b)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(6)»
-example := cite «ss(1)».«p(b)»
-example := cite «ss(4)»
-example := cite «ss(5)»
-end UKLaw.ukpga_1965_57.«s1».«ss(6)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(7)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s1».«ss(7)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(7A)»
-example := cite «ss(7)»
-end UKLaw.ukpga_1965_57.«s1».«ss(7A)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(8)»
-example := cite «ss(7)»
-end UKLaw.ukpga_1965_57.«s1».«ss(8)»
-namespace UKLaw.ukpga_1965_57.«s1».«ss(9)»
-example := cite «ss(7)»
-end UKLaw.ukpga_1965_57.«s1».«ss(9)»
-namespace UKLaw.ukpga_1965_57.«s2».«ss(1A)»
-example := cite «p(a)»
-end UKLaw.ukpga_1965_57.«s2».«ss(1A)»
-namespace UKLaw.ukpga_1965_57.«s2».«ss(1B)»
-example := cite «sch1»
-end UKLaw.ukpga_1965_57.«s2».«ss(1B)»
-namespace UKLaw.ukpga_1965_57.«s2».«ss(2)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s2».«ss(2)»
 namespace UKLaw.ukpga_1965_57.«s3».«ss(4)»
 example := cite «ss(8)»
 end UKLaw.ukpga_1965_57.«s3».«ss(4)»
@@ -1795,157 +1747,6 @@ end UKLaw.ukpga_1965_57.«s11E».«ss(3)».«p(e)»
 namespace UKLaw.ukpga_1965_57.«s11F»
 example := cite «sch1A»
 end UKLaw.ukpga_1965_57.«s11F»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(1)»
-example := cite «ss(2)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(1)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(3)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(3)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(i)»
-example := cite «s7»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(i)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(ii)»
-example := cite «s7B»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s7B»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(ii)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(iii)»
-example := cite «s8»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s8»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(iii)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(iv)»
-example := cite «s9»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s9»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(iv)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(v)»
-example := cite «s10»
-example := cite «s10».«ss(1)».«p(b)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(4)».«p(b)».«sp(v)»
-namespace UKLaw.ukpga_1965_57.«s11G».«ss(5)»
-example := cite «ss(1)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1965_57.«s11G».«ss(5)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(1)»
-example := cite «s7»
-example := cite «s7B»
-example := cite «s8»
-example := cite «s9»
-example := cite «s10»
-end UKLaw.ukpga_1965_57.«s11H».«ss(1)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(2)»
-example := cite «ss(3)»
-example := cite «ss(4)»
-example := cite «s7»
-example := cite «s7B»
-example := cite «s8»
-example := cite «s9»
-example := cite «s10»
-end UKLaw.ukpga_1965_57.«s11H».«ss(2)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(3)»
-example := cite «ss(2)».«p(a)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(3)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)»
-example := cite «ss(2)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(a)»
-example := cite «s7»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(a)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(b)»
-example := cite «s7B»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s7B»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(b)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(c)»
-example := cite «s8»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s8»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(c)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(d)»
-example := cite «s9»
-example := cite «s7».«ss(1A)».«p(b)»
-example := cite «s7».«ss(1C)».«p(b)»
-example := cite «s7».«ss(3)»
-example := cite «s7».«ss(3A)»
-example := cite «s9»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(d)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(e)»
-example := cite «s10»
-example := cite «s10».«ss(1)».«p(b)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(4)».«p(e)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(5)»
-example := cite «ss(2)»
-open UKLaw.ukpga_1965_57.«s11H».«ss(2)» in example := cite «ss(3)»
-open UKLaw.ukpga_1965_57.«s11H».«ss(2)» in example := cite «ss(4)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(5)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(6)»
-example := cite «ss(1)»
-example := cite «ss(2)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(6)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(7)».«p(a)»
-example := cite «s7»
-example := cite «s7B»
-example := cite «s8»
-example := cite «s9»
-example := cite «s10»
-end UKLaw.ukpga_1965_57.«s11H».«ss(7)».«p(a)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(7)».«p(b)»
-example := cite «s11A».«ss(1)»
-example := cite «s11G».«ss(1)»
-example := cite «sch1A».«p1»
-end UKLaw.ukpga_1965_57.«s11H».«ss(7)».«p(b)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(9)»
-example := cite «s7».«ss(1E)»
-example := cite «s7B»
-example := cite «s8»
-example := cite «s9»
-example := cite «s10».«ss(1A)»
-example := cite «s7»
-example := cite «s7B»
-example := cite «s8»
-example := cite «s9»
-example := cite «s10»
-end UKLaw.ukpga_1965_57.«s11H».«ss(9)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(10)»
-example := cite «ss(9)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(10)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(11)»
-example := cite «ss(9)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(11)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(12)»
-example := cite «ss(9)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(12)»
-namespace UKLaw.ukpga_1965_57.«s11H».«ss(13)»
-example := cite «ss(9)»
-open UKLaw.ukpga_1965_57.«s11H».«ss(9)» in example := cite «ss(12)»
-end UKLaw.ukpga_1965_57.«s11H».«ss(13)»
 namespace UKLaw.ukpga_1965_57.«s12».«ss(1)»
 example := cite «s7»
 example := cite «s7B»

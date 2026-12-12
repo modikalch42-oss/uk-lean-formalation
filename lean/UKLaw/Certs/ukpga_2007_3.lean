@@ -242,6 +242,114 @@ theorem «s. 809YD(7)(b) — dead reference» :
      (["s809YD", "ss(7)", "p(b)"], [])]
     ["s809YD", "ss(7)", "p(b)"] [] ["s3D"] = true := by decide +kernel
 
+/-- s. 814(2): “subsection (6)” — …Income is “disregarded transaction income”, subject to subsection (6), if—…
+s. 814(6): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/814/2 -/
+theorem «s. 814(2) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s814"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
+     (["s814", "ss(2)"], ["p(a)", "p(b)"]),
+     (["s814", "ss(6)"], [])]
+    ["s814", "ss(2)"] [] ["ss(6)"] [(["s814", "ss(6)"], "repealed")] = true := by decide +kernel
+
+/-- s. 814(4): “subsection (6)” — …Income is “disregarded transaction income”, subject to subsection (6), if—…
+s. 814(6): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/814/4 -/
+theorem «s. 814(4) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s814"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
+     (["s814", "ss(4)"], ["p(a)", "p(b)"]),
+     (["s814", "ss(6)"], [])]
+    ["s814", "ss(4)"] [] ["ss(6)"] [(["s814", "ss(6)"], "repealed")] = true := by decide +kernel
+
+/-- s. 814(7) [list item 2]: “sections 818 to 824” — …sections 818 to 824 (the independent investment manager conditions),…
+s. 824: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ -/
+theorem «s. 814(7) [list item 2] — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s814"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)", "ss(7)"]),
+     (["s824"], []),
+     (["s814", "ss(7)"], ["li1", "li2", "li3", "li4"]),
+     (["s814", "ss(7)", "li2"], [])]
+    ["s814", "ss(7)", "li2"] [] ["s824"] [(["s824"], "repealed")] = true := by decide +kernel
+
+/-- s. 835S(5): “subsection (4)” — …Provision made in regulations under subsection (4) may, in particular, have effect in relation to the tax year current o…
+s. 835S(4): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/835S/5 -/
+theorem «s. 835S(5) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s835S"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
+     (["s835S", "ss(4)"], []),
+     (["s835S", "ss(5)"], [])]
+    ["s835S", "ss(5)"] [] ["ss(4)"] [(["s835S", "ss(4)"], "repealed")] = true := by decide +kernel
+
+/-- s. 992(3)(b): “Chapters 1, 3 and 4 of Part 13” — …Chapters 1, 3 and 4 of Part 13 (transactions in securities and land and sales of income from occupat…
+Pt. 13 Ch. 3: marked as repealed
+https://www.legislation.gov.uk/ukpga/2007/3/section/992/3/b -/
+theorem «s. 992(3)(b) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["pt13"], ["ch1", "ch2", "ch3", "ch4", "ch5", "ch5A", "ch5AA", "ch5B", "ch5C", "ch5D", "ch5E", "ch5F", "ch6", "ch7", "ch8", "ch11"]),
+     (["s992"], ["ss(1)", "ss(2)", "ss(3)"]),
+     (["pt13", "ch3"], []),
+     (["s992", "ss(3)"], ["p(a)", "p(b)", "p(c)"]),
+     (["s992", "ss(3)", "p(b)"], [])]
+    ["s992", "ss(3)", "p(b)"] [] ["pt13", "ch3"] [(["pt13", "ch3"], "repealed")] = true := by decide +kernel
+
+/-- s. 1012(5) [list item 2]: “Chapter 3 of Part 13” — …section 768(6) and (7) (income treated as arising under Chapter 3 of Part 13 to be treated as highest part of total income),…
+Pt. 13 Ch. 3: marked as repealed
+https://www.legislation.gov.uk/ -/
+theorem «s. 1012(5) [list item 2] — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["pt13"], ["ch1", "ch2", "ch3", "ch4", "ch5", "ch5A", "ch5AA", "ch5B", "ch5C", "ch5D", "ch5E", "ch5F", "ch6", "ch7", "ch8", "ch11"]),
+     (["s1012"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["pt13", "ch3"], []),
+     (["s1012", "ss(5)"], ["li1", "li2", "li3", "li4"]),
+     (["s1012", "ss(5)", "li2"], [])]
+    ["s1012", "ss(5)", "li2"] [] ["pt13", "ch3"] [(["pt13", "ch3"], "repealed")] = true := by decide +kernel
+
+/-- s. 1014(2)(g)(iic): “section 835S(4)” — …section 835S(4) (meaning of “investment transaction”), and…
+s. 835S(4): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/1014/2/g/iic -/
+theorem «s. 1014(2)(g)(iic) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1014"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s835S"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)"]),
+     (["s1014", "ss(2)"], ["p(a)", "p(b)", "p(ba)", "p(c)", "p(d)", "p(e)", "p(f)", "p(fa)", "p(g)"]),
+     (["s835S", "ss(4)"], []),
+     (["s1014", "ss(2)", "p(g)"], ["sp(i)", "sp(ii)", "sp(iia)", "sp(iib)", "sp(iic)", "sp(iii)"]),
+     (["s1014", "ss(2)", "p(g)", "sp(iic)"], [])]
+    ["s1014", "ss(2)", "p(g)", "sp(iic)"] [] ["s835S", "ss(4)"] [(["s835S", "ss(4)"], "repealed")] = true := by decide +kernel
+
+/-- s. 1022(2): “sections 559, 560 and 691” — …This section does not apply for the purposes of sections 559, 560 and 691.…
+s. 691: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/1022/2 -/
+theorem «s. 1022(2) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1022"], ["ss(1)", "ss(1A)", "ss(2)"]),
+     (["s691"], []),
+     (["s1022", "ss(2)"], [])]
+    ["s1022", "ss(2)"] [] ["s691"] [(["s691"], "repealed")] = true := by decide +kernel
+
+/-- s. 1034(4)(a): “section 852” — …in Part 15, section 852, and…
+s. 852: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2007/3/section/1034/4/a -/
+theorem «s. 1034(4)(a) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1034"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)"]),
+     (["s852"], []),
+     (["s1034", "ss(4)"], ["p(a)", "p(b)"]),
+     (["s1034", "ss(4)", "p(a)"], [])]
+    ["s1034", "ss(4)", "p(a)"] [] ["s852"] [(["s852"], "repealed")] = true := by decide +kernel
+
 /-- s. 280B
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2007/3/section/280B -/

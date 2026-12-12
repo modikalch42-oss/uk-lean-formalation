@@ -11,7 +11,33 @@
   "adjusted_levels": 0,
   "live_provisions": 46
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 1(3A)",
+   "from_uri": "ukpga/Geo6/14-15/35/section/1/3An1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_35.s1.«ss(3A)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_14_15_35.s1.«ss(1)»` has been deprecated: s. 1(1) — no text left (shown empty on legislation.gov.uk) (https://www.legislation.gov.uk/ukpga/Geo6/14-15/35/section/1/1)",
+   "hint": "s. 1(1): no text left (shown empty on legislation.gov.uk)",
+   "target_uri": "ukpga/Geo6/14-15/35/section/1/1",
+   "context": "historic",
+   "from": "s. 1(7)",
+   "from_uri": "ukpga/Geo6/14-15/35/section/1/7",
+   "phrase": "subsection (1)",
+   "snippet": "Any person who contravenes the provisions of subsection (1) of this section shall be guilty of an offence; and if any condition s",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(1)"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

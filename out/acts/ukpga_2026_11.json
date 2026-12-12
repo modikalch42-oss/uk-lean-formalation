@@ -11,7 +11,34 @@
   "adjusted_levels": 0,
   "live_provisions": 5693
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(2)»`",
+   "confidence": "low",
+   "from": "s. 140 [list item 16]",
+   "from_uri": "",
+   "phrase": "subsection (2)",
+   "snippet": "“vaping product” has the meaning given in section 116(1) (but see subsection (2));",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(2)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s124E`",
+   "confidence": "high",
+   "from": "Sch. 12 para. 16",
+   "from_uri": "ukpga/2026/11/schedule/12/paragraph/16",
+   "phrase": "section 124E",
+   "snippet": "For the purposes of applying section 124E in relation to a deceased person who died before 6 April 2026—",
+   "title": "Application of section 124E in cases where the deceased dies before 6 April 2026",
+   "from_status": "live",
+   "target": "s124E"
+  }
+ ],
  "text_findings": [
   {
    "kind": "brackets",

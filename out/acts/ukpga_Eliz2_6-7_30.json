@@ -11,7 +11,41 @@
   "adjusted_levels": 0,
   "live_provisions": 341
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 9(4)",
+   "from_uri": "ukpga/Eliz2/6-7/30/section/9/4",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_30.s9.«ss(4)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(1)",
+   "from_uri": "ukpga/Eliz2/6-7/30/section/17/1n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_30.s17.«ss(1)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 17(3)",
+   "from_uri": "ukpga/Eliz2/6-7/30/section/17/3n1",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_6_7_30.s17.«ss(3)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [
   {
    "kind": "brackets",

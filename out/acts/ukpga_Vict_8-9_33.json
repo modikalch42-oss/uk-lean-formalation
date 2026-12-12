@@ -11,7 +11,107 @@
   "adjusted_levels": 0,
   "live_provisions": 219
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 70",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/70",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s70` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 71",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/71",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s71` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 72",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/72",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s72` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 73",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/73",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s73` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 74",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/74",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s74` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 75",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/75",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s75` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 76",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/76",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s76` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 77",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/77",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s77` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 78",
+   "from_uri": "ukpga/Vict/8-9/33/crossheading/working-of-mines-editorial-note-ss-7078-as-originally-enacted-follow/section/78",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_8_9_33.s78` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

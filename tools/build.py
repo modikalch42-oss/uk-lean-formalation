@@ -248,24 +248,25 @@ def generate(act_id: str, write: bool = True):
 def run_lean(lean_file):
     rel = lean_file.relative_to(LEAN).as_posix()
     env = dict(os.environ, LEAN_PATH=LEAN_PATH)
+    # Lean exits 0 with no messages, or 1 with its error messages. Any other exit code, or 1 with no
+    # messages, means the process died (e.g. out of memory) and its silence is NOT a clean result:
+    # the first full run recorded 75 large Acts as having no findings this way. Retry, then fail loudly.
     for attempt in range(3):
-        # Under memory pressure a Lean process can die without output; try again before giving up.
         proc = subprocess.run([LEAN_EXE, "-DmaxErrors=1000000", "--json", rel], cwd=LEAN, capture_output=True,
                               text=True, encoding="utf-8", timeout=3600, env=env)
-        if proc.stdout is not None:
-            break
+        msgs = []
+        for line in (proc.stdout or "").splitlines():
+            line = line.strip()
+            if line.startswith("{"):
+                try:
+                    msgs.append(json.loads(line))
+                except json.JSONDecodeError:
+                    pass
+        if proc.returncode == 0 or (proc.returncode == 1 and msgs):
+            return msgs, proc.stderr
         time.sleep(10 * (attempt + 1))
-    if proc.stdout is None:
-        raise RuntimeError(f"Lean produced no output for {rel} (exit {proc.returncode})")
-    msgs = []
-    for line in proc.stdout.splitlines():
-        line = line.strip()
-        if line.startswith("{"):
-            try:
-                msgs.append(json.loads(line))
-            except json.JSONDecodeError:
-                pass
-    return msgs, proc.stderr
+    raise RuntimeError(f"Lean failed for {rel} (exit {proc.returncode}, {len(msgs)} messages): "
+                       f"{(proc.stderr or '').strip()[-300:]}")
 
 
 def adjust_target(declared, children, scope, comps, explicit):
@@ -780,6 +781,13 @@ def main():
     args = sys.argv[1:]
     force = "--force" in args
     args = [a for a in args if a != "--force"]
+    workers = None
+    if "--workers" in args:                 # e.g. --workers 4 on a laptop that runs hot
+        i = args.index("--workers")
+        workers = int(args[i + 1])
+        args = args[:i] + args[i + 2:]
+    if len(args) == 2 and args[0] == "--file":    # Act ids, one per line
+        args = [ln.strip() for ln in open(args[1], encoding="utf-8") if ln.strip()]
     if args == ["--summary"]:
         write_summary()
         return
@@ -793,7 +801,7 @@ def main():
         ids = [a for a in ids if not (result_path(a).exists()
                                       and result_path(a).stat().st_mtime >= raw_path(a).stat().st_mtime)]
     ACTS_DIR.mkdir(parents=True, exist_ok=True)
-    workers = max(2, min(8, (os.cpu_count() or 4) - 2))   # 12 ran this 16 GB machine out of memory
+    workers = workers or max(2, min(8, (os.cpu_count() or 4) - 2))   # 12 ran this 16 GB machine out of memory
     print(f"checking {len(ids):,} Acts with {workers} workers", flush=True)
     t0, done, errs = time.time(), 0, 0
     with ProcessPoolExecutor(max_workers=workers) as ex:

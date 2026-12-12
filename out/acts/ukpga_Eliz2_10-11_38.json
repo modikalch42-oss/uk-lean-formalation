@@ -11,7 +11,149 @@
   "adjusted_levels": 0,
   "live_provisions": 2464
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 64(3)",
+   "from_uri": "ukpga/Eliz2/10-11/38/part/IV/crossheading/supplementary-provisions/section/64/3n2/enacted",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Eliz2_10_11_38.s64.«ss(3)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(c)»`",
+   "confidence": "low",
+   "from": "s. 16(2)",
+   "from_uri": "ukpga/Eliz2/10-11/38/section/16/2/enacted",
+   "phrase": "paragraph (c)",
+   "snippet": "Any such certificate as is mentioned in paragraph (c) or paragraph (d) of the preceding subsection shall also contain a sta",
+   "title": "",
+   "from_status": "live",
+   "target": "p(c)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(b)»`",
+   "confidence": "low",
+   "from": "s. 16(4)",
+   "from_uri": "ukpga/Eliz2/10-11/38/section/16/4/enacted",
+   "phrase": "paragraph (b)",
+   "snippet": "ng permission is accompanied by such a certificate as is mentioned in paragraph (b), paragraph (c) or paragraph (d) of subsection (1) of this section, or",
+   "title": "",
+   "from_status": "live",
+   "target": "p(b)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«p(a)»`",
+   "confidence": "low",
+   "from": "s. 130(2)",
+   "from_uri": "ukpga/Eliz2/10-11/38/section/130/2/enacted",
+   "phrase": "paragraph (a)",
+   "snippet": " is served by an owner have served on him a notice in accordance with paragraph (a) or paragraph (b) of the preceding subsection, the council, or the oth",
+   "title": "",
+   "from_status": "live",
+   "target": "p(a)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«ss(3)»`",
+   "confidence": "low",
+   "from": "s. 167(1)(b)",
+   "from_uri": "ukpga/Eliz2/10-11/38/section/167/1/b/enacted",
+   "phrase": "subsection (3)",
+   "snippet": "ority or Minister making the representation, in a case falling within subsection (3) thereof,",
+   "title": "",
+   "from_status": "live",
+   "target": "ss(3)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(6)»`",
+   "confidence": "low",
+   "from": "Sch. THIRD para. 12",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/THIRD/paragraph/12/enacted",
+   "phrase": "sub-paragraph (6)",
+   "snippet": "means at either of the following dates, that is to say— Provided that sub-paragraph (6) of this paragraph shall not apply in relation to any buildings, works",
+   "title": "",
+   "from_status": "live",
+   "target": "sp(6)"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p13`",
+   "confidence": "low",
+   "from": "Sch. EIGHTH para. 1(1)",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/EIGHTH/paragraph/1/1/enacted",
+   "phrase": "paragraphs 13 and 14",
+   "snippet": " 219 ; the 1st, 2nd, 3rd and 4th Schedules ; the 9th Schedule, except paragraphs 13 and 14 ; the 10th Schedule, except paragraphs 9 and 10 ; and the 11th and 13",
+   "title": "",
+   "from_status": "live",
+   "target": "p13"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p14`",
+   "confidence": "low",
+   "from": "Sch. EIGHTH para. 1(1)",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/EIGHTH/paragraph/1/1/enacted",
+   "phrase": "paragraphs 13 and 14",
+   "snippet": " 219 ; the 1st, 2nd, 3rd and 4th Schedules ; the 9th Schedule, except paragraphs 13 and 14 ; the 10th Schedule, except paragraphs 9 and 10 ; and the 11th and 13",
+   "title": "",
+   "from_status": "live",
+   "target": "p14"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p9`",
+   "confidence": "low",
+   "from": "Sch. EIGHTH para. 1(1)",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/EIGHTH/paragraph/1/1/enacted",
+   "phrase": "paragraphs 9 and 10",
+   "snippet": "9th Schedule, except paragraphs 13 and 14 ; the 10th Schedule, except paragraphs 9 and 10 ; and the 11th and 13th Schedules.",
+   "title": "",
+   "from_status": "live",
+   "target": "p9"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `p10`",
+   "confidence": "low",
+   "from": "Sch. EIGHTH para. 1(1)",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/EIGHTH/paragraph/1/1/enacted",
+   "phrase": "paragraphs 9 and 10",
+   "snippet": "9th Schedule, except paragraphs 13 and 14 ; the 10th Schedule, except paragraphs 9 and 10 ; and the 11th and 13th Schedules.",
+   "title": "",
+   "from_status": "live",
+   "target": "p10"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `«sp(2)»`",
+   "confidence": "low",
+   "from": "Sch. NINTH para. 9",
+   "from_uri": "ukpga/Eliz2/10-11/38/schedule/NINTH/paragraph/9/enacted",
+   "phrase": "sub-paragraph (2)",
+   "snippet": "ast preceding paragraph or to any such provisions as are mentioned in sub-paragraph (2) thereof, the London County Council shall consult with the Common Coun",
+   "title": "Provisions relating to London",
+   "from_status": "live",
+   "target": "sp(2)"
+  }
+ ],
  "text_findings": [
   {
    "kind": "brackets",
@@ -57,6 +199,262 @@
   }
  ],
  "notes": [],
- "other_lean_messages": [],
+ "other_lean_messages": [
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(6)»\nPossible interpretations:\n  s14.«ss(6)» : Provision\n  \n  s13.«ss(6)» : Provision",
+   "endPos": {
+    "column": 130,
+    "line": 3114
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 123,
+    "line": 3114
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)»\nPossible interpretations:\n  s22.«ss(4)» : Provision\n  \n  s14.«ss(4)» : Provision\n  \n  s13.«ss(4)» : Provision\n  \n  s12.«ss(4)» : Provision",
+   "endPos": {
+    "column": 270,
+    "line": 3119
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 263,
+    "line": 3119
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(6)»\nPossible interpretations:\n  s23.«ss(6)» : Provision\n  \n  s16.«ss(6)» : Provision\n  \n  s22.«ss(6)» : Provision\n  \n  s14.«ss(6)» : Provision\n  \n  s13.«ss(6)» : Provision",
+   "endPos": {
+    "column": 369,
+    "line": 3123
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 362,
+    "line": 3123
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)»\nPossible interpretations:\n  s119.«ss(2)» : Provision\n  \n  s118.«ss(2)» : Provision\n  \n  s87.«ss(2)» : Provision\n  \n  s41.«ss(2)» : Provision\n  \n  s39.«ss(2)» : Provision\n  \n  s27.«ss(2)» : Provision\n  \n  s23.«ss(2)» : Provision\n  \n  s16.«ss(2)» : Provision\n  \n  s15.«ss(2)» : Provision\n  \n  s22.«ss(2)» : Provision\n  \n  s21.«ss(2)» : Provision\n  \n  s18.«ss(2)» : Provision\n  \n  s14.«ss(2)» : Provision\n  \n  s13.«ss(2)» : Provision\n  \n  s12.«ss(2)» : Provision",
+   "endPos": {
+    "column": 602,
+    "line": 3132
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 595,
+    "line": 3132
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(5)»\nPossible interpretations:\n  s123.«ss(5)» : Provision\n  \n  s120.«ss(5)» : Provision\n  \n  s118.«ss(5)» : Provision\n  \n  s23.«ss(5)» : Provision\n  \n  s16.«ss(5)» : Provision\n  \n  s22.«ss(5)» : Provision\n  \n  s14.«ss(5)» : Provision\n  \n  s13.«ss(5)» : Provision\n  \n  s12.«ss(5)» : Provision",
+   "endPos": {
+    "column": 704,
+    "line": 3136
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 697,
+    "line": 3136
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(6)»\nPossible interpretations:\n  s177.«ss(6)» : Provision\n  \n  s123.«ss(6)» : Provision\n  \n  s120.«ss(6)» : Provision\n  \n  s23.«ss(6)» : Provision\n  \n  s16.«ss(6)» : Provision\n  \n  s22.«ss(6)» : Provision\n  \n  s14.«ss(6)» : Provision\n  \n  s13.«ss(6)» : Provision",
+   "endPos": {
+    "column": 840,
+    "line": 3143
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 833,
+    "line": 3143
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(3)»\nPossible interpretations:\n  s183.«ss(3)» : Provision\n  \n  s180.«ss(3)» : Provision\n  \n  s178.«ss(3)» : Provision\n  \n  s177.«ss(3)» : Provision\n  \n  s153.«ss(3)» : Provision\n  \n  s136.«ss(3)» : Provision\n  \n  s124.«ss(3)» : Provision\n  \n  s123.«ss(3)» : Provision\n  \n  s122.«ss(3)» : Provision\n  \n  s120.«ss(3)» : Provision\n  \n  s118.«ss(3)» : Provision\n  \n  s87.«ss(3)» : Provision\n  \n  s41.«ss(3)» : Provision\n  \n  s39.«ss(3)» : Provision\n  \n  s27.«ss(3)» : Provision\n  \n  s23.«ss(3)» : Provision\n  \n  s16.«ss(3)» : Provision\n  \n  s15.«ss(3)» : Provision\n  \n  s22.«ss(3)» : Provision\n  \n  s18.«ss(3)» : Provision\n  \n  s14.«ss(3)» : Provision\n  \n  s13.«ss(3)» : Provision\n  \n  s12.«ss(3)» : Provision",
+   "endPos": {
+    "column": 942,
+    "line": 3147
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 935,
+    "line": 3147
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(1)»\nPossible interpretations:\n  s199.«ss(1)» : Provision\n  \n  s198.«ss(1)» : Provision\n  \n  s189.«ss(1)» : Provision\n  \n  s186.«ss(1)» : Provision\n  \n  s184.«ss(1)» : Provision\n  \n  s179.«ss(1)» : Provision\n  \n  s183.«ss(1)» : Provision\n  \n  s180.«ss(1)» : Provision\n  \n  s178.«ss(1)» : Provision\n  \n  s177.«ss(1)» : Provision\n  \n  s153.«ss(1)» : Provision\n  \n  s136.«ss(1)» : Provision\n  \n  s124.«ss(1)» : Provision\n  \n  s123.«ss(1)» : Provision\n  \n  s122.«ss(1)» : Provision\n  \n  s120.«ss(1)» : Provision\n  \n  s119.«ss(1)» : Provision\n  \n  s118.«ss(1)» : Provision\n  \n  s87.«ss(1)» : Provision\n  \n  s41.«ss(1)» : Provision\n  \n  s39.«ss(1)» : Provision\n  \n  s27.«ss(1)» : Provision\n  \n  s23.«ss(1)» : Provision\n  \n  s16.«ss(1)» : Provision\n  \n  s15.«ss(1)» : Provision\n  \n  s22.«ss(1)» : Provision\n  \n  s21.«ss(1)» : Provision\n  \n  s18.«ss(1)» : Provision\n  \n  s14.«ss(1)» : Provision\n  \n  s13.«ss(1)» : Provision\n  \n  s12.«ss(1)» : Provision",
+   "endPos": {
+    "column": 1188,
+    "line": 3156
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1181,
+    "line": 3156
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «p(b)»\nPossible interpretations:\n  s185.«ss(1)».«p(b)» : Provision\n  \n  s24.«p(b)» : Provision\n  \n  s17.«ss(1)».«p(b)» : Provision",
+   "endPos": {
+    "column": 1187,
+    "line": 3157
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1181,
+    "line": 3157
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)»\nPossible interpretations:\n  s199.«ss(2)» : Provision\n  \n  s198.«ss(2)» : Provision\n  \n  s189.«ss(2)» : Provision\n  \n  s186.«ss(2)» : Provision\n  \n  s184.«ss(2)» : Provision\n  \n  s179.«ss(2)» : Provision\n  \n  s183.«ss(2)» : Provision\n  \n  s180.«ss(2)» : Provision\n  \n  s178.«ss(2)» : Provision\n  \n  s177.«ss(2)» : Provision\n  \n  s153.«ss(2)» : Provision\n  \n  s136.«ss(2)» : Provision\n  \n  s124.«ss(2)» : Provision\n  \n  s123.«ss(2)» : Provision\n  \n  s122.«ss(2)» : Provision\n  \n  s120.«ss(2)» : Provision\n  \n  s119.«ss(2)» : Provision\n  \n  s118.«ss(2)» : Provision\n  \n  s87.«ss(2)» : Provision\n  \n  s41.«ss(2)» : Provision\n  \n  s39.«ss(2)» : Provision\n  \n  s27.«ss(2)» : Provision\n  \n  s23.«ss(2)» : Provision\n  \n  s16.«ss(2)» : Provision\n  \n  s15.«ss(2)» : Provision\n  \n  s22.«ss(2)» : Provision\n  \n  s21.«ss(2)» : Provision\n  \n  s18.«ss(2)» : Provision\n  \n  s14.«ss(2)» : Provision\n  \n  s13.«ss(2)» : Provision\n  \n  s12.«ss(2)» : Provision",
+   "endPos": {
+    "column": 1188,
+    "line": 3161
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1181,
+    "line": 3161
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)»\nPossible interpretations:\n  s199.«ss(4)» : Provision\n  \n  s189.«ss(4)» : Provision\n  \n  s184.«ss(4)» : Provision\n  \n  s179.«ss(4)» : Provision\n  \n  s180.«ss(4)» : Provision\n  \n  s178.«ss(4)» : Provision\n  \n  s177.«ss(4)» : Provision\n  \n  s153.«ss(4)» : Provision\n  \n  s136.«ss(4)» : Provision\n  \n  s124.«ss(4)» : Provision\n  \n  s123.«ss(4)» : Provision\n  \n  s120.«ss(4)» : Provision\n  \n  s118.«ss(4)» : Provision\n  \n  s27.«ss(4)» : Provision\n  \n  s23.«ss(4)» : Provision\n  \n  s16.«ss(4)» : Provision\n  \n  s22.«ss(4)» : Provision\n  \n  s14.«ss(4)» : Provision\n  \n  s13.«ss(4)» : Provision\n  \n  s12.«ss(4)» : Provision",
+   "endPos": {
+    "column": 1188,
+    "line": 3162
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1181,
+    "line": 3162
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(6)»\nPossible interpretations:\n  s199.«ss(6)» : Provision\n  \n  s179.«ss(6)» : Provision\n  \n  s180.«ss(6)» : Provision\n  \n  s177.«ss(6)» : Provision\n  \n  s123.«ss(6)» : Provision\n  \n  s120.«ss(6)» : Provision\n  \n  s23.«ss(6)» : Provision\n  \n  s16.«ss(6)» : Provision\n  \n  s22.«ss(6)» : Provision\n  \n  s14.«ss(6)» : Provision\n  \n  s13.«ss(6)» : Provision",
+   "endPos": {
+    "column": 1188,
+    "line": 3163
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1181,
+    "line": 3163
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)».«p(a)»\nPossible interpretations:\n  s205.«ss(2)».«p(a)» : Provision\n  \n  s199.«ss(2)».«p(a)» : Provision\n  \n  s198.«ss(2)».«p(a)» : Provision\n  \n  s189.«ss(2)».«p(a)» : Provision\n  \n  s183.«ss(2)».«p(a)» : Provision\n  \n  s178.«ss(2)».«p(a)» : Provision\n  \n  s177.«ss(2)».«p(a)» : Provision\n  \n  s153.«ss(2)».«p(a)» : Provision\n  \n  s119.«ss(2)».«p(a)» : Provision\n  \n  s22.«ss(2)».«p(a)» : Provision\n  \n  s14.«ss(2)».«p(a)» : Provision\n  \n  s12.«ss(2)».«p(a)» : Provision",
+   "endPos": {
+    "column": 1263,
+    "line": 3166
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1249,
+    "line": 3166
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(4)»\nPossible interpretations:\n  s205.«ss(4)» : Provision\n  \n  s199.«ss(4)» : Provision\n  \n  s189.«ss(4)» : Provision\n  \n  s184.«ss(4)» : Provision\n  \n  s179.«ss(4)» : Provision\n  \n  s180.«ss(4)» : Provision\n  \n  s178.«ss(4)» : Provision\n  \n  s177.«ss(4)» : Provision\n  \n  s153.«ss(4)» : Provision\n  \n  s136.«ss(4)» : Provision\n  \n  s124.«ss(4)» : Provision\n  \n  s123.«ss(4)» : Provision\n  \n  s120.«ss(4)» : Provision\n  \n  s118.«ss(4)» : Provision\n  \n  s27.«ss(4)» : Provision\n  \n  s23.«ss(4)» : Provision\n  \n  s16.«ss(4)» : Provision\n  \n  s22.«ss(4)» : Provision\n  \n  s14.«ss(4)» : Provision\n  \n  s13.«ss(4)» : Provision\n  \n  s12.«ss(4)» : Provision",
+   "endPos": {
+    "column": 1256,
+    "line": 3167
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1249,
+    "line": 3167
+   },
+   "severity": "error"
+  },
+  {
+   "caption": "",
+   "data": "Ambiguous term\n  «ss(2)»\nPossible interpretations:\n  s211.«ss(2)» : Provision\n  \n  s207.«ss(2)» : Provision\n  \n  s205.«ss(2)» : Provision\n  \n  s200.«ss(2)» : Provision\n  \n  s199.«ss(2)» : Provision\n  \n  s198.«ss(2)» : Provision\n  \n  s189.«ss(2)» : Provision\n  \n  s186.«ss(2)» : Provision\n  \n  s184.«ss(2)» : Provision\n  \n  s179.«ss(2)» : Provision\n  \n  s183.«ss(2)» : Provision\n  \n  s180.«ss(2)» : Provision\n  \n  s178.«ss(2)» : Provision\n  \n  s177.«ss(2)» : Provision\n  \n  s153.«ss(2)» : Provision\n  \n  s136.«ss(2)» : Provision\n  \n  s124.«ss(2)» : Provision\n  \n  s123.«ss(2)» : Provision\n  \n  s122.«ss(2)» : Provision\n  \n  s120.«ss(2)» : Provision\n  \n  s119.«ss(2)» : Provision\n  \n  s118.«ss(2)» : Provision\n  \n  s87.«ss(2)» : Provision\n  \n  s41.«ss(2)» : Provision\n  \n  s39.«ss(2)» : Provision\n  \n  s27.«ss(2)» : Provision\n  \n  s23.«ss(2)» : Provision\n  \n  s16.«ss(2)» : Provision\n  \n  s15.«ss(2)» : Provision\n  \n  s22.«ss(2)» : Provision\n  \n  s21.«ss(2)» : Provision\n  \n  s18.«ss(2)» : Provision\n  \n  s14.«ss(2)» : Provision\n  \n  s13.«ss(2)» : Provision\n  \n  s12.«ss(2)» : Provision",
+   "endPos": {
+    "column": 1358,
+    "line": 3173
+   },
+   "fileName": "UKLaw/Acts/ukpga_Eliz2_10-11_38.lean",
+   "isSilent": false,
+   "keepFullRange": false,
+   "kind": "[anonymous]",
+   "pos": {
+    "column": 1351,
+    "line": 3173
+   },
+   "severity": "error"
+  }
+ ],
  "stderr": ""
 }

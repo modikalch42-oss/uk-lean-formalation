@@ -4888,26 +4888,6 @@ def «sch3».«p8».«sp(2)».«p(a)» : Provision := live "ukpga/2023/50/schedu
 def «sch3».«p8».«sp(2)».«p(b)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/8/2/b"
 def «sch3».«p9» : Provision := live "ukpga/2023/50/schedule/3/paragraph/9"
 def «sch3».«p10» : Provision := live "ukpga/2023/50/schedule/3/paragraph/10"
-def «sch3».«pt4n1» : Provision := live "ukpga/2023/50/schedule/3/part/4n1"
-def «sch3».«p11» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11"
-def «sch3».«p11».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1"
-def «sch3».«p11».«sp(1)».«p(a)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1/a"
-def «sch3».«p11».«sp(1)».«p(b)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1/b"
-def «sch3».«p11».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/2"
-def «sch3».«p11».«sp(3)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/3"
-def «sch3».«p11».«sp(4)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/4"
-def «sch3».«p12» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12"
-def «sch3».«p12».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/1"
-def «sch3».«p12».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/2"
-def «sch3».«p12».«sp(3)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/3"
-def «sch3».«p13» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13"
-def «sch3».«p13».«p(a)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13/a"
-def «sch3».«p13».«sp(a)» : Provision := «sch3».«p13».«p(a)»
-def «sch3».«p13».«p(b)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13/b"
-def «sch3».«p13».«sp(b)» : Provision := «sch3».«p13».«p(b)»
-def «sch3».«p14» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14"
-def «sch3».«p14».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14/1"
-def «sch3».«p14».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14/2"
 def «sch3».«pt5» : Provision := live "ukpga/2023/50/schedule/3/part/5"
 def «sch3».«p15» : Provision := live "ukpga/2023/50/schedule/3/paragraph/15"
 def «sch3».«p15».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/15/1"
@@ -4953,7 +4933,7 @@ def «sch3».«p20».«sp(1)».«p(b)» : Provision := live "ukpga/2023/50/sched
 def «sch3».«p20».«sp(1)».«p(c)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/20/1/c"
 def «sch3».«p20».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/20/2"
 def «sch3».«p20».«sp(3)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/20/3"
-def «sch3».«pt4n2» : Provision := live "ukpga/2023/50/schedule/3/part/4n2"
+def «sch3».«pt4» : Provision := live "ukpga/2023/50/schedule/3/part/4n2"
 def «sch3».«p21» : Provision := live "ukpga/2023/50/schedule/3/paragraph/21"
 def «sch3».«p21».«li1» : Provision := live ""
 def «sch3».«p21».«li2» : Provision := live ""
@@ -6387,6 +6367,23 @@ def «sch17».«p32».«sp(2)» : Provision := live "ukpga/2023/50/schedule/17/p
 def «sch17».«p32».«sp(2)».«p(a)» : Provision := live "ukpga/2023/50/schedule/17/paragraph/32/2/a"
 def «sch17».«p32».«sp(2)».«p(b)» : Provision := live "ukpga/2023/50/schedule/17/paragraph/32/2/b"
 def «sch17».«p32».«sp(3)» : Provision := live "ukpga/2023/50/schedule/17/paragraph/32/3"
+def «sch3».«p11» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11"
+def «sch3».«p11».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1"
+def «sch3».«p11».«sp(1)».«p(a)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1/a"
+def «sch3».«p11».«sp(1)».«p(b)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/1/b"
+def «sch3».«p11».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/2"
+def «sch3».«p11».«sp(3)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/3"
+def «sch3».«p11».«sp(4)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/11/4"
+def «sch3».«p12» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12"
+def «sch3».«p12».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/1"
+def «sch3».«p12».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/2"
+def «sch3».«p12».«sp(3)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/12/3"
+def «sch3».«p13» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13"
+def «sch3».«p13».«p(a)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13/a"
+def «sch3».«p13».«p(b)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/13/b"
+def «sch3».«p14» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14"
+def «sch3».«p14».«sp(1)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14/1"
+def «sch3».«p14».«sp(2)» : Provision := live "ukpga/2023/50/schedule/3/paragraph/14/2"
 end UKLaw.ukpga_2023_50
 
 namespace UKLaw.ukpga_2023_50.«s2».«ss(1)»
@@ -11627,35 +11624,6 @@ example := cite «pt2»
 example := cite «pt1»
 example := cite «pt2»
 end UKLaw.ukpga_2023_50.«sch3».«p10»
-namespace UKLaw.ukpga_2023_50.«sch3».«p11».«sp(1)»
-example := cite «p12»
-example := cite «p14»
-example := cite «pt4B»
-end UKLaw.ukpga_2023_50.«sch3».«p11».«sp(1)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p11».«sp(1)».«p(a)»
-example := cite «p7».«sp(1)».«p(a)»
-end UKLaw.ukpga_2023_50.«sch3».«p11».«sp(1)».«p(a)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p11».«sp(2)»
-example := cite «pt1»
-end UKLaw.ukpga_2023_50.«sch3».«p11».«sp(2)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p11».«sp(3)»
-example := cite «p6»
-example := cite «s15».«ss(2)»
-example := cite «p14»
-end UKLaw.ukpga_2023_50.«sch3».«p11».«sp(3)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p11».«sp(4)»
-example := cite «p12»
-example := cite «p14»
-end UKLaw.ukpga_2023_50.«sch3».«p11».«sp(4)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p14».«sp(1)»
-example := cite «s15».«ss(2)»
-example := cite «s15».«ss(2)»
-end UKLaw.ukpga_2023_50.«sch3».«p14».«sp(1)»
-namespace UKLaw.ukpga_2023_50.«sch3».«p14».«sp(2)»
-example := cite «s15».«ss(2)»
-example := cite «s15».«ss(2)»
-example := cite «s15».«ss(2)»
-end UKLaw.ukpga_2023_50.«sch3».«p14».«sp(2)»
 namespace UKLaw.ukpga_2023_50.«sch3».«p15».«sp(1)»
 example := cite «p16»
 example := cite «p20»

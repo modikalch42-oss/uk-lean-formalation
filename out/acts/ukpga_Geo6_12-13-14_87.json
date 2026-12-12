@@ -11,7 +11,21 @@
   "adjusted_levels": 0,
   "live_provisions": 415
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s85`",
+   "confidence": "high",
+   "from": "s. 101(1) [list item 1]",
+   "from_uri": "",
+   "phrase": "section 85",
+   "snippet": "” means the Appeal Tribunal constituted and acting in accordance with section 85 of this Act as amended by the Administration of Justice Act 1969;",
+   "title": "",
+   "from_status": "live",
+   "target": "s85"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

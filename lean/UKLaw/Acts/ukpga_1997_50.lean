@@ -2536,69 +2536,6 @@ def «sch8A».«p61» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6
 def «sch8A».«p62» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/62"
 def «sch8A».«p63» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/63"
 def «sch8A».«p64» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/64"
-def «sch8An1» : Provision := live "ukpga/1997/50/schedule/8An1"
-def «sch8An1».«p1» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/1n1"
-def «sch8An1».«p1».«li1» : Provision := live ""
-def «sch8An1».«p1».«li2» : Provision := live ""
-def «sch8An1».«p1».«li3» : Provision := live ""
-def «sch8An1».«p2» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2n1"
-def «sch8An1».«p2».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/1"
-def «sch8An1».«p2».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2"
-def «sch8An1».«p2».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2/a"
-def «sch8An1».«p2».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2/b"
-def «sch8An1».«p2».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/3"
-def «sch8An1».«p2».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/4"
-def «sch8An1».«p2».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5"
-def «sch8An1».«p2».«sp(5)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5/a"
-def «sch8An1».«p2».«sp(5)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5/b"
-def «sch8An1».«p2».«sp(6)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/6"
-def «sch8An1».«p2».«sp(7)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7"
-def «sch8An1».«p2».«sp(7)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7/a"
-def «sch8An1».«p2».«sp(7)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7/b"
-def «sch8An1».«p2».«sp(8)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/8"
-def «sch8An1».«p3» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/3n1"
-def «sch8An1».«p4» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4n1"
-def «sch8An1».«p4».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1"
-def «sch8An1».«p4».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1/a"
-def «sch8An1».«p4».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1/b"
-def «sch8An1».«p4».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2"
-def «sch8An1».«p4».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2/a"
-def «sch8An1».«p4».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2/b"
-def «sch8An1».«p4».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3"
-def «sch8An1».«p4».«sp(3)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3/a"
-def «sch8An1».«p4».«sp(3)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3/b"
-def «sch8An1».«p5» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5n1"
-def «sch8An1».«p5».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1"
-def «sch8An1».«p5».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1/a"
-def «sch8An1».«p5».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1/b"
-def «sch8An1».«p5».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2"
-def «sch8An1».«p5».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2/a"
-def «sch8An1».«p5».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2/b"
-def «sch8An1».«p5».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/3"
-def «sch8An1».«p5».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4"
-def «sch8An1».«p5».«sp(4)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4/a"
-def «sch8An1».«p5».«sp(4)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4/b"
-def «sch8An1».«p5».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/5"
-def «sch8An1».«p6» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6n1"
-def «sch8An1».«p6».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1"
-def «sch8An1».«p6».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/a"
-def «sch8An1».«p6».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b"
-def «sch8An1».«p6».«sp(1)».«p(b)».«sp(i)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b/i"
-def «sch8An1».«p6».«sp(1)».«p(b)».«sp(ii)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b/ii"
-def «sch8An1».«p6».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/2"
-def «sch8An1».«p6».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3"
-def «sch8An1».«p6».«sp(3)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3/a"
-def «sch8An1».«p6».«sp(3)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3/b"
-def «sch8An1».«p6».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4"
-def «sch8An1».«p6».«sp(4)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4/a"
-def «sch8An1».«p6».«sp(4)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4/b"
-def «sch8An1».«p6».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/5"
-def «sch8An1».«p6».«sp(6)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6"
-def «sch8An1».«p6».«sp(6)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6/a"
-def «sch8An1».«p6».«sp(6)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6/b"
-def «sch8An1».«p6».«sp(7)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/7"
-def «sch8An1».«p6».«sp(8)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/8"
-def «sch8An1».«p7» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/7n1"
 def «sch8B» : Provision := live "ukpga/1997/50/schedule/8B"
 @[deprecated "Sch. 8B para. 1 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/schedule/8B/paragraph/1)" (since := "revised text 2026-04-01")]
 def «sch8B».«p1» : Provision := repealed "ukpga/1997/50/schedule/8B/paragraph/1"
@@ -3260,6 +3197,61 @@ def «sch9».«p91» : Provision := live "ukpga/1997/50/schedule/9/paragraph/91"
 @[deprecated "Sch. 9 para. 92 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1997/50/schedule/9/paragraph/92)" (since := "revised text 2026-04-01")]
 def «sch9».«p92» : Provision := repealed "ukpga/1997/50/schedule/9/paragraph/92"
 def «sch10» : Provision := live "ukpga/1997/50/schedule/10"
+def «sch8A».«p1».«li1» : Provision := live ""
+def «sch8A».«p1».«li2» : Provision := live ""
+def «sch8A».«p1».«li3» : Provision := live ""
+def «sch8A».«p2».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/1"
+def «sch8A».«p2».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2"
+def «sch8A».«p2».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2/a"
+def «sch8A».«p2».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/2/b"
+def «sch8A».«p2».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/3"
+def «sch8A».«p2».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/4"
+def «sch8A».«p2».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5"
+def «sch8A».«p2».«sp(5)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5/a"
+def «sch8A».«p2».«sp(5)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/5/b"
+def «sch8A».«p2».«sp(6)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/6"
+def «sch8A».«p2».«sp(7)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7"
+def «sch8A».«p2».«sp(7)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7/a"
+def «sch8A».«p2».«sp(7)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/7/b"
+def «sch8A».«p2».«sp(8)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/2/8"
+def «sch8A».«p4».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1"
+def «sch8A».«p4».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1/a"
+def «sch8A».«p4».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/1/b"
+def «sch8A».«p4».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2"
+def «sch8A».«p4».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2/a"
+def «sch8A».«p4».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/2/b"
+def «sch8A».«p4».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3"
+def «sch8A».«p4».«sp(3)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3/a"
+def «sch8A».«p4».«sp(3)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/4/3/b"
+def «sch8A».«p5».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1"
+def «sch8A».«p5».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1/a"
+def «sch8A».«p5».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/1/b"
+def «sch8A».«p5».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2"
+def «sch8A».«p5».«sp(2)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2/a"
+def «sch8A».«p5».«sp(2)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/2/b"
+def «sch8A».«p5».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/3"
+def «sch8A».«p5».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4"
+def «sch8A».«p5».«sp(4)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4/a"
+def «sch8A».«p5».«sp(4)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/4/b"
+def «sch8A».«p5».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/5/5"
+def «sch8A».«p6».«sp(1)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1"
+def «sch8A».«p6».«sp(1)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/a"
+def «sch8A».«p6».«sp(1)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b"
+def «sch8A».«p6».«sp(1)».«p(b)».«sp(i)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b/i"
+def «sch8A».«p6».«sp(1)».«p(b)».«sp(ii)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/1/b/ii"
+def «sch8A».«p6».«sp(2)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/2"
+def «sch8A».«p6».«sp(3)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3"
+def «sch8A».«p6».«sp(3)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3/a"
+def «sch8A».«p6».«sp(3)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/3/b"
+def «sch8A».«p6».«sp(4)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4"
+def «sch8A».«p6».«sp(4)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4/a"
+def «sch8A».«p6».«sp(4)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/4/b"
+def «sch8A».«p6».«sp(5)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/5"
+def «sch8A».«p6».«sp(6)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6"
+def «sch8A».«p6».«sp(6)».«p(a)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6/a"
+def «sch8A».«p6».«sp(6)».«p(b)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/6/b"
+def «sch8A».«p6».«sp(7)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/7"
+def «sch8A».«p6».«sp(8)» : Provision := live "ukpga/1997/50/schedule/8A/paragraph/6/8"
 def «s113A».«ss(6D)».«p(a)».«sp(i)» : Provision := live "ukpga/1997/50/section/113A/6D/a/i/ni"
 def «s113A».«ss(6D)».«p(a)».«sp(ii)» : Provision := live "ukpga/1997/50/section/113A/6D/a/ii/ni"
 def «s113A».«ss(6D)».«p(a)».«sp(iii)» : Provision := live "ukpga/1997/50/section/113A/6D/a/iii/ni"
@@ -3993,38 +3985,6 @@ example := cite «sch6»
 example := cite «sch9»
 example := cite «sch10»
 end UKLaw.ukpga_1997_50.«s137».«ss(4)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p1».«li2»
-example := cite «p2»
-end UKLaw.ukpga_1997_50.«sch8An1».«p1».«li2»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(4)»
-example := cite «sp(2)».«p(a)»
-end UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(4)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(7)».«p(a)»
-example := cite «p3»
-end UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(7)».«p(a)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(8)»
-example := cite «s119B»
-end UKLaw.ukpga_1997_50.«sch8An1».«p2».«sp(8)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p5».«sp(1)»
-example := cite «p4»
-end UKLaw.ukpga_1997_50.«sch8An1».«p5».«sp(1)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p5».«sp(3)»
-example := cite «s113B».«ss(4)»
-end UKLaw.ukpga_1997_50.«sch8An1».«p5».«sp(3)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(1)».«p(a)»
-example := cite «sp(4)».«p(b)»
-example := cite «sp(6)».«p(b)»
-end UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(1)».«p(a)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(3)»
-example := cite «sp(2)»
-end UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(3)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(5)»
-example := cite «s113B».«ss(4)»
-end UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(5)»
-namespace UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(8)»
-example := cite «p4»
-example := cite «p5»
-end UKLaw.ukpga_1997_50.«sch8An1».«p6».«sp(8)»
 namespace UKLaw.ukpga_1997_50.«sch8B».«p2»
 example := cite «sch8A»
 end UKLaw.ukpga_1997_50.«sch8B».«p2»

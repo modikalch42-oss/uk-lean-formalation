@@ -11,7 +11,19 @@
   "adjusted_levels": 0,
   "live_provisions": 1
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "s. 32",
+   "from_uri": "ukpga/Geo3/48/142/section/32",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo3_48_142.s32` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

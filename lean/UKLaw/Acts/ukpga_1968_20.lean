@@ -634,17 +634,17 @@ def «s60» : Provision := live "ukpga/1968/20/section/60"
 def «s61» : Provision := live "ukpga/1968/20/section/61"
 def «s61».«ss(1)» : Provision := live "ukpga/1968/20/section/61/1"
 def «s61».«ss(2)» : Provision := live "ukpga/1968/20/section/61/2"
-def «sch1n1» : Provision := live "ukpga/1968/20/schedule/1n1"
-def «sch1n1».«p1» : Provision := live "ukpga/1968/20/schedule/1/paragraph/1n1"
-def «sch1n1».«p2» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2n1"
-def «sch1n1».«p2».«p(a)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/a"
-def «sch1n1».«p2».«sp(a)» : Provision := «sch1n1».«p2».«p(a)»
-def «sch1n1».«p2».«p(b)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/b"
-def «sch1n1».«p2».«sp(b)» : Provision := «sch1n1».«p2».«p(b)»
-def «sch1n1».«p2».«p(c)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/c"
-def «sch1n1».«p2».«sp(c)» : Provision := «sch1n1».«p2».«p(c)»
-def «sch1n1».«p3» : Provision := live "ukpga/1968/20/schedule/1/paragraph/3n1"
-def «sch1n1».«p4» : Provision := live "ukpga/1968/20/schedule/1/paragraph/4n1"
+def «sch1» : Provision := live "ukpga/1968/20/schedule/1n1"
+def «sch1».«p1» : Provision := live "ukpga/1968/20/schedule/1/paragraph/1n1"
+def «sch1».«p2» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2n1"
+def «sch1».«p2».«p(a)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/a"
+def «sch1».«p2».«sp(a)» : Provision := «sch1».«p2».«p(a)»
+def «sch1».«p2».«p(b)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/b"
+def «sch1».«p2».«sp(b)» : Provision := «sch1».«p2».«p(b)»
+def «sch1».«p2».«p(c)» : Provision := live "ukpga/1968/20/schedule/1/paragraph/2/c"
+def «sch1».«p2».«sp(c)» : Provision := «sch1».«p2».«p(c)»
+def «sch1».«p3» : Provision := live "ukpga/1968/20/schedule/1/paragraph/3n1"
+def «sch1».«p4» : Provision := live "ukpga/1968/20/schedule/1/paragraph/4n1"
 @[deprecated "Sch. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/1968/20/schedule/2)" (since := "revised text 2024-10-16")]
 def «sch2» : Provision := repealed "ukpga/1968/20/schedule/2"
 @[deprecated "Sch. 2 para. 1 — marked as repealed (https://www.legislation.gov.uk/ukpga/1968/20/schedule/2/paragraph/1)" (since := "revised text 2024-10-16")]
@@ -1095,6 +1095,6 @@ end UKLaw.ukpga_1968_20.«s57».«ss(1)».«li4»
 namespace UKLaw.ukpga_1968_20.«s57».«ss(3)»
 example := cite «pt3»
 end UKLaw.ukpga_1968_20.«s57».«ss(3)»
-namespace UKLaw.ukpga_1968_20.«sch1n1».«p1»
+namespace UKLaw.ukpga_1968_20.«sch1».«p1»
 example := cite «s19»
-end UKLaw.ukpga_1968_20.«sch1n1».«p1»
+end UKLaw.ukpga_1968_20.«sch1».«p1»

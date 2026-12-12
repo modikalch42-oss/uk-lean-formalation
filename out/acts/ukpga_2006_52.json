@@ -4,12 +4,12 @@
  "valid": "2026-11-25",
  "unapplied_effects": 203,
  "stats": {
-  "provisions": 8579,
+  "provisions": 8577,
   "refs": 2356,
   "skipped_provisions": 1722,
   "relative_refs": 958,
   "adjusted_levels": 0,
-  "live_provisions": 8355
+  "live_provisions": 8353
  },
  "findings": [
   {
@@ -25,32 +25,6 @@
    "title": "",
    "from_status": "live",
    "target": "s306"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt1`",
-   "confidence": "high",
-   "from": "s. 50(2)(a)",
-   "from_uri": "ukpga/2006/52/section/50/2/a",
-   "phrase": "Part 1",
-   "snippet": "any offence under Part 1;",
-   "title": "",
-   "from_status": "live",
-   "target": "pt1"
-  },
-  {
-   "kind": "dangling-missing-child",
-   "hint": "Pt. 3n1 exists but has no Ch. 3A",
-   "lean": "Invalid field `ch3A`: The environment does not contain `UKLaw.Provision.ch3A`, so it is not possible to project the field `ch3A` from an expression\n  pt3n1\nof type `Provision`",
-   "confidence": "low",
-   "from": "s. 97(2)",
-   "from_uri": "ukpga/2006/52/section/97/2",
-   "phrase": "Chapter 3A",
-   "snippet": "Subsection (1) does not apply in relation to powers conferred by Chapter 3A of this Part.",
-   "title": "",
-   "from_status": "live",
-   "target": "pt3n1.ch3A"
   },
   {
    "kind": "cites-repealed",
@@ -252,19 +226,6 @@
    "target": "pt10.ch5"
   },
   {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt3`",
-   "confidence": "high",
-   "from": "s. 200(1)(e)(iii)",
-   "from_uri": "ukpga/2006/52/section/200/1/e/iii",
-   "phrase": "Part 3",
-   "snippet": "Part 3 (making of orders);",
-   "title": "",
-   "from_status": "live",
-   "target": "pt3"
-  },
-  {
    "kind": "dangling-pending",
    "hint": "s. 225 is named in an amendment legislation.gov.uk has not applied yet — editorial lag, not a drafting error",
    "lean": "Invalid field `ss(3A)`: The environment does not contain `UKLaw.Provision.«ss(3A)»`, so it is not possible to project the field `ss(3A)` from an expression\n  s225\nof type `Provision`",
@@ -318,19 +279,6 @@
    "target": "s182.ss(3A)"
   },
   {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt1`",
-   "confidence": "high",
-   "from": "s. 370(2)",
-   "from_uri": "ukpga/2006/52/section/370/2",
-   "phrase": "Part 1",
-   "snippet": "Part 2 of Schedule 15 (exclusion and definitions relating to Part 1) has effect.",
-   "title": "",
-   "from_status": "live",
-   "target": "pt1"
-  },
-  {
    "kind": "cites-repealed",
    "lean": "`UKLaw.ukpga_2006_52.s222` has been deprecated: s. 222 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/2006/52/section/222)",
    "hint": "s. 222: text shown as repealed (. . .)",
@@ -370,32 +318,6 @@
    "title": "",
    "from_status": "live",
    "target": "s14A"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt3`",
-   "confidence": "high",
-   "from": "Sch. 12 para. 9(8)(b)",
-   "from_uri": "ukpga/2006/52/schedule/12/paragraph/9/8/b",
-   "phrase": "Part 3",
-   "snippet": "any premises (within the meaning of Part 3) which are permanently or temporarily occupied or controlled for the ",
-   "title": "",
-   "from_status": "live",
-   "target": "pt3"
-  },
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `pt3`",
-   "confidence": "high",
-   "from": "Sch. 12 para. 12(3)",
-   "from_uri": "ukpga/2006/52/schedule/12/paragraph/12/3",
-   "phrase": "Part 3",
-   "snippet": "is Schedule “service living accommodation” has the same meaning as in Part 3 (see section 96).",
-   "title": "",
-   "from_status": "live",
-   "target": "pt3"
   }
  ],
  "text_findings": [

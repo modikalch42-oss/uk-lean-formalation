@@ -3260,7 +3260,6 @@ def «s102».«ss(2)».«p(d)» : Provision := live "ukpga/1984/27/section/102/2
 def «s102».«ss(8)».«li2».«p(a)» : Provision := live ""
 def «s102».«ss(8)».«li2».«p(b)» : Provision := live ""
 def «s102».«ss(8)».«li2».«p(c)» : Provision := live ""
-def «sch5n1» : Provision := live "ukpga/1984/27/schedule/5n1/scotland"
 end UKLaw.ukpga_1984_27
 
 namespace UKLaw.ukpga_1984_27.«s1».«ss(1)».«p(e)»

@@ -4,27 +4,14 @@
  "valid": "2026-01-01",
  "unapplied_effects": 20,
  "stats": {
-  "provisions": 1355,
-  "refs": 1016,
+  "provisions": 1352,
+  "refs": 902,
   "skipped_provisions": 176,
-  "relative_refs": 315,
+  "relative_refs": 280,
   "adjusted_levels": 0,
-  "live_provisions": 1325
+  "live_provisions": 1322
  },
  "findings": [
-  {
-   "kind": "dangling-missing",
-   "hint": "no such provision anywhere in this Act",
-   "lean": "Unknown identifier `«p(a)»`",
-   "confidence": "low",
-   "from": "s. 2(1A)",
-   "from_uri": "ukpga/1965/57/section/2/1A",
-   "phrase": "paragraph (a)",
-   "snippet": "y the Minister, shall not authorise the use of a site as mentioned in paragraph (a) or paragraph (b) of the foregoing subsection otherwise than for purpo",
-   "title": "",
-   "from_status": "live",
-   "target": "p(a)"
-  },
   {
    "kind": "dangling-missing",
    "hint": "no such provision anywhere in this Act",

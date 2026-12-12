@@ -12,6 +12,12 @@ def source : Source := { act := "ukpga/Eliz2/6-7/30", title := "Land Powers (Def
 /-- Everything at the top level of the Act (sections, Schedules, Parts). -/
 def root : List String := ["s1", "s2", "s3", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s18A", "s18B", "s19", "s20", "s21", "s22", "s23", "s24", "s25", "s26", "s27", "schFIRST", "schFOURTH", "schSECOND", "schTHIRD"]
 
+/-- s. 9(4)
+Everything under s. 9, in document order.
+https://www.legislation.gov.uk/ukpga/Eliz2/6-7/30/section/9/4 -/
+theorem «s. 9(4) — same number twice» :
+    Duplicated ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(4)", "ss(5)"] "ss(4)" = true := by decide +kernel
+
 /-- s. 14
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/Eliz2/6-7/30/section/14 -/

@@ -4,7 +4,7 @@
  "valid": "2026-04-07",
  "unapplied_effects": 11,
  "stats": {
-  "provisions": 6693,
+  "provisions": 6687,
   "refs": 289,
   "skipped_provisions": 29,
   "relative_refs": 96,
@@ -201,101 +201,6 @@
   {
    "kind": "version-pair",
    "name": "Sch. 8 Pt. SECTION",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. A",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(I)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(I)(1)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(I)(2)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(II)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(II)(1)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(II)(2)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(II)(3)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(III)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(III)(1)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(III)(2)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C(IV)",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. D",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. A",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. C",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 para. D",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 Pt. 2 Ch. Section",
-   "detail": "expired/- and expired/-"
-  },
-  {
-   "kind": "version-pair",
-   "name": "Sch. 8 Pt. 2 Ch. Section",
    "detail": "expired/- and expired/-"
   },
   {

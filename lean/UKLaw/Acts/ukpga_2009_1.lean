@@ -3382,31 +3382,7 @@ def «s89J».«ss(3)».«p(a)» : Provision := live "ukpga/2009/1/section/89J/3/
 def «s89J».«ss(3)».«p(b)» : Provision := live "ukpga/2009/1/section/89J/3/b"
 def «s89J».«ss(4)» : Provision := live "ukpga/2009/1/section/89J/4"
 def «s89J».«ss(5)» : Provision := live "ukpga/2009/1/section/89J/5"
-def «pt1».«ch7» : Provision := live "ukpga/2009/1/part/1/chapter/7"
-def «s89JA» : Provision := live "ukpga/2009/1/section/89JA"
-def «s89JA».«ss(1)» : Provision := live "ukpga/2009/1/section/89JA/1"
-def «s89JA».«ss(2)» : Provision := live "ukpga/2009/1/section/89JA/2"
-def «s89JA».«ss(2)».«p(a)» : Provision := live "ukpga/2009/1/section/89JA/2/a"
-def «s89JA».«ss(2)».«p(b)» : Provision := live "ukpga/2009/1/section/89JA/2/b"
-def «s89JA».«ss(2)».«p(b)».«sp(i)» : Provision := live "ukpga/2009/1/section/89JA/2/b/i"
-def «s89JA».«ss(2)».«p(b)».«sp(ii)» : Provision := live "ukpga/2009/1/section/89JA/2/b/ii"
-def «s89JA».«ss(2)».«p(c)» : Provision := live "ukpga/2009/1/section/89JA/2/c"
-def «s89JA».«ss(2)».«p(d)» : Provision := live "ukpga/2009/1/section/89JA/2/d"
-def «s89JA».«ss(2)».«p(d)».«sp(i)» : Provision := live "ukpga/2009/1/section/89JA/2/d/i"
-def «s89JA».«ss(2)».«p(d)».«sp(ii)» : Provision := live "ukpga/2009/1/section/89JA/2/d/ii"
-def «s89JA».«ss(2)».«p(e)» : Provision := live "ukpga/2009/1/section/89JA/2/e"
-def «s89JA».«ss(3)» : Provision := live "ukpga/2009/1/section/89JA/3"
-def «s89JA».«ss(3)».«p(a)» : Provision := live "ukpga/2009/1/section/89JA/3/a"
-def «s89JA».«ss(3)».«p(b)» : Provision := live "ukpga/2009/1/section/89JA/3/b"
-def «s89JA».«ss(4)» : Provision := live "ukpga/2009/1/section/89JA/4"
-def «s89JA».«ss(5)» : Provision := live "ukpga/2009/1/section/89JA/5"
-def «s89JA».«ss(6)» : Provision := live "ukpga/2009/1/section/89JA/6"
-def «s89JA».«ss(7)» : Provision := live "ukpga/2009/1/section/89JA/7"
-def «s89JA».«ss(8)» : Provision := live "ukpga/2009/1/section/89JA/8"
-def «s89JA».«ss(9)» : Provision := live "ukpga/2009/1/section/89JA/9"
-def «s89JA».«ss(10)» : Provision := live "ukpga/2009/1/section/89JA/10"
-def «s89JA».«ss(11)» : Provision := live "ukpga/2009/1/section/89JA/11"
-def «pt1».«ch7n1» : Provision := live "ukpga/2009/1/part/1/chapter/7n1"
+def «pt1».«ch7» : Provision := live "ukpga/2009/1/part/1/chapter/7n1"
 def «s89K» : Provision := live "ukpga/2009/1/section/89K"
 def «s89K».«ss(1)» : Provision := live "ukpga/2009/1/section/89K/1"
 def «s89K».«ss(1)».«p(a)» : Provision := live "ukpga/2009/1/section/89K/1/a"
@@ -5649,6 +5625,29 @@ def «s264».«ss(2)» : Provision := live "ukpga/2009/1/section/264/2"
 def «s264».«ss(2)».«p(a)» : Provision := live "ukpga/2009/1/section/264/2/a"
 def «s264».«ss(2)».«p(b)» : Provision := live "ukpga/2009/1/section/264/2/b"
 def «s265» : Provision := live "ukpga/2009/1/section/265"
+def «s89JA» : Provision := live "ukpga/2009/1/section/89JA"
+def «s89JA».«ss(1)» : Provision := live "ukpga/2009/1/section/89JA/1"
+def «s89JA».«ss(2)» : Provision := live "ukpga/2009/1/section/89JA/2"
+def «s89JA».«ss(2)».«p(a)» : Provision := live "ukpga/2009/1/section/89JA/2/a"
+def «s89JA».«ss(2)».«p(b)» : Provision := live "ukpga/2009/1/section/89JA/2/b"
+def «s89JA».«ss(2)».«p(b)».«sp(i)» : Provision := live "ukpga/2009/1/section/89JA/2/b/i"
+def «s89JA».«ss(2)».«p(b)».«sp(ii)» : Provision := live "ukpga/2009/1/section/89JA/2/b/ii"
+def «s89JA».«ss(2)».«p(c)» : Provision := live "ukpga/2009/1/section/89JA/2/c"
+def «s89JA».«ss(2)».«p(d)» : Provision := live "ukpga/2009/1/section/89JA/2/d"
+def «s89JA».«ss(2)».«p(d)».«sp(i)» : Provision := live "ukpga/2009/1/section/89JA/2/d/i"
+def «s89JA».«ss(2)».«p(d)».«sp(ii)» : Provision := live "ukpga/2009/1/section/89JA/2/d/ii"
+def «s89JA».«ss(2)».«p(e)» : Provision := live "ukpga/2009/1/section/89JA/2/e"
+def «s89JA».«ss(3)» : Provision := live "ukpga/2009/1/section/89JA/3"
+def «s89JA».«ss(3)».«p(a)» : Provision := live "ukpga/2009/1/section/89JA/3/a"
+def «s89JA».«ss(3)».«p(b)» : Provision := live "ukpga/2009/1/section/89JA/3/b"
+def «s89JA».«ss(4)» : Provision := live "ukpga/2009/1/section/89JA/4"
+def «s89JA».«ss(5)» : Provision := live "ukpga/2009/1/section/89JA/5"
+def «s89JA».«ss(6)» : Provision := live "ukpga/2009/1/section/89JA/6"
+def «s89JA».«ss(7)» : Provision := live "ukpga/2009/1/section/89JA/7"
+def «s89JA».«ss(8)» : Provision := live "ukpga/2009/1/section/89JA/8"
+def «s89JA».«ss(9)» : Provision := live "ukpga/2009/1/section/89JA/9"
+def «s89JA».«ss(10)» : Provision := live "ukpga/2009/1/section/89JA/10"
+def «s89JA».«ss(11)» : Provision := live "ukpga/2009/1/section/89JA/11"
 end UKLaw.ukpga_2009_1
 
 namespace UKLaw.ukpga_2009_1.«s1».«ss(2)».«p(b)»
@@ -8553,9 +8552,6 @@ end UKLaw.ukpga_2009_1.«s89J».«ss(4)»
 namespace UKLaw.ukpga_2009_1.«s89J».«ss(5)»
 example := cite «s89I».«ss(7)»
 end UKLaw.ukpga_2009_1.«s89J».«ss(5)»
-namespace UKLaw.ukpga_2009_1.«s89JA».«ss(11)»
-example := cite «ss(1)»
-end UKLaw.ukpga_2009_1.«s89JA».«ss(11)»
 namespace UKLaw.ukpga_2009_1.«s89K».«ss(1)».«p(b)»
 example := cite «s7»
 end UKLaw.ukpga_2009_1.«s89K».«ss(1)».«p(b)»

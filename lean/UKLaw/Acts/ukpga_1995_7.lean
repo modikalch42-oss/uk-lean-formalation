@@ -8,37 +8,6 @@ set_option linter.deprecated true
 set_option maxErrors 1000000
 namespace UKLaw.ukpga_1995_7
 
-def «pt3» : Provision := live "ukpga/1995/7/part/3"
-def «s1» : Provision := live "ukpga/1995/7/section/1"
-def «s1».«ss(1)» : Provision := live "ukpga/1995/7/section/1/1"
-def «s1».«ss(2)» : Provision := live "ukpga/1995/7/section/1/2"
-def «s1».«ss(2)».«p(a)» : Provision := live "ukpga/1995/7/section/1/2/a"
-def «s1».«ss(2)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/1/2/a/i"
-def «s1».«ss(2)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/1/2/a/ii"
-def «s1».«ss(2)».«p(a)».«sp(iii)» : Provision := live "ukpga/1995/7/section/1/2/a/iii"
-def «s1».«ss(2)».«p(b)» : Provision := live "ukpga/1995/7/section/1/2/b"
-def «s1».«ss(2)».«p(ba)» : Provision := live "ukpga/1995/7/section/1/2/ba"
-def «s1».«ss(2)».«p(c)» : Provision := live "ukpga/1995/7/section/1/2/c"
-@[deprecated "s. 1(2A) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/1/2A)" (since := "revised text 2025-04-01")]
-def «s1».«ss(2A)» : Provision := repealed "ukpga/1995/7/section/1/2A"
-@[deprecated "s. 1(2B) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/1/2B)" (since := "revised text 2025-04-01")]
-def «s1».«ss(2B)» : Provision := repealed "ukpga/1995/7/section/1/2B"
-def «s1».«ss(3)» : Provision := live "ukpga/1995/7/section/1/3"
-def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/1/3/a"
-def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/1/3/b"
-def «s1».«ss(4)» : Provision := live "ukpga/1995/7/section/1/4"
-def «s1».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/1/4/a"
-def «s1».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/1/4/b"
-def «s1».«ss(5)» : Provision := live "ukpga/1995/7/section/1/5"
-def «s1».«ss(6)» : Provision := live "ukpga/1995/7/section/1/6"
-def «s1».«ss(7)» : Provision := live "ukpga/1995/7/section/1/7"
-def «s1».«ss(7)».«p(a)» : Provision := live "ukpga/1995/7/section/1/7/a"
-def «s1».«ss(7)».«p(b)» : Provision := live "ukpga/1995/7/section/1/7/b"
-def «s1».«ss(7)».«p(c)» : Provision := live "ukpga/1995/7/section/1/7/c"
-def «s1».«ss(7A)» : Provision := live "ukpga/1995/7/section/1/7A"
-def «s1».«ss(8)» : Provision := live "ukpga/1995/7/section/1/8"
-def «s1».«ss(8)».«p(a)» : Provision := live "ukpga/1995/7/section/1/8/a"
-def «s1».«ss(8)».«p(b)» : Provision := live "ukpga/1995/7/section/1/8/b"
 def «pt2» : Provision := live "ukpga/1995/7/part/2"
 def «s1A» : Provision := live "ukpga/1995/7/section/1A"
 def «s2» : Provision := live "ukpga/1995/7/section/2"
@@ -195,7 +164,7 @@ def «s9».«ss(5)».«p(a)» : Provision := live "ukpga/1995/7/section/9/5/a"
 def «s9».«ss(5)».«p(b)» : Provision := live "ukpga/1995/7/section/9/5/b"
 def «s9».«ss(6)» : Provision := live "ukpga/1995/7/section/9/6"
 def «s9».«ss(7)» : Provision := live "ukpga/1995/7/section/9/7"
-def «pt3n1» : Provision := live "ukpga/1995/7/part/3n1"
+def «pt3» : Provision := live "ukpga/1995/7/part/3n1"
 def «s9A» : Provision := live "ukpga/1995/7/section/9A"
 def «s9B» : Provision := live "ukpga/1995/7/section/9B"
 def «s9B».«ss(1)» : Provision := live "ukpga/1995/7/section/9B/1"
@@ -288,103 +257,6 @@ def «s9G».«ss(6)».«p(c)».«sp(ii)» : Provision := live "ukpga/1995/7/sect
 def «s9G».«ss(6)».«p(c)».«sp(iii)» : Provision := live "ukpga/1995/7/section/9G/6/c/iii"
 def «s9G».«ss(6)».«p(d)» : Provision := live "ukpga/1995/7/section/9G/6/d"
 def «s9G».«ss(7)» : Provision := live "ukpga/1995/7/section/9G/7"
-def «pt3n1n1» : Provision := live "ukpga/1995/7/part/3n1n1"
-def «s10» : Provision := live "ukpga/1995/7/section/10"
-def «s10».«ss(1)» : Provision := live "ukpga/1995/7/section/10/1"
-def «s10».«ss(2)» : Provision := live "ukpga/1995/7/section/10/2"
-def «s10A» : Provision := live "ukpga/1995/7/section/10A"
-def «s10A».«ss(1)» : Provision := live "ukpga/1995/7/section/10A/1"
-def «s10A».«ss(1)».«p(a)» : Provision := live "ukpga/1995/7/section/10A/1/a"
-def «s10A».«ss(1)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/10A/1/a/i"
-def «s10A».«ss(1)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/10A/1/a/ii"
-def «s10A».«ss(1)».«p(a)».«sp(iii)» : Provision := live "ukpga/1995/7/section/10A/1/a/iii"
-def «s10A».«ss(1)».«p(b)» : Provision := live "ukpga/1995/7/section/10A/1/b"
-def «s10A».«ss(2)» : Provision := live "ukpga/1995/7/section/10A/2"
-def «s10A».«ss(2)».«li1» : Provision := live ""
-def «s10A».«ss(2)».«li1».«p(a)» : Provision := live ""
-def «s10A».«ss(2)».«li1».«p(b)» : Provision := live ""
-def «s10A».«ss(2)».«li1».«p(c)» : Provision := live ""
-def «s10A».«ss(2)».«li2» : Provision := live ""
-def «s10A».«ss(3)» : Provision := live "ukpga/1995/7/section/10A/3"
-def «s10A».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/10A/3/a"
-def «s10A».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/10A/3/b"
-@[deprecated "s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/11)" (since := "revised text 2025-04-01")]
-def «s11» : Provision := repealed "ukpga/1995/7/section/11"
-def «s12» : Provision := live "ukpga/1995/7/section/12"
-def «s12».«ss(1)» : Provision := live "ukpga/1995/7/section/12/1"
-def «s12».«ss(1)».«li1» : Provision := live ""
-def «s12».«ss(1)».«li2» : Provision := live ""
-@[deprecated "s. 12(1) [list item 3] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li3» : Provision := repealed ""
-def «s12».«ss(1)».«li4» : Provision := live ""
-def «s12».«ss(1)».«li5» : Provision := live ""
-def «s12».«ss(1)».«li5».«p(a)» : Provision := live ""
-def «s12».«ss(1)».«li5».«p(b)» : Provision := live ""
-def «s12».«ss(1)».«li5».«p(c)» : Provision := live ""
-def «s12».«ss(1)».«li6» : Provision := live ""
-@[deprecated "s. 12(1) [list item 7] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li7» : Provision := repealed ""
-def «s12».«ss(1)».«li8» : Provision := live ""
-@[deprecated "s. 12(1) [list item 9] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li9» : Provision := repealed ""
-def «s12».«ss(1)».«li10» : Provision := live ""
-def «s12».«ss(1)».«li11» : Provision := live ""
-@[deprecated "s. 12(1) [list item 12] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li12» : Provision := repealed ""
-def «s12».«ss(1)».«li13» : Provision := live ""
-def «s12».«ss(1)».«li14» : Provision := live ""
-def «s12».«ss(1)».«li14».«sp(a)» : Provision := live ""
-def «s12».«ss(1)».«li14».«sp(b)» : Provision := live ""
-def «s12».«ss(1)».«li15» : Provision := live ""
-def «s12».«ss(1)».«li16» : Provision := live ""
-def «s12».«ss(1)».«li17» : Provision := live ""
-def «s12».«ss(1)».«li18» : Provision := live ""
-def «s12».«ss(1)».«li19» : Provision := live ""
-def «s12».«ss(1)».«li19».«p(a)» : Provision := live ""
-def «s12».«ss(1)».«li19».«p(b)» : Provision := live ""
-def «s12».«ss(1)».«li19».«p(c)» : Provision := live ""
-def «s12».«ss(1)».«li20» : Provision := live ""
-def «s12».«ss(1)».«li20».«p(a)» : Provision := live ""
-def «s12».«ss(1)».«li20».«p(b)» : Provision := live ""
-def «s12».«ss(1)».«li21» : Provision := live ""
-def «s12».«ss(1)».«li22» : Provision := live ""
-@[deprecated "s. 12(1) [list item 23] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li23» : Provision := repealed ""
-@[deprecated "s. 12(1) [list item 24] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
-def «s12».«ss(1)».«li24» : Provision := repealed ""
-def «s12».«ss(1)».«li25» : Provision := live ""
-def «s12».«ss(2)» : Provision := live "ukpga/1995/7/section/12/2"
-def «s12».«ss(3)» : Provision := live "ukpga/1995/7/section/12/3"
-def «s12».«ss(4)» : Provision := live "ukpga/1995/7/section/12/4"
-def «s12».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/12/4/a"
-def «s12».«ss(4)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/12/4/a/i"
-def «s12».«ss(4)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/12/4/a/ii"
-def «s12».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/12/4/b"
-def «s13» : Provision := live "ukpga/1995/7/section/13"
-def «s13».«ss(1)» : Provision := live "ukpga/1995/7/section/13/1"
-def «s13».«ss(1)».«p(a)» : Provision := live "ukpga/1995/7/section/13/1/a"
-def «s13».«ss(1)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/13/1/a/i"
-def «s13».«ss(1)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/13/1/a/ii"
-def «s13».«ss(1)».«p(b)» : Provision := live "ukpga/1995/7/section/13/1/b"
-def «s13».«ss(1)».«p(c)» : Provision := live "ukpga/1995/7/section/13/1/c"
-@[deprecated "s. 13(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/13/2)" (since := "revised text 2025-04-01")]
-def «s13».«ss(2)» : Provision := repealed "ukpga/1995/7/section/13/2"
-def «s13».«ss(3)» : Provision := live "ukpga/1995/7/section/13/3"
-def «s14» : Provision := live "ukpga/1995/7/section/14"
-def «s14».«ss(1)» : Provision := live "ukpga/1995/7/section/14/1"
-def «s14».«ss(2)» : Provision := live "ukpga/1995/7/section/14/2"
-def «s14».«ss(3)» : Provision := live "ukpga/1995/7/section/14/3"
-def «s14».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/14/3/a"
-def «s14».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/14/3/b"
-def «s14».«ss(4)» : Provision := live "ukpga/1995/7/section/14/4"
-def «s14».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/14/4/a"
-def «s14».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/14/4/b"
-def «s14».«ss(5)» : Provision := live "ukpga/1995/7/section/14/5"
-def «s14».«ss(6)» : Provision := live "ukpga/1995/7/section/14/6"
-def «s15» : Provision := live "ukpga/1995/7/section/15"
-def «s15».«ss(1)» : Provision := live "ukpga/1995/7/section/15/1"
-def «s15».«ss(2)» : Provision := live "ukpga/1995/7/section/15/2"
-def «s15».«ss(3)» : Provision := live "ukpga/1995/7/section/15/3"
 def «sch1» : Provision := live "ukpga/1995/7/schedule/1"
 def «sch1».«p1» : Provision := live "ukpga/1995/7/schedule/1/paragraph/1"
 def «sch1».«p1».«sp(1)» : Provision := live "ukpga/1995/7/schedule/1/paragraph/1/1"
@@ -690,32 +562,134 @@ def «sch4».«p59» : Provision := repealed "ukpga/1995/7/schedule/4/paragraph/
 @[deprecated "Sch. 4 para. 60 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/schedule/4/paragraph/60)" (since := "revised text 2025-04-01")]
 def «sch4».«p60» : Provision := repealed "ukpga/1995/7/schedule/4/paragraph/60"
 def «sch5» : Provision := live "ukpga/1995/7/schedule/5"
+def «s1» : Provision := live "ukpga/1995/7/section/1"
+def «s1».«ss(1)» : Provision := live "ukpga/1995/7/section/1/1"
+def «s1».«ss(2)» : Provision := live "ukpga/1995/7/section/1/2"
+def «s1».«ss(2)».«p(a)» : Provision := live "ukpga/1995/7/section/1/2/a"
+def «s1».«ss(2)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/1/2/a/i"
+def «s1».«ss(2)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/1/2/a/ii"
+def «s1».«ss(2)».«p(a)».«sp(iii)» : Provision := live "ukpga/1995/7/section/1/2/a/iii"
+def «s1».«ss(2)».«p(b)» : Provision := live "ukpga/1995/7/section/1/2/b"
+def «s1».«ss(2)».«p(ba)» : Provision := live "ukpga/1995/7/section/1/2/ba"
+def «s1».«ss(2)».«p(c)» : Provision := live "ukpga/1995/7/section/1/2/c"
+@[deprecated "s. 1(2A) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/1/2A)" (since := "revised text 2025-04-01")]
+def «s1».«ss(2A)» : Provision := repealed "ukpga/1995/7/section/1/2A"
+@[deprecated "s. 1(2B) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/1/2B)" (since := "revised text 2025-04-01")]
+def «s1».«ss(2B)» : Provision := repealed "ukpga/1995/7/section/1/2B"
+def «s1».«ss(3)» : Provision := live "ukpga/1995/7/section/1/3"
+def «s1».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/1/3/a"
+def «s1».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/1/3/b"
+def «s1».«ss(4)» : Provision := live "ukpga/1995/7/section/1/4"
+def «s1».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/1/4/a"
+def «s1».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/1/4/b"
+def «s1».«ss(5)» : Provision := live "ukpga/1995/7/section/1/5"
+def «s1».«ss(6)» : Provision := live "ukpga/1995/7/section/1/6"
+def «s1».«ss(7)» : Provision := live "ukpga/1995/7/section/1/7"
+def «s1».«ss(7)».«p(a)» : Provision := live "ukpga/1995/7/section/1/7/a"
+def «s1».«ss(7)».«p(b)» : Provision := live "ukpga/1995/7/section/1/7/b"
+def «s1».«ss(7)».«p(c)» : Provision := live "ukpga/1995/7/section/1/7/c"
+def «s1».«ss(7A)» : Provision := live "ukpga/1995/7/section/1/7A"
+def «s1».«ss(8)» : Provision := live "ukpga/1995/7/section/1/8"
+def «s1».«ss(8)».«p(a)» : Provision := live "ukpga/1995/7/section/1/8/a"
+def «s1».«ss(8)».«p(b)» : Provision := live "ukpga/1995/7/section/1/8/b"
+def «s10» : Provision := live "ukpga/1995/7/section/10"
+def «s10».«ss(1)» : Provision := live "ukpga/1995/7/section/10/1"
+def «s10».«ss(2)» : Provision := live "ukpga/1995/7/section/10/2"
+def «s10A» : Provision := live "ukpga/1995/7/section/10A"
+def «s10A».«ss(1)» : Provision := live "ukpga/1995/7/section/10A/1"
+def «s10A».«ss(1)».«p(a)» : Provision := live "ukpga/1995/7/section/10A/1/a"
+def «s10A».«ss(1)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/10A/1/a/i"
+def «s10A».«ss(1)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/10A/1/a/ii"
+def «s10A».«ss(1)».«p(a)».«sp(iii)» : Provision := live "ukpga/1995/7/section/10A/1/a/iii"
+def «s10A».«ss(1)».«p(b)» : Provision := live "ukpga/1995/7/section/10A/1/b"
+def «s10A».«ss(2)» : Provision := live "ukpga/1995/7/section/10A/2"
+def «s10A».«ss(2)».«li1» : Provision := live ""
+def «s10A».«ss(2)».«li1».«p(a)» : Provision := live ""
+def «s10A».«ss(2)».«li1».«p(b)» : Provision := live ""
+def «s10A».«ss(2)».«li1».«p(c)» : Provision := live ""
+def «s10A».«ss(2)».«li2» : Provision := live ""
+def «s10A».«ss(3)» : Provision := live "ukpga/1995/7/section/10A/3"
+def «s10A».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/10A/3/a"
+def «s10A».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/10A/3/b"
+@[deprecated "s. 11 — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/11)" (since := "revised text 2025-04-01")]
+def «s11» : Provision := repealed "ukpga/1995/7/section/11"
+def «s12» : Provision := live "ukpga/1995/7/section/12"
+def «s12».«ss(1)» : Provision := live "ukpga/1995/7/section/12/1"
+def «s12».«ss(1)».«li1» : Provision := live ""
+def «s12».«ss(1)».«li2» : Provision := live ""
+@[deprecated "s. 12(1) [list item 3] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li3» : Provision := repealed ""
+def «s12».«ss(1)».«li4» : Provision := live ""
+def «s12».«ss(1)».«li5» : Provision := live ""
+def «s12».«ss(1)».«li5».«p(a)» : Provision := live ""
+def «s12».«ss(1)».«li5».«p(b)» : Provision := live ""
+def «s12».«ss(1)».«li5».«p(c)» : Provision := live ""
+def «s12».«ss(1)».«li6» : Provision := live ""
+@[deprecated "s. 12(1) [list item 7] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li7» : Provision := repealed ""
+def «s12».«ss(1)».«li8» : Provision := live ""
+@[deprecated "s. 12(1) [list item 9] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li9» : Provision := repealed ""
+def «s12».«ss(1)».«li10» : Provision := live ""
+def «s12».«ss(1)».«li11» : Provision := live ""
+@[deprecated "s. 12(1) [list item 12] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li12» : Provision := repealed ""
+def «s12».«ss(1)».«li13» : Provision := live ""
+def «s12».«ss(1)».«li14» : Provision := live ""
+def «s12».«ss(1)».«li14».«sp(a)» : Provision := live ""
+def «s12».«ss(1)».«li14».«sp(b)» : Provision := live ""
+def «s12».«ss(1)».«li15» : Provision := live ""
+def «s12».«ss(1)».«li16» : Provision := live ""
+def «s12».«ss(1)».«li17» : Provision := live ""
+def «s12».«ss(1)».«li18» : Provision := live ""
+def «s12».«ss(1)».«li19» : Provision := live ""
+def «s12».«ss(1)».«li19».«p(a)» : Provision := live ""
+def «s12».«ss(1)».«li19».«p(b)» : Provision := live ""
+def «s12».«ss(1)».«li19».«p(c)» : Provision := live ""
+def «s12».«ss(1)».«li20» : Provision := live ""
+def «s12».«ss(1)».«li20».«p(a)» : Provision := live ""
+def «s12».«ss(1)».«li20».«p(b)» : Provision := live ""
+def «s12».«ss(1)».«li21» : Provision := live ""
+def «s12».«ss(1)».«li22» : Provision := live ""
+@[deprecated "s. 12(1) [list item 23] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li23» : Provision := repealed ""
+@[deprecated "s. 12(1) [list item 24] — text shown as repealed (. . .) (https://www.legislation.gov.uk/)" (since := "revised text 2025-04-01")]
+def «s12».«ss(1)».«li24» : Provision := repealed ""
+def «s12».«ss(1)».«li25» : Provision := live ""
+def «s12».«ss(2)» : Provision := live "ukpga/1995/7/section/12/2"
+def «s12».«ss(3)» : Provision := live "ukpga/1995/7/section/12/3"
+def «s12».«ss(4)» : Provision := live "ukpga/1995/7/section/12/4"
+def «s12».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/12/4/a"
+def «s12».«ss(4)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/12/4/a/i"
+def «s12».«ss(4)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/12/4/a/ii"
+def «s12».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/12/4/b"
+def «s13» : Provision := live "ukpga/1995/7/section/13"
+def «s13».«ss(1)» : Provision := live "ukpga/1995/7/section/13/1"
+def «s13».«ss(1)».«p(a)» : Provision := live "ukpga/1995/7/section/13/1/a"
+def «s13».«ss(1)».«p(a)».«sp(i)» : Provision := live "ukpga/1995/7/section/13/1/a/i"
+def «s13».«ss(1)».«p(a)».«sp(ii)» : Provision := live "ukpga/1995/7/section/13/1/a/ii"
+def «s13».«ss(1)».«p(b)» : Provision := live "ukpga/1995/7/section/13/1/b"
+def «s13».«ss(1)».«p(c)» : Provision := live "ukpga/1995/7/section/13/1/c"
+@[deprecated "s. 13(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/13/2)" (since := "revised text 2025-04-01")]
+def «s13».«ss(2)» : Provision := repealed "ukpga/1995/7/section/13/2"
+def «s13».«ss(3)» : Provision := live "ukpga/1995/7/section/13/3"
+def «s14» : Provision := live "ukpga/1995/7/section/14"
+def «s14».«ss(1)» : Provision := live "ukpga/1995/7/section/14/1"
+def «s14».«ss(2)» : Provision := live "ukpga/1995/7/section/14/2"
+def «s14».«ss(3)» : Provision := live "ukpga/1995/7/section/14/3"
+def «s14».«ss(3)».«p(a)» : Provision := live "ukpga/1995/7/section/14/3/a"
+def «s14».«ss(3)».«p(b)» : Provision := live "ukpga/1995/7/section/14/3/b"
+def «s14».«ss(4)» : Provision := live "ukpga/1995/7/section/14/4"
+def «s14».«ss(4)».«p(a)» : Provision := live "ukpga/1995/7/section/14/4/a"
+def «s14».«ss(4)».«p(b)» : Provision := live "ukpga/1995/7/section/14/4/b"
+def «s14».«ss(5)» : Provision := live "ukpga/1995/7/section/14/5"
+def «s14».«ss(6)» : Provision := live "ukpga/1995/7/section/14/6"
+def «s15» : Provision := live "ukpga/1995/7/section/15"
+def «s15».«ss(1)» : Provision := live "ukpga/1995/7/section/15/1"
+def «s15».«ss(2)» : Provision := live "ukpga/1995/7/section/15/2"
+def «s15».«ss(3)» : Provision := live "ukpga/1995/7/section/15/3"
 end UKLaw.ukpga_1995_7
 
-namespace UKLaw.ukpga_1995_7.«s1».«ss(1)»
-example := cite «ss(2)»
-end UKLaw.ukpga_1995_7.«s1».«ss(1)»
-namespace UKLaw.ukpga_1995_7.«s1».«ss(2)»
-example := cite «ss(3)»
-example := cite «s9B»
-end UKLaw.ukpga_1995_7.«s1».«ss(2)»
-namespace UKLaw.ukpga_1995_7.«s1».«ss(3)»
-example := cite «ss(2)».«p(a)»
-example := cite «s2»
-example := cite «s9B»
-open UKLaw.ukpga_1995_7.«s1».«ss(2)».«p(a)» UKLaw.ukpga_1995_7.«s2» UKLaw.ukpga_1995_7.«s9B» in example := cite «ss(4)»
-end UKLaw.ukpga_1995_7.«s1».«ss(3)»
-namespace UKLaw.ukpga_1995_7.«s1».«ss(4)»
-example := cite «ss(3)»
-end UKLaw.ukpga_1995_7.«s1».«ss(4)»
-namespace UKLaw.ukpga_1995_7.«s1».«ss(5)»
-example := cite «ss(2)».«p(a)»
-open UKLaw.ukpga_1995_7.«s1».«ss(2)».«p(a)» in example := cite «ss(3)»
-open UKLaw.ukpga_1995_7.«s1».«ss(2)».«p(a)» UKLaw.ukpga_1995_7.«s1».«ss(3)» in example := cite «ss(4)»
-end UKLaw.ukpga_1995_7.«s1».«ss(5)»
-namespace UKLaw.ukpga_1995_7.«s1».«ss(8)»
-example := cite «ss(7)»
-end UKLaw.ukpga_1995_7.«s1».«ss(8)»
 namespace UKLaw.ukpga_1995_7.«s2».«ss(1)»
 example := cite «s1».«ss(2)»
 end UKLaw.ukpga_1995_7.«s2».«ss(1)»
@@ -950,35 +924,6 @@ namespace UKLaw.ukpga_1995_7.«s9G».«ss(6)».«p(c)».«sp(iii)»
 example := cite «s9D»
 example := cite «s9E».«ss(1)»
 end UKLaw.ukpga_1995_7.«s9G».«ss(6)».«p(c)».«sp(iii)»
-namespace UKLaw.ukpga_1995_7.«s10».«ss(2)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1995_7.«s10».«ss(2)»
-namespace UKLaw.ukpga_1995_7.«s10A».«ss(3)».«p(a)»
-example := cite «ss(1)».«p(a)»
-end UKLaw.ukpga_1995_7.«s10A».«ss(3)».«p(a)»
-namespace UKLaw.ukpga_1995_7.«s10A».«ss(3)».«p(b)»
-example := cite «ss(1)»
-end UKLaw.ukpga_1995_7.«s10A».«ss(3)».«p(b)»
-namespace UKLaw.ukpga_1995_7.«s12».«ss(1)».«li11»
-example := cite «s8»
-end UKLaw.ukpga_1995_7.«s12».«ss(1)».«li11»
-namespace UKLaw.ukpga_1995_7.«s12».«ss(1)».«li13»
-example := cite «s9A»
-end UKLaw.ukpga_1995_7.«s12».«ss(1)».«li13»
-namespace UKLaw.ukpga_1995_7.«s12».«ss(1)».«li16»
-example := cite «sch2».«p5»
-end UKLaw.ukpga_1995_7.«s12».«ss(1)».«li16»
-namespace UKLaw.ukpga_1995_7.«s12».«ss(1)».«li25»
-example := cite «s1A»
-end UKLaw.ukpga_1995_7.«s12».«ss(1)».«li25»
-namespace UKLaw.ukpga_1995_7.«s13».«ss(1)».«p(c)»
-example := cite «p(a)»
-example := cite «p(b)»
-end UKLaw.ukpga_1995_7.«s13».«ss(1)».«p(c)»
-namespace UKLaw.ukpga_1995_7.«s13».«ss(3)»
-example := cite «ss(1)»
-open UKLaw.ukpga_1995_7.«s13».«ss(1)» in example := cite «ss(2)»
-end UKLaw.ukpga_1995_7.«s13».«ss(3)»
 namespace UKLaw.ukpga_1995_7.«sch1».«p1».«sp(1)»
 example := cite «sp(2)»
 example := cite «sp(7)»

@@ -31,9 +31,13 @@ therefore the provision, that caused it:
 
 ## Results
 
-The whole statute book has been run: 3,511 Acts with text in force and 412,488 internal
+The whole statute book has been run: 3,511 Acts with text in force and 412,207 internal
 cross-references. See `FINDINGS.md` for the hand-checked errors and the measured precision of each
 category, and `out/summary.md` for totals.
+
+The results were rerun on 12 December 2026. The first run had silently lost Lean's output on about
+80 large Acts (75 recorded with no findings), so its totals under-counted; `FINDINGS.md` has the
+details. `build.py` now refuses a Lean run that ends without exit code 0, or 1 with messages.
 
 ## Run it
 
@@ -66,10 +70,12 @@ Then download them (resumable, about an hour; gzipped, about 320 MB):
 python -I tools/fetch_all.py
 ```
 
-Then check everything (about 20 minutes on 8 workers). Without `--force`, only new or changed Acts are rechecked:
+Then check everything. Without `--force`, only new or changed Acts are rechecked. On a 16 GB laptop
+use 4 workers (about 35–45 minutes): with 8, large Acts ran out of memory. `--file ids.txt` checks
+just the Acts listed in a file, one per line:
 
 ```powershell
-python -I tools/build.py --all --force
+python -I tools/build.py --all --force --workers 4
 ```
 
 Other commands:
@@ -113,9 +119,9 @@ the XML and proves the fault, checked by the kernel. For example, the full list 
 exist under s. 1084 proves that "subsection (2A)" names nothing. The rules live in
 `lean/UKLaw/Cert.lean`, and `tools/certify.py` writes one file per Act into `lean/UKLaw/Certs/`.
 
-There are **4,799 certificates in 736 files**, listed in `out/certificates.csv`: 3,454 citations of
-repealed text, 599 dead references, 345 unbalanced brackets, 218 duplicate numbers, 150 wrong level
-words and 33 citations not updated. Two checks back them:
+There are **5,199 certificates in 791 files**, listed in `out/certificates.csv`: 3,724 citations of
+repealed text, 658 dead references, 345 unbalanced brackets, 270 duplicate numbers, 168 wrong level
+words and 34 citations not updated. Two checks back them:
 
 - **Lean.** Every file passes the kernel (`out/cert_check.csv`). The proofs are `decide +kernel` or
   `unbalanced_kernel`, never `sorry` or `native_decide`; for the 249 certificates of the first 12
@@ -124,7 +130,7 @@ words and 33 citations not updated. Two checks back them:
 - **The XML.** `tools/verify_certs.py` re-reads each Act and checks every certificate's evidence:
   the XML's SHA-256, that each list of what exists under a provision is complete and exact, that
   the citation is in the text, that a provision said to be repealed is shown as repealed, and that
-  a bracket text is a provision's current text. All 4,799 match (`out/cert_verify.csv`). Planted
+  a bracket text is a provision's current text. All 5,199 match (`out/cert_verify.csv`). Planted
   faults of each kind are caught.
 
 A certificate does not show that a hit is a genuine error in the law. It proves the claim about
@@ -132,12 +138,11 @@ the text as the parser reads it: if the parser takes "section 5 of the Police Ac
 internal reference, the certificate truly proves that this Act has no section 5. The precision
 figures in `FINDINGS.md` still apply.
 
-**Four findings were refuted.** For four high-confidence dead references, the certificate rules
-show that the cited Part does exist, so no certificate can be proved; they are listed in
-`out/certificates_refuted.csv`. In each, the Part has two versions in the XML, and the parser names
-them `pt3n1` and `pt3n2` while filing their Chapters under `pt3`, so the main check found no `pt3`.
-The same naming affects 948 provision names in 81 Acts. Fixing it in `tools/ukparse.py` needs a
-rerun of the whole statute book.
+**Refuted findings.** `certify.py` writes no certificate its own rules refute, and lists such
+findings in `out/certificates_refuted.csv` instead; Lean still has the final say. The first full set
+refuted four high-confidence dead references, all to Parts that exist in two versions, which the
+parser then misnamed (`pt3n1`, `pt3n2`). The parser is fixed (`FINDINGS.md` section G), and the
+current set refutes none.
 
 Unbalanced-bracket certificates are proved by the tactic `unbalanced_kernel`
 (`lean/UKLaw/CertTactic.lean`), not `decide +kernel`. On a text, `decide +kernel` makes the kernel
@@ -187,9 +192,6 @@ The legislation is Crown copyright; the editorial revisions come from legislatio
   `FINDINGS.md` section F), so a hit can be an error in the website rather than in the law.
 - Commencement, savings and "as it had effect before" provisions legitimately cite repealed law.
   Those hits are labelled but not suppressed.
-- **The stored results predate the last parser change.** Nearly all of `out/acts/` was written on
-  9 December between 05:02 and 05:21, and `tools/ukparse.py` was last changed at 05:22. Some
-  readings differ under the current code: in the Bail Act 1976, "subsection (6)(d) or (e)" now
-  resolves, but `out/acts/` still holds two low-confidence hits for it.
-  `python -I tools/build.py --all --force` brings everything up to date. Certificates are not
-  affected: they are made from, and checked against, the current parser.
+- **One version of each Part is checked.** Where legislation.gov.uk keeps a Part, Chapter or
+  Schedule in several versions, the version with the most provisions in force is checked; the
+  cross-references inside the others are not (281 references in all).

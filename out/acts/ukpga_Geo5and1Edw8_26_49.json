@@ -11,7 +11,34 @@
   "adjusted_levels": 0,
   "live_provisions": 461
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s61`",
+   "confidence": "high",
+   "from": "s. 90(2)",
+   "from_uri": "ukpga/Geo5and1Edw8/26/49/section/90/2",
+   "phrase": "sections 61 to 71",
+   "snippet": "For the purposes of this Part of this Act except sections 61 to 71 and any other enactment to which section 74(1) of the Health and Safe",
+   "title": "",
+   "from_status": "live",
+   "target": "s61"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s71`",
+   "confidence": "high",
+   "from": "s. 90(2)",
+   "from_uri": "ukpga/Geo5and1Edw8/26/49/section/90/2",
+   "phrase": "sections 61 to 71",
+   "snippet": "For the purposes of this Part of this Act except sections 61 to 71 and any other enactment to which section 74(1) of the Health and Safe",
+   "title": "",
+   "from_status": "live",
+   "target": "s71"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

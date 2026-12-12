@@ -11,7 +11,19 @@
   "adjusted_levels": 0,
   "live_provisions": 21
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-number",
+   "from": "Pt. 2",
+   "from_uri": "ukpga/Vict/61-62/46/part/II",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Vict_61_62_46.pt2` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

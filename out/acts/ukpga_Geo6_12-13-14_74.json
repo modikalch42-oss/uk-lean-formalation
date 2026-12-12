@@ -11,7 +11,102 @@
   "adjusted_levels": 0,
   "live_provisions": 573
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(4)(a)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/I/crossheading/execution-of-coast-protection-work/section/8/4/an2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s8.«ss(4)».«p(a)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(4)(b)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/I/crossheading/execution-of-coast-protection-work/section/8/4/bn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s8.«ss(4)».«p(b)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 8(4)(c)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/I/crossheading/execution-of-coast-protection-work/section/8/4/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s8.«ss(4)».«p(c)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-number",
+   "from": "s. 47(c)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/IV/section/47/cn2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s47.«p(c)»` has already been declared",
+   "hint": "two provisions with the same number in the same place",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 47(c)(i)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/IV/section/47/c/in2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s47.«p(c)».«sp(i)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "duplicate-markup",
+   "from": "s. 47(c)(ii)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/part/IV/section/47/c/iin2",
+   "confidence": "high",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.s47.«p(c)».«sp(ii)»` has already been declared",
+   "hint": "the section's subsections are not marked up, so their (a), (b)... collide",
+   "phrase": "",
+   "snippet": "",
+   "title": ""
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.pt2` has been deprecated: Pt. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/74/part/II)",
+   "hint": "Pt. 2: marked as repealed",
+   "target_uri": "ukpga/Geo6/12-13-14/74/part/II",
+   "context": "historic",
+   "from": "s. 18(2)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/section/18/2",
+   "phrase": "Part II",
+   "snippet": "ecretary of State in the exercise of the powers conferred upon him by Part II of this Act, or the excavation or removal thereof by any other person",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  },
+  {
+   "kind": "cites-repealed",
+   "lean": "`UKLaw.ukpga_Geo6_12_13_14_74.pt2` has been deprecated: Pt. 2 — marked as repealed (https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/74/part/II)",
+   "hint": "Pt. 2: marked as repealed",
+   "target_uri": "ukpga/Geo6/12-13-14/74/part/II",
+   "context": "stale",
+   "from": "s. 50(2)",
+   "from_uri": "ukpga/Geo6/12-13-14/74/section/50/2",
+   "phrase": "Parts I and II",
+   "snippet": "Parts I and II of this Act shall not extend to Northern Ireland.",
+   "title": "",
+   "from_status": "live",
+   "target": "pt2"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

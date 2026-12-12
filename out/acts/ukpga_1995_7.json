@@ -4,12 +4,12 @@
  "valid": "2025-04-01",
  "unapplied_effects": 4,
  "stats": {
-  "provisions": 645,
-  "refs": 144,
-  "skipped_provisions": 194,
-  "relative_refs": 97,
+  "provisions": 643,
+  "refs": 121,
+  "skipped_provisions": 182,
+  "relative_refs": 81,
   "adjusted_levels": 0,
-  "live_provisions": 617
+  "live_provisions": 615
  },
  "findings": [
   {
@@ -110,20 +110,6 @@
    "phrase": "",
    "snippet": "",
    "title": ""
-  },
-  {
-   "kind": "cites-repealed",
-   "lean": "`UKLaw.ukpga_1995_7.s13.«ss(2)»` has been deprecated: s. 13(2) — text shown as repealed (. . .) (https://www.legislation.gov.uk/ukpga/1995/7/section/13/2)",
-   "hint": "s. 13(2): text shown as repealed (. . .)",
-   "target_uri": "ukpga/1995/7/section/13/2",
-   "context": "stale",
-   "from": "s. 13(3)",
-   "from_uri": "ukpga/1995/7/section/13/3",
-   "phrase": "subsections (1) and (2)",
-   "snippet": "Subject to subsections (1) and (2) above, this Act binds the Crown.",
-   "title": "",
-   "from_status": "live",
-   "target": "ss(2)"
   }
  ],
  "text_findings": [],

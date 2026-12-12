@@ -4,27 +4,14 @@
  "valid": "2012-11-22",
  "unapplied_effects": 0,
  "stats": {
-  "provisions": 1381,
-  "refs": 287,
-  "skipped_provisions": 172,
-  "relative_refs": 124,
+  "provisions": 1374,
+  "refs": 271,
+  "skipped_provisions": 143,
+  "relative_refs": 114,
   "adjusted_levels": 0,
-  "live_provisions": 1363
+  "live_provisions": 1356
  },
  "findings": [
-  {
-   "kind": "dangling-missing-child",
-   "hint": "Sch. 2 exists but has no Pt. 1",
-   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch2\nof type `Provision`",
-   "confidence": "high",
-   "from": "s. 6(1)",
-   "from_uri": "ukpga/1987/53/section/6/1",
-   "phrase": "Part I of Schedule 2",
-   "snippet": "Part I of Schedule 2 to this Act shall have effect—",
-   "title": "",
-   "from_status": "live",
-   "target": "sch2.pt1"
-  },
   {
    "kind": "dangling-missing",
    "hint": "no such provision anywhere in this Act",
@@ -63,19 +50,6 @@
    "title": "",
    "from_status": "live",
    "target": "ss(1).p(b)"
-  },
-  {
-   "kind": "dangling-missing-child",
-   "hint": "Sch. 4 exists but has no Pt. 1",
-   "lean": "Invalid field `pt1`: The environment does not contain `UKLaw.Provision.pt1`, so it is not possible to project the field `pt1` from an expression\n  sch4\nof type `Provision`",
-   "confidence": "high",
-   "from": "s. 35(1)",
-   "from_uri": "ukpga/1987/53/section/35/1",
-   "phrase": "Part I of Schedule 4",
-   "snippet": "nce with the provisions of this Act, construct the works specified in Part I of Schedule 4 to this Act (referred to below in this Act as the A20 improvement wor",
-   "title": "",
-   "from_status": "live",
-   "target": "sch4.pt1"
   },
   {
    "kind": "dangling-missing",

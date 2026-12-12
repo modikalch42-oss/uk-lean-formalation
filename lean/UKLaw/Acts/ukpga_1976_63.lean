@@ -1113,8 +1113,8 @@ example := cite «sp(3)»
 example := cite «ss(4)»
 example := cite «ss(6B)»
 example := cite «ss(7)»
-example := cite «ss(7)».«ss(6)».«p(d)»
-example := cite «ss(7)».«ss(6)».«p(e)»
+example := cite «ss(6)».«p(d)»
+example := cite «ss(6)».«p(e)»
 example := cite «s3»
 end UKLaw.ukpga_1976_63.«sch1».«pt1».«p8».«sp(1)»
 namespace UKLaw.ukpga_1976_63.«sch1».«pt1».«p8».«sp(1)».«p(a)»

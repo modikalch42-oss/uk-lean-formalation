@@ -11,7 +11,34 @@
   "adjusted_levels": 0,
   "live_provisions": 5
  },
- "findings": [],
+ "findings": [
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s25`",
+   "confidence": "high",
+   "from": "s. 25A(1)",
+   "from_uri": "ukpga/Geo3/57/97/section/25A/1",
+   "phrase": "section 25",
+   "snippet": "For the purposes of section 25, any costs, fees, disbursements or other expenses incurred in, or in ",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  },
+  {
+   "kind": "dangling-missing",
+   "hint": "no such provision anywhere in this Act",
+   "lean": "Unknown identifier `s25`",
+   "confidence": "high",
+   "from": "s. 25A(2)",
+   "from_uri": "ukpga/Geo3/57/97/section/25A/2",
+   "phrase": "section 25",
+   "snippet": "In this section and section 25, “improvement” includes any development.",
+   "title": "",
+   "from_status": "live",
+   "target": "s25"
+  }
+ ],
  "text_findings": [],
  "notes": [],
  "other_lean_messages": [],

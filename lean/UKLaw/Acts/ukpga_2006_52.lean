@@ -9,7 +9,7 @@ set_option maxErrors 1000000
 namespace UKLaw.ukpga_2006_52
 
 def «ptFirst» : Provision := live "ukpga/2006/52/part/First/Group/of"
-def «pt1n1» : Provision := live "ukpga/2006/52/part/1n1"
+def «pt1» : Provision := live "ukpga/2006/52/part/1n1"
 def «s1» : Provision := live "ukpga/2006/52/section/1"
 def «s1».«ss(1)» : Provision := live "ukpga/2006/52/section/1/1"
 def «s1».«ss(1)».«p(a)» : Provision := live "ukpga/2006/52/section/1/1/a"
@@ -724,7 +724,7 @@ def «s66».«ss(5)».«p(a)» : Provision := live "ukpga/2006/52/section/66/5/a
 def «s66».«ss(5)».«p(b)» : Provision := live "ukpga/2006/52/section/66/5/b"
 def «s66».«ss(6)» : Provision := live "ukpga/2006/52/section/66/6"
 def «s66».«ss(7)» : Provision := live "ukpga/2006/52/section/66/7"
-def «pt3n1» : Provision := live "ukpga/2006/52/part/3n1"
+def «pt3» : Provision := live "ukpga/2006/52/part/3n1"
 def «pt3».«ch1» : Provision := live "ukpga/2006/52/part/3/chapter/1"
 def «s67» : Provision := live "ukpga/2006/52/section/67"
 def «s67».«ss(1)» : Provision := live "ukpga/2006/52/section/67/1"
@@ -4670,7 +4670,6 @@ def «s325».«ss(1)».«p(b)» : Provision := live "ukpga/2006/52/section/325/1
 def «s325».«ss(2)» : Provision := live "ukpga/2006/52/section/325/2"
 def «s326» : Provision := live "ukpga/2006/52/section/326"
 def «s327» : Provision := live "ukpga/2006/52/section/327"
-def «pt1n2» : Provision := live "ukpga/2006/52/part/1n2"
 def «pt14» : Provision := live "ukpga/2006/52/part/14"
 def «s328» : Provision := live "ukpga/2006/52/section/328"
 def «s328».«ss(1)» : Provision := live "ukpga/2006/52/section/328/1"
@@ -5629,7 +5628,6 @@ def «s359».«ss(4)».«p(a)» : Provision := live "ukpga/2006/52/section/359/4
 def «s359».«ss(4)».«p(b)» : Provision := live "ukpga/2006/52/section/359/4/b"
 def «s359».«ss(4)».«p(c)» : Provision := live "ukpga/2006/52/section/359/4/c"
 def «s359».«ss(5)» : Provision := live "ukpga/2006/52/section/359/5"
-def «pt3n2» : Provision := live "ukpga/2006/52/part/3n2"
 def «pt18» : Provision := live "ukpga/2006/52/part/18"
 def «s360» : Provision := live "ukpga/2006/52/section/360"
 def «s361» : Provision := live "ukpga/2006/52/section/361"
@@ -10002,7 +10000,7 @@ example := cite «p(b)»
 end UKLaw.ukpga_2006_52.«s96».«ss(1)».«p(c)».«sp(ii)»
 namespace UKLaw.ukpga_2006_52.«s97».«ss(2)»
 example := cite «ss(1)»
-example := cite «pt3n1».«ch3A»
+example := cite «pt3».«ch3A»
 end UKLaw.ukpga_2006_52.«s97».«ss(2)»
 namespace UKLaw.ukpga_2006_52.«s98».«ss(1)»
 example := cite «s99»

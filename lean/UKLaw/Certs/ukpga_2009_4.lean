@@ -303,6 +303,50 @@ theorem «s. 1038A(8) — cites repealed text» :
      (["s1038A", "ss(8)"], [])]
     ["s1038A", "ss(8)"] [] ["s1017", "ss(4)"] [(["s1017", "ss(4)"], "repealed")] = true := by decide +kernel
 
+/-- s. 1119(3): “section 1081” — …This section is subject to section 1081 (insurance companies to be treated as large companies for purposes of…
+https://www.legislation.gov.uk/ukpga/2009/4/section/1119/3 -/
+theorem «s. 1119(3) — dead reference» :
+    Unresolved
+    [([], root),
+     (["s1119"], ["ss(1)", "ss(2)", "ss(3)"]),
+     (["s1119", "ss(3)"], [])]
+    ["s1119", "ss(3)"] [] ["s1081"] = true := by decide +kernel
+
+/-- s. 1218ZCG(3): “paragraph (c) of subsection (1)” — …The Treasury may by regulations amend paragraph (c) of subsection (1) so as to substitute a later date for the date for the time being spec…
+s. 1218ZCG(1)(c): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2009/4/section/1218ZCG/3 -/
+theorem «s. 1218ZCG(3) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1218ZCG"], ["ss(1)", "ss(2)", "ss(2A)", "ss(2B)", "ss(2C)", "ss(2D)", "ss(2E)", "ss(2F)", "ss(2G)", "ss(2H)", "ss(3)"]),
+     (["s1218ZCG", "ss(1)"], ["p(a)", "p(b)", "p(ba)", "p(c)"]),
+     (["s1218ZCG", "ss(3)"], []),
+     (["s1218ZCG", "ss(1)", "p(c)"], [])]
+    ["s1218ZCG", "ss(3)"] [] ["ss(1)", "p(c)"] [(["s1218ZCG", "ss(1)", "p(c)"], "repealed")] = true := by decide +kernel
+
+/-- s. 1238(4): “subsections (2) to (6) of section 75” — …If—subsections (2) to (6) of section 75 (retraining courses: recovery of tax) apply.…
+s. 75(6): text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2009/4/section/1238/4 -/
+theorem «s. 1238(4) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1238"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)"]),
+     (["s75"], ["ss(1)", "ss(2)", "ss(3)", "ss(4)", "ss(5)", "ss(6)"]),
+     (["s1238", "ss(4)"], ["p(a)", "p(b)"]),
+     (["s75", "ss(6)"], [])]
+    ["s1238", "ss(4)"] [] ["s75", "ss(6)"] [(["s75", "ss(6)"], "repealed")] = true := by decide +kernel
+
+/-- s. 1328(2): “Schedule 1 or 3” — …An amendment, repeal or revocation contained in Schedule 1 or 3 has the same extent as the provision amended, repealed or revoked.…
+Sch. 3: text shown as repealed (. . .)
+https://www.legislation.gov.uk/ukpga/2009/4/section/1328/2 -/
+theorem «s. 1328(2) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["s1328"], ["ss(1)", "ss(2)"]),
+     (["sch3"], ["pt1", "pt2"]),
+     (["s1328", "ss(2)"], [])]
+    ["s1328", "ss(2)"] [] ["sch3"] [(["sch3"], "repealed")] = true := by decide +kernel
+
 /-- s. 105
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2009/4/section/105 -/

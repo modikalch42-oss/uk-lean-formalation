@@ -347,6 +347,67 @@ theorem «s. 688(2A)(a) — cites repealed text» :
      (["s688", "ss(2A)", "p(a)"], [])]
     ["s688", "ss(2A)", "p(a)"] [] ["s44", "ss(6)"] [(["s44", "ss(6)"], "repealed")] = true := by decide +kernel
 
+/-- Sch. 2 para. 13 [list item 1]: “paragraph 14” — …paragraph 14 (time of eligibility to participate),…
+Sch. 2 para. 14: marked as repealed
+https://www.legislation.gov.uk/ -/
+theorem «Sch. 2 para. 13 [list item 1] — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["sch2"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p18A", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40", "p41", "p42", "p43", "p44", "p45", "p46", "p47", "p48", "p49", "p50", "p51", "p52", "p53", "p54", "p55", "p56", "p57", "p58", "p59", "p60", "p61", "p62", "p63", "p64", "p65", "p66", "p67", "p68", "p69", "p70", "p71", "p71A", "p72", "p73", "p74", "p75", "p76", "p77", "p78", "p79", "p80", "p81A", "p81B", "p81C", "p81D", "p81E", "p81F", "p81G", "p81H", "p81I", "p81J", "p81K", "p85A", "p86", "p87", "p88", "p89", "p90", "p91", "p92", "p93", "p94", "p95", "p96", "p97", "p98", "p99", "p100", "pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9", "pt10", "pt10A", "pt11"]),
+     (["sch2", "p13"], ["li1", "li2", "li3", "li4"]),
+     (["sch2", "p14"], ["sp(1)", "sp(2)", "sp(3)", "sp(4)", "sp(5)", "sp(6)", "sp(7)", "sp(8)"]),
+     (["sch2", "p13", "li1"], [])]
+    ["sch2", "p13", "li1"] [] ["p14"] [(["sch2", "p14"], "repealed")] = true := by decide +kernel
+
+/-- Sch. 2 para. 13 [list item 2]: “paragraph 15” — …paragraph 15 (the employment requirement),…
+Sch. 2 para. 15: marked as repealed
+https://www.legislation.gov.uk/ -/
+theorem «Sch. 2 para. 13 [list item 2] — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["sch2"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p18A", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40", "p41", "p42", "p43", "p44", "p45", "p46", "p47", "p48", "p49", "p50", "p51", "p52", "p53", "p54", "p55", "p56", "p57", "p58", "p59", "p60", "p61", "p62", "p63", "p64", "p65", "p66", "p67", "p68", "p69", "p70", "p71", "p71A", "p72", "p73", "p74", "p75", "p76", "p77", "p78", "p79", "p80", "p81A", "p81B", "p81C", "p81D", "p81E", "p81F", "p81G", "p81H", "p81I", "p81J", "p81K", "p85A", "p86", "p87", "p88", "p89", "p90", "p91", "p92", "p93", "p94", "p95", "p96", "p97", "p98", "p99", "p100", "pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9", "pt10", "pt10A", "pt11"]),
+     (["sch2", "p13"], ["li1", "li2", "li3", "li4"]),
+     (["sch2", "p15"], ["sp(1)", "sp(2)", "sp(3)", "sp(4)"]),
+     (["sch2", "p13", "li2"], [])]
+    ["sch2", "p13", "li2"] [] ["p15"] [(["sch2", "p15"], "repealed")] = true := by decide +kernel
+
+/-- Sch. 2 para. 13 [list item 3]: “paragraph 18” — …paragraph 18 (requirement not to participate simultaneously in connected SIPs), an…
+Sch. 2 para. 18: marked as repealed
+https://www.legislation.gov.uk/ -/
+theorem «Sch. 2 para. 13 [list item 3] — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["sch2"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p18A", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40", "p41", "p42", "p43", "p44", "p45", "p46", "p47", "p48", "p49", "p50", "p51", "p52", "p53", "p54", "p55", "p56", "p57", "p58", "p59", "p60", "p61", "p62", "p63", "p64", "p65", "p66", "p67", "p68", "p69", "p70", "p71", "p71A", "p72", "p73", "p74", "p75", "p76", "p77", "p78", "p79", "p80", "p81A", "p81B", "p81C", "p81D", "p81E", "p81F", "p81G", "p81H", "p81I", "p81J", "p81K", "p85A", "p86", "p87", "p88", "p89", "p90", "p91", "p92", "p93", "p94", "p95", "p96", "p97", "p98", "p99", "p100", "pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9", "pt10", "pt10A", "pt11"]),
+     (["sch2", "p13"], ["li1", "li2", "li3", "li4"]),
+     (["sch2", "p18"], ["sp(1)", "sp(2)", "sp(3)"]),
+     (["sch2", "p13", "li3"], [])]
+    ["sch2", "p13", "li3"] [] ["p18"] [(["sch2", "p18"], "repealed")] = true := by decide +kernel
+
+/-- Sch. 2 para. 13 [list item 3]: “paragraph 18A” — …requirement not to participate simultaneously in connected SIPs), and paragraph 18A (successive participation in connected SIPs)…
+Sch. 2 para. 18A: marked as repealed
+https://www.legislation.gov.uk/ -/
+theorem «Sch. 2 para. 13 [list item 3] — cites repealed text #2» :
+    CitesRepealed
+    [([], root),
+     (["sch2"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p18A", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40", "p41", "p42", "p43", "p44", "p45", "p46", "p47", "p48", "p49", "p50", "p51", "p52", "p53", "p54", "p55", "p56", "p57", "p58", "p59", "p60", "p61", "p62", "p63", "p64", "p65", "p66", "p67", "p68", "p69", "p70", "p71", "p71A", "p72", "p73", "p74", "p75", "p76", "p77", "p78", "p79", "p80", "p81A", "p81B", "p81C", "p81D", "p81E", "p81F", "p81G", "p81H", "p81I", "p81J", "p81K", "p85A", "p86", "p87", "p88", "p89", "p90", "p91", "p92", "p93", "p94", "p95", "p96", "p97", "p98", "p99", "p100", "pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9", "pt10", "pt10A", "pt11"]),
+     (["sch2", "p13"], ["li1", "li2", "li3", "li4"]),
+     (["sch2", "p18A"], ["sp(1)", "sp(2)"]),
+     (["sch2", "p13", "li3"], [])]
+    ["sch2", "p13", "li3"] [] ["p18A"] [(["sch2", "p18A"], "repealed")] = true := by decide +kernel
+
+/-- Sch. 3 para. 6(2)(d): “paragraph 11” — …E is not ineligible under paragraph 11 (the “no material interest” requirement).…
+Sch. 3 para. 11: marked as repealed
+https://www.legislation.gov.uk/ukpga/2003/1/schedule/3/paragraph/6/2/d -/
+theorem «Sch. 3 para. 6(2)(d) — cites repealed text» :
+    CitesRepealed
+    [([], root),
+     (["sch3"], ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "p35", "p36", "p37", "p38", "p39", "p40A", "p40B", "p40C", "p40D", "p40E", "p40F", "p40G", "p40H", "p40I", "p40J", "p40K", "p45", "p46", "p47", "p47A", "p48", "p49", "pt1", "pt2", "pt3", "pt4", "pt5", "pt6", "pt7", "pt8", "pt9"]),
+     (["sch3", "p11"], []),
+     (["sch3", "p6"], ["sp(1)", "sp(2)", "sp(3)", "sp(4)"]),
+     (["sch3", "p6", "sp(2)"], ["p(a)", "p(b)", "p(c)", "p(ca)", "p(d)"]),
+     (["sch3", "p6", "sp(2)", "p(d)"], [])]
+    ["sch3", "p6", "sp(2)", "p(d)"] [] ["p11"] [(["sch3", "p11"], "repealed")] = true := by decide +kernel
+
 /-- s. 326A
 The whole text of the provision; words inside “ ” are ignored.
 https://www.legislation.gov.uk/ukpga/2003/1/section/326A -/
