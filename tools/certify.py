@@ -31,7 +31,7 @@ OUT = ROOT / "out"
 
 STRUCT = {"dangling-missing", "dangling-missing-child", "dangling-level", "duplicate-number"}
 
-# Findings checked by hand (FINDINGS.md): (act, provision prefix, kind prefix)
+# Findings checked by hand (docs/FINDINGS.md): (act, provision prefix, kind prefix)
 CONFIRMED = [
     ("ukpga/2006/46", "s. 1084(3)", "dangling"),
     ("ukpga/1971/77", "s. 28J(10", "dangling"), ("ukpga/1971/77", "s. 28K(13", "dangling"),
