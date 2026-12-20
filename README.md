@@ -103,8 +103,8 @@ the same file shows the failure is real: in the taper the marginal rate is 105%.
 
 ## Where each figure comes from
 
-Checked against the revised text on legislation.gov.uk, in this repository's `data/raw/` copies:
-the Income Tax Act 2007 as at 16 September 2026, the Finance Act 2021 as at 1 April 2026, the
+Checked against the revised text on legislation.gov.uk, kept in [`sources/`](sources/): the
+Income Tax Act 2007 as at 16 September 2026, the Finance Act 2021 as at 1 April 2026, the
 Finance Act 2026 as at 18 November 2026, and ITEPA 2003 as at 15 July 2026.
 
 Re-checked live on 20 December 2026:
@@ -184,17 +184,16 @@ the sharpest 2026-27 bounds are proved.
   results for 2026-27
 - `UKTax/HICBC.lean`: the High Income Child Benefit Charge, in general and for 2026-27
 - `BudgetCheck.lean`: a template for checking new figures
+- `sources/`: the legislation.gov.uk XML of the four Acts the figures come from
 
-## The earlier cross-reference checker
+## History
 
 This repository began as a check of internal cross-references across the UK statute book, run
-through Lean's name resolution. That check does not need Lean: a dictionary lookup does the same
-job. Whether to rewrite it as a plain Python statute audit or retire it is not yet decided.
-Until then it is untouched: `tools/`, `lean/`, `data/`, `out/` and `FINDINGS.md` are as they
-were, and its README is kept in [CROSSREF-CHECKER.md](CROSSREF-CHECKER.md).
+through Lean's name resolution. That check did not need Lean (a dictionary lookup does the same
+job), so it has been retired. It is in the git history up to commit `0f3b8e79`.
 
 ## Licence
 
-The legislation in `data/raw/` contains public sector information licensed under the
+The legislation in `sources/` contains public sector information licensed under the
 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 The legislation is Crown copyright; the editorial revisions come from legislation.gov.uk.

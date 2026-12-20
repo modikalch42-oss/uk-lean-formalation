@@ -7,7 +7,7 @@ England, Wales and Northern Ireland; non-savings, non-dividend income.
 
 The figures were checked against the revised text on legislation.gov.uk: the Income Tax Act
 2007 as at 16 September 2026, the Finance Act 2021 as at 1 April 2026 and the Finance Act
-2026 as at 18 November 2026 (copies in `data/raw/`), and re-checked live on legislation.gov.uk
+2026 as at 18 November 2026 (copies in `sources/`), and re-checked live on legislation.gov.uk
 and gov.uk on 20 December 2026.
 
 Wales: a Welsh taxpayer pays the Welsh rates (ITA 2007 ss. 6B, 11B), set by the Senedd. For

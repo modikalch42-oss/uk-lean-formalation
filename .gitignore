@@ -1,10 +1,2 @@
-# Lean build cache (machine-specific; rebuilt by `lake build`)
-lean/.lake/
-
-# Python caches and partial downloads
-__pycache__/
-*.pyc
-data/raw/*.part
-
-# Lean build cache for the tax proofs (rebuilt by `lake build`)
+# Lean build cache (rebuilt by `lake build`)
 /.lake/
