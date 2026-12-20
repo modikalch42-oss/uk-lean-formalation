@@ -1,0 +1,7 @@
+name = "UKTax"
+version = "0.1.0"
+defaultTargets = ["UKTax"]
+
+# Verified UK income tax rules. Core Lean only: no Mathlib.
+[[lean_lib]]
+name = "UKTax"
