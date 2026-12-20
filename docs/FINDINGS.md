@@ -19,8 +19,8 @@ exit code 0, or 1 with messages, as a failure. Two full reruns with 4 workers ag
 no failures. The same rerun includes a parser fix for Parts and Schedules that exist in several
 versions (see section G). The counts below are the corrected ones; the samples behind the
 precision column were drawn before the correction. Totals, the breakdown by decade and the Acts with the most hits are in
-[out/summary.md](out/summary.md). The full list is in [out/findings.csv](out/findings.csv) and the
-high-confidence structural list is in [out/findings.md](out/findings.md).
+[out/summary.md](../out/summary.md). The full list is in [out/findings.csv](../out/findings.csv) and the
+high-confidence structural list is in [out/findings.md](../out/findings.md).
 
 How far to trust each category: I classified random samples by hand.
 
@@ -49,7 +49,7 @@ A second group of hits is **not counted** above:
 - 5,594 citations of repealed or expired provisions. Many are deliberate; for example, sentencing law
   still has to deal with sentences passed under repealed sections.
 - 3,421 low-confidence hits: a cited number or label outside the range the Act uses, labels that are
-  not provision numbers, or another numbering style (by kind in [out/summary.md](out/summary.md)).
+  not provision numbers, or another numbering style (by kind in [out/summary.md](../out/summary.md)).
 - 5,214 duplicates caused by missing markup, where unnumbered subsections make their (a), (b)… collide.
 
 ### New examples from the full run (wording confirmed in the source XML)
