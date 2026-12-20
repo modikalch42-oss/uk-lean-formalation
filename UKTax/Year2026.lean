@@ -7,11 +7,12 @@ England, Wales and Northern Ireland; non-savings, non-dividend income.
 
 The figures were checked against the revised text on legislation.gov.uk: the Income Tax Act
 2007 as at 16 September 2026, the Finance Act 2021 as at 1 April 2026 and the Finance Act
-2026 as at 18 November 2026 (copies in `data/raw/`).
+2026 as at 18 November 2026 (copies in `data/raw/`), and re-checked live on legislation.gov.uk
+and gov.uk on 20 December 2026.
 
-Wales: a Welsh taxpayer pays the Welsh rates (ITA 2007 ss. 6B, 11B), set by the Senedd. These
-figures are the UK main rates, so they give a Welsh taxpayer's tax only where the Welsh rates
-match them. That has not been checked here for 2026-27.
+Wales: a Welsh taxpayer pays the Welsh rates (ITA 2007 ss. 6B, 11B), set by the Senedd. For
+2026-27 gov.uk ("Welsh Income Tax") gives them as 20%, 40% and 45% on the same bands, so
+these figures cover Wales too.
 
 The general theorems in `UKTax.General` give most results below: this file checks that the
 2026-27 figures meet `Conditions` and reads the general results for these figures. A few

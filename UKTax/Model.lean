@@ -6,7 +6,7 @@ import UKTax.Basic
 This file defines income tax for **any** set of figures (`Params`). The figures for 2026-27 are
 in `UKTax.Year2026`.
 
-Scope: one individual in England or Northern Ireland (for Wales see `UKTax.Year2026`), all
+Scope: one individual in England, Wales or Northern Ireland (for Wales see `UKTax.Year2026`), all
 income non-savings, non-dividend income (wages, pensions, trading profits), and adjusted net
 income (ITA 2007 s. 58) equal to income: no gift aid, pension relief at source, or other
 reliefs. Not modelled: Scottish rates (ITA 2007 s. 11A), savings and dividend income, the property rates

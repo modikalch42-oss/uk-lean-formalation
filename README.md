@@ -11,7 +11,7 @@ incomes.
 
 ## What is proved, for 2026-27
 
-Scope: one person in England or Northern Ireland, all of whose income is non-savings,
+Scope: one person in England, Wales or Northern Ireland, all of whose income is non-savings,
 non-dividend income (wages, pensions, profits), with adjusted net income equal to that income.
 See [What is not modelled](#what-is-not-modelled).
 
@@ -105,8 +105,18 @@ the same file shows the failure is real: in the taper the marginal rate is 105%.
 
 Checked against the revised text on legislation.gov.uk, in this repository's `data/raw/` copies:
 the Income Tax Act 2007 as at 16 September 2026, the Finance Act 2021 as at 1 April 2026, the
-Finance Act 2026 as at 18 November 2026, and ITEPA 2003 as at 15 July 2026. gov.uk could not be
-reached from the environment this was built in, so it was not used as a second check.
+Finance Act 2026 as at 18 November 2026, and ITEPA 2003 as at 15 July 2026.
+
+Re-checked live on 20 December 2026:
+
+- **legislation.gov.uk**: the cited sections match these copies. The site lists
+  amendments its editors have not yet applied, but none touches the cited provisions.
+- **gov.uk**, "Income Tax rates and Personal Allowances", for the current tax year 6 April 2026
+  to 5 April 2027: allowance £12,570, reduced by "£1 for every £2" above £100,000 and "zero if
+  your income is £125,140 or above"; 20% to £50,270, 40% to £125,140, 45% above.
+- **gov.uk**, "Welsh Income Tax", rates and bands for 2026 to 2027: the same rates and bands.
+- **gov.uk**, "High Income Child Benefit Charge": 1% for every £200 over £60,000, all of it
+  over £80,000.
 
 | Figure | 2026-27 | Source |
 |---|---|---|
@@ -116,7 +126,7 @@ reached from the environment this was built in, so it was not used as a second c
 | Rounding | reduced allowance rounded up to a multiple of £1 | ITA 2007 s. 35(3) |
 | Basic rate limit | £37,700 | ITA 2007 s. 10(5); fixed by FA 2021 s. 5(1) as amended |
 | Higher rate limit | £125,140 (= 2 × £12,570 + £100,000) | ITA 2007 s. 10(5A) |
-| Basic, higher, additional rates | 20%, 40%, 45% | FA 2026 s. 2 |
+| Basic, higher, additional rates | 20%, 40%, 45% | FA 2026 s. 2 (Wales: the same combined rates, per gov.uk) |
 | HICBC threshold, step | £60,000; 1% per £200 | ITEPA 2003 ss. 681B(1)(a), 681C(2) |
 | HICBC rounding | benefit and charge rounded down to whole pounds; percentage rounded down | ITEPA 2003 s. 681C(3) |
 
@@ -126,9 +136,9 @@ section in a doc comment.
 ## What is not modelled
 
 - **Scotland.** Scottish taxpayers pay the Scottish rates and bands (ITA 2007 s. 11A).
-- **Wales, unchecked.** Welsh taxpayers pay the Welsh rates (ITA 2007 ss. 6B, 11B), set each
-  year by the Senedd. The model uses the UK main rates, so it covers Welsh taxpayers only if the
-  Welsh rates for 2026-27 equal them. The Senedd's 2026-27 rates were not checked here.
+- **Wales, other years.** Welsh taxpayers pay the Welsh rates (ITA 2007 ss. 6B, 11B), set each
+  year by the Senedd. For 2026-27 gov.uk gives them as 20%, 40% and 45% on the same bands, so
+  the model covers Wales for this year. The Senedd's rate resolution itself was not read.
 - **Savings and dividend income**, the starting rate for savings and the personal savings
   allowance, and the dividend rates (raised for 2026-27 by FA 2026 s. 4). The property rates
   that start in 2027-28 (FA 2026 ss. 6–7) are not relevant to 2026-27.
